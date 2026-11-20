@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "a2swe:///schemas/project-output-card.v1.json",
+  "title": "a2swe project output live tile",
+  "description": "The two faces, supported actions and refresh binding for a full file in a selected project. A host resolves the file in the current workspace.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "type", "version", "id", "projectId", "front", "back", "layout", "refresh", "actions"],
+  "properties": {
+    "$schema": {"const": "a2swe:///schemas/project-output-card.v1.json"},
+    "type": {"const": "ProjectOutputCard"},
+    "version": {"const": "1.0"},
+    "id": {"type": "string", "pattern": "^a2swe:///projects/"},
+    "projectId": {"type": "string", "minLength": 1},
+    "front": {
+      "type": "object", "additionalProperties": false, "required": ["title"],
+      "properties": {"title": {"type": "string", "minLength": 1}, "detail": {"type": "string"}}
+    },
+    "back": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "format", "mediaType", "byteSize", "modifiedAt"],
+      "properties": {
+        "path": {"type": "string", "pattern": "^projects/"},
+        "format": {"type": "string", "minLength": 1},
+        "tags": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "mediaType": {"type": "string", "minLength": 1},
+        "byteSize": {"type": "integer", "minimum": 0},
+        "modifiedAt": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$"}
+      }
+    },
+    "layout": {
+      "type": "object", "additionalProperties": false, "required": ["type", "faces"],
+      "properties": {"type": {"const": "adaptive-flipcard"}, "faces": {"const": ["front", "back"]}}
+    },
+    "refresh": {
+      "type": "object", "additionalProperties": false, "required": ["method", "intervalMs"],
+      "properties": {"method": {"const": "library.project"}, "intervalMs": {"type": "integer", "minimum": 1000}}
+    },
+    "actions": {
+      "type": "array", "uniqueItems": true,
+      "items": {"enum": ["preview", "open", "download"]},
+      "allOf": [{"contains": {"const": "open"}}, {"contains": {"const": "download"}}]
+    }
+  }
+}

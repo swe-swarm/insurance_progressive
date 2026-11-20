@@ -1,0 +1,39 @@
+{
+  "name": "a2swe-docs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "library:build": "node scripts/build-library.mjs",
+    "library:refresh": "node scripts/build-library.mjs --refresh-media",
+    "prestart": "npm run library:build",
+    "prebuild": "npm run library:build",
+    "pretypecheck": "npm run library:build",
+    "pretest": "npm run library:build",
+    "test": "node --test scripts/*.test.mjs",
+    "clear": "docusaurus clear",
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-mermaid": "3.10.2",
+    "@mdx-js/react": "3.1.1",
+    "@mermaid-js/layout-elk": "0.1.9",
+    "clsx": "2.1.1",
+    "prism-react-renderer": "2.4.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/tsconfig": "3.10.2",
+    "@docusaurus/types": "3.10.2",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.0"
+  }
+}

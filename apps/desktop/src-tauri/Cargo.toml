@@ -1,0 +1,23 @@
+[package]
+name = "a2swe-desktop"
+version = "0.5.1"
+description = "Native a2swe agent console"
+authors = ["a2swe"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2.4.1", features = [] }
+
+[dependencies]
+sha2 = "0.10"
+async-stream = "0.3.6"
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "tokio"] }
+tokio = { version = "1", features = ["fs", "io-util", "net", "process", "rt-multi-thread", "sync", "time", "signal"] }
+uuid = { version = "1", features = ["v4"] }
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2.8.0", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

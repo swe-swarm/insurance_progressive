@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "1.0.0",
+  "defaultProfileId": "am_michael",
+  "pronunciations": {
+    "Cowork": "co-work"
+  },
+  "profiles": [
+    {
+      "id": "am_michael",
+      "name": "Michael (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_heart",
+      "name": "Heart (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_bella",
+      "name": "Bella (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_alloy",
+      "name": "Alloy (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_aoede",
+      "name": "Aoede (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_jessica",
+      "name": "Jessica (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_kore",
+      "name": "Kore (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_nicole",
+      "name": "Nicole (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_nova",
+      "name": "Nova (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_river",
+      "name": "River (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_sarah",
+      "name": "Sarah (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "af_sky",
+      "name": "Sky (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_adam",
+      "name": "Adam (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_echo",
+      "name": "Echo (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_eric",
+      "name": "Eric (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_fenrir",
+      "name": "Fenrir (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_liam",
+      "name": "Liam (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_onyx",
+      "name": "Onyx (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_puck",
+      "name": "Puck (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "am_santa",
+      "name": "Santa (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bf_alice",
+      "name": "Alice (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bf_emma",
+      "name": "Emma (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bf_isabella",
+      "name": "Isabella (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bf_lily",
+      "name": "Lily (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bm_daniel",
+      "name": "Daniel (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bm_fable",
+      "name": "Fable (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bm_george",
+      "name": "George (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "bm_lewis",
+      "name": "Lewis (stock, UK)",
+      "language": "b",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack."
+    },
+    {
+      "id": "anton",
+      "name": "Anton (Gen-Audio persona)",
+      "language": "a",
+      "speed": 0.96,
+      "kind": "persona",
+      "voiceId": "am_eric",
+      "description": "Measured briefing host.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "alice",
+      "name": "Alice (Gen-Audio persona)",
+      "language": "a",
+      "speed": 1,
+      "kind": "persona",
+      "voiceId": "af_heart",
+      "description": "Warm onboarding guide; upstream af_heart reference.",
+      "source": "Gen-Audio persona; upstream pack reference"
+    },
+    {
+      "id": "khortana",
+      "name": "Khortana (Gen-Audio persona)",
+      "language": "a",
+      "speed": 1.07,
+      "kind": "persona",
+      "voiceId": "af_kore",
+      "description": "Bright product critique.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky (Gen-Audio persona)",
+      "language": "a",
+      "speed": 0.94,
+      "kind": "persona",
+      "voiceId": "am_onyx",
+      "description": "Lower-register studio reactions.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "optimus",
+      "name": "Optimus Timelarp (Gen-Audio persona)",
+      "language": "a",
+      "speed": 0.97,
+      "kind": "persona",
+      "voiceId": "am_fenrir",
+      "description": "Assertive product review.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "frank",
+      "name": "Frank (Gen-Audio persona)",
+      "language": "a",
+      "speed": 1,
+      "kind": "persona",
+      "voiceId": "am_michael",
+      "description": "Plain second chair; upstream am_michael reference.",
+      "source": "Gen-Audio persona; upstream pack reference"
+    },
+    {
+      "id": "nova",
+      "name": "Nova (Gen-Audio persona)",
+      "language": "a",
+      "speed": 1,
+      "kind": "persona",
+      "voiceId": "af_nova",
+      "description": "Clear status reader.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "ivo",
+      "name": "Ivo (Gen-Audio persona)",
+      "language": "a",
+      "speed": 0.98,
+      "kind": "persona",
+      "voiceId": "am_echo",
+      "description": "Dry engine-readiness narration.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "sable",
+      "name": "Sable (Gen-Audio persona)",
+      "language": "a",
+      "speed": 0.95,
+      "kind": "persona",
+      "voiceId": "af_nicole",
+      "description": "Soft segment close.",
+      "source": "Gen-Audio persona; a2swe stock-pack interpretation"
+    },
+    {
+      "id": "flo_voice",
+      "name": "Flo-style synthetic spokesperson",
+      "language": "a",
+      "speed": 1.08,
+      "kind": "synthetic",
+      "blend": [
+        {
+          "voiceId": "af_bella",
+          "weight": 0.55
+        },
+        {
+          "voiceId": "af_sarah",
+          "weight": 0.3
+        },
+        {
+          "voiceId": "af_heart",
+          "weight": 0.15
+        }
+      ],
+      "description": "Bright, friendly, brisk American commercial delivery. Original stock-voice blend; not Flo, Stephanie Courtney, or Progressive audio. Similarity is an artistic direction, not a verified voice match.",
+      "source": "a2swe recipe; Gen-Audio weighted Kokoro style-vector mixing"
+    }
+  ],
+  "catalogSource": "Gen-Audio crates/gen-audio-core/src/catalog.rs persona names; a2swe stock Kokoro recipes",
+  "note": "28 English Kokoro stock packs plus all 9 Gen-Audio personas and one synthetic spokesperson recipe. Personas other than Alice and Frank are a2swe interpretations, not upstream voice assets. No cloned or reference-person audio."
+}

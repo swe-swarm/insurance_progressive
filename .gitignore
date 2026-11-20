@@ -3,4 +3,11 @@ node_modules/
 build_production/
 .venv/
 __pycache__/
+/apps/desktop/dist/
+/apps/desktop/src-tauri/target/
+/apps/native/**/bin/
+/apps/native/**/obj/
+/docs/build/
+/docs/.docusaurus/
+*.log
 

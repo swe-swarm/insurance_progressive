@@ -1,0 +1,16 @@
+# Install the Windows renderer with scripts/toolbox.ps1 -Step RenderDeps.
+# See speech-sources.json for the verified fork source commits.
+edge-tts
+en-core-web-sm
+kokoro
+kokoro-onnx
+misaki[en]
+numpy
+onnxruntime
+pillow
+piper-tts
+pycparser
+scipy
+soundfile
+spacy
+torch

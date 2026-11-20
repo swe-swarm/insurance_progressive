@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "gen-audio wiki",
+  "repository": "darbotlabs/gen-audio",
+  "commit": "58b0a81f6090b952f490b3d080951b9b66f0b2ac",
+  "source": "README.md and docs/**/*.md of darbotlabs/gen-audio (the GitHub wiki has no pages); each page is narrated by an a2swe release-produce video.",
+  "render": "pwsh -File <A2SWE_WIKI_MEDIA_ROOT>/gen-audio-wiki/render-gen-audio-wiki-videos.ps1",
+  "pages": [
+    {
+      "slug": "gen-audio-readme",
+      "page": "README.md",
+      "title": "gen-audio",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/README.md",
+      "summary": [
+        "Overview: genaid is a separate JavaScript prompting framework.",
+        "Desktop app: Targets: Windows (WebView2, NSIS and MSI), macOS (WebKit, dmg), Linux (webkit2gtk 4.1, deb/appimage).",
+        "MCP, ACP, and harness: MCP is stateless: initialize stores no session, HTTP does not set Mcp-Session-Id, and the listener refuses non-loopback binds unless GEN_AUDIO_MCP_HTTP_ALLOW_REMOTE=1.",
+        "Python SDK: The installable package is still gen_audio (pip install -e .)."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-architecture",
+      "page": "docs/ARCHITECTURE.md",
+      "title": "Architecture",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/ARCHITECTURE.md",
+      "summary": [
+        "Overview: gen-audio is a small Python 3.14 toolkit (requires-python is >=3.14,<3.15).",
+        "Engines: gen_audio.engines is a registry, not a loader.",
+        "24 kHz publish path: Podcast delivery in this toolkit is mono, 24 kHz.",
+        "Improve pipeline order: The order is intentional. Do not reorder the stages in callers by running them ad hoc and calling the result \"the publish chain\"."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-asset-object-model",
+      "page": "docs/ASSET_OBJECT_MODEL.md",
+      "title": "Asset object model (v1 draft)",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/ASSET_OBJECT_MODEL.md",
+      "summary": [
+        "Overview: One envelope for every composable Gen-Audio asset: voice models, voice profiles (agent personas), audio clips, 2D spectrograms, inverse-HDR cubes, cube layers, podcast scripts, transcripts, cards/livetiles and MCP tools.",
+        "2. Identity, preimage and uid: Darbot's earlier worked example (…ay76z, built from the old kokoro_onnx cube under a 130-bit encoding) no longer applies: this spec takes 128 bits and zero pad bits.",
+        "5. Honesty invariants: Some invariants are expressed in the schema (S); the Rust validator enforces the rest (V).",
+        "9. Open items for the hardening review: Darbot's RED review of c97a69e (B1, B2, D1–D4, D6, C2, C3) is folded in above."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-connectors",
+      "page": "docs/CONNECTORS.md",
+      "title": "Connectors",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/CONNECTORS.md",
+      "summary": [
+        "Overview: Seven surfaces are registered with gen_audio_connectors::roster, the MCP list_connectors tool, and the desktop ConnectorStatus cards.",
+        "Environment: Never commit these. .env files are gitignored.",
+        "Smoke without secrets: The MCP smoke writes a fixture tone.",
+        "MCP tools: synth, improve, spectrogram, cube_revision, serve_health, connector_health, list_connectors, list_engines, fixture_tone, benchmark_reference, harness_plan."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-genlm-audio-review-2026-10-06",
+      "page": "docs/genlm-audio/REVIEW-2026-10-06.md",
+      "title": "Gen-Audio limits and readiness — 2026-10-06",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/genlm-audio/REVIEW-2026-10-06.md",
+      "summary": [
+        "Overview: Gen-Audio is the product. These controls live in this repository.",
+        "Where the controls run: vLLM client timeout defaults to 120 seconds and cannot exceed 600 (vllm_timeout_seconds).",
+        "What this review is not: The in-window spectrogram is a browser drawing of a fixture tone."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-production-completion-spec",
+      "page": "docs/PRODUCTION_COMPLETION_SPEC.md",
+      "title": "Production completion",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/PRODUCTION_COMPLETION_SPEC.md",
+      "summary": [
+        "Overview: Python stays requires-python = \">=3.14,<3.15\" with the classifier Programming Language :: Python :: 3.14 only.",
+        "Blockers: scripts/build-tauri-windows.ps1 is the only build script; SMAX runs it.",
+        "Gap inventory: Hits of the starter-name, backup, fallback, backlog, intended, stub, mock, placeholder, TODO, FIXME, HACK, not implemented, WIP, temporary, residual, sketch, NYI, dummy, and fake."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-review-bugbash",
+      "page": "docs/REVIEW_BUGBASH.md",
+      "title": "Review bug bash",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/REVIEW_BUGBASH.md",
+      "summary": [
+        "Overview: Serial review of the Tauri app, card viewport, and the seven connectors.",
+        "Round 1 — Security, supply chain, secret leakage, untrusted tool args: The scratch directory and the repository were treated as one trust zone.",
+        "Round 2 — UX, card-viewport schema, empty state, Windows paths, Tauri IPC: The JSON Schema and the Rust checker were the contract, and the TypeScript checker was a thinner copy.",
+        "Round 3 — Protocol fidelity and engine/serve honesty: MCP initialize ignored the client’s protocolVersion and always answered 2024-11-05, so negotiation was decorative."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-serve-apim",
+      "page": "docs/SERVE_APIM.md",
+      "title": "Per-node Serve and APIM",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/SERVE_APIM.md",
+      "summary": [
+        "Overview: gen-audio's service name is genaid-audio.",
+        "Base URL: <node> is that machine's address: a DNS name or an IP the caller can route to.",
+        "Health: A 200 from http://<node>:8002/health can belong to a different Serve application on the same port.",
+        "Power Table: The Power Table is the inventory of machines that actually run the deployment."
+      ]
+    },
+    {
+      "slug": "gen-audio-docs-voices",
+      "page": "docs/VOICES.md",
+      "title": "Voices",
+      "url": "https://github.com/darbotlabs/gen-audio/blob/58b0a81f6090b952f490b3d080951b9b66f0b2ac/docs/VOICES.md",
+      "summary": [
+        "Overview: A voice is a named asset plus the parameters of one speech framework.",
+        "Library root: The example catalog leaves library.path empty.",
+        "Frameworks: wired in the registry means this package can hand the plan to a synthesizer that already runs here.",
+        "Cast map: Speakers are only 1 and 2, both kokoro_onnx, so one engine can render the example."
+      ]
+    }
+  ]
+}

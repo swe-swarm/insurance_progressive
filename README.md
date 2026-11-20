@@ -14,6 +14,29 @@ context, research, QC evidence, release artifacts, and production variants.
 The project trees preserve their original paths from `DarbotLM/a2swe`.
 Media files are stored with Git LFS.
 
+## Run the a2swe desktop app
+
+Open this private checkout in PowerShell 7. Sign in to GitHub Copilot with an
+authorized account and use a Windows x64 development machine.
+
+```powershell
+git lfs pull
+.\Flobot.ps1 -Step Setup
+.\Flobot.ps1 -Step Build
+.\Flobot.ps1 -Profile flobot-claims
+```
+
+The launcher opens a2swe with this checkout as its workspace. Use
+`-Profile flobot-analyst`, `flobot-flashcard`, `flobot-swe`, or `flobot-claims`
+to choose an agent. Analyst is the default. The selected role stays active for
+that app process and applies to chat and project authoring. Use the full setup
+for Remotion and narrative variants. `-NativeOnly` selects the Rust and .NET
+runtime for standard project production.
+
+The claims profile includes [seven operating stages and their human checkpoints](agent/workflows/claims.md).
+Use **Claims Assistant for Progressive Insurance** in the app to review the
+existing synthetic case. The framework revision is recorded in [FRAMEWORK_UPSTREAM.json](FRAMEWORK_UPSTREAM.json).
+
 ## Agent
 
 The account-level agent instructions are in `agent/SWE_AGENT.md`. The portable

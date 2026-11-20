@@ -1,0 +1,2831 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://a2swe.local/contracts/1.6.0",
+  "title": "CoreContract",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/LibraryEntry"
+    },
+    {
+      "$ref": "#/$defs/WorkItem"
+    },
+    {
+      "$ref": "#/$defs/TaskResult"
+    },
+    {
+      "$ref": "#/$defs/SourceDocument"
+    },
+    {
+      "$ref": "#/$defs/DomainPack"
+    },
+    {
+      "$ref": "#/$defs/AssetRequest"
+    },
+    {
+      "$ref": "#/$defs/AssetRecord"
+    },
+    {
+      "$ref": "#/$defs/ApprovalManifest"
+    },
+    {
+      "$ref": "#/$defs/ContentIR"
+    },
+    {
+      "$ref": "#/$defs/RenderSpec"
+    },
+    {
+      "$ref": "#/$defs/RenderTheme"
+    },
+    {
+      "$ref": "#/$defs/AssetInventory"
+    },
+    {
+      "$ref": "#/$defs/FormatParityManifest"
+    },
+    {
+      "$ref": "#/$defs/ReleasePlan"
+    },
+    {
+      "$ref": "#/$defs/Runbook"
+    },
+    {
+      "$ref": "#/$defs/GenerationRequest"
+    },
+    {
+      "$ref": "#/$defs/RenderRevision"
+    }
+  ],
+  "$defs": {
+    "RenderRevision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "projectId",
+        "title",
+        "year",
+        "number",
+        "createdAt",
+        "pipeline",
+        "status",
+        "source",
+        "outputs",
+        "notes"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "projectId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$"
+        },
+        "title": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,99}-[0-9]{4}-[0-9]{2,3}$"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2000,
+          "maximum": 2999
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "createdAt": {
+          "$ref": "#/$defs/IsoInstant"
+        },
+        "pipeline": {
+          "enum": [
+            "legacy-template",
+            "core-release"
+          ]
+        },
+        "status": {
+          "enum": [
+            "current",
+            "superseded",
+            "rejected"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "outputs": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 40,
+          "items": {
+            "$ref": "#/$defs/RevisionOutput"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "maxItems": 40,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          }
+        }
+      }
+    },
+    "RevisionOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "role",
+        "digest",
+        "byteSize",
+        "mediaType"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,159}$"
+        },
+        "role": {
+          "enum": [
+            "video",
+            "video-raw",
+            "captions",
+            "presentation",
+            "metadata"
+          ]
+        },
+        "digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "byteSize": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mediaType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "durationSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7680
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4320
+        },
+        "voice": {
+          "$ref": "#/$defs/RevisionVoice"
+        },
+        "captions": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,159}$"
+        },
+        "releaseDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "package": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "visualRegeneration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "variant",
+            "sourcePath",
+            "sourceDigest",
+            "designDigest",
+            "method"
+          ],
+          "properties": {
+            "variant": {
+              "enum": [
+                1,
+                2
+              ]
+            },
+            "sourcePath": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._-]{0,159}$"
+            },
+            "sourceDigest": {
+              "$ref": "#/$defs/Digest"
+            },
+            "designDigest": {
+              "$ref": "#/$defs/Digest"
+            },
+            "method": {
+              "const": "reference-recomposition"
+            },
+            "evidencePath": {
+              "$ref": "#/$defs/RelativePath"
+            }
+          }
+        },
+        "scenes": {
+          "type": "array",
+          "maxItems": 80,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "startSeconds",
+              "endSeconds"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/Identifier"
+              },
+              "startSeconds": {
+                "type": "number",
+                "minimum": 0
+              },
+              "endSeconds": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "RevisionVoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "engine"
+      ],
+      "properties": {
+        "engine": {
+          "enum": [
+            "kokoro_onnx",
+            "kokoro",
+            "edge-neural",
+            "windows-sapi",
+            "unknown"
+          ]
+        },
+        "profileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]+$",
+          "maxLength": 80
+        },
+        "voiceName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      }
+    },
+    "GenerationRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "id",
+        "name",
+        "kind",
+        "brief",
+        "sources",
+        "libraryPaths",
+        "voiceProfile",
+        "speed",
+        "formats",
+        "mode"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "kind": {
+          "enum": [
+            "company",
+            "customer",
+            "topic",
+            "framework",
+            "repository",
+            "tool"
+          ]
+        },
+        "brief": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12000
+        },
+        "audience": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "default": "Executive decision-makers"
+        },
+        "sources": {
+          "type": "array",
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 2048,
+            "pattern": "^https?://"
+          }
+        },
+        "libraryPaths": {
+          "type": "array",
+          "maxItems": 40,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000,
+            "pattern": "^library/"
+          }
+        },
+        "voiceProfile": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]+$",
+          "maxLength": 80
+        },
+        "speed": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "html",
+              "adaptiveDeck",
+              "pptx",
+              "docx",
+              "pdf",
+              "png",
+              "jpeg",
+              "remotion"
+            ]
+          }
+        },
+        "mode": {
+          "enum": [
+            "guided",
+            "auto"
+          ]
+        },
+        "evaluation": {
+          "description": "Opt-in adversarial video bakeoff: retain/reject the first original, compare three distinct archived originals and promote a verified eligible winner before completion. Omitted for ordinary generation.",
+          "enum": [
+            "adversarial-bakeoff"
+          ]
+        },
+        "brandUrl": {
+          "type": "string",
+          "minLength": 12,
+          "maxLength": 2048,
+          "pattern": "^https://"
+        },
+        "distribution": {
+          "$ref": "#/$defs/ContentDistribution"
+        },
+        "timeout": {
+          "description": "Maximum wall-clock runtime for the generation run; 1h is the full run. When omitted the project default (canonical/generation-defaults.json) or 1h applies.",
+          "enum": [
+            "5m",
+            "10m",
+            "15m",
+            "30m",
+            "1h"
+          ]
+        },
+        "quality": {
+          "description": "Output profile. quick runs the complete pipeline and all runbook gates with a lighter video profile (half frame rate, fewer animated layers, lower render concurrency); audio is unchanged.",
+          "enum": [
+            "full",
+            "quick"
+          ]
+        },
+        "precisionPreset": {
+          "description": "Review precision preset: draft=2, standard=4, high=6, maximum=8 review rounds (round 1 is a discarded draft).",
+          "enum": [
+            "draft",
+            "standard",
+            "high",
+            "maximum"
+          ]
+        },
+        "precision": {
+          "description": "Review rounds cap and minimum lens coverage; overrides precisionPreset.",
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 8
+        },
+        "pointsBudget": {
+          "description": "Pacing points budget (one time point per 30 s). Defaults to 2 points per minute of the timeout. Reaching it is a wrap-up cue, not a stop.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "narrativeVariants": {
+          "$ref": "#/$defs/BobNarrativeVariantInput"
+        }
+      }
+    },
+    "AssetRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "assetId",
+        "domainDigest",
+        "purpose",
+        "method",
+        "role",
+        "prompt",
+        "alt",
+        "width",
+        "height",
+        "seed",
+        "palette",
+        "nodes"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$"
+        },
+        "domainDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "purpose": {
+          "const": "evaluation"
+        },
+        "method": {
+          "enum": [
+            "diagram",
+            "diffusion",
+            "import"
+          ]
+        },
+        "role": {
+          "enum": [
+            "illustration",
+            "diagram",
+            "photograph",
+            "official_mark"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70,
+          "pattern": "^[A-Za-z0-9 ,./:()+-]+$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 256,
+          "maximum": 3840
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 256,
+          "maximum": 2160
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647
+        },
+        "palette": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "pattern": "^#[a-fA-F0-9]{6}$"
+          }
+        },
+        "nodes": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "detail"
+            ],
+            "properties": {
+              "symbol": {
+                "enum": [
+                  "code",
+                  "artifact",
+                  "environment",
+                  "data",
+                  "review"
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 24,
+                "pattern": "^[A-Za-z0-9 ,./:()+-]+$"
+              },
+              "detail": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48,
+                "pattern": "^[A-Za-z0-9 ,./:()+-]+$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "AssetRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "assetId",
+        "domainDigest",
+        "requestDigest",
+        "artifact",
+        "width",
+        "height",
+        "alt",
+        "role",
+        "origin",
+        "review",
+        "createdAt",
+        "checks"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,79}$"
+        },
+        "domainDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "requestDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "artifact": {
+          "$ref": "#/$defs/ArtifactRef"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3840
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2160
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "role": {
+          "enum": [
+            "illustration",
+            "diagram",
+            "photograph",
+            "official_mark"
+          ]
+        },
+        "origin": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "method",
+            "provider",
+            "version",
+            "inputDigest",
+            "sourceUrl"
+          ],
+          "properties": {
+            "method": {
+              "enum": [
+                "diagram",
+                "diffusion",
+                "import"
+              ]
+            },
+            "provider": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "inputDigest": {
+              "$ref": "#/$defs/Digest"
+            },
+            "sourceUrl": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^https://",
+                  "maxLength": 4000
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        },
+        "review": {
+          "const": "pending"
+        },
+        "createdAt": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$"
+        },
+        "checks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "decoded",
+            "dimensions",
+            "nonblank"
+          ],
+          "properties": {
+            "decoded": {
+              "const": "passed"
+            },
+            "dimensions": {
+              "const": "passed"
+            },
+            "nonblank": {
+              "const": "passed"
+            }
+          }
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "format",
+            "colorSpace",
+            "alpha",
+            "nonTransparentPixelRatio",
+            "luminanceRange",
+            "channelRangeMin"
+          ],
+          "properties": {
+            "format": {
+              "const": "png"
+            },
+            "colorSpace": {
+              "const": "srgb"
+            },
+            "alpha": {
+              "enum": [
+                "opaque",
+                "transparent"
+              ]
+            },
+            "nonTransparentPixelRatio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "luminanceRange": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 255
+            },
+            "channelRangeMin": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 255
+            }
+          }
+        }
+      }
+    },
+    "Identifier": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:/-]{0,199}$"
+    },
+    "Digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "Date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "IsoInstant": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{3})?Z$"
+    },
+    "RelativePath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(?:/|$))(?!.*[\\\\:])[A-Za-z0-9_. /-]+$"
+    },
+    "ArtifactRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "digest",
+        "mediaType",
+        "byteSize"
+      ],
+      "properties": {
+        "digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "mediaType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "byteSize": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1073741824
+        }
+      }
+    },
+    "Runbook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "runbookId",
+        "projectId",
+        "updatedAt",
+        "domainDigest",
+        "contentDigest",
+        "stage",
+        "gates",
+        "stages",
+        "artifacts",
+        "blockers",
+        "nextAction"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "runbookId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "projectId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "updatedAt": {
+          "$ref": "#/$defs/IsoInstant"
+        },
+        "domainDigest": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contentDigest": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stage": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "gates": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/RunbookGate"
+          }
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "items": {
+            "$ref": "#/$defs/RunbookStage"
+          }
+        },
+        "artifacts": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/RunbookArtifact"
+          }
+        },
+        "blockers": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "nextAction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      }
+    },
+    "RunbookGate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "status",
+        "evidencePath",
+        "evidenceDigest"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "blocked",
+            "passed"
+          ]
+        },
+        "evidencePath": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RelativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceDigest": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "RunbookStage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "status",
+        "owner",
+        "dependencies",
+        "evidencePaths"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "status": {
+          "enum": [
+            "not_started",
+            "in_progress",
+            "blocked",
+            "complete"
+          ]
+        },
+        "owner": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dependencies": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "evidencePaths": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/RelativePath"
+          }
+        }
+      }
+    },
+    "RunbookArtifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "digest",
+        "mediaType",
+        "stage"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "mediaType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "stage": {
+          "$ref": "#/$defs/Identifier"
+        }
+      }
+    },
+    "LibraryEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "id",
+        "kind",
+        "displayName",
+        "sourceRoot",
+        "entrypoint",
+        "contentHash",
+        "dependencies",
+        "requiredCapabilities",
+        "dataClasses",
+        "effects",
+        "reviewStatus",
+        "enablementStatus",
+        "runtimeValidation"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "kind": {
+          "enum": [
+            "agent",
+            "skill",
+            "plugin",
+            "asset",
+            "template",
+            "automation",
+            "archive"
+          ]
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "sourceRoot": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "entrypoint": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "contentHash": {
+          "$ref": "#/$defs/Digest"
+        },
+        "dependencies": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "requiredCapabilities": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "dataClasses": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "public",
+              "private",
+              "unknown"
+            ]
+          }
+        },
+        "effects": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "read",
+              "write",
+              "network",
+              "execute",
+              "publish",
+              "unknown"
+            ]
+          }
+        },
+        "reviewStatus": {
+          "enum": [
+            "pending",
+            "quarantined",
+            "approved"
+          ]
+        },
+        "enablementStatus": {
+          "enum": [
+            "disabled",
+            "enabled"
+          ]
+        },
+        "runtimeValidation": {
+          "enum": [
+            "not_run",
+            "passed",
+            "failed",
+            "unavailable"
+          ]
+        }
+      }
+    },
+    "WorkItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "taskId",
+        "runId",
+        "domainId",
+        "domainDigest",
+        "stage",
+        "objective",
+        "inputs",
+        "dependencies",
+        "requiredCapabilities",
+        "idempotencyKey"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "taskId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "runId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "domainId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "domainDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "stage": {
+          "enum": [
+            "research",
+            "evaluation",
+            "production"
+          ]
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10000
+        },
+        "inputs": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/ArtifactRef"
+          }
+        },
+        "dependencies": {
+          "type": "array",
+          "maxItems": 100,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "requiredCapabilities": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "idempotencyKey": {
+          "$ref": "#/$defs/Identifier"
+        }
+      }
+    },
+    "TaskResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "taskId",
+        "inputDigest",
+        "status",
+        "outputs",
+        "checks",
+        "summary"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "taskId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "inputDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "status": {
+          "enum": [
+            "succeeded",
+            "failed",
+            "blocked",
+            "cancelled",
+            "outcome_unknown"
+          ]
+        },
+        "outputs": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/ArtifactRef"
+          }
+        },
+        "checks": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "status"
+            ],
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/Identifier"
+              },
+              "status": {
+                "enum": [
+                  "passed",
+                  "failed",
+                  "not_run"
+                ]
+              }
+            }
+          }
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 10000
+        }
+      }
+    },
+    "SourceDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "sourceId",
+        "domainId",
+        "canonicalUrl",
+        "publisher",
+        "title",
+        "publicationDate",
+        "modifiedDate",
+        "retrievedAt",
+        "dateEvidence",
+        "contentHash"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "sourceId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "domainId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "canonicalUrl": {
+          "type": "string",
+          "pattern": "^https://",
+          "maxLength": 4000
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publicationDate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "modifiedDate": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retrievedAt": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z$"
+        },
+        "dateEvidence": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "contentHash": {
+          "$ref": "#/$defs/Digest"
+        },
+        "distribution": {
+          "$ref": "#/$defs/SourceDistribution"
+        }
+      }
+    },
+    "SourceDistribution": {
+      "description": "Who may receive content derived from a source: public (published openly), customer (shared with or owned by the customer) or internal (CRM records, trackers, internal mail, chat and meeting transcripts). When absent it is inferred from the source host.",
+      "enum": [
+        "public",
+        "customer",
+        "internal"
+      ]
+    },
+    "ContentDistribution": {
+      "description": "The audience a ContentIR is aligned for. External content may cite only public or customer sources; internal outputs carry an Internal marking.",
+      "enum": [
+        "internal",
+        "external"
+      ]
+    },
+    "EvidenceSpan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidenceId",
+        "sourceId",
+        "sourceDigest",
+        "locator",
+        "quote",
+        "quoteDigest"
+      ],
+      "properties": {
+        "evidenceId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "sourceId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "sourceDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "quoteDigest": {
+          "$ref": "#/$defs/Digest"
+        }
+      }
+    },
+    "Claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claimId",
+        "wording",
+        "evidenceIds",
+        "disposition"
+      ],
+      "properties": {
+        "claimId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "wording": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "evidenceIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "disposition": {
+          "enum": [
+            "unreviewed",
+            "supported",
+            "contradicted",
+            "insufficient_evidence"
+          ]
+        }
+      }
+    },
+    "DomainPack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "domainId",
+        "kind",
+        "canonicalName",
+        "asOf",
+        "windowStart",
+        "timezone",
+        "state",
+        "sources",
+        "evidence",
+        "claims",
+        "knownGaps"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "domainId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "kind": {
+          "enum": [
+            "company",
+            "customer",
+            "topic",
+            "framework",
+            "repository",
+            "tool"
+          ]
+        },
+        "canonicalName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "asOf": {
+          "$ref": "#/$defs/Date"
+        },
+        "windowStart": {
+          "$ref": "#/$defs/Date"
+        },
+        "timezone": {
+          "const": "UTC"
+        },
+        "state": {
+          "enum": [
+            "draft",
+            "verifying",
+            "ready",
+            "stale",
+            "blocked",
+            "superseded"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/SourceDocument"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "maxItems": 10000,
+          "items": {
+            "$ref": "#/$defs/EvidenceSpan"
+          }
+        },
+        "claims": {
+          "type": "array",
+          "maxItems": 10000,
+          "items": {
+            "$ref": "#/$defs/Claim"
+          }
+        },
+        "knownGaps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "ApprovalManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "manifestId",
+        "domainDigest",
+        "contentDigest",
+        "selectedAssets",
+        "reviewedAt"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "manifestId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "domainDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "reviewedAt": {
+          "$ref": "#/$defs/IsoInstant"
+        },
+        "selectedAssets": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/SelectedAssetApproval"
+          }
+        }
+      }
+    },
+    "SelectedAssetApproval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assetId",
+        "assetDigest",
+        "basis",
+        "reviewerId",
+        "evidenceDigest",
+        "status"
+      ],
+      "properties": {
+        "assetId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "assetDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "reviewerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "evidenceDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        }
+      }
+    },
+    "ContentIR": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentId",
+        "domainDigest",
+        "title",
+        "audience",
+        "decision",
+        "language",
+        "summary",
+        "claims",
+        "citations",
+        "assets",
+        "sections",
+        "voice"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "domainDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "audience": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "decision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "language": {
+          "const": "en"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "claims": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 200,
+          "items": {
+            "$ref": "#/$defs/ContentClaim"
+          }
+        },
+        "citations": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 500,
+          "items": {
+            "$ref": "#/$defs/ContentCitation"
+          }
+        },
+        "assets": {
+          "type": "array",
+          "maxItems": 100,
+          "items": {
+            "$ref": "#/$defs/ContentAsset"
+          }
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 80,
+          "items": {
+            "$ref": "#/$defs/ContentSection"
+          }
+        },
+        "voice": {
+          "$ref": "#/$defs/VoiceSpec"
+        },
+        "distribution": {
+          "$ref": "#/$defs/ContentDistribution"
+        }
+      }
+    },
+    "ContentClaim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claimId",
+        "text",
+        "evidenceIds"
+      ],
+      "properties": {
+        "claimId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "evidenceIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        }
+      }
+    },
+    "ContentCitation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidenceId",
+        "sourceTitle",
+        "canonicalUrl",
+        "retrievedAt"
+      ],
+      "properties": {
+        "evidenceId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "sourceTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "canonicalUrl": {
+          "type": "string",
+          "pattern": "^https://",
+          "maxLength": 4000
+        },
+        "retrievedAt": {
+          "$ref": "#/$defs/IsoInstant"
+        }
+      }
+    },
+    "ContentAsset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assetId",
+        "digest",
+        "mediaType",
+        "alt",
+        "role"
+      ],
+      "properties": {
+        "assetId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "mediaType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "role": {
+          "enum": [
+            "illustration",
+            "diagram",
+            "photograph",
+            "official_mark"
+          ]
+        }
+      }
+    },
+    "ContentSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sectionId",
+        "title",
+        "body",
+        "claimIds",
+        "assetIds",
+        "speakerNotes"
+      ],
+      "properties": {
+        "sectionId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "claimIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "assetIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          }
+        },
+        "speakerNotes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "visual": {
+          "$ref": "#/$defs/SectionVisual"
+        }
+      }
+    },
+    "SectionVisual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "source",
+        "caption"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "mermaid",
+            "excalidraw",
+            "marp"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20000
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      }
+    },
+    "VoiceSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "style",
+        "narration",
+        "externalTransfer"
+      ],
+      "properties": {
+        "style": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "profileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]+$",
+          "maxLength": 80
+        },
+        "speed": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "pronunciations": {
+          "type": "object",
+          "maxProperties": 100,
+          "propertyNames": {
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        },
+        "narration": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20000
+        },
+        "externalTransfer": {
+          "const": false
+        }
+      }
+    },
+    "RenderTheme": {
+      "description": "Brand design tokens shared by every output format. background/foreground are the page canvas and body ink, accent is emphasis ink on the canvas; palette carries the brand roles (header band, highlight rule, surfaces) and source records where the brand came from.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "background",
+        "foreground",
+        "accent",
+        "fontFamily"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "background": {
+          "$ref": "#/$defs/HexColor"
+        },
+        "foreground": {
+          "$ref": "#/$defs/HexColor"
+        },
+        "accent": {
+          "$ref": "#/$defs/HexColor"
+        },
+        "fontFamily": {
+          "$ref": "#/$defs/FontStack"
+        },
+        "headingFont": {
+          "$ref": "#/$defs/FontStack"
+        },
+        "radius": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 32
+        },
+        "palette": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "primary",
+            "header",
+            "deep",
+            "highlight",
+            "paper",
+            "line",
+            "muted",
+            "soft"
+          ],
+          "properties": {
+            "primary": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "header": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "deep": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "highlight": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "paper": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "line": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "muted": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "soft": {
+              "$ref": "#/$defs/HexColor"
+            },
+            "danger": {
+              "$ref": "#/$defs/HexColor"
+            }
+          }
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "reference",
+            "basis"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "kit",
+                "site",
+                "manual"
+              ]
+            },
+            "reference": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2048
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000
+            },
+            "retrievedAt": {
+              "$ref": "#/$defs/IsoInstant"
+            }
+          }
+        }
+      }
+    },
+    "HexColor": {
+      "type": "string",
+      "pattern": "^#[a-fA-F0-9]{6}$"
+    },
+    "FontStack": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "^[A-Za-z0-9 ,'\"-]+$"
+    },
+    "RenderSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "renderId",
+        "contentDigest",
+        "formats",
+        "theme",
+        "viewport",
+        "video"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "renderId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "html",
+              "adaptiveDeck",
+              "pptx",
+              "docx",
+              "pdf",
+              "png",
+              "jpeg",
+              "remotion"
+            ]
+          }
+        },
+        "theme": {
+          "$ref": "#/$defs/RenderTheme"
+        },
+        "viewport": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "width",
+            "height"
+          ],
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 3840
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 240,
+              "maximum": 2160
+            }
+          }
+        },
+        "video": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "width",
+            "height",
+            "fps",
+            "durationSeconds",
+            "sampleRate"
+          ],
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 3840
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 240,
+              "maximum": 2160
+            },
+            "fps": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 120
+            },
+            "durationSeconds": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 3600
+            },
+            "sampleRate": {
+              "type": "integer",
+              "enum": [
+                44100,
+                48000
+              ]
+            },
+            "profile": {
+              "description": "Render profile; quick halves the frame rate and animation density. Omitted for full renders.",
+              "enum": [
+                "full",
+                "quick"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "AssetInventory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "entries"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "entries": {
+          "type": "array",
+          "maxItems": 200,
+          "items": {
+            "$ref": "#/$defs/AssetInventoryEntry"
+          }
+        }
+      }
+    },
+    "AssetInventoryEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assetId",
+        "kind",
+        "role",
+        "path",
+        "digest",
+        "sourceDigest",
+        "sectionId"
+      ],
+      "properties": {
+        "assetId": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "kind": {
+          "enum": [
+            "selected",
+            "generated_visual"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "path": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "sourceDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "sectionId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "FormatParityManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "renderSpecDigest",
+        "releaseDigest",
+        "assetInventoryDigest",
+        "outputs"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "renderSpecDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "releaseDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "assetInventoryDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "outputs": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 128,
+          "items": {
+            "$ref": "#/$defs/FormatOutput"
+          }
+        }
+      }
+    },
+    "FormatOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "path",
+        "digest",
+        "mediaType",
+        "byteSize",
+        "contentDigest",
+        "adapter"
+      ],
+      "properties": {
+        "format": {
+          "enum": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf",
+            "png",
+            "jpeg",
+            "remotion"
+          ]
+        },
+        "path": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "digest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "mediaType": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "byteSize": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1073741824
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "adapter": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        }
+      }
+    },
+    "ReleasePlan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "renderSpecDigest",
+        "approvalDigest",
+        "domainDigest",
+        "styleDigest",
+        "voiceDigest",
+        "releaseDigest",
+        "formats"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "renderSpecDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "approvalDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "domainDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "styleDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "voiceDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "releaseDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "html",
+              "adaptiveDeck",
+              "pptx",
+              "docx",
+              "pdf",
+              "png",
+              "jpeg",
+              "remotion"
+            ]
+          }
+        }
+      }
+    },
+    "BobNarrativeVariantInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "mode": {
+          "enum": [
+            "all",
+            "classic"
+          ]
+        },
+        "stylePreset": {
+          "enum": [
+            "deadpan-corporate"
+          ]
+        },
+        "reviewRequired": {
+          "type": "boolean"
+        },
+        "demoPolicy": {
+          "enum": [
+            "authentic-only"
+          ]
+        },
+        "durationTargetSeconds": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 1800
+        },
+        "characterPackId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tone": {
+          "enum": [
+            "deadpan-corporate",
+            "dry",
+            "warm",
+            "curious",
+            "neutral"
+          ]
+        },
+        "cast": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BobCharacterDefinition"
+          },
+          "maxItems": 10
+        },
+        "storyboardStyle": {
+          "enum": [
+            "cutout-office",
+            "evidence-board"
+          ]
+        },
+        "speech": {
+          "$ref": "#/$defs/BobSpeechConfig"
+        },
+        "demoClips": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BobDemoClip"
+          },
+          "maxItems": 30
+        },
+        "sceneApprovals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BobSceneApproval"
+          },
+          "maxItems": 100
+        },
+        "music": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "assetId"
+          ],
+          "properties": {
+            "assetId": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            "gainDb": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": -6
+            }
+          }
+        }
+      }
+    },
+    "BobCharacterDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "characterId",
+        "name",
+        "role",
+        "voiceProfileId",
+        "wardrobeLabel",
+        "designOrigin",
+        "designAssetId"
+      ],
+      "properties": {
+        "characterId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "role": {
+          "enum": [
+            "narrator",
+            "lead",
+            "guide"
+          ]
+        },
+        "voiceProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "wardrobeLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "designOrigin": {
+          "enum": [
+            "original",
+            "licensed"
+          ]
+        },
+        "designAssetId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "BobRoleVoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speakerId"
+      ],
+      "properties": {
+        "speakerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "voiceProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "azureVoiceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "pace": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "pitchSemitones": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 6
+        }
+      }
+    },
+    "BobSpeechConsent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "approved",
+        "textOnly",
+        "approvedBy",
+        "approvedAt",
+        "costBudgetUsd"
+      ],
+      "properties": {
+        "approved": {
+          "const": true
+        },
+        "textOnly": {
+          "const": true
+        },
+        "approvedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "approvedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+        },
+        "costBudgetUsd": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "BobSpeechConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider"
+      ],
+      "properties": {
+        "provider": {
+          "enum": [
+            "kokoro_onnx",
+            "kokoro",
+            "azure-speech"
+          ]
+        },
+        "roleVoices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BobRoleVoice"
+          },
+          "maxItems": 10
+        },
+        "azureConsent": {
+          "$ref": "#/$defs/BobSpeechConsent"
+        },
+        "credentialRef": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z][A-Z0-9_]{2,79}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "costRecordingRequired": {
+          "const": true
+        },
+        "voiceClone": {
+          "const": false
+        },
+        "region": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]{1,30}$"
+        },
+        "costPerMillionCharactersUsd": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "BobDemoClip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clipId",
+        "assetId",
+        "sourcePath",
+        "sourceSha256",
+        "sourceUri",
+        "sourceFps",
+        "sourceFrameCount",
+        "inFrame",
+        "outFrame",
+        "playbackRate",
+        "freezeHoldFrames",
+        "cropKeyframes",
+        "callouts",
+        "evidenceRefs",
+        "distribution",
+        "approval",
+        "authentic"
+      ],
+      "properties": {
+        "clipId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "sourcePath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sourceUri": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceFps": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 240
+        },
+        "sourceFrameCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "inFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outFrame": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "playbackRate": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 8
+        },
+        "freezeHoldFrames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cropKeyframes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BobCropKeyframe"
+          },
+          "maxItems": 100
+        },
+        "callouts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BobDemoCallout"
+          },
+          "maxItems": 100
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        },
+        "distribution": {
+          "enum": [
+            "public",
+            "customer",
+            "internal"
+          ]
+        },
+        "approval": {
+          "enum": [
+            "review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "authentic": {
+          "const": true
+        },
+        "sourceKind": {
+          "enum": [
+            "recorded-demo",
+            "test-footage"
+          ]
+        }
+      }
+    },
+    "BobCropKeyframe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame",
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "BobDemoCallout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame",
+        "text",
+        "claimRefs"
+      ],
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "BobSceneApproval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sceneId",
+        "status"
+      ],
+      "properties": {
+        "sceneId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "status": {
+          "enum": [
+            "review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        }
+      }
+    }
+  }
+}

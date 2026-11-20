@@ -1,0 +1,1417 @@
+{
+  "tools": [
+    {
+      "name": "context",
+      "description": "Refresh and return workspace, projects, tools, core commands, library catalog, and active project context.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "context.refresh",
+      "description": "Alias for context; forces a fresh read of project/library/knowledge metadata from disk.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "projects",
+      "description": "Return {projects:[{id,name,path,group?,hasCanonical,hasQc,hasRelease}]} from the workspace; id is the folder path under projects/.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "library",
+      "description": "Return repository library agents, skills, plugins, assets, documents, profiles, and resource URIs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "knowledge.search",
+      "description": "Search library/assets/knowledge/catalog.json chunks/assets/documents.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number",
+            "default": 10
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "intake",
+      "description": "Store draft research intake. Supplied local films and bounded public HTTPS video files can create Yumlog/OS-OCR research context; YouTube uses official metadata references without raw footage download. Rights/coverage are explicit and no canonical claims are invented.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "projectId": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "videoAnalysis": {
+            "type": "object",
+            "properties": {
+              "enabled": {
+                "type": "boolean"
+              },
+              "captionsPath": {
+                "type": "string"
+              },
+              "sampleEverySeconds": {
+                "type": "number",
+                "minimum": 2,
+                "maximum": 120
+              },
+              "maxFrames": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 120
+              }
+            },
+            "additionalProperties": false
+          },
+          "rights": {
+            "type": "object",
+            "properties": {
+              "basis": {
+                "type": "string",
+                "enum": [
+                  "user-provided",
+                  "licensed",
+                  "public-reference"
+                ]
+              },
+              "usage": {
+                "type": "string",
+                "enum": [
+                  "analysis-only",
+                  "reference-only",
+                  "reusable-owned"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "basis",
+              "usage"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "input"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "workspace.list",
+      "description": "List non-secret workspace files/directories, excluding .git and out-of-workspace symlinks.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "default": "."
+          },
+          "depth": {
+            "type": "number",
+            "default": 2
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "workspace.read",
+      "description": "Read one bounded text file inside workspace. Rejects .git, secrets, and unsafe symlinks.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "workspace.write",
+      "description": "Write one bounded text file inside workspace. Rejects .git, secrets, and unsafe symlinks.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "overwrite": {
+            "type": "boolean",
+            "default": false
+          }
+        },
+        "required": [
+          "path",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "core.command",
+      "description": "Run an advertised a2swe core CLI command via Node; not a shell. Path options are workspace-confined.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "command": {
+            "type": "string",
+            "enum": [
+              "a2swe-avatar",
+              "a2swe-bob",
+              "narrative-plan",
+              "character-assets-build",
+              "demo-track-build",
+              "scene-render",
+              "variant-produce",
+              "variant-analyze",
+              "variants-verify",
+              "variants-review-bundle",
+              "variant-promote",
+              "capabilities",
+              "inventory",
+              "snapshot",
+              "validate",
+              "runbook-verify",
+              "domain-init",
+              "project-init",
+              "voice-profiles",
+              "audio-render",
+              "qc-index",
+              "media-analyze",
+              "agentyankers-review",
+              "agentyankers-highlights",
+              "revisions-organize",
+              "revisions-analyze",
+              "bakeoff",
+              "revisions-regenerate",
+              "revision-produce",
+              "revision-promote",
+              "office-render",
+              "runbook-project",
+              "account-import",
+              "brand-theme",
+              "workspace-init",
+              "semantic-model",
+              "alignment-rank",
+              "alignment-apply",
+              "canonical-bind",
+              "domain-certify",
+              "job-submit",
+              "job-status",
+              "job-events",
+              "asset-generate",
+              "asset-import",
+              "asset-fetch",
+              "asset-verify",
+              "release-plan",
+              "release-produce",
+              "release-verify",
+              "asset-job-submit",
+              "asset-job-run",
+              "asset-job-export",
+              "asset-diffusion-submit",
+              "asset-diffusion-collect"
+            ]
+          },
+          "options": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "command"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "bridgeMethods": [
+    {
+      "name": "project.videoContext.list",
+      "description": "Read selected-project video research contexts with exact-granted evidence/card/media URLs and explicit rights/coverage.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "status",
+      "description": "JSONL bridge runtime/auth status. Not callable through a2swe.tools_call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "tools.list",
+      "description": "JSONL bridge catalog. Not callable through a2swe.tools_call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "tools.call",
+      "description": "JSONL bridge dispatcher for catalog tools only. Not self-recursive.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "arguments": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "tools.cancel",
+      "description": "JSONL bridge cancellation for running local tools.call operations.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "agent.start",
+      "description": "JSONL bridge SDK session start/resume.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "agent.send",
+      "description": "JSONL bridge SDK message send.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "prompt"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "agent.abort",
+      "description": "JSONL bridge abort for SDK/local/generation work.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "agent.snapshot",
+      "description": "JSONL bridge snapshot for late-attaching widgets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "agent.permission",
+      "description": "JSONL bridge permission answer.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "string"
+          },
+          "approved": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "requestId",
+          "approved"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "agent.input",
+      "description": "JSONL bridge ask-user answer.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "requestId",
+          "answer"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "project.generate",
+      "description": "JSONL bridge autonomous project generation; intentionally not MCP-callable to avoid recursive generation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "company",
+              "customer",
+              "topic",
+              "framework",
+              "repository",
+              "tool"
+            ],
+            "default": "topic"
+          },
+          "brief": {
+            "type": "string"
+          },
+          "audience": {
+            "type": "string",
+            "default": "Executive decision-makers"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "libraryPaths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "voiceProfile": {
+            "type": "string"
+          },
+          "speed": {
+            "type": "number",
+            "default": 1
+          },
+          "formats": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "html",
+                "adaptiveDeck",
+                "pptx",
+                "docx",
+                "pdf",
+                "png",
+                "jpeg",
+                "remotion"
+              ]
+            }
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "guided",
+              "auto"
+            ],
+            "default": "auto"
+          },
+          "evaluation": {
+            "type": "string",
+            "enum": [
+              "adversarial-bakeoff"
+            ],
+            "description": "Opt-in three-original adversarial video comparison and promoted-winner finish gate."
+          },
+          "brandUrl": {
+            "type": "string",
+            "description": "Official HTTPS brand site; its colors and fonts style every output."
+          },
+          "distribution": {
+            "type": "string",
+            "enum": [
+              "internal",
+              "external"
+            ],
+            "description": "Audience to align for: internal may use internal-only sources and is marked Internal; external may cite only public or customer-shared sources."
+          },
+          "narrativeVariants": {
+            "type": "object",
+            "description": "New-project UI defaults ON/all. Omitted legacy requests stay OFF; explicit OFF schedules only the existing Classic path.",
+            "properties": {
+              "enabled": {
+                "type": "boolean"
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "all",
+                  "classic"
+                ]
+              },
+              "stylePreset": {
+                "type": "string",
+                "enum": [
+                  "deadpan-corporate"
+                ]
+              },
+              "reviewRequired": {
+                "type": "boolean"
+              },
+              "demoPolicy": {
+                "type": "string",
+                "enum": [
+                  "authentic-only"
+                ]
+              },
+              "durationTargetSeconds": {
+                "type": "number"
+              },
+              "characterPackId": {
+                "description": "Original or licensed character pack ID, or null for the default pack"
+              },
+              "tone": {
+                "type": "string"
+              },
+              "storyboardStyle": {
+                "type": "string",
+                "enum": [
+                  "cutout-office",
+                  "evidence-board"
+                ]
+              },
+              "cast": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              },
+              "speech": {
+                "type": "object",
+                "additionalProperties": true
+              },
+              "demoClips": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              },
+              "sceneApprovals": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "brief"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "project.generation.status",
+      "description": "JSONL bridge generation receipt/status lookup.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "project.audience.get",
+      "description": "Read the selected project audience overlay independently from research and canonical facts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "narrative.review",
+      "description": "Read three independently reviewable narrative variants with guarded artifact URLs, captions and evidence.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "narrative.produce",
+      "description": "Explicit one-shot production or selective retry. mode=all opts a legacy project into this run without changing its persisted defaults.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "variant": {
+            "type": "string",
+            "enum": [
+              "classic",
+              "character",
+              "hybrid"
+            ]
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "all",
+              "classic"
+            ]
+          }
+        },
+        "required": [
+          "projectId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "narrative.decide",
+      "description": "Record an independent annotation, approval, rejection or promotion bound to a variant evidence digest.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "variantId": {
+            "type": "string",
+            "enum": [
+              "classic",
+              "character",
+              "hybrid"
+            ]
+          },
+          "reviewer": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "annotate",
+              "approve",
+              "reject",
+              "promote"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          },
+          "evidenceDigest": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "variantId",
+          "reviewer",
+          "scope",
+          "decision",
+          "evidenceDigest"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "project.audience.set",
+      "description": "Save a project audience overlay and derive complete Present slides, human wiki, agent cards and generation handoff without rewriting canonical facts or hashes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "executive",
+              "technical-leader",
+              "tenant-owner",
+              "technical-operations",
+              "general"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string",
+            "enum": [
+              "ebc",
+              "general"
+            ]
+          }
+        },
+        "required": [
+          "projectId",
+          "profile"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "review.*",
+      "description": "JSONL bridge Studio/media review methods. Some review methods are also directly exposed as MCP tools.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    }
+  ],
+  "coreCommands": {
+    "a2swe-avatar": {
+      "description": "Produce an independent avatar film from an authored AvatarJob.",
+      "required": [
+        "root",
+        "file"
+      ],
+      "options": {
+        "root": "Project root",
+        "file": "AvatarJob JSON",
+        "dry-run": "Validate and estimate without rendering"
+      }
+    },
+    "a2swe-bob": {
+      "description": "Produce and verify parallel evidence-bound narrative variants.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project root",
+        "variant": "Individual branch",
+        "narrative-variants": "all or classic",
+        "dry-run": "Show scheduled branches"
+      }
+    },
+    "narrative-plan": {
+      "description": "Compile the evidence-bound narrative, scene, performance and variant plans.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "character-assets-build": {
+      "description": "Build the original character rig and editable asset kit.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "demo-track-build": {
+      "description": "Verify source footage and build its frame-to-evidence mapping.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "scene-render": {
+      "description": "Render a named character or hybrid shot.",
+      "required": [
+        "root",
+        "id"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production",
+        "id": "Scene ID"
+      }
+    },
+    "variant-produce": {
+      "description": "Run independent Classic, Character and Hybrid production workers.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "variant-analyze": {
+      "description": "Check the chosen variant and read its measured media QC.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "variants-verify": {
+      "description": "Verify all required files and their frozen evidence.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "variants-review-bundle": {
+      "description": "Build the offline review page.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production"
+      }
+    },
+    "variant-promote": {
+      "description": "Record an editorial decision bound to the current reviewed evidence.",
+      "required": [
+        "root",
+        "file"
+      ],
+      "options": {
+        "root": "Project directory",
+        "variant": "Optional classic, character, or hybrid",
+        "narrative-variants": "Optional persisted mode override all or classic",
+        "dry-run": "Return planned work without starting production",
+        "file": "ReviewDecision JSON"
+      }
+    },
+    "bakeoff": {
+      "description": "Compare archived domain treatments using real transcript, story perspective, measured audio pace/energy and authored visual bytes; retain/reject the first original and write scored JSON/Markdown with adversarial gate reasons.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "file": "Optional treatments manifest (default PROJECT/qc/bakeoff-treatments.json)",
+        "out": "Optional report directory (default PROJECT/qc/bakeoff)",
+        "force": "true to remeasure MP4 analysis"
+      }
+    },
+    "capabilities": {
+      "description": "Print local core capability manifest.",
+      "required": [],
+      "options": {}
+    },
+    "inventory": {
+      "description": "Create passive inventory for a root/source/kind.",
+      "required": [
+        "root",
+        "source",
+        "kind",
+        "out"
+      ],
+      "options": {
+        "root": "Directory to inventory",
+        "source": "Inventory alias",
+        "kind": "repository|installed",
+        "out": "New output JSON file"
+      }
+    },
+    "snapshot": {
+      "description": "Create a git snapshot manifest.",
+      "required": [
+        "root",
+        "out"
+      ],
+      "options": {
+        "root": "Git repository root",
+        "out": "New output JSON file"
+      }
+    },
+    "validate": {
+      "description": "Validate a contract JSON file against a named schema.",
+      "required": [
+        "schema",
+        "file"
+      ],
+      "options": {
+        "schema": "DomainPack|SourceDocument|WorkItem|TaskResult|LibraryEntry|AssetRequest|AssetRecord|ApprovalManifest|ContentIR|RenderSpec|RenderTheme|AssetInventory|FormatParityManifest|ReleasePlan|Runbook",
+        "file": "JSON file to validate"
+      }
+    },
+    "runbook-verify": {
+      "description": "Verify project runbook outputs.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "domain-init": {
+      "description": "Create a draft DomainPack.",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "as-of"
+      ],
+      "options": {
+        "id": "Domain slug",
+        "name": "Canonical name",
+        "kind": "company|customer|topic|framework|repository|tool",
+        "as-of": "YYYY-MM-DD",
+        "out": "Optional new output JSON file"
+      }
+    },
+    "project-init": {
+      "description": "Initialize a project directory with draft domain files.",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "as-of",
+        "out"
+      ],
+      "options": {
+        "id": "Project/domain slug",
+        "name": "Display name",
+        "kind": "company|customer|topic|framework|repository|tool",
+        "as-of": "YYYY-MM-DD",
+        "out": "New project directory",
+        "narrative-variants": "all (default for new projects) or classic"
+      }
+    },
+    "voice-profiles": {
+      "description": "List supported voice profiles.",
+      "required": [],
+      "options": {}
+    },
+    "audio-render": {
+      "description": "Render project audio when dependencies are available.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "engine": "both|kokoro|kokoro_onnx",
+        "voice": "Voice profile ID"
+      }
+    },
+    "qc-index": {
+      "description": "Index project QC artifacts.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "media-analyze": {
+      "description": "Measure one audio/video file: calibrated audio spectrograms, chunked spectrograms, EBU R128 loudness, noise floor, hum, speech spectrum, transitions, per-layer video activity, video temporal-frequency spectrograms with flicker detection, and spatial detail spectrograms.",
+      "required": [
+        "file",
+        "out"
+      ],
+      "options": {
+        "file": "Media file",
+        "out": "Output analysis directory (replaced)"
+      }
+    },
+    "agentyankers-review": {
+      "description": "Review an AgentYankers episode export: voicemapper spectrogram gate, recording disclosure, publish consent for every mark, and chapter/show-notes consistency.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Episode directory",
+        "marks": "Optional mark index JSON",
+        "out": "Optional review JSON file"
+      }
+    },
+    "agentyankers-highlights": {
+      "description": "Write a Remotion audiogram plan for AgentYankers call clips after the episode review passes.",
+      "required": [
+        "root",
+        "out"
+      ],
+      "options": {
+        "root": "Episode directory",
+        "out": "Highlight plan directory",
+        "marks": "Optional mark index JSON"
+      }
+    },
+    "revisions-organize": {
+      "description": "Import existing renders and release packages into renders/<project>-<year>-<NN>/ with RenderRevision manifests.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "revisions-analyze": {
+      "description": "Analyze every revision video and write qc/analysis comparison evidence and report: audio spectrograms and loudness, video spectrograms (per-layer temporal frequency and flicker), spatial detail spectrograms, layer activity and frames.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "force": "true to re-analyze cached digests"
+      }
+    },
+    "revision-produce": {
+      "description": "Render a new revision, promote the first release, and produce Editorial and Studio visual variations unless deferred.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory with canonical inputs",
+        "variants": "Comma list of PROFILE:ENGINE (kokoro_onnx|kokoro)",
+        "keep-release": "true to skip promotion",
+        "defer-visual-variations": "true to retain the original now and create variations separately after revisions are ready"
+      }
+    },
+    "revisions-regenerate": {
+      "description": "Retain archived original videos and add Editorial and Studio brand recompositions with original audio, visual fingerprints and independent machine review. Does not promote or rewrite release packages.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project, projects collection or repository directory",
+        "id": "Optional existing revision title",
+        "scope": "primary (default): two per revision; all: two per original voice video"
+      }
+    },
+    "revision-promote": {
+      "description": "Promote one rendered revision variant into release/, archiving the previous release; resumes a promotion blocked by a locked file.",
+      "required": [
+        "root",
+        "id"
+      ],
+      "options": {
+        "root": "Project directory",
+        "id": "Revision title, for example project-2026-04",
+        "voice": "Variant PROFILE-ENGINE, for example af_heart-kokoro_onnx (default: first variant)"
+      }
+    },
+    "account-import": {
+      "description": "Import a LayeredCards customer intake into canonical sources, a ready DomainPack with verbatim evidence, the kit brand render theme and the project VS Code workspace.",
+      "required": [
+        "source",
+        "root"
+      ],
+      "options": {
+        "source": "LayeredCards customer directory",
+        "root": "Project directory to create or refresh"
+      }
+    },
+    "brand-theme": {
+      "description": "Install canonical/render-theme.json from exactly one of an official brand site (colors and fonts extracted from its stylesheets, evidence in qc/brand), a LayeredCards kit theme, or a manual RenderTheme file; rebinds canonical inputs when content exists. Weak site evidence fails instead of misbranding.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "url": "Official HTTPS brand site",
+        "source": "Kit theme JSON file",
+        "file": "RenderTheme JSON file",
+        "name": "Optional brand display name"
+      }
+    },
+    "workspace-init": {
+      "description": "Write PROJECT/<projectId>.code-workspace with VS Code tasks for every a2swe pipeline stage and recommended Mermaid, Marp and Excalidraw extensions.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "semantic-model": {
+      "description": "Report the pinned local sentence-embedding model used for semantic alignment, verifying its file digests; install downloads the pinned revision once.",
+      "required": [],
+      "options": {
+        "install": "true to download the pinned model revision into the Hugging Face cache"
+      }
+    },
+    "alignment-rank": {
+      "description": "Rank claims, sections and video scenes for internal and external audiences with local semantic embeddings: audience relevance, evidence grounding, decision support, said-versus-shown scene alignment, and external eligibility and leakage. Writes qc/alignment/report.md and alignment.json.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory",
+        "canonical": "true to rank canonical content before rendering instead of the release"
+      }
+    },
+    "alignment-apply": {
+      "description": "Align canonical content for an audience and rebind. internal marks every output Internal; external keeps only claims citing public or customer evidence and refuses while any sentence cites, restates or names internal-only material (see qc/alignment/external-candidate.md).",
+      "required": [
+        "root",
+        "audience"
+      ],
+      "options": {
+        "root": "Project directory",
+        "audience": "internal|external"
+      }
+    },
+    "canonical-bind": {
+      "description": "Rebind canonical content-ir, render-spec and approval-manifest digests after authoring edits and validate them.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "office-render": {
+      "description": "Render release PPTX/DOCX with native Microsoft Office (Windows) and write qc/native-office evidence.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "runbook-project": {
+      "description": "Project agent/runbook.json from the verified release and current review evidence.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Project directory"
+      }
+    },
+    "domain-certify": {
+      "description": "Create optional signed domain certification from review/approvals/trust policy.",
+      "required": [
+        "file",
+        "review",
+        "approvals",
+        "trust"
+      ],
+      "options": {
+        "file": "Domain JSON",
+        "review": "Review report JSON",
+        "approvals": "Approval signatures JSON",
+        "trust": "Trust policy JSON",
+        "out": "Optional new output JSON file"
+      }
+    },
+    "job-submit": {
+      "description": "Submit a local durable job from file.",
+      "required": [
+        "file"
+      ],
+      "options": {
+        "file": "Task/request file",
+        "state": "State directory"
+      }
+    },
+    "job-status": {
+      "description": "Read local durable job status.",
+      "required": [
+        "id"
+      ],
+      "options": {
+        "id": "Task ID",
+        "state": "State directory"
+      }
+    },
+    "job-events": {
+      "description": "Read local durable job events.",
+      "required": [
+        "id"
+      ],
+      "options": {
+        "id": "Task ID",
+        "state": "State directory"
+      }
+    },
+    "asset-generate": {
+      "description": "Generate deterministic evaluation asset bundle from request.",
+      "required": [
+        "file",
+        "out"
+      ],
+      "options": {
+        "file": "AssetRequest JSON",
+        "out": "New output directory"
+      }
+    },
+    "asset-import": {
+      "description": "Import an existing raster as an asset bundle with provenance URL.",
+      "required": [
+        "file",
+        "source",
+        "url",
+        "out"
+      ],
+      "options": {
+        "file": "AssetRequest JSON",
+        "source": "Raster file",
+        "url": "HTTPS provenance URL",
+        "out": "New output directory"
+      }
+    },
+    "asset-fetch": {
+      "description": "Fetch bounded public raster URL and package asset bundle.",
+      "required": [
+        "file",
+        "url",
+        "out"
+      ],
+      "options": {
+        "file": "AssetRequest JSON",
+        "url": "HTTPS raster URL",
+        "out": "New output directory"
+      }
+    },
+    "asset-verify": {
+      "description": "Verify asset bundle.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Asset bundle directory"
+      }
+    },
+    "release-plan": {
+      "description": "Create a release plan from content/render/approval manifests.",
+      "required": [
+        "content",
+        "render",
+        "approval",
+        "out"
+      ],
+      "options": {
+        "content": "ContentIR JSON",
+        "render": "RenderSpec JSON",
+        "approval": "ApprovalManifest JSON",
+        "out": "New output JSON file"
+      }
+    },
+    "release-produce": {
+      "description": "Produce multi-format release output set.",
+      "required": [
+        "domain",
+        "content",
+        "render",
+        "approval",
+        "out"
+      ],
+      "options": {
+        "domain": "Ready DomainPack JSON",
+        "content": "ContentIR JSON",
+        "render": "RenderSpec JSON",
+        "approval": "ApprovalManifest JSON",
+        "assets": "Optional asset bundle directory",
+        "out": "New output directory"
+      }
+    },
+    "release-verify": {
+      "description": "Verify release output set.",
+      "required": [
+        "root"
+      ],
+      "options": {
+        "root": "Release output directory"
+      }
+    },
+    "asset-job-submit": {
+      "description": "Submit asset job with domain context.",
+      "required": [
+        "file",
+        "domain"
+      ],
+      "options": {
+        "file": "AssetRequest JSON",
+        "domain": "Domain JSON",
+        "state": "State directory"
+      }
+    },
+    "asset-job-run": {
+      "description": "Run queued asset job.",
+      "required": [
+        "id"
+      ],
+      "options": {
+        "id": "Task ID",
+        "state": "State directory"
+      }
+    },
+    "asset-job-export": {
+      "description": "Export completed asset job outputs.",
+      "required": [
+        "id",
+        "out"
+      ],
+      "options": {
+        "id": "Task ID",
+        "out": "New output directory",
+        "state": "State directory"
+      }
+    },
+    "asset-diffusion-submit": {
+      "description": "Submit loopback ComfyUI diffusion asset request.",
+      "required": [
+        "file",
+        "endpoint",
+        "checkpoint",
+        "out"
+      ],
+      "options": {
+        "file": "AssetRequest JSON",
+        "endpoint": "Loopback ComfyUI endpoint",
+        "checkpoint": "Approved checkpoint filename",
+        "out": "New receipt file"
+      }
+    },
+    "asset-diffusion-collect": {
+      "description": "Collect completed diffusion receipt into asset bundle.",
+      "required": [
+        "file",
+        "out"
+      ],
+      "options": {
+        "file": "Diffusion receipt JSON",
+        "out": "New output directory"
+      }
+    }
+  }
+}

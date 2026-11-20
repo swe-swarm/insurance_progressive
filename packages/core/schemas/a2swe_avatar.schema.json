@@ -1,0 +1,526 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://a2swe.local/schemas/a2swe_avatar.schema.json",
+  "title": "Original a2swe character production records",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/AvatarKit"
+    },
+    {
+      "$ref": "#/$defs/AvatarSceneManifest"
+    },
+    {
+      "$ref": "#/$defs/AvatarTimelineManifest"
+    },
+    {
+      "$ref": "#/$defs/AvatarJob"
+    }
+  ],
+  "$defs": {
+    "Digest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "File": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/Digest"
+        }
+      }
+    },
+    "Character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "role",
+        "skin",
+        "hair",
+        "costume",
+        "accent",
+        "glasses",
+        "wardrobeLabel"
+      ],
+      "properties": {
+        "id": {
+          "enum": [
+            "rae",
+            "quinn"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "skin": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "hair": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "costume": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[a-fA-F0-9]{6}$"
+        },
+        "glasses": {
+          "type": "boolean"
+        },
+        "wardrobeLabel": {
+          "type": "string",
+          "maxLength": 16
+        }
+      }
+    },
+    "AvatarKit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "packId",
+        "directory",
+        "rigVersion",
+        "characters",
+        "files",
+        "inventoryDigest",
+        "license"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "packId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,119}$"
+        },
+        "directory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rigVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "characters": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/Character"
+          }
+        },
+        "files": {
+          "type": "array",
+          "minItems": 12,
+          "items": {
+            "$ref": "#/$defs/File"
+          }
+        },
+        "inventoryDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "license": {
+          "const": "CC0-1.0"
+        }
+      }
+    },
+    "AvatarSceneManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "adapterVersion",
+        "dependencyDigest",
+        "sceneId",
+        "startFrame",
+        "durationFrames",
+        "fps",
+        "width",
+        "height",
+        "mode",
+        "evidenceRefs",
+        "characterStates",
+        "mouthTiming",
+        "captionTiming",
+        "disclosure",
+        "demo",
+        "files"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "adapterVersion": {
+          "type": "string"
+        },
+        "dependencyDigest": {
+          "$ref": "#/$defs/Digest"
+        },
+        "sceneId": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,119}$"
+        },
+        "startFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationFrames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 160
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 90
+        },
+        "mode": {
+          "enum": [
+            "character",
+            "hybrid"
+          ]
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "characterStates": {
+          "type": "array",
+          "maxItems": 2,
+          "items": {
+            "type": "object"
+          }
+        },
+        "mouthTiming": {
+          "type": "string"
+        },
+        "captionTiming": {
+          "type": "string"
+        },
+        "disclosure": {
+          "type": "string",
+          "minLength": 1
+        },
+        "demo": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "files": {
+          "type": "array",
+          "minItems": 6,
+          "items": {
+            "$ref": "#/$defs/File"
+          }
+        },
+        "distribution": {
+          "enum": [
+            "internal",
+            "external"
+          ]
+        }
+      }
+    },
+    "AvatarTimelineManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "adapterVersion",
+        "mode",
+        "fps",
+        "width",
+        "height",
+        "durationFrames",
+        "audio",
+        "scenes",
+        "files"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "adapterVersion": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "character",
+            "hybrid"
+          ]
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 160
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 90
+        },
+        "durationFrames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "audio": {
+          "type": "string"
+        },
+        "scenes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object"
+          }
+        },
+        "files": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "$ref": "#/$defs/File"
+          }
+        },
+        "distribution": {
+          "enum": [
+            "internal",
+            "external"
+          ]
+        }
+      }
+    },
+    "AvatarJob": {
+      "type": "object",
+      "required": [
+        "schemaVersion",
+        "jobId",
+        "mode",
+        "distribution",
+        "scenes",
+        "performances",
+        "sources",
+        "settings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evidenceBindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "evidenceId",
+              "sourceId",
+              "claimId"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "evidenceId": {
+                "type": "string"
+              },
+              "claimId": {
+                "type": "string"
+              },
+              "sourceId": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sourceId",
+              "path",
+              "sha256",
+              "authorization",
+              "distribution"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "authorization": {
+                "enum": [
+                  "original",
+                  "user-provided",
+                  "licensed"
+                ]
+              },
+              "sourceUri": {
+                "type": "string"
+              },
+              "sha256": {
+                "$ref": "#/$defs/Digest"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "distribution": {
+                "enum": [
+                  "public",
+                  "customer",
+                  "internal"
+                ]
+              },
+              "sourceId": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "minItems": 1
+        },
+        "mode": {
+          "enum": [
+            "character",
+            "hybrid"
+          ]
+        },
+        "evidenceCards": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "jobId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,79}$"
+        },
+        "performances": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "minItems": 1
+        },
+        "settings": {
+          "type": "object",
+          "required": [
+            "fps",
+            "width",
+            "height"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "synthesizeSpeech": {
+              "type": "boolean"
+            },
+            "speech": {
+              "type": "object"
+            },
+            "cast": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 160
+            },
+            "fps": {
+              "type": "integer",
+              "maximum": 60,
+              "minimum": 1
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 90
+            },
+            "pronunciations": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "characterPackId": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9_-]{0,119}$"
+            }
+          }
+        },
+        "theme": {
+          "type": "object"
+        },
+        "distribution": {
+          "enum": [
+            "internal",
+            "external"
+          ]
+        },
+        "demoAssets": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "music": {
+          "properties": {
+            "gainDb": {
+              "maximum": -6,
+              "minimum": -60,
+              "type": "number"
+            },
+            "assetId": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "assetId"
+          ],
+          "type": "object"
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

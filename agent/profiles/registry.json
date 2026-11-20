@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "account": "Progressive Insurance",
+  "defaultProfile": "flobot-analyst",
+  "profiles": [
+    {"id": "flobot-analyst", "instructions": "flobot-analyst.md", "task": "Source-linked account and claims analysis"},
+    {"id": "flobot-flashcard", "instructions": "flobot-flashcard.md", "task": "Training, review, and Adaptive Cards"},
+    {"id": "flobot-swe", "instructions": "flobot-swe.md", "task": "Implementation, fixtures, and validation"},
+    {"id": "flobot-claims", "instructions": "flobot-claims.md", "task": "Claims operations and human checkpoints", "workflow": "../workflows/claims.md"}
+  ]
+}

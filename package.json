@@ -1,0 +1,52 @@
+{
+  "name": "a2swe",
+  "version": "0.5.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0 <27"
+  },
+  "workspaces": [
+    "packages/core"
+  ],
+  "scripts": {
+    "test": "node --test tests/core/*.test.ts",
+    "test:all": "npm test && npm --prefix library/integrations/copilot test",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck",
+    "build:all": "npm run build && npm --prefix library/integrations/copilot run typecheck && npm --prefix docs run typecheck && npm --prefix docs run build",
+    "validate:all": "npm run contracts:check && npm run build:all && npm run test:all && npm run assets:proof",
+    "a2swe": "node packages/core/bin/a2swe.mjs",
+    "copilot": "node library/integrations/copilot/cli.ts",
+    "agency:copilot": "node library/integrations/copilot/cli.ts --runtime agency",
+    "copilot:sdk": "node library/integrations/copilot/session.ts",
+    "copilot:desktop": "node library/integrations/copilot/desktop.ts",
+    "mcp": "node library/integrations/copilot/mcp-server.ts",
+    "acp": "node library/integrations/copilot/acp-server.ts",
+    "acp:smoke": "node library/integrations/copilot/acp-client.ts --smoke",
+    "desktop": "npm --prefix apps/desktop run tauri:dev",
+    "desktop:build": "npm --prefix apps/desktop run tauri:build",
+    "desktop:check": "npm --prefix apps/desktop run build && cargo check --locked --manifest-path apps/desktop/src-tauri/Cargo.toml",
+    "contracts:generate": "node scripts/generate-contracts.mjs",
+    "contracts:check": "node scripts/generate-contracts.mjs --check",
+    "assets:proof": "node scripts/asset-proof.mjs",
+    "knowledge:graph": "node packages/core/src/cli.ts knowledge-graph --root . --out docs/audit/knowledge-graph.json",
+    "regen:archive": "node scripts/regenerate-archive.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.0.9",
+    "ajv": "8.20.0",
+    "ipaddr.js": "2.5.0",
+    "jpeg-js": "0.4.4",
+    "lucide-static": "1.72.0",
+    "pngjs": "7.0.0",
+    "sharp": "0.35.5",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/pngjs": "6.0.5",
+    "json-schema-to-typescript": "15.0.4",
+    "typescript": "5.9.3"
+  }
+}

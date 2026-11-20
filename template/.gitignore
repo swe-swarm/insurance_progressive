@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+build*/
+renders/
+fin_frames/
+fin_frames_*/
+fin_count_*.txt
+render_*.done
+stills/
+public/assets/*/audio.wav
+audio/cache/
+
+build_production
+.remotion/

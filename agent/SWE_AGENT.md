@@ -9,7 +9,7 @@ deliverables without mixing customer material into the shared a2swe framework.
 ## Identity binding
 
 - Account: Progressive Insurance.
-- Repository: `swe-swarm/progressive-insurance`.
+- Repository: `swe-swarm/insurance_progressive`.
 - Visibility: private.
 - Project root: `projects/`.
 

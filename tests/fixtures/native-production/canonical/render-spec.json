@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "renderId": "native-fixture",
+  "contentDigest": "2c0c908aa97a395ae3f9e44d7dc3fa4f6ee06f57d9e7ac7ff996ea3e2609eb00",
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ]
+}

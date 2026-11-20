@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <A2sweDesktopExecutable>$(MSBuildThisFileDirectory)../tools/win-x64/a2swe.exe</A2sweDesktopExecutable>
+    <A2sweProductionExecutable>$(MSBuildThisFileDirectory)../tools/win-x64/A2swe.Production.exe</A2sweProductionExecutable>
+    <A2sweReleaseManifest>$(MSBuildThisFileDirectory)../tools/release-manifest.json</A2sweReleaseManifest>
+    <A2sweSchemaDirectory>$(MSBuildThisFileDirectory)../schemas/</A2sweSchemaDirectory>
+  </PropertyGroup>
+</Project>

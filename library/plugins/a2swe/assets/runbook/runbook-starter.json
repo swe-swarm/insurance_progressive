@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "runbookId": "starter",
+  "projectId": "starter",
+  "updatedAt": "2026-09-29T00:00:00.000Z",
+  "domainDigest": null,
+  "contentDigest": null,
+  "stage": "scaffold",
+  "gates": [
+    { "name": "domain", "status": "pending", "evidencePath": null, "evidenceDigest": null },
+    { "name": "content", "status": "pending", "evidencePath": null, "evidenceDigest": null },
+    { "name": "release", "status": "pending", "evidencePath": null, "evidenceDigest": null }
+  ],
+  "stages": [
+    { "name": "scaffold", "status": "not_started", "owner": null, "dependencies": [], "evidencePaths": [] },
+    { "name": "research", "status": "not_started", "owner": null, "dependencies": ["scaffold"], "evidencePaths": [] },
+    { "name": "content", "status": "not_started", "owner": null, "dependencies": ["research"], "evidencePaths": [] },
+    { "name": "render", "status": "not_started", "owner": null, "dependencies": ["content"], "evidencePaths": [] },
+    { "name": "qc", "status": "not_started", "owner": null, "dependencies": ["render"], "evidencePaths": [] }
+  ],
+  "artifacts": [],
+  "blockers": ["Domain evidence and release inputs are not complete."],
+  "nextAction": "Initialize the draft domain and collect source evidence."
+}

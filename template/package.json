@@ -1,0 +1,29 @@
+{
+  "name": "a2swe-remotion-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "audio": "node scripts/python.mjs scripts/tts_build.py script/narration.txt",
+    "postinstall": "node scripts/patch_remotion_profile.cjs",
+    "build": "npm run typecheck && remotion bundle src/index.ts --out-dir build_production",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts Video",
+    "still": "remotion still src/index.ts",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "@marp-team/marp-core": "4.4.0",
+    "@remotion/cli": "4.0.523",
+    "@remotion/media": "4.0.523",
+    "mermaid": "12.0.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "4.0.523"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}

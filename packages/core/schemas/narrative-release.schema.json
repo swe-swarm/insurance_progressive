@@ -1,0 +1,267 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://a2swe.dev/schemas/v1/narrative-release.schema.json",
+  "$defs": {
+    "ArtifactReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "bytes"
+      ]
+    },
+    "SceneRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "sceneId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "startSeconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "endSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "sceneId",
+        "startSeconds",
+        "endSeconds"
+      ]
+    },
+    "VariantRelease": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "classic",
+            "character",
+            "hybrid"
+          ]
+        },
+        "status": {
+          "enum": [
+            "ready",
+            "failed",
+            "pending"
+          ]
+        },
+        "issue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "formats": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "html": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "adaptiveDeck": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "pptx": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "docx": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "pdf": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "png": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "jpeg": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            },
+            "mp4": {
+              "$ref": "#/$defs/ArtifactReceipt"
+            }
+          }
+        },
+        "claimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "evidenceDigest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "captions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contactSheet": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneRef"
+          }
+        },
+        "disclosures": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ArtifactReceipt"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "formats",
+        "claimIds",
+        "sourceIds",
+        "evidenceDigest"
+      ]
+    },
+    "ReviewDecision": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "variantId": {
+          "enum": [
+            "classic",
+            "character",
+            "hybrid"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "decision": {
+          "enum": [
+            "approve",
+            "reject",
+            "annotate",
+            "promote"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 16000
+        },
+        "evidenceDigest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "timestamp": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "decisionId": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "variantId",
+        "reviewer",
+        "scope",
+        "decision",
+        "notes",
+        "evidenceDigest",
+        "timestamp",
+        "runId",
+        "decisionId"
+      ]
+    },
+    "VariantParityManifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "runId": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "status": {
+          "enum": [
+            "partial",
+            "ready"
+          ]
+        },
+        "variants": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/VariantRelease"
+          }
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReviewDecision"
+          }
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "runId",
+        "status",
+        "variants",
+        "decisions"
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/VariantParityManifest"
+    },
+    {
+      "$ref": "#/$defs/ReviewDecision"
+    }
+  ]
+}

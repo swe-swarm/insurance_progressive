@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "domainId": "native-original",
+  "canonicalName": "Original native production fixture",
+  "kind": "topic",
+  "asOf": "2026-11-19",
+  "sources": [
+    {
+      "sourceId": "original-source",
+      "title": "Original synthetic test declaration",
+      "canonicalUrl": "https://example.com/original-fixture",
+      "contentHash": "de5d11dc637fc7d5e1dc02be448eb35bdfb31188db050275f1a4c221ced50776"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "original-evidence",
+      "sourceId": "original-source",
+      "sourceDigest": "de5d11dc637fc7d5e1dc02be448eb35bdfb31188db050275f1a4c221ced50776",
+      "locator": "Fixture declaration",
+      "quote": "This fixture uses original synthetic data.",
+      "quoteDigest": "6935083fa88c6c5a729f12e52d8e460f283176b74cb19acb92b32789487dd0f8"
+    }
+  ]
+}

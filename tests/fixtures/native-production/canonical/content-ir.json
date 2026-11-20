@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "original",
+  "domainDigest": "1012a80b4da16753e06679ff4964fe8674d44abbf8bd23cb8f428540d6e5efeb",
+  "title": "A review stays with its evidence",
+  "summary": "A short original example for the native Windows engine.",
+  "claims": [
+    {
+      "claimId": "fixture-claim",
+      "text": "This fixture uses original synthetic data.",
+      "evidenceIds": [
+        "original-evidence"
+      ]
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "review",
+      "title": "Keep the human decision visible",
+      "body": "This fixture uses original synthetic data. A reviewer checks the evidence before approving the next step.",
+      "claimIds": [
+        "fixture-claim"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Original fictional training scenario. No insurance product, coverage promise or real customer data."
+    }
+  ],
+  "voice": {
+    "profileId": "am_eric",
+    "speed": 1,
+    "narration": "A review stays with its evidence.\n\nThis fixture uses original synthetic data. A reviewer approves the next step."
+  }
+}

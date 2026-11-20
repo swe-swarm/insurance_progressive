@@ -1,0 +1,1638 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://a2swe.local/schemas/a2swe_bob.schema.json",
+  "title": "A2SWE original character narrative sidecars",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/AuthoredStory"
+    },
+    {
+      "$ref": "#/$defs/GenerationSpec"
+    },
+    {
+      "$ref": "#/$defs/NarrativeIR"
+    },
+    {
+      "$ref": "#/$defs/SceneIR"
+    },
+    {
+      "$ref": "#/$defs/PerformanceIR"
+    },
+    {
+      "$ref": "#/$defs/VariantPlan"
+    },
+    {
+      "$ref": "#/$defs/SceneDocument"
+    },
+    {
+      "$ref": "#/$defs/PerformanceDocument"
+    },
+    {
+      "$ref": "#/$defs/VariantPlanDocument"
+    }
+  ],
+  "$defs": {
+    "CanonicalId": {"type":"string","pattern":"^[a-z0-9][a-z0-9._:/-]{0,199}$"},
+    "AuthoredStory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schemaVersion", "variants"],
+      "properties": {
+        "schemaVersion": {"const": "1.0.0"},
+        "variants": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["character", "hybrid"],
+          "properties": {
+            "character": {"$ref": "#/$defs/AuthoredTurns"},
+            "hybrid": {"$ref": "#/$defs/AuthoredTurns"}
+          }
+        }
+      }
+    },
+    "AuthoredTurns": {
+      "type": "array", "minItems": 1, "maxItems": 70,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id","title","kind","sectionId","speakerId","text","claimIds","disclosure"],
+        "properties": {
+          "id": {"type":"string","pattern":"^[a-z][a-z0-9_-]{0,69}$"},
+          "title": {"type":"string","pattern":"\\S","maxLength":120},
+          "sectionId": {"$ref":"#/$defs/CanonicalId"},
+          "speakerId": {"$ref":"#/$defs/NarrativeBeat/properties/speakerId"},
+          "kind": {"enum":["setup","friction","intervention","evidence","outcome"]},
+          "text": {"type":"string","pattern":"\\S","maxLength":4000},
+          "claimIds": {"type":"array","uniqueItems":true,"maxItems":100,"items":{"$ref":"#/$defs/CanonicalId"}},
+          "disclosure": {"type":"string","pattern":"\\S","maxLength":300},
+          "emotionHint": {"enum":["neutral","curious","dry","warm"]},
+          "pace": {"type":"number","minimum":0.5,"maximum":2},
+          "demoClipId": {"$ref":"#/$defs/DemoClip/properties/clipId"}
+        }
+      }
+    },
+    "CharacterDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "characterId",
+        "name",
+        "role",
+        "voiceProfileId",
+        "wardrobeLabel",
+        "designOrigin",
+        "designAssetId"
+      ],
+      "properties": {
+        "characterId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "role": {
+          "enum": [
+            "narrator",
+            "lead",
+            "guide"
+          ]
+        },
+        "voiceProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "wardrobeLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "designOrigin": {
+          "enum": [
+            "original",
+            "licensed"
+          ]
+        },
+        "designAssetId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "NarrativeAsset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assetId",
+        "kind",
+        "path",
+        "sha256",
+        "rights",
+        "sourceUri",
+        "approval",
+        "distribution"
+      ],
+      "properties": {
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "kind": {
+          "enum": [
+            "character",
+            "prop",
+            "background",
+            "demo",
+            "logo",
+            "music"
+          ]
+        },
+        "path": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rights": {
+          "enum": [
+            "original",
+            "licensed",
+            "official"
+          ]
+        },
+        "sourceUri": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "approval": {
+          "enum": [
+            "review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "distribution": {
+          "enum": [
+            "public",
+            "customer",
+            "internal"
+          ]
+        }
+      }
+    },
+    "RoleVoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speakerId"
+      ],
+      "properties": {
+        "speakerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "voiceProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "azureVoiceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "pace": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "pitchSemitones": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 6
+        }
+      }
+    },
+    "SpeechConsent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "approved",
+        "textOnly",
+        "approvedBy",
+        "approvedAt",
+        "costBudgetUsd"
+      ],
+      "properties": {
+        "approved": {
+          "const": true
+        },
+        "textOnly": {
+          "const": true
+        },
+        "approvedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "approvedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T"
+        },
+        "costBudgetUsd": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "SpeechConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider"
+      ],
+      "properties": {
+        "provider": {
+          "enum": [
+            "kokoro_onnx",
+            "kokoro",
+            "azure-speech"
+          ]
+        },
+        "roleVoices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RoleVoice"
+          },
+          "maxItems": 10
+        },
+        "azureConsent": {
+          "$ref": "#/$defs/SpeechConsent"
+        },
+        "credentialRef": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z][A-Z0-9_]{2,79}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "costRecordingRequired": {
+          "const": true
+        },
+        "voiceClone": {
+          "const": false
+        },
+        "region": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]{1,30}$"
+        },
+        "costPerMillionCharactersUsd": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "CropKeyframe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame",
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "DemoCallout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame",
+        "text",
+        "claimRefs"
+      ],
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "DemoClip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clipId",
+        "assetId",
+        "sourcePath",
+        "sourceSha256",
+        "sourceUri",
+        "sourceFps",
+        "sourceFrameCount",
+        "inFrame",
+        "outFrame",
+        "playbackRate",
+        "freezeHoldFrames",
+        "cropKeyframes",
+        "callouts",
+        "evidenceRefs",
+        "distribution",
+        "approval",
+        "authentic"
+      ],
+      "properties": {
+        "clipId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "assetId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "sourcePath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sourceUri": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceFps": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 240
+        },
+        "sourceFrameCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "inFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outFrame": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "playbackRate": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 8
+        },
+        "freezeHoldFrames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cropKeyframes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CropKeyframe"
+          },
+          "maxItems": 100
+        },
+        "callouts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DemoCallout"
+          },
+          "maxItems": 100
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        },
+        "distribution": {
+          "enum": [
+            "public",
+            "customer",
+            "internal"
+          ]
+        },
+        "approval": {
+          "enum": [
+            "review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "authentic": {
+          "const": true
+        },
+        "sourceKind": {
+          "enum": [
+            "recorded-demo",
+            "test-footage"
+          ]
+        }
+      }
+    },
+    "SceneApproval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sceneId",
+        "status"
+      ],
+      "properties": {
+        "sceneId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "status": {
+          "enum": [
+            "review",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        }
+      }
+    },
+    "NarrativeVariantSettings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled",
+        "mode",
+        "stylePreset",
+        "reviewRequired",
+        "demoPolicy",
+        "durationTargetSeconds",
+        "characterPackId"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "mode": {
+          "enum": [
+            "all",
+            "classic"
+          ]
+        },
+        "stylePreset": {
+          "enum": [
+            "deadpan-corporate"
+          ]
+        },
+        "reviewRequired": {
+          "type": "boolean"
+        },
+        "demoPolicy": {
+          "enum": [
+            "authentic-only"
+          ]
+        },
+        "durationTargetSeconds": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 1800
+        },
+        "characterPackId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tone": {
+          "enum": [
+            "deadpan-corporate",
+            "dry",
+            "warm",
+            "curious",
+            "neutral"
+          ]
+        },
+        "cast": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CharacterDefinition"
+          },
+          "maxItems": 10
+        },
+        "storyboardStyle": {
+          "enum": [
+            "cutout-office",
+            "evidence-board"
+          ]
+        },
+        "speech": {
+          "$ref": "#/$defs/SpeechConfig"
+        },
+        "demoClips": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DemoClip"
+          },
+          "maxItems": 30
+        },
+        "sceneApprovals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneApproval"
+          },
+          "maxItems": 100
+        },
+        "music": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "assetId"
+          ],
+          "properties": {
+            "assetId": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            "gainDb": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": -6
+            }
+          }
+        }
+      }
+    },
+    "NarrativeVariantInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "mode": {
+          "enum": [
+            "all",
+            "classic"
+          ]
+        },
+        "stylePreset": {
+          "enum": [
+            "deadpan-corporate"
+          ]
+        },
+        "reviewRequired": {
+          "type": "boolean"
+        },
+        "demoPolicy": {
+          "enum": [
+            "authentic-only"
+          ]
+        },
+        "durationTargetSeconds": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 1800
+        },
+        "characterPackId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tone": {
+          "enum": [
+            "deadpan-corporate",
+            "dry",
+            "warm",
+            "curious",
+            "neutral"
+          ]
+        },
+        "cast": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CharacterDefinition"
+          },
+          "maxItems": 10
+        },
+        "storyboardStyle": {
+          "enum": [
+            "cutout-office",
+            "evidence-board"
+          ]
+        },
+        "speech": {
+          "$ref": "#/$defs/SpeechConfig"
+        },
+        "demoClips": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DemoClip"
+          },
+          "maxItems": 30
+        },
+        "sceneApprovals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneApproval"
+          },
+          "maxItems": 100
+        },
+        "music": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "assetId"
+          ],
+          "properties": {
+            "assetId": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            "gainDb": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": -6
+            }
+          }
+        }
+      }
+    },
+    "GenerationSpec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "narrativeVariants"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "narrativeVariants": {
+          "$ref": "#/$defs/NarrativeVariantSettings"
+        }
+      }
+    },
+    "StoryArc": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "setup",
+        "friction",
+        "intervention",
+        "outcome"
+      ],
+      "properties": {
+        "setup": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "friction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "intervention": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "outcome": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        }
+      }
+    },
+    "NarrativeSourceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidenceId",
+        "sourceTitle",
+        "url",
+        "retrievedAt"
+      ],
+      "properties": {
+        "evidenceId": {
+          "$ref": "#/$defs/CanonicalId"
+        },
+        "sourceTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "retrievedAt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        }
+      }
+    },
+    "NarrativeBeat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "beatId",
+        "kind",
+        "text",
+        "speakerId",
+        "claimRefs",
+        "evidenceRefs",
+        "characterIds",
+        "sourceSectionId",
+        "disclosure"
+      ],
+      "properties": {
+        "beatId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "kind": {
+          "enum": [
+            "setup",
+            "friction",
+            "intervention",
+            "evidence",
+            "outcome",
+            "demo"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "speakerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        },
+        "characterIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        },
+        "sourceSectionId": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CanonicalId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "disclosure": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "CharacterState": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "characterId",
+        "pose",
+        "expression",
+        "wardrobeLabel"
+      ],
+      "properties": {
+        "characterId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "pose": {
+          "enum": [
+            "neutral",
+            "present",
+            "think",
+            "point",
+            "listen"
+          ]
+        },
+        "expression": {
+          "enum": [
+            "neutral",
+            "curious",
+            "concerned",
+            "pleased"
+          ]
+        },
+        "wardrobeLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        }
+      }
+    },
+    "SceneIR": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "variantId",
+        "sceneId",
+        "beatId",
+        "startFrame",
+        "durationFrames",
+        "shotType",
+        "characterStates",
+        "props",
+        "backgroundRef",
+        "demoClipRef",
+        "evidenceRefs",
+        "overlayRefs",
+        "transition",
+        "label",
+        "disclosure"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "variantId": {
+          "enum": [
+            "classic",
+            "character",
+            "hybrid"
+          ]
+        },
+        "sceneId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "beatId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "startFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationFrames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "shotType": {
+          "enum": [
+            "character",
+            "demo",
+            "evidence",
+            "hybrid"
+          ]
+        },
+        "characterStates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CharacterState"
+          },
+          "maxItems": 10
+        },
+        "props": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        },
+        "backgroundRef": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "demoClipRef": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        },
+        "overlayRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        },
+        "transition": {
+          "enum": [
+            "cut",
+            "fade"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "disclosure": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "GestureCue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame",
+        "gesture"
+      ],
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gesture": {
+          "enum": [
+            "present",
+            "point",
+            "nod",
+            "rest"
+          ]
+        }
+      }
+    },
+    "PerformanceIR": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "variantId",
+        "utteranceId",
+        "sceneId",
+        "speakerId",
+        "voiceProfileId",
+        "text",
+        "startFrame",
+        "durationFrames",
+        "phonemeTimingRef",
+        "emotionHint",
+        "pace",
+        "pitchSemitones",
+        "gestureCues",
+        "evidenceRefs"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "variantId": {
+          "enum": [
+            "classic",
+            "character",
+            "hybrid"
+          ]
+        },
+        "utteranceId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "sceneId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "speakerId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "voiceProfileId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "startFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationFrames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "phonemeTimingRef": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "emotionHint": {
+          "enum": [
+            "neutral",
+            "curious",
+            "dry",
+            "warm"
+          ]
+        },
+        "pace": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        },
+        "pitchSemitones": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 6
+        },
+        "gestureCues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/GestureCue"
+          },
+          "maxItems": 100
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "DemoTrackEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "variantId",
+        "sceneId",
+        "clipId",
+        "sourcePath",
+        "sourceSha256",
+        "sourceUri",
+        "sourceFps",
+        "inFrame",
+        "outFrame",
+        "playbackRate",
+        "freezeHoldFrames",
+        "outputStartFrame",
+        "durationFrames",
+        "cropKeyframes",
+        "callouts",
+        "evidenceRefs"
+      ],
+      "properties": {
+        "variantId": {
+          "enum": [
+            "classic",
+            "character",
+            "hybrid"
+          ]
+        },
+        "sceneId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "clipId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "sourcePath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "sourceUri": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceFps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "inFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outFrame": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "playbackRate": {
+          "type": "number",
+          "minimum": 0.25,
+          "maximum": 8
+        },
+        "freezeHoldFrames": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outputStartFrame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "durationFrames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cropKeyframes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CropKeyframe"
+          },
+          "maxItems": 100
+        },
+        "callouts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DemoCallout"
+          },
+          "maxItems": 100
+        },
+        "evidenceRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        }
+      }
+    },
+    "NarrativeIR": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "evidenceSnapshotDigest",
+        "audience",
+        "storyArc",
+        "claimRefs",
+        "characters",
+        "beats",
+        "tone",
+        "sourceRefs",
+        "demoTrack",
+        "disclosures",
+        "assetRefs"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "evidenceSnapshotDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "audience": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "storyArc": {
+          "$ref": "#/$defs/StoryArc"
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CanonicalId"
+          },
+          "maxItems": 100
+        },
+        "characters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CharacterDefinition"
+          },
+          "maxItems": 10
+        },
+        "beats": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NarrativeBeat"
+          },
+          "maxItems": 100
+        },
+        "tone": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "sourceRefs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NarrativeSourceRef"
+          },
+          "maxItems": 100
+        },
+        "demoTrack": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DemoTrackEntry"
+          },
+          "maxItems": 100
+        },
+        "disclosures": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8000
+          },
+          "maxItems": 100
+        },
+        "assetRefs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        },
+        "variantBeats": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "character",
+            "hybrid"
+          ],
+          "properties": {
+            "character": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "$ref": "#/$defs/NarrativeBeat"
+              }
+            },
+            "hybrid": {
+              "type": "array",
+              "maxItems": 300,
+              "items": {
+                "$ref": "#/$defs/NarrativeBeat"
+              }
+            }
+          }
+        }
+      }
+    },
+    "PlanDependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "dependsOn",
+        "digest"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+        },
+        "dependsOn": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "VariantPlan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "variantId",
+        "inputDigests",
+        "sceneOrder",
+        "formatTargets",
+        "adapterVersion",
+        "dependencyGraph",
+        "status"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "variantId": {
+          "enum": [
+            "classic",
+            "character",
+            "hybrid"
+          ]
+        },
+        "inputDigests": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "content",
+            "renderSpec",
+            "approval",
+            "generationSpec",
+            "narrative"
+          ],
+          "properties": {
+            "content": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "renderSpec": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "approval": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "generationSpec": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "narrative": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        },
+        "sceneOrder": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]{0,119}$"
+          },
+          "maxItems": 100
+        },
+        "formatTargets": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "html",
+              "adaptiveDeck",
+              "pptx",
+              "docx",
+              "pdf",
+              "png",
+              "jpeg",
+              "remotion"
+            ]
+          },
+          "maxItems": 8
+        },
+        "adapterVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "dependencyGraph": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PlanDependency"
+          },
+          "maxItems": 500
+        },
+        "status": {
+          "enum": [
+            "planned",
+            "review"
+          ]
+        }
+      }
+    },
+    "SceneDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "scenes"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SceneIR"
+          },
+          "maxItems": 300
+        }
+      }
+    },
+    "PerformanceDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "performances"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "performances": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PerformanceIR"
+          },
+          "maxItems": 300
+        }
+      }
+    },
+    "VariantPlanDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "contentDigest",
+        "plans"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "contentDigest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "plans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/VariantPlan"
+          },
+          "maxItems": 3
+        }
+      }
+    }
+  }
+}
