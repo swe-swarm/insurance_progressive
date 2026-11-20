@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "customer": "Progressive Insurance",
+  "brandUrl": "https://www.progressive.com/",
+  "projects": [
+    {
+      "id": "claims-assistant-for-progressive-insurance",
+      "name": "Claims Assistant for Progressive Insurance",
+      "path": "projects/claims-assistant-for-progressive-insurance"
+    },
+    {
+      "id": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+      "name": "Custom Copilot Studio agent, plugins, workflows, apps, and autopilot agents",
+      "path": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822"
+    },
+    {
+      "id": "progressive-ebc-a049952d2a",
+      "name": "Progressive EBC",
+      "path": "projects/progressive-ebc-a049952d2a"
+    },
+    {
+      "id": "progressive-insurance-copilot-transformation",
+      "name": "Progressive Insurance Copilot Transformation",
+      "path": "projects/progressive-insurance-copilot-transformation"
+    },
+    {
+      "id": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+      "name": "Progressive Insurance Copilot Workshop",
+      "path": "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4"
+    }
+  ]
+}

@@ -5,15 +5,15 @@
   "name": "Progressive Insurance private account SWE agent",
   "displayName": "Progressive Insurance",
   "description": "Private account workspace containing five Progressive Insurance project lineages, preserving canonical inputs, raw context, QC evidence, native outputs, release variants, and render history.",
-  "repositorySlug": "progressive-insurance",
+  "repositorySlug": "insurance_progressive",
   "version": "1.0.0",
   "visibility": "private",
   "provider": {
     "organization": "swe-swarm",
     "repository": "progressive-insurance"
   },
-  "url": "https://github.com/swe-swarm/progressive-insurance",
-  "documentationUrl": "https://github.com/swe-swarm/progressive-insurance/blob/main/README.md",
+  "url": "https://github.com/swe-swarm/insurance_progressive",
+  "documentationUrl": "https://github.com/swe-swarm/insurance_progressive/blob/main/README.md",
   "updatedAt": "2026-11-20T08:02:42.090159Z",
   "capabilities": {
     "runbookStage": "migrated",
@@ -154,7 +154,7 @@
     "runbook": {
       "schemaVersion": "1.0.0",
       "account": "Progressive Insurance",
-      "repository": "https://github.com/swe-swarm/progressive-insurance",
+      "repository": "https://github.com/swe-swarm/insurance_progressive",
       "stage": "migrated",
       "gatesPassed": true,
       "steps": [
@@ -28464,7 +28464,7 @@
   "links": [
     {
       "label": "Repository",
-      "url": "https://github.com/swe-swarm/progressive-insurance"
+      "url": "https://github.com/swe-swarm/insurance_progressive"
     },
     {
       "label": "Portfolio",

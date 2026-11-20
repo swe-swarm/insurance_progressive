@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "account": "Progressive Insurance",
-  "repository": "https://github.com/swe-swarm/progressive-insurance",
+  "repository": "https://github.com/swe-swarm/insurance_progressive",
   "stage": "migrated",
   "gatesPassed": true,
   "steps": [
