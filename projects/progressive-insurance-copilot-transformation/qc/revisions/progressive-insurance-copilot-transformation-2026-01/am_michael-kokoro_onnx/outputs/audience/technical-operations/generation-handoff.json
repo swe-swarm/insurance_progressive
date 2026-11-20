@@ -1,0 +1,316 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Progressive Insurance technical leaders and Microsoft 365 tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-insurance-copilot-transformation",
+    "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+    "domainDigest": "55c13d8fb65137e374f791e791c1cb11347e6474f854f736ec52d6a6f07f18ea",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "authoringInstructions": "Target audience: Progressive Insurance technical leaders and Microsoft 365 tenant owners. Context: Executive briefing context (EBC). Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns. Decision focus: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate. Keep research and canonical claim wording/evidence unchanged across audiences. Store perspective in agent/audience-perspective.json; use the overlay for narrative, questions and implications, never as a source of facts. EBC uses Present slides, humans use the wiki and agents use agent cards. Read release/outputs/audience/technical-operations/generation-handoff.json when adapting future video scripts, narration or presentations.",
+  "decision": {
+    "canonical": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+    "perspective": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate."
+  },
+  "title": "Progressive Insurance Copilot Transformation: an architect overview",
+  "summary": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.",
+  "videoScript": {
+    "narrativeGuidance": "Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns.",
+    "canonicalNarration": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.\n\nProgressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.\n\nMicrosoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.\n\nIn preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.\n\nAlso in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.\n\nProposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.\n\nThe keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.\n\nABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.\n\nProposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+    "scenes": [
+      {
+        "sectionId": "why-now",
+        "title": "1. Why now",
+        "sourceNarration": "Progressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.",
+        "speakerNotes": "Evidence: Progressive homepage and the Nadella keynote transcript. Interpretation: a large customer base raises the bar for governed automation. This is framing, not a Progressive requirement.",
+        "claimIds": [
+          "cl-01",
+          "cl-02"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "1. Why now: How do integration and security boundaries map to tenant permissions and policies?",
+            "1. Why now: Which engineering and tenant administration owners must validate prerequisites?",
+            "1. Why now: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "control-plane",
+        "title": "2. The control plane",
+        "sourceNarration": "Microsoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.",
+        "speakerNotes": "Evidence: keynote transcript. Unknown: Progressive Entra, Purview and Agent 365 enrollment status. Tenant owners confirm.",
+        "claimIds": [
+          "cl-02",
+          "cl-03"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "2. The control plane: How do integration and security boundaries map to tenant permissions and policies?",
+            "2. The control plane: Which engineering and tenant administration owners must validate prerequisites?",
+            "2. The control plane: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "event-workflows",
+        "title": "3. Event-triggered workflows",
+        "sourceNarration": "In preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.",
+        "speakerNotes": "Evidence: Book of News, preview label; Microsoft Support story. Gap: sources do not describe the Teams, Copilot or web surfaces or Power Apps. Microsoft Support is Microsoft itself, not a Progressive peer.",
+        "claimIds": [
+          "cl-05",
+          "cl-10"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "3. Event-triggered workflows: How do integration and security boundaries map to tenant permissions and policies?",
+            "3. Event-triggered workflows: Which engineering and tenant administration owners must validate prerequisites?",
+            "3. Event-triggered workflows: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "human-approval",
+        "title": "4. Human approval and boundaries",
+        "sourceNarration": "Also in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.",
+        "speakerNotes": "Evidence: Book of News, preview. Generally available: agents that create and edit content and run longer workflows. Proposal, not source: the approver rule. Power Apps approval screens are not evidenced in the sources.",
+        "claimIds": [
+          "cl-06",
+          "cl-07"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "4. Human approval and boundaries: How do integration and security boundaries map to tenant permissions and policies?",
+            "4. Human approval and boundaries: Which engineering and tenant administration owners must validate prerequisites?",
+            "4. Human approval and boundaries: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "agent-factory",
+        "title": "5. A scaled Agent Factory model",
+        "sourceNarration": "Proposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.",
+        "speakerNotes": "Evidence: managed runtime hosts what is built in Cowork, Code and Copilot Studio; FinOps and analytics. Proposal: factory stages. Gap: no Microsoft source names Agent Factory.",
+        "claimIds": [
+          "cl-03",
+          "cl-08"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "5. A scaled Agent Factory model: How do integration and security boundaries map to tenant permissions and policies?",
+            "5. A scaled Agent Factory model: Which engineering and tenant administration owners must validate prerequisites?",
+            "5. A scaled Agent Factory model: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "direction",
+        "title": "6. Microsoft AI direction",
+        "sourceNarration": "The keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.",
+        "speakerNotes": "Evidence: keynote transcript; Book of News labels. Interpretation: build the governance model before enabling autonomy.",
+        "claimIds": [
+          "cl-04",
+          "cl-08"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "6. Microsoft AI direction: How do integration and security boundaries map to tenant permissions and policies?",
+            "6. Microsoft AI direction: Which engineering and tenant administration owners must validate prerequisites?",
+            "6. Microsoft AI direction: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "public-examples",
+        "title": "7. Grounded public examples",
+        "sourceNarration": "ABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.",
+        "speakerNotes": "Evidence: ABN AMRO Microsoft Learn case study; Microsoft customer story. Caveat: different industries.",
+        "claimIds": [
+          "cl-09",
+          "cl-10"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "7. Grounded public examples: How do integration and security boundaries map to tenant permissions and policies?",
+            "7. Grounded public examples: Which engineering and tenant administration owners must validate prerequisites?",
+            "7. Grounded public examples: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "validation-gate",
+        "title": "8. Shared validation gate",
+        "sourceNarration": "Proposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+        "speakerNotes": "Proposal for Progressive, not sourced. Unknowns: licensing, Entra posture, DLP, environments, Agent 365 enrollment. Decision for this meeting: agree fit, name owners, agree the gate.",
+        "claimIds": [
+          "cl-02",
+          "cl-06"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "8. Shared validation gate: How do integration and security boundaries map to tenant permissions and policies?",
+            "8. Shared validation gate: Which engineering and tenant administration owners must validate prerequisites?",
+            "8. Shared validation gate: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      }
+    ]
+  },
+  "presentation": {
+    "view": "present.html",
+    "slideOrder": [
+      "why-now",
+      "control-plane",
+      "event-workflows",
+      "human-approval",
+      "agent-factory",
+      "direction",
+      "public-examples",
+      "validation-gate"
+    ]
+  },
+  "citations": [
+    {
+      "evidenceId": "ev-01",
+      "sourceTitle": "Progressive Insurance homepage",
+      "canonicalUrl": "https://www.progressive.com/",
+      "retrievedAt": "2026-11-19T22:50:31.508Z"
+    },
+    {
+      "evidenceId": "ev-02",
+      "sourceTitle": "Progressive Insurance homepage",
+      "canonicalUrl": "https://www.progressive.com/",
+      "retrievedAt": "2026-11-19T22:50:31.508Z"
+    },
+    {
+      "evidenceId": "ev-03",
+      "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:50:37.043Z"
+    },
+    {
+      "evidenceId": "ev-04",
+      "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:50:37.043Z"
+    },
+    {
+      "evidenceId": "ev-05",
+      "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:50:37.043Z"
+    },
+    {
+      "evidenceId": "ev-09",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:50:31.980Z"
+    },
+    {
+      "evidenceId": "ev-06",
+      "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:50:37.043Z"
+    },
+    {
+      "evidenceId": "ev-07",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:50:31.980Z"
+    },
+    {
+      "evidenceId": "ev-08",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:50:31.980Z"
+    },
+    {
+      "evidenceId": "ev-12",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:50:31.980Z"
+    },
+    {
+      "evidenceId": "ev-10",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:50:31.980Z"
+    },
+    {
+      "evidenceId": "ev-11",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:50:31.980Z"
+    },
+    {
+      "evidenceId": "ev-13",
+      "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "retrievedAt": "2026-11-19T22:50:37.404Z"
+    },
+    {
+      "evidenceId": "ev-14",
+      "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "retrievedAt": "2026-11-19T22:50:37.404Z"
+    },
+    {
+      "evidenceId": "ev-15",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:50:41.306Z"
+    },
+    {
+      "evidenceId": "ev-16",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:50:41.306Z"
+    }
+  ]
+}

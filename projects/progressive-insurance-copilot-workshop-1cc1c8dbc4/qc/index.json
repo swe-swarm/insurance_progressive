@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+  "status": "indexed_not_quality_approved",
+  "excludedRoots": [
+    "qc/revisions/"
+  ],
+  "entries": []
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080"><g transform="translate(650 90) scale(1.4)"><ellipse cx="183" cy="602" rx="121" ry="18" fill="#071C33" opacity=".12"/>
+    <path d="M143 405v165M217 405v165" stroke="#25364A" stroke-width="42" stroke-linecap="round"/><path d="M142 579h-33M217 579h34" stroke="#142337" stroke-width="25" stroke-linecap="round"/>
+    <path d="M112 236 Q79 293 96 357" fill="none" stroke="#66479B" stroke-width="35" stroke-linecap="round"/><circle cx="96" cy="365" r="20" fill="#E6B795"/>
+    <path d="M250 235 Q286 298 268 355" fill="none" stroke="#66479B" stroke-width="35" stroke-linecap="round"/><circle cx="268" cy="355" r="20" fill="#E6B795"/>
+    <rect x="105" y="208" width="150" height="222" rx="44" fill="#66479B"/><path d="M180 221v196" stroke="#D9C9F4" stroke-width="5"/><rect x="119" y="280" width="124" height="34" rx="8" fill="#FFFFFF" opacity=".94"/>
+    <text text-anchor="middle" x="181" y="304" fill="#123147" font-family="Arial, sans-serif" font-size="16" font-weight="700"><tspan x="181" dy="0">Guide</tspan></text>
+    <rect x="160" y="174" width="41" height="50" rx="16" fill="#E6B795"/><ellipse cx="181" cy="123" rx="66" ry="76" fill="#E6B795"/>
+    <path d="M115 124 Q95 33 178 33 Q255 28 248 127 L230 95 Q176 83 139 99L132 133Z" fill="#46334B"/>
+    <g stroke="#46334B" stroke-width="4" fill="none"><path d="M144 100h23M195 100h23"/></g>
+    <circle cx="157" cy="120" r="5" fill="#192B3C"/><circle cx="206" cy="120" r="5" fill="#192B3C"/>
+    <path d="M164 151 Q181 155 198 151" fill="none" stroke="#4A2630" stroke-width="4"/></g></svg>

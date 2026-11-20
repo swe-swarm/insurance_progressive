@@ -1,0 +1,66 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 5 — Authorize a specific packet version",
+    "pages": [
+      [
+        "Stage 5 — Authorize a specific packet version"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-schedule",
+        "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+        "evidenceIds": [
+          "ev-schedule"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-schedule",
+        "claimLines": [
+          "Progressive documents that its representative schedules repairs through a network shop or another shop."
+        ],
+        "sourceLines": [
+          "claim-schedule · Auto Insurance Claims Process"
+        ],
+        "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+        "sourceTitle": "Auto Insurance Claims Process",
+        "evidenceIds": [
+          "ev-schedule"
+        ],
+        "startFrame": 0,
+        "endFrame": 230
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 2.8
+  }
+}

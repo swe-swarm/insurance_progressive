@@ -1,0 +1,379 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "generatedAt": "2026-11-19T22:19:44.388Z",
+  "source": "release",
+  "contentDigest": "8dbf1cc4e409d147b914c70ddd8123b000768148bf95b5c2f549dcb6694c6317",
+  "domainDigest": "d2ac300482bafe39ba1da5c4aadd278535963613dd5a05a46665bb063bec9b32",
+  "declaredDistribution": "external",
+  "derivedDistribution": "external",
+  "effectiveDistribution": "external",
+  "model": {
+    "id": "a2swe-sentence-embedding",
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384
+  },
+  "profiles": {
+    "path": "library/assets/alignment/audience-profiles.json",
+    "digest": "cb096e2fb4d0569fce00b636ad65ff5a443f1213c60793605f6fa171d354933b"
+  },
+  "thresholds": {
+    "weakGrounding": 0.45,
+    "leakSimilarity": 0.6,
+    "leakMargin": 0.08,
+    "visualAligned": 0.45,
+    "visualWeak": 0.3,
+    "lowRelevance": 0.18
+  },
+  "sources": [
+    {
+      "sourceId": "src-progressive-about",
+      "title": "About Progressive",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-microsoft-rai",
+      "title": "Microsoft Responsible AI: Principles and approach",
+      "host": "www.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    }
+  ],
+  "audiences": {
+    "internal": {
+      "audience": "internal",
+      "label": "Internal: account team and leadership",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "leader: weakly grounded sentence (0.237): \"One leader decision opens the pilot: name the accountable sponsor.\"",
+        "handoff: weakly grounded sentence (0.119): \"The sponsor hands governance to a named owner for each use case.\"",
+        "scorecard: weakly grounded sentence (0.123): \"The scorecard tracks three outcomes, each with an owner and a rule.\"",
+        "Scene title: what is shown does not match what is said (0.207)."
+      ],
+      "eligibleEvidence": 6,
+      "totalEvidence": 6,
+      "leadClaim": "claim-rai-memory",
+      "recommendedOrder": [
+        "handoff",
+        "scorecard",
+        "leader"
+      ],
+      "sections": [
+        {
+          "sectionId": "handoff",
+          "title": "Governance handoff",
+          "relevance": 0.352,
+          "intent": "governance",
+          "grounding": 0.603,
+          "decision": 0.389,
+          "eligibleClaims": 3,
+          "claims": 3,
+          "leakage": 0,
+          "score": 0.696,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "The sponsor hands governance to a named owner for each use case.",
+              "grounding": 0.119
+            }
+          ]
+        },
+        {
+          "sectionId": "scorecard",
+          "title": "Outcome scorecard",
+          "relevance": 0.246,
+          "intent": "decision",
+          "grounding": 0.629,
+          "decision": 0.404,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.619,
+          "rank": 2,
+          "weakSentences": [
+            {
+              "text": "The scorecard tracks three outcomes, each with an owner and a rule.",
+              "grounding": 0.123
+            }
+          ]
+        },
+        {
+          "sectionId": "leader",
+          "title": "The leader decision",
+          "relevance": 0.542,
+          "intent": "decision",
+          "grounding": 0.237,
+          "decision": 0.42,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.609,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "One leader decision opens the pilot: name the accountable sponsor.",
+              "grounding": 0.237
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "claim-rai-memory",
+          "text": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security.",
+          "eligible": true,
+          "relevance": 0.244,
+          "intent": "customer-signals",
+          "support": 0.734,
+          "decision": 0.401,
+          "score": 0.565,
+          "rank": 1
+        },
+        {
+          "claimId": "claim-rai-account",
+          "text": "Microsoft says people should be accountable for AI systems.",
+          "eligible": true,
+          "relevance": 0.245,
+          "intent": "decision",
+          "support": 0.851,
+          "decision": 0.309,
+          "score": 0.529,
+          "rank": 2
+        },
+        {
+          "claimId": "claim-rai-privacy",
+          "text": "Microsoft says AI systems should be secure and respect privacy.",
+          "eligible": true,
+          "relevance": 0.232,
+          "intent": "governance",
+          "support": 0.863,
+          "decision": 0.301,
+          "score": 0.512,
+          "rank": 3
+        },
+        {
+          "claimId": "claim-rai-safe",
+          "text": "Microsoft says AI systems should perform reliably and safely.",
+          "eligible": true,
+          "relevance": 0.165,
+          "intent": "platform-strategy",
+          "support": 0.876,
+          "decision": 0.336,
+          "score": 0.459,
+          "rank": 4
+        },
+        {
+          "claimId": "claim-prog-purpose",
+          "text": "Progressive states that at its heart is a dedication to helping customers make progress.",
+          "eligible": true,
+          "relevance": 0.238,
+          "intent": "account-risk",
+          "support": 0.908,
+          "decision": 0.116,
+          "score": 0.445,
+          "rank": 5
+        },
+        {
+          "claimId": "claim-prog-founded",
+          "text": "Progressive has operated since its founding in 1937.",
+          "eligible": true,
+          "relevance": 0.223,
+          "intent": "accountability",
+          "support": 0.571,
+          "decision": 0.124,
+          "score": 0.415,
+          "rank": 6
+        }
+      ],
+      "leakage": []
+    },
+    "external": {
+      "audience": "external",
+      "label": "External: customer and partner executives",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "leader: weakly grounded sentence (0.237): \"One leader decision opens the pilot: name the accountable sponsor.\"",
+        "handoff: weakly grounded sentence (0.119): \"The sponsor hands governance to a named owner for each use case.\"",
+        "scorecard: weakly grounded sentence (0.123): \"The scorecard tracks three outcomes, each with an owner and a rule.\"",
+        "Scene title: what is shown does not match what is said (0.207)."
+      ],
+      "eligibleEvidence": 6,
+      "totalEvidence": 6,
+      "leadClaim": "claim-prog-purpose",
+      "recommendedOrder": [
+        "handoff",
+        "scorecard",
+        "leader"
+      ],
+      "sections": [
+        {
+          "sectionId": "handoff",
+          "title": "Governance handoff",
+          "relevance": 0.281,
+          "intent": "capabilities",
+          "grounding": 0.603,
+          "decision": 0.389,
+          "eligibleClaims": 3,
+          "claims": 3,
+          "leakage": 0,
+          "score": 0.639,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "The sponsor hands governance to a named owner for each use case.",
+              "grounding": 0.119
+            }
+          ]
+        },
+        {
+          "sectionId": "scorecard",
+          "title": "Outcome scorecard",
+          "relevance": 0.258,
+          "intent": "outcomes",
+          "grounding": 0.629,
+          "decision": 0.404,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.629,
+          "rank": 2,
+          "weakSentences": [
+            {
+              "text": "The scorecard tracks three outcomes, each with an owner and a rule.",
+              "grounding": 0.123
+            }
+          ]
+        },
+        {
+          "sectionId": "leader",
+          "title": "The leader decision",
+          "relevance": 0.4,
+          "intent": "joint-actions",
+          "grounding": 0.237,
+          "decision": 0.42,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.496,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "One leader decision opens the pilot: name the accountable sponsor.",
+              "grounding": 0.237
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "claim-prog-purpose",
+          "text": "Progressive states that at its heart is a dedication to helping customers make progress.",
+          "eligible": true,
+          "relevance": 0.494,
+          "intent": "progress",
+          "support": 0.908,
+          "decision": 0.116,
+          "score": 0.701,
+          "rank": 1
+        },
+        {
+          "claimId": "claim-rai-privacy",
+          "text": "Microsoft says AI systems should be secure and respect privacy.",
+          "eligible": true,
+          "relevance": 0.23,
+          "intent": "assurance",
+          "support": 0.863,
+          "decision": 0.301,
+          "score": 0.511,
+          "rank": 2
+        },
+        {
+          "claimId": "claim-rai-account",
+          "text": "Microsoft says people should be accountable for AI systems.",
+          "eligible": true,
+          "relevance": 0.203,
+          "intent": "outcomes",
+          "support": 0.851,
+          "decision": 0.309,
+          "score": 0.487,
+          "rank": 3
+        },
+        {
+          "claimId": "claim-rai-memory",
+          "text": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security.",
+          "eligible": true,
+          "relevance": 0.163,
+          "intent": "architecture-choices",
+          "support": 0.734,
+          "decision": 0.401,
+          "score": 0.484,
+          "rank": 4
+        },
+        {
+          "claimId": "claim-rai-safe",
+          "text": "Microsoft says AI systems should perform reliably and safely.",
+          "eligible": true,
+          "relevance": 0.179,
+          "intent": "risk-mitigation",
+          "support": 0.876,
+          "decision": 0.336,
+          "score": 0.474,
+          "rank": 5
+        },
+        {
+          "claimId": "claim-prog-founded",
+          "text": "Progressive has operated since its founding in 1937.",
+          "eligible": true,
+          "relevance": 0.209,
+          "intent": "progress",
+          "support": 0.571,
+          "decision": 0.124,
+          "score": 0.4,
+          "rank": 6
+        }
+      ],
+      "leakage": []
+    }
+  },
+  "audiovisual": {
+    "status": "measured",
+    "meanSimilarity": 0.418,
+    "scenes": [
+      {
+        "sceneId": "title",
+        "kind": "title",
+        "visual": null,
+        "similarity": 0.207,
+        "status": "misaligned"
+      },
+      {
+        "sceneId": "leader",
+        "kind": "section",
+        "visual": null,
+        "similarity": 0.377,
+        "status": "weak"
+      },
+      {
+        "sceneId": "handoff",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.496,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "scorecard",
+        "kind": "section",
+        "visual": "marp",
+        "similarity": 0.594,
+        "status": "aligned"
+      }
+    ]
+  }
+}

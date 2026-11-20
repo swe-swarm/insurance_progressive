@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "04aada4a91eab3f4951340b9befbb7338217ad043c0bd8bbbe4b83e4613d325a",
+  "sceneId": "hybrid-hybrid-card-06-claim-handoff",
+  "startFrame": 0,
+  "durationFrames": 421,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-handoff"
+  ],
+  "characterStates": [],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Illustrated scenario — not product UI",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "6358f72f563861cbf7b9985cf38fd7f40f57b986f65c7201cab689c08f39e083"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "d33b6cc73f58f1c5609d71f0324be6edba137c5ea0d19214d49f29879aa93a11"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "1627c6307c3e7d6d10761876b1b64de7c6188797f08b8e9e995721dd5c7309f3"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "1f2ed9f457d315f2d8970426fd423d6be04e0ef034b5cc1427bb5a0c5ee6dab1"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "9e1dc6ff9faa5103119689a61171a2751b322301a66bf873f018b85ca4ccfaf2"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "b99ca91d64e7f2d0b8d88a926dab36c074ca3de060e1bd84cd0353a9389c9eea"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "b9342bf0cc0f91c0e5631482d76da3886cf2b808ed42c5fc369b888c857a9669"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 1321,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Progressive EBC: Operating the Pilot",
+      "body": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "narration": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "claims": [
+        "Progressive states that at its heart is a dedication to helping customers make progress.",
+        "Progressive has operated since its founding in 1937.",
+        "Microsoft says AI systems should perform reliably and safely.",
+        "Microsoft says AI systems should be secure and respect privacy.",
+        "Microsoft says people should be accountable for AI systems.",
+        "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security."
+      ],
+      "claimSources": [
+        "About Progressive",
+        "About Progressive",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-prog-purpose",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        },
+        {
+          "evidenceId": "ev-prog-founded",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        },
+        {
+          "evidenceId": "ev-rai-safe",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-privacy",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-account",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-memory",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 0,
+      "durationInFrames": 190,
+      "endFrame": 190,
+      "speechStartFrame": 8,
+      "speechEndFrame": 182
+    },
+    {
+      "id": "leader",
+      "kind": "section",
+      "title": "The leader decision",
+      "body": "One leader decision opens the pilot: name the accountable sponsor.",
+      "narration": "One leader decision opens the pilot: name the accountable sponsor.",
+      "claims": [
+        "Progressive states that at its heart is a dedication to helping customers make progress."
+      ],
+      "claimSources": [
+        "About Progressive"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-prog-purpose",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 190,
+      "durationInFrames": 177,
+      "endFrame": 367,
+      "speechStartFrame": 198,
+      "speechEndFrame": 359
+    },
+    {
+      "id": "handoff",
+      "kind": "section",
+      "title": "Governance handoff",
+      "body": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "narration": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "claims": [
+        "Microsoft says people should be accountable for AI systems.",
+        "Microsoft says AI systems should be secure and respect privacy.",
+        "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security."
+      ],
+      "claimSources": [
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-rai-account",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-privacy",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-memory",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n  participant L as Executive sponsor\n  participant G as Governance owner\n  participant T as Pilot team\n  L->>G: Hand off scope and stop rule\n  G->>T: Approve use cases and data scope\n  T->>G: Report incidents and review results\n  G->>L: Scale or stop recommendation",
+        "caption": "Governance handoff from sponsor to owner to pilot team, and back with a recommendation."
+      },
+      "visualId": "02-handoff",
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 367,
+      "durationInFrames": 447,
+      "endFrame": 814,
+      "speechStartFrame": 375,
+      "speechEndFrame": 806
+    },
+    {
+      "id": "scorecard",
+      "kind": "section",
+      "title": "Outcome scorecard",
+      "body": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "narration": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "claims": [
+        "Microsoft says AI systems should perform reliably and safely.",
+        "Progressive has operated since its founding in 1937."
+      ],
+      "claimSources": [
+        "Microsoft Responsible AI: Principles and approach",
+        "About Progressive"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-rai-safe",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-prog-founded",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Outcome scorecard\n\n| Outcome | Owner | Rule |\n| --- | --- | --- |\n| Reliable and safe | Governance owner | Human review on customer output |\n| Secure and private | Governance owner | Data scope confirmed |\n| Accountable | Sponsor | Named owner per use case |\n\nTargets set by Progressive",
+        "caption": "Scorecard of three outcomes, each with an owner and a rule; targets are set by Progressive."
+      },
+      "visualId": "03-scorecard",
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 814,
+      "durationInFrames": 507,
+      "endFrame": 1321,
+      "speechStartFrame": 822,
+      "speechEndFrame": 1306
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "startFrame": 8,
+      "endFrame": 182,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "One leader decision opens the pilot: name the accountable sponsor.",
+      "startFrame": 198,
+      "endFrame": 359,
+      "sourceSegmentIndex": 1,
+      "sceneId": "leader"
+    },
+    {
+      "text": "The sponsor hands governance to a named owner for each use case.",
+      "startFrame": 375,
+      "endFrame": 519,
+      "sourceSegmentIndex": 2,
+      "sceneId": "handoff"
+    },
+    {
+      "text": "Microsoft says people should be accountable for AI systems.",
+      "startFrame": 519,
+      "endFrame": 652,
+      "sourceSegmentIndex": 2,
+      "sceneId": "handoff"
+    },
+    {
+      "text": "The owner confirms what Copilot memory retains across conversations.",
+      "startFrame": 652,
+      "endFrame": 806,
+      "sourceSegmentIndex": 2,
+      "sceneId": "handoff"
+    },
+    {
+      "text": "The scorecard tracks three outcomes, each with an owner and a rule.",
+      "startFrame": 822,
+      "endFrame": 983,
+      "sourceSegmentIndex": 3,
+      "sceneId": "scorecard"
+    },
+    {
+      "text": "Microsoft says AI systems should perform reliably and safely.",
+      "startFrame": 983,
+      "endFrame": 1129,
+      "sourceSegmentIndex": 3,
+      "sceneId": "scorecard"
+    },
+    {
+      "text": "Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "startFrame": 1129,
+      "endFrame": 1306,
+      "sourceSegmentIndex": 3,
+      "sceneId": "scorecard"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 4,
+    "cueCount": 8
+  }
+}

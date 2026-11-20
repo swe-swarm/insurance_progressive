@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "08:30 — the event arrives",
+    "pages": [
+      [
+        "08:30 — the event arrives"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-event",
+        "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+        "evidenceIds": [
+          "ev-event"
+        ],
+        "sourceTitle": "Event trigger overview"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-event",
+        "claimLines": [
+          "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint",
+          "item creation and scheduled recurrence."
+        ],
+        "sourceLines": [
+          "claim-event · Event trigger overview"
+        ],
+        "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+        "sourceTitle": "Event trigger overview",
+        "evidenceIds": [
+          "ev-event"
+        ],
+        "startFrame": 0,
+        "endFrame": 359
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 3.4
+  }
+}

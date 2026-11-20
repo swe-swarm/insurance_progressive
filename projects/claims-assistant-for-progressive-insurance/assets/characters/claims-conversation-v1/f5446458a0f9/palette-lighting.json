@@ -1,0 +1,30 @@
+{
+  "theme": {
+    "name": "claims-assistant-for-progressive-insurance-brand",
+    "background": "#F7F9FA",
+    "foreground": "#242424",
+    "accent": "#4F7987",
+    "fontFamily": "'96 Sans', 'Segoe UI', Arial, sans-serif",
+    "headingFont": "'96 Sans Condensed', 'Segoe UI', Arial, sans-serif",
+    "radius": 10,
+    "palette": {
+      "primary": "#4F7987",
+      "header": "#2D2D2D",
+      "deep": "#1D1D1D",
+      "highlight": "#8FD8F2",
+      "paper": "#FFFFFF",
+      "line": "#D1D8DA",
+      "muted": "#696969",
+      "soft": "#EDF2F3",
+      "danger": "#B42318"
+    },
+    "source": {
+      "kind": "site",
+      "reference": "https://www.progressive.com/",
+      "retrievedAt": "2026-11-20T03:15:51.039Z",
+      "basis": "Derived from 4 documents on www.progressive.com: primary #8FD8F2, secondary #0077B3, accent #8FD8F2, dark #2D2D2D, light #FCEFF2; fonts 96 Sans / 96 Sans Condensed. Inspired by the site; not an official brand asset."
+    }
+  },
+  "lighting": "Soft flat illustration, fixed top-left highlight, no photographic realism.",
+  "source": "Original authored vector geometry and theme values; not Microsoft or Progressive artwork."
+}

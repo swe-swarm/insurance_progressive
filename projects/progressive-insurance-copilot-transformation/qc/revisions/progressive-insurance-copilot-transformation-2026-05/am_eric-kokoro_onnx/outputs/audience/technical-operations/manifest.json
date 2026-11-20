@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-guided-rehearsal-05",
+    "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "files": [
+    {
+      "name": "present.html",
+      "digest": "3300b03a3cec5cb715f366a0675d1b492b1d0ba81c2cdb2223d0da72d3e2cacf"
+    },
+    {
+      "name": "wiki.html",
+      "digest": "ed4d5d31b801f6d92dc19d399827825b9f543e49231e58adb20a2d2c1f5b1508"
+    },
+    {
+      "name": "wiki.md",
+      "digest": "963dde4d9d9299f7440358ce98209115647542b0c2ad5861de89691b8c2c1fa2"
+    },
+    {
+      "name": "agentcard.json",
+      "digest": "21e8af0fa6bd5a5c6b3ed4fa211199dd0ac7bbde62024e96426ebd1c7c0d714c"
+    },
+    {
+      "name": "generation-handoff.json",
+      "digest": "3b90b0f718fb07e054e6d2be3576178b34413c3ba469a79325ee6b6bf8ce7c53"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "input": "frames/frame-0001.png",
+    "kind": "image",
+    "width": 960,
+    "height": 540,
+    "sizeBytes": 434357,
+    "sha256": "99889a6dec62e45e4f9869764fa826a87c28d597ad44db6c263fbd0dd93c5e3b",
+    "ocr": {
+      "provider": "none",
+      "isAvailable": true,
+      "message": "OCR disabled.",
+      "text": "",
+      "lines": []
+    }
+  },
+  {
+    "input": "frames/frame-0002.png",
+    "kind": "image",
+    "width": 960,
+    "height": 540,
+    "sizeBytes": 881999,
+    "sha256": "4b5045896398a413bd93742d3ca59c4e285b9d366177605ca53665e8fad66817",
+    "ocr": {
+      "provider": "none",
+      "isAvailable": true,
+      "message": "OCR disabled.",
+      "text": "",
+      "lines": []
+    }
+  }
+]

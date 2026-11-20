@@ -1,0 +1,35 @@
+{
+  "adapter": "a2swe-avatar-1.0.0",
+  "probe": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "durationSeconds": 158,
+    "bitRate": 491847,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "pixelFormat": "yuv420p",
+      "bitRate": 294380,
+      "frames": 4740
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "bitRate": 188553
+    }
+  },
+  "integratedLufs": -16.08,
+  "truePeakDbtp": -1.48,
+  "pictureAcceptance": {
+    "passed": true,
+    "report": "video-qc.json",
+    "captionCueCount": 42,
+    "decodedFrames": 1580
+  },
+  "sceneCount": 10,
+  "captionFile": "review/captions.vtt",
+  "formatCount": 8
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "native-office-fixture",
+  "checkedAt": "2026-11-20T02:34:18.332Z",
+  "pptx": {
+    "renderer": "Microsoft PowerPoint",
+    "version": "16.0",
+    "slides": 7,
+    "overflow": [],
+    "sha256": "eee3f5cdb8af0989a97f0e62c0f9aa0997c3e66b25f9ba85ada45bb5ec7dfbbe",
+    "preview": "qc/native-office/slides-contact.jpg"
+  },
+  "docx": {
+    "renderer": "Microsoft Word",
+    "version": "16.0",
+    "pages": 7,
+    "sha256": "62aeec076be059ae4c3dae10eec34005c919c0ff79a01eb6b4bd64dc9c55539a",
+    "pdf": "qc/native-office/document-native.pdf",
+    "preview": "qc/native-office/word-contact.jpg"
+  },
+  "corePdf": {
+    "pages": 7,
+    "preview": "qc/native-office/core-contact.jpg"
+  }
+}

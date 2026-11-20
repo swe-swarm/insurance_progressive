@@ -1,0 +1,6 @@
+flowchart TB
+ F[Exception packet] --> O[Accountable service owner]
+ O --> C[Cancel with reason]
+ O --> R[Restore approved connection]
+ O --> Q[Request information]
+ R --> A[Specific retry approval]

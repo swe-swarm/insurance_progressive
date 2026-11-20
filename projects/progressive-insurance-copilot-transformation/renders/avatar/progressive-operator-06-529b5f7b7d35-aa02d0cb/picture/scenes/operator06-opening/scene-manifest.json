@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "837ace933f75ca3df1e33615a8ba59b15f56f45af32153661d0f4df3e0b6c4cb",
+  "sceneId": "operator06-opening",
+  "startFrame": 0,
+  "durationFrames": 332,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "internal",
+  "evidenceRefs": [],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Customer"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Claims"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes f7fed40b398e781ba550d55f43c1f437b222a4a844d32e046d1c013da0d13d6f, 2dd40f8a277cadf71243c00748c4a108596143d748156144d5e43d02b27b0a27; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "437e35cf21154c9a231f7c45ebc2c066df685be7ac1d12814c89abdf28e17653"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "293df77bc2a09385efa991817e2d07c346f8a6de4f4234073bd8726fe7847898"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "ac26460e3d1303c9b979c330681281083f7462a4a5fd2419c153f0e673f35a8d"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "8b25d8d1033374e93000523565d6c2a9b0851005bae0f2d1ba63b9afb388d65b"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "c0c8952ecdbb481d26e58918adac00820a8fef2a7448a2ed4e0993ea3e5cb52c"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "d4d6912e8d6f61913876a12af6f51a6402b9f4e89206aaab2febe26623eda1e5"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "690d9c087a314c19d7c4cdc32ff8894a065942282327a891bb6245d3f9ca0deb"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "title": "progressive-insurance-copilot-transformation-2026-03",
+  "year": 2026,
+  "number": 3,
+  "createdAt": "2026-11-20T00:29:45.213Z",
+  "pipeline": "core-release",
+  "status": "superseded",
+  "source": "qc/revisions/progressive-insurance-copilot-transformation-2026-03",
+  "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+  "outputs": [
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "62b1727000b5a1244ef3ea7cdbcf4efca4d3d7f6c449ae2d801805e8b61c7d80",
+      "byteSize": 4709,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+      "byteSize": 35723784,
+      "mediaType": "video/mp4",
+      "durationSeconds": 286.251,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "af_sarah",
+        "voiceName": "Sarah (stock, US)"
+      },
+      "releaseDigest": "41059c0189368465fd89cde73d05cea76e9ef64ac1f8f9edcd556a3c980c268b",
+      "package": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 23.067
+        },
+        {
+          "id": "portfolio",
+          "startSeconds": 23.067,
+          "endSeconds": 64.567
+        },
+        {
+          "id": "architecture",
+          "startSeconds": 64.567,
+          "endSeconds": 109.6
+        },
+        {
+          "id": "cross-system",
+          "startSeconds": 109.6,
+          "endSeconds": 156.4
+        },
+        {
+          "id": "learning",
+          "startSeconds": 156.4,
+          "endSeconds": 200.467
+        },
+        {
+          "id": "economics",
+          "startSeconds": 200.467,
+          "endSeconds": 244.1
+        },
+        {
+          "id": "investment-gate",
+          "startSeconds": 244.1,
+          "endSeconds": 286.2
+        }
+      ],
+      "captions": "progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps).",
+    "Promoted af_sarah-kokoro_onnx to release/; the other variant packages remain local under qc/revisions/progressive-insurance-copilot-transformation-2026-01.",
+    "Imported unchanged, verified native release package from isolated treatment 03-investment-committee. Render/caption filenames and revision metadata remapped; digest-bound authoring package bytes preserved."
+  ]
+}

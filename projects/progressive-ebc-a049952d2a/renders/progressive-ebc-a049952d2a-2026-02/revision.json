@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "title": "progressive-ebc-a049952d2a-2026-02",
+  "year": 2026,
+  "number": 2,
+  "createdAt": "2026-11-19T22:09:18.005Z",
+  "pipeline": "core-release",
+  "status": "superseded",
+  "source": "qc/revisions/progressive-ebc-a049952d2a-2026-02",
+  "contentDigest": "c41e7b471e5d76804f18c053cb41d7fa7e2104d2d4ac2c76577f32548c1de004",
+  "outputs": [
+    {
+      "path": "progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "09ac5921263c2811856ff8e365656165b74337506db6e785461dae63f3373dc0",
+      "byteSize": 773,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "b94f0a1ad389f6a92222e45d93bdfced833d102780f7f26c2dcd935974e256bb",
+      "byteSize": 5539275,
+      "mediaType": "video/mp4",
+      "durationSeconds": 40.661,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael"
+      },
+      "releaseDigest": "5d4d2109bfbfdf0ae36c2515a01ffe6f6b11d7ef864ef7076b5fb93afadb35ed",
+      "package": "qc/revisions/progressive-ebc-a049952d2a-2026-02/am_michael-kokoro_onnx",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 7.133
+        },
+        {
+          "id": "decision",
+          "startSeconds": 7.133,
+          "endSeconds": 15.7
+        },
+        {
+          "id": "stages",
+          "startSeconds": 15.7,
+          "endSeconds": 25.567
+        },
+        {
+          "id": "risk",
+          "startSeconds": 25.567,
+          "endSeconds": 35.133
+        },
+        {
+          "id": "next",
+          "startSeconds": 35.133,
+          "endSeconds": 40.6
+        }
+      ],
+      "captions": "progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps).",
+    "Promoted am_michael-kokoro_onnx to release/; the other variant packages remain local under qc/revisions/progressive-ebc-a049952d2a-2026-02."
+  ]
+}

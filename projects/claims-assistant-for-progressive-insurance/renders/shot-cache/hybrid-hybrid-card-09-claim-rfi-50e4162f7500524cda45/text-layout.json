@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 2 — Assign an accountable representative",
+    "pages": [
+      [
+        "Stage 2 — Assign an accountable representative"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-rfi",
+        "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+        "evidenceIds": [
+          "ev-rfi"
+        ],
+        "sourceTitle": "Request information from human review in agent flows"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-rfi",
+        "claimLines": [
+          "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers",
+          "before a flow proceeds; here it is a proposed pattern, not a Progressive deployment."
+        ],
+        "sourceLines": [
+          "claim-rfi · Request information from human review in agent flows"
+        ],
+        "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+        "sourceTitle": "Request information from human review in agent flows",
+        "evidenceIds": [
+          "ev-rfi"
+        ],
+        "startFrame": 0,
+        "endFrame": 444
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 5.6
+  }
+}

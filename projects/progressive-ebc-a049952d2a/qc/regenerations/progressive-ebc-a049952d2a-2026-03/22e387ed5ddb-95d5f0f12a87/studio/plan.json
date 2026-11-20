@@ -1,0 +1,76 @@
+{
+  "design": {
+    "schemaVersion": "1.0.0",
+    "method": "reference-recomposition",
+    "style": "studio",
+    "sourceDigest": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+    "title": "Progressive EBC",
+    "revision": "progressive-ebc-a049952d2a-2026-03",
+    "palette": {
+      "primary": "#4F7987",
+      "header": "#2B434A",
+      "deep": "#1C2C30",
+      "accent": "#8FD8F2",
+      "paper": "#FFFFFF",
+      "canvas": "#F7F9FA",
+      "line": "#D1D8DA",
+      "text": "#22363B",
+      "muted": "#677174",
+      "soft": "#EDF2F3",
+      "danger": "#B42318"
+    },
+    "geometry": {
+      "x": 400,
+      "y": 160,
+      "width": 1456,
+      "height": 820
+    },
+    "frame": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration": 44.033333
+    },
+    "preservation": {
+      "originalPicture": "contained-without-crop",
+      "audio": "codec-copy",
+      "timing": "unchanged"
+    },
+    "engine": {
+      "name": "ffmpeg-canvas-recomposition",
+      "version": "1",
+      "preset": "veryfast",
+      "crf": 21,
+      "fontDigest": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    }
+  },
+  "brandEvidence": {
+    "basis": "installed-project-theme",
+    "path": "canonical/render-theme.json",
+    "sha256": "1481fe7ac6e903db96bb2c37ff706a34b889268c30a73cfd27c1bc1705470b56",
+    "source": {
+      "kind": "site",
+      "reference": "https://www.progressive.com/",
+      "retrievedAt": "2026-11-19T21:06:29.712Z",
+      "basis": "Derived from 4 documents on www.progressive.com: primary #8FD8F2, secondary #0077B3, accent #8FD8F2, dark #2D2D2D, light #FCEFF2; fonts 96 Sans / 96 Sans Condensed. Inspired by the site; not an official brand asset."
+    },
+    "applicability": "Shared project brand context; historical picture and audio stay intact."
+  },
+  "generator": {
+    "regenerations.ts": "15c76f727cfb5552d97efbdb80a3c489472c55049170d119bf372587b0b0e805",
+    "regeneration-render.ts": "4e1047cfcfe1dd1b5bffcfe590a1f54e95f5f8fb1e77819bf7881783e59c685c",
+    "regeneration-review.ts": "05a25b12a82a8953558b00bf3f6c8d38f05eb965d54a49abd53ea6db23b859c0",
+    "visual-fingerprint.ts": "4747023ed8f3cb0e77fc7f93d3a9cac64902c2144d72d06ded4d621b860ba50f"
+  },
+  "referenceMethods": {
+    "repository": "https://github.com/edenfunf/reelmimic",
+    "commit": "d445b23f404dc6f577b8fdff50255fdbf85d1e97",
+    "adopted": [
+      "reference appearance measurement",
+      "explicit versioned design plan",
+      "render-then-measure comparison",
+      "same-time before/after evidence"
+    ],
+    "scope": "Reference recomposition; no Motion Score/CMA-ES or learned critic is used."
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "audioCleanup": {
+    "actions": [
+      "speech_dc_highpass",
+      "speech_boundary_fade"
+    ],
+    "after": {
+      "dcOffset": 3.694068922283078e-12,
+      "highFrequencyRatio8k": 0.003857860043174148,
+      "rmsDbfs": -27.9869191662249,
+      "spectralFlatness": 5.982347736399332e-07
+    },
+    "before": {
+      "dcOffset": 1.4404787179955747e-05,
+      "highFrequencyRatio8k": 0.003857747423345438,
+      "rmsDbfs": -27.986295910860434,
+      "spectralFlatness": 5.789610495223835e-07
+    },
+    "mode": "auto",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "auto"
+    }
+  },
+  "audioFile": "public/assets/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/audio.wav",
+  "audioSha256": "5ae4e7d4e0e3473c22139308b144b155533492b861b2adfbc8856e2dc76265f2",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "auto"
+  },
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "durationSeconds": 118.325,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 8.89,
+    "inputLufs": -24.58,
+    "limitedSampleRatio": 0.02805,
+    "maxLimiterReductionDb": 6.42,
+    "outputLufs": -16.03,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "51774828cd56395cea9f95af27cb900eb73df3d45b66cfa0c9d4dbee048422d4",
+  "producer": "scripts/synthesize-audio.py",
+  "producerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 1.4404784075302506e-05,
+    "peak": 0.6315582990646362,
+    "rms": 0.039876164797444436
+  },
+  "requestedDurationSeconds": 60.0,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 14.3,
+      "index": 0,
+      "sceneId": "title",
+      "startSeconds": 0.25,
+      "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion."
+    },
+    {
+      "endSeconds": 43.075,
+      "index": 1,
+      "sceneId": "decision",
+      "startSeconds": 14.85,
+      "text": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process."
+    },
+    {
+      "endSeconds": 71.3,
+      "index": 2,
+      "sceneId": "building-blocks",
+      "startSeconds": 43.625,
+      "text": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option."
+    },
+    {
+      "endSeconds": 97.45,
+      "index": 3,
+      "sceneId": "risks-evidence",
+      "startSeconds": 71.85,
+      "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed."
+    },
+    {
+      "endSeconds": 117.825,
+      "index": 4,
+      "sceneId": "next-action",
+      "startSeconds": 98.0,
+      "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "b\u02c8\u0251T\u0259m l\u02c8In: f\u02c8\u028cnd \u0250 s\u02c8\u026a\u014b\u0261\u1d4al, hj\u02ccum\u0259ns\u02c8up\u0259\u0279v\u02ccIzd \u02c8A\u02a4\u1d4ant\u00e6ndw\u02c8\u025c\u0279kfl\u02ccO p\u02c8Il\u0259t \u00e6t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av, w\u026a\u00f0 \u0250 n\u02c8Amd sp\u02c8\u0251ns\u0259\u0279, \u0250 sp\u02c8\u025bnd\u026a\u014b s\u02c8il\u026a\u014b \u00e6nd \u02c8\u025bv\u0259d\u1d4ans \u0261\u02c8Ats b\u0259f\u02c8\u0254\u0279 \u02c8\u025bni \u02c8\u0254TOp\u02ccIl\u0259t \u0254\u0279 \u02c8\u00e6p \u026aksp\u02c8\u00e6n\u0283\u0259n."
+      ],
+      [
+        "d\u0259s\u02c8Id w\u02c8\u025b\u00f0\u0259\u0279 t\u0259 sp\u02c8\u0251ns\u0259\u0279 \u0250 s\u02c8\u026a\u014b\u0261\u1d4al p\u02c8Il\u0259t, n\u02cc\u0251t \u0250 pl\u02c8\u00e6tf\u02cc\u0254\u0279m p\u0279\u02c8O\u0261\u0279\u02cc\u00e6m. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u0259sk\u0279\u02c8Ibz k\u02c8Op\u02ccIl\u0259t st\u02c8udiO \u00e6z \u0250 l\u02ccOk\u02c8Od st\u02c8udiO f\u0254\u0279 \u02c8A\u02a4\u1d4ants \u00e6nd w\u02c8\u025c\u0279kfl\u02ccOz \u00f0\u00e6t k\u0259n\u02c8\u025bkt t\u028a \u02cc\u0254\u0279\u0261\u0259n\u0259z\u02c8A\u0283\u0259n\u1d4al d\u02c8AT\u0259 \u00e6nd p\u02c8\u028cbl\u026a\u0283 w\u02cc\u025b\u0279 j\u02c8uz\u0259\u0279z \u02cc\u0254l\u0279\u02c8\u025bdi w\u02c8\u025c\u0279k. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz p\u02c8\u028cbl\u026ak s\u02c8It \u0283\u02c8Oz \u03b8\u02c8\u025c\u0279Ti pl\u02c8\u028cs p\u0279\u02c8\u0251d\u02cc\u028ckts \u00e6nd \u0250 kl\u02c8Amz \u02c8\u025b\u0279i\u0259, s\u02ccO \u00f0\u0259 v\u02c8\u00e6lju k\u02c8As s\u02c8\u026ats \u026an w\u02c8\u028cn k\u02c8\u028cst\u0259m\u0259\u0279 \u0254\u0279 \u02cc\u025bmpl\u02ccY\u02c8i p\u0279\u02c8\u0251s\u02cc\u025bs. \u0279\u02cc\u025bk\u0259m\u0259nd\u02c8A\u0283\u0259n: n\u02c8Am w\u02c8\u028cn \u026a\u0261z\u02c8\u025bkj\u0259T\u026av sp\u02c8\u0251ns\u0259\u0279 \u00e6nd w\u02c8\u028cn p\u0279\u02c8\u0251s\u02cc\u025bs."
+      ],
+      [
+        "\u02c8A\u02a4\u1d4ants, w\u02c8\u025c\u0279kfl\u02ccOz \u00e6nd \u02c8A\u02a4\u1d4ant fl\u02c8Oz \u0251\u0279 \u00f0\u0259 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd b\u02c8\u026ald\u026a\u014b bl\u02c8\u0251ks. k\u0259n\u02c8\u025bkt\u0259\u0279z l\u02c8\u026a\u014bk \u02c8\u028c\u00f0\u0259\u0279 d\u02c8AT\u0259 s\u02c8\u0254\u0279s\u1d7bz, \u00e6nd \u02c8A\u02a4\u1d4ant fl\u02c8Oz k\u00e6n k\u02c8\u0254l \u02c8A\u02a4\u1d4ants \u00e6nd \u026ankl\u02c8ud hj\u02c8um\u0259n \u0279\u0259vj\u02c8u st\u02c8\u025bps. s\u02cc\u028cm \u02c8A\u02a4\u1d4ants k\u00e6n h\u00e6v \u00f0\u025b\u0279 \u02c8On \u0259k\u02c8Wnt t\u0259 w\u02c8\u025c\u0279k p\u0279O\u02c8\u00e6kt\u0259vli, w\u02cc\u026a\u02a7 \u026az \u00f0\u0259 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd b\u02c8As\u026as f\u0254\u0279 \u02c8\u0254TOp\u02ccIl\u0259tst\u02ccIl \u02c8A\u02a4\u1d4ants, w\u02ccIl w\u02c8\u025c\u0279kfl\u02ccOz \u026ankl\u02c8ud t\u02c8\u025bst\u026a\u014b \u00e6nd hj\u02c8um\u0259n\u026an\u00f0\u0259l\u02c8up k\u0259nt\u0279\u02c8Olz. \u02c8\u00e6p k\u0279i\u02c8A\u0283\u0259n \u026az \u026an p\u0279\u02c8ivj\u02ccu, s\u02ccO \u02c8\u00e6ps \u0251\u0279 \u0250 l\u02c8AT\u0259\u0279 \u02c8\u0251p\u0283\u0259n."
+      ],
+      [
+        "s\u02c8\u0254\u0279s\u1d7bz \u0283\u02c8O k\u02ccAp\u0259b\u02c8\u026al\u0259Ti, n\u02cc\u0251t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259z\u02c8\u028clts: n\u02c8O d\u0259pl\u02c8Ym\u0259nt, k\u02c8\u0254st, v\u02c8\u0251lj\u02ccum \u0254\u0279 \u0279\u0259t\u02c8\u025c\u0279n f\u02c8\u026a\u0261j\u0259\u0279z w\u025c\u0279 f\u02c8Wnd. \u0279\u0259kw\u02c8I\u0259\u0279 b\u02c8Asl\u02ccIn p\u0279\u02c8\u0251s\u02cc\u025bs m\u02c8\u025bt\u0279\u026aks, \u0250 sp\u02c8\u025bnd\u026a\u014b s\u02c8il\u026a\u014b, hj\u02c8um\u0259n \u0279\u0259vj\u02c8u \u02cc\u0254n k\u02c8\u028cst\u0259m\u0259\u0279\u0259f\u02cc\u025bkt\u026a\u014b st\u02c8\u025bps, \u00e6nd s\u0259kj\u02c8\u028a\u0279\u0259Ti \u00e6nd k\u0259mpl\u02c8I\u0259ns s\u02c8In\u02cc\u0254f b\u0259f\u02c8\u0254\u0279 k\u0259n\u02c8\u025bkt\u026a\u014b kl\u02c8Amz \u0254\u0279 p\u02c8\u0251l\u0259si d\u02c8AT\u0259. k\u02c8ip \u02c8\u0254TOp\u02ccIl\u0259t \u02c8A\u02a4\u1d4ants \u02c8Wt \u028cv sk\u02c8Op \u02cc\u028cnt\u02c8\u026al \u00f0\u0259 p\u02c8Il\u0259t \u02c8\u025bv\u0259d\u1d4ans \u026az \u0279\u0259vj\u02c8ud."
+      ],
+      [
+        "w\u026a\u00f0\u02c8\u026an \u00f0\u0259 n\u02c8\u025bkst pl\u02c8\u00e6n\u026a\u014b s\u02c8Ik\u0259l, n\u02c8Am \u00f0i \u0259k\u02c8Wnt\u0259b\u0259l sp\u02c8\u0251ns\u0259\u0279, \u02a7\u02c8uz \u00f0\u0259 s\u02c8\u026a\u014b\u0261\u1d4al p\u0279\u02c8\u0251s\u02cc\u025bs, s\u02c8\u025bt \u00f0i \u026anv\u02c8\u025bstm\u1d4ant s\u02c8il\u026a\u014b, \u00e6nd k\u0259m\u02c8\u026a\u0283\u0259n \u0250 \u0283\u02c8\u0254\u0279t \u02c8\u0251\u0279k\u0259t\u02cc\u025bk\u02a7\u0259\u0279 \u00e6nd \u0279\u02c8\u026ask \u0279\u0259vj\u02c8u. \u0279\u0259t\u02c8\u025c\u0279n f\u0254\u0279 \u0250 st\u02c8\u0251p\u0254\u0279\u026aksp\u02c8\u00e6nd d\u0259s\u02c8\u026a\u0292\u1d4an w\u026a\u00f0 m\u02c8\u025b\u0292\u0259\u0279d \u02c8\u025bv\u0259d\u1d4ans b\u0259f\u02c8\u0254\u0279 \u02c8\u025bni \u02c8\u0254TOp\u02ccIl\u0259t \u02c8A\u02a4\u1d4ants, pl\u02c8\u028c\u0261\u026anz \u0254\u0279 \u02c8\u00e6ps \u0251\u0279 f\u02c8\u028cnd\u1d7bd."
+      ]
+    ],
+    "phonemesSha256": "79025b803d784b7fa1b6fea4400bf741e870e7b04219dc723910a65057c6f174",
+    "phonemizer": "misaki",
+    "profileId": "am_michael",
+    "recipe": [
+      {
+        "voiceId": "am_michael",
+        "weight": 1.0
+      }
+    ],
+    "speed": 1,
+    "spokenSegments": [
+      "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded."
+    ],
+    "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_michael",
+    "kind": "stock",
+    "language": "a",
+    "name": "Michael (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 1
+  }
+}

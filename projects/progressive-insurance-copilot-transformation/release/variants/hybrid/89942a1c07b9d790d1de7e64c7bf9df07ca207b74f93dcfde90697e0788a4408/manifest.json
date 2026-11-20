@@ -1,0 +1,172 @@
+{
+  "id": "hybrid",
+  "status": "ready",
+  "formats": {
+    "html": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/html/index.html",
+      "sha256": "1c5352d9aca7d15dc8d663cbcbeabf8bca5ea1eb1e18eb094de9030a1fe2b602",
+      "bytes": 1906406
+    },
+    "adaptiveDeck": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/adaptiveDeck/deck.deck.json",
+      "sha256": "b5a2ce2d7eec002d608924ae18c52dc79baed0a3d6c7e12044654a5443f47964",
+      "bytes": 1929676
+    },
+    "pptx": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/pptx/deck.pptx",
+      "sha256": "d3688606af5abb8a69cb85ecb1abe1405fe75dcd1a31ee5625f0345364397d53",
+      "bytes": 1566961
+    },
+    "docx": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/docx/document.docx",
+      "sha256": "41ab7ad0a0b0f549a3269caabc69ff158861d5a085669d5c7d5868fb4f4d87f5",
+      "bytes": 1458449
+    },
+    "pdf": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/pdf/document.pdf",
+      "sha256": "093f1d37e570b829356774730e00e8189a36384c129840c0b569214541585640",
+      "bytes": 1040229
+    },
+    "png": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/png/raster.png",
+      "sha256": "a8b1e6372b2388d4181573dca5315d06595d3dc6f95b65ea128756ae58e86ab8",
+      "bytes": 255934
+    },
+    "jpeg": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/jpeg/raster.jpg",
+      "sha256": "6e29cd51ff5ff91372fa09e034e14b6801349be62fca15d1e76a0806c75e70c2",
+      "bytes": 289162
+    },
+    "mp4": {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/mp4/hybrid.mp4",
+      "sha256": "8f4a48dbd27054c0958490ae62221f292870d48021de24f36b8e04063680bf81",
+      "bytes": 6153843
+    }
+  },
+  "claimIds": [
+    "claim-abn",
+    "claim-channels",
+    "claim-controls",
+    "claim-direction",
+    "claim-event",
+    "claim-handoff",
+    "claim-identity",
+    "claim-support"
+  ],
+  "sourceIds": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "evidenceDigest": "2aaf90e56695832a269e6799d43fde8eb27467d6a0588d40a1d9841cddfadafe",
+  "scenes": [
+    {
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "startSeconds": 0,
+      "endSeconds": 13.766666666666667
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-01-claim-direction",
+      "startSeconds": 13.766666666666667,
+      "endSeconds": 26.3
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-02-claim-controls",
+      "startSeconds": 26.3,
+      "endSeconds": 44.5
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-03-claim-event",
+      "startSeconds": 44.5,
+      "endSeconds": 56.46666666666667
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-04-claim-identity",
+      "startSeconds": 56.46666666666667,
+      "endSeconds": 66.63333333333334
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-05-claim-channels",
+      "startSeconds": 66.63333333333334,
+      "endSeconds": 79.4
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-06-claim-handoff",
+      "startSeconds": 79.4,
+      "endSeconds": 93.43333333333334
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-07-claim-abn",
+      "startSeconds": 93.43333333333334,
+      "endSeconds": 110.76666666666667
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-08-claim-support",
+      "startSeconds": 110.76666666666667,
+      "endSeconds": 129.66666666666666
+    },
+    {
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "startSeconds": 129.66666666666666,
+      "endSeconds": 141
+    }
+  ],
+  "disclosures": [
+    "Fictional dialogue used to frame the decision.",
+    "No authentic demo supplied. Illustrated scenario — not product UI.",
+    "Original fictional payoff and audience questions; no additional factual claims.",
+    "Original illustrated scenario; not a claim of observed customer behavior.",
+    "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "Proposed decision, not a claim of achieved results."
+  ],
+  "captions": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/captions.vtt",
+  "contactSheet": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/contact-sheet.png",
+  "attachments": [
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/captions.vtt",
+      "sha256": "f297fbf743f931fa2b3dd684972e7d970d8532ecee2e0c8c1962a9a95a5f41bb",
+      "bytes": 2575
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/contact-sheet.png",
+      "sha256": "beb7255577fd4c121db0826ea6e1402703335b5d17136b2e3a2a3567342a9024",
+      "bytes": 99720
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/qc.json",
+      "sha256": "300654ffdecf7942fcaf04e3104ae6822677225f960c885ad1b4aeff73208194",
+      "bytes": 740
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/source-to-scene.json",
+      "sha256": "231dbaa1277a802895d7210798a01ef0c89e4725a528a6ea7ab4d9f0a66a1fc6",
+      "bytes": 38768
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/avatar-timeline.json",
+      "sha256": "0655d409a5875fb2beb36d616d121be76791b31d08091ecc91a16490eee1efbe",
+      "bytes": 7148
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/performance-receipt.json",
+      "sha256": "bf1ef1ef3d03f03bd80ac4b1dce71f850c1a9f9d7962522947dd6db61f771405",
+      "bytes": 6351
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/content-ir.json",
+      "sha256": "3fbf0b8537298c01271082314f410eae93d73d7348e0b7e246278d9f63ae28fe",
+      "bytes": 17663
+    },
+    {
+      "path": "release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/video-qc.json",
+      "sha256": "65b29cc14d39cc3db9263094664f863b51c9c8212cd11209c0b017404e55f0fc",
+      "bytes": 16024
+    }
+  ]
+}

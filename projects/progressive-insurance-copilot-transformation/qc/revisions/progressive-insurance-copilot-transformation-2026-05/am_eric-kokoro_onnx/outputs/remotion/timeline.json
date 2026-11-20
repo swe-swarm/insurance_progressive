@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 4957,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Read the Receipt: A Guided Tenant Rehearsal",
+      "body": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+      "narration": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+      "claims": [
+        "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+        "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+        "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration."
+      ],
+      "claimSources": [
+        "Event trigger overview",
+        "Publish agents to channels and clients",
+        "Publish agents to channels and clients"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-identity",
+          "sourceTitle": "Event trigger overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about"
+        },
+        {
+          "evidenceId": "ev-channels",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        },
+        {
+          "evidenceId": "ev-handoff",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+      "startFrame": 0,
+      "durationInFrames": 396,
+      "endFrame": 396,
+      "speechStartFrame": 8,
+      "speechEndFrame": 387
+    },
+    {
+      "id": "blocked",
+      "kind": "section",
+      "title": "What does a safe stop look like?",
+      "body": "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.",
+      "narration": "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.",
+      "claims": [
+        "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits."
+      ],
+      "claimSources": [
+        "Event trigger overview"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-identity",
+          "sourceTitle": "Event trigger overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# SR-17 · Permission denied\n\n## 0 writes\n\n**Request:** preserved\n\n**Connection:** test identity\n\n**Next:** owner review",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "visualId": "01-blocked",
+      "decision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+      "startFrame": 396,
+      "durationInFrames": 886,
+      "endFrame": 1282,
+      "speechStartFrame": 404,
+      "speechEndFrame": 1274
+    },
+    {
+      "id": "owner",
+      "kind": "section",
+      "title": "Who owns the exception?",
+      "body": "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.",
+      "narration": "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.",
+      "claims": [
+        "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line."
+      ],
+      "claimSources": [
+        "Publish agents to channels and clients"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-channels",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Exception packet · SR-17\n\n**Attempt:** update record\n\n**Result:** permission denied\n\n**Safe state:** unchanged\n\n**Owner:** Jordan → named backup",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "visualId": "02-owner",
+      "decision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+      "startFrame": 1282,
+      "durationInFrames": 908,
+      "endFrame": 2190,
+      "speechStartFrame": 1290,
+      "speechEndFrame": 2181
+    },
+    {
+      "id": "approval",
+      "kind": "section",
+      "title": "Which action did the person approve?",
+      "body": "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.",
+      "narration": "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.",
+      "claims": [
+        "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration."
+      ],
+      "claimSources": [
+        "Publish agents to channels and clients"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-handoff",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Approve one specific action\n\n**Request:** SR-17 / version 1\n\n**Owner:** Jordan\n\n**Connection:** restored by administrator\n\n**Changed payload?** New review",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "visualId": "03-approval",
+      "decision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+      "startFrame": 2190,
+      "durationInFrames": 917,
+      "endFrame": 3107,
+      "speechStartFrame": 2198,
+      "speechEndFrame": 3098
+    },
+    {
+      "id": "duplicate",
+      "kind": "section",
+      "title": "What does the second click do?",
+      "body": "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.",
+      "narration": "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.",
+      "claims": [
+        "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits."
+      ],
+      "claimSources": [
+        "Event trigger overview"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-identity",
+          "sourceTitle": "Event trigger overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Read the result\n\n## DENIED · 0 writes\n\n## APPROVED · 1 write\n\n## DUPLICATE · still 1\n\n**Same receipt:** ACK-17",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "visualId": "04-duplicate",
+      "decision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+      "startFrame": 3107,
+      "durationInFrames": 912,
+      "endFrame": 4019,
+      "speechStartFrame": 3115,
+      "speechEndFrame": 4011
+    },
+    {
+      "id": "decision",
+      "kind": "section",
+      "title": "Can the next operator explain it?",
+      "body": "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion.",
+      "narration": "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion.",
+      "claims": [
+        "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line."
+      ],
+      "claimSources": [
+        "Publish agents to channels and clients"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-channels",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Pilot review · read it back\n\n1. Denied action → zero writes\n2. Named owner → specific approval\n3. Approved retry → one result\n4. Duplicate → original receipt\n\n**Record:** recovery time + human effort",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "visualId": "05-decision",
+      "decision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+      "startFrame": 4019,
+      "durationInFrames": 938,
+      "endFrame": 4957,
+      "speechStartFrame": 4028,
+      "speechEndFrame": 4942
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "Read the receipt before you expand the agent.",
+      "startFrame": 8,
+      "endFrame": 91,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+      "startFrame": 91,
+      "endFrame": 387,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "Let's rehearse one fictional service request, S R seventeen.",
+      "startFrame": 404,
+      "endFrame": 502,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "The agent is ready to update an approved application.",
+      "startFrame": 502,
+      "endFrame": 588,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "We remove its write permission on purpose.",
+      "startFrame": 588,
+      "endFrame": 656,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "The expected result is zero writes, with the request still available for review.",
+      "startFrame": 656,
+      "endFrame": 786,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits.",
+      "startFrame": 786,
+      "endFrame": 936,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "The tenant owner checks the actual connection identity.",
+      "startFrame": 936,
+      "endFrame": 1026,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "Before we move on, read the first receipt aloud: denied, zero writes, request preserved.",
+      "startFrame": 1026,
+      "endFrame": 1169,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "This is a proposed test, not a result from Progressive's tenant.",
+      "startFrame": 1169,
+      "endFrame": 1274,
+      "sourceSegmentIndex": 1,
+      "sceneId": "blocked"
+    },
+    {
+      "text": "Jordan is our fictional service owner for this rehearsal.",
+      "startFrame": 1290,
+      "endFrame": 1386,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged.",
+      "startFrame": 1386,
+      "endFrame": 1586,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "Jordan receives the packet with the next decision attached.",
+      "startFrame": 1586,
+      "endFrame": 1685,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "Copilot Studio can deliver through Teams and other documented channels.",
+      "startFrame": 1685,
+      "endFrame": 1804,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "We propose Teams for this exercise, but the channel alone does not assign accountability.",
+      "startFrame": 1804,
+      "endFrame": 1953,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "Jordan must acknowledge ownership or pass it to the named backup.",
+      "startFrame": 1953,
+      "endFrame": 2062,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "Pause here and ask the room who owns the work if Jordan is unavailable.",
+      "startFrame": 2062,
+      "endFrame": 2181,
+      "sourceSegmentIndex": 2,
+      "sceneId": "owner"
+    },
+    {
+      "text": "Now separate two decisions.",
+      "startFrame": 2198,
+      "endFrame": 2243,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "A service owner may approve a particular retry.",
+      "startFrame": 2243,
+      "endFrame": 2321,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "A tenant administrator may restore an authorized connection.",
+      "startFrame": 2321,
+      "endFrame": 2421,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "The agent does neither for itself.",
+      "startFrame": 2421,
+      "endFrame": 2478,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair.",
+      "startFrame": 2478,
+      "endFrame": 2733,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "In our test, Jordan approves the unchanged request after the connection is restored.",
+      "startFrame": 2733,
+      "endFrame": 2873,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "A changed payload returns for a new review.",
+      "startFrame": 2873,
+      "endFrame": 2945,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "Read the approval back against the request identifier and version before allowing the action.",
+      "startFrame": 2945,
+      "endFrame": 3098,
+      "sourceSegmentIndex": 3,
+      "sceneId": "approval"
+    },
+    {
+      "text": "The approved retry creates one application result and receipt A C K seventeen.",
+      "startFrame": 3115,
+      "endFrame": 3247,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "Send the same request again.",
+      "startFrame": 3247,
+      "endFrame": 3295,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "Our proposed contract returns that existing receipt and keeps the write count at one.",
+      "startFrame": 3295,
+      "endFrame": 3439,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one.",
+      "startFrame": 3439,
+      "endFrame": 3636,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "These are synthetic acceptance criteria, not a documented product guarantee.",
+      "startFrame": 3636,
+      "endFrame": 3765,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "Test the application's behavior and the integration together.",
+      "startFrame": 3765,
+      "endFrame": 3869,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "If the second click creates another record, stop the pilot and repair that boundary.",
+      "startFrame": 3869,
+      "endFrame": 4011,
+      "sourceSegmentIndex": 4,
+      "sceneId": "duplicate"
+    },
+    {
+      "text": "Finish with a readback, not a confidence score.",
+      "startFrame": 4028,
+      "endFrame": 4110,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt.",
+      "startFrame": 4110,
+      "endFrame": 4303,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Record recovery time and human effort as proposed pilot measures.",
+      "startFrame": 4303,
+      "endFrame": 4416,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Teams delivery, application actions and human handoff each need an explicit owner and a tested contract.",
+      "startFrame": 4416,
+      "endFrame": 4597,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery.",
+      "startFrame": 4597,
+      "endFrame": 4778,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "If ownership, approval or duplicate handling is unclear, revise the workflow before expansion.",
+      "startFrame": 4778,
+      "endFrame": 4942,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 6,
+    "cueCount": 38
+  }
+}

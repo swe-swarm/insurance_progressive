@@ -1,0 +1,488 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 3738,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Progressive Insurance: Prove the Stop",
+      "body": "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+      "narration": "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+      "claims": [
+        "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+        "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+        "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+        "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+        "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers."
+      ],
+      "claimSources": [
+        "What is new in Microsoft Agent 365: Ignite 2026",
+        "Event trigger overview",
+        "Publish agents to channels and clients",
+        "Publish agents to channels and clients",
+        "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-controls",
+          "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+          "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753"
+        },
+        {
+          "evidenceId": "ev-identity",
+          "sourceTitle": "Event trigger overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about"
+        },
+        {
+          "evidenceId": "ev-channels",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        },
+        {
+          "evidenceId": "ev-handoff",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        },
+        {
+          "evidenceId": "ev-support",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+      "startFrame": 0,
+      "durationInFrames": 309,
+      "endFrame": 309,
+      "speechStartFrame": 8,
+      "speechEndFrame": 300
+    },
+    {
+      "id": "deny",
+      "kind": "section",
+      "title": "Start with the permission we remove",
+      "body": "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker’s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.",
+      "narration": "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker’s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.",
+      "claims": [
+        "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits."
+      ],
+      "claimSources": [
+        "Event trigger overview"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-identity",
+          "sourceTitle": "Event trigger overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n E[Prepared request] --> I[Connection identity]\n I --> D{Required permission removed}\n D --> B[Write blocked]\n B --> P[Request preserved]",
+        "caption": "Proposed permission-failure rehearsal: a blocked write must preserve the request."
+      },
+      "visualId": "01-deny",
+      "decision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+      "startFrame": 309,
+      "durationInFrames": 625,
+      "endFrame": 934,
+      "speechStartFrame": 317,
+      "speechEndFrame": 926
+    },
+    {
+      "id": "packet",
+      "kind": "section",
+      "title": "Demand a useful failure packet",
+      "body": "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "narration": "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "claims": [
+        "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line."
+      ],
+      "claimSources": [
+        "Publish agents to channels and clients"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-channels",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Failure packet\n\n- **Request:** one stable identifier\n- **Attempt:** action + connection identity\n- **Decision:** policy result + safe state\n- **Owner:** named service operator\n- **Next move:** review before retry",
+        "caption": "Proposed minimal exception packet. No credentials or private tenant configuration are shown."
+      },
+      "visualId": "02-packet",
+      "decision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+      "startFrame": 934,
+      "durationInFrames": 691,
+      "endFrame": 1625,
+      "speechStartFrame": 942,
+      "speechEndFrame": 1616
+    },
+    {
+      "id": "supervise",
+      "kind": "section",
+      "title": "Separate escalation from permission repair",
+      "body": "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "narration": "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "claims": [
+        "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration."
+      ],
+      "claimSources": [
+        "Publish agents to channels and clients"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-handoff",
+          "sourceTitle": "Publish agents to channels and clients",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n F[Exception packet] --> O[Accountable service owner]\n O --> C[Cancel with reason]\n O --> R[Restore approved connection]\n O --> Q[Request information]\n R --> A[Specific retry approval]",
+        "caption": "Proposed recovery choices belong to the accountable service owner."
+      },
+      "visualId": "03-supervise",
+      "decision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+      "startFrame": 1625,
+      "durationInFrames": 664,
+      "endFrame": 2289,
+      "speechStartFrame": 1633,
+      "speechEndFrame": 2280
+    },
+    {
+      "id": "retry",
+      "kind": "section",
+      "title": "Prove that recovery does not duplicate work",
+      "body": "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "narration": "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "claims": [
+        "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers."
+      ],
+      "claimSources": [
+        "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-support",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n participant O as Service owner\n participant A as Agent\n participant S as Approved application\n O->>A: Approve specific retry\n A->>S: Same request key\n S-->>A: One result and receipt\n A->>S: Duplicate replay\n S-->>A: Existing result, no second write",
+        "caption": "Proposed replay contract: duplicate commands must not create duplicate work."
+      },
+      "visualId": "04-retry",
+      "decision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+      "startFrame": 2289,
+      "durationInFrames": 723,
+      "endFrame": 3012,
+      "speechStartFrame": 2297,
+      "speechEndFrame": 3003
+    },
+    {
+      "id": "decision",
+      "kind": "section",
+      "title": "Decide whether the boundary is ready",
+      "body": "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.",
+      "narration": "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.",
+      "claims": [
+        "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026."
+      ],
+      "claimSources": [
+        "What is new in Microsoft Agent 365: Ignite 2026"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-controls",
+          "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+          "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# Release the boundary only after proof\n\n1. Blocked action is observable\n2. Exception has an accountable owner\n3. Retry matches the approved request\n4. Final receipt proves one result\n\n**Proposed decision:** limited pilot, redesign, or stop",
+        "caption": "Proposed technical/tenant release decision; no production result or customer approval is asserted."
+      },
+      "visualId": "05-decision",
+      "decision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+      "startFrame": 3012,
+      "durationInFrames": 726,
+      "endFrame": 3738,
+      "speechStartFrame": 3020,
+      "speechEndFrame": 3723
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "Remove a permission on purpose.",
+      "startFrame": 8,
+      "endFrame": 50,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+      "startFrame": 50,
+      "endFrame": 300,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "The demonstration begins at the point of consequence.",
+      "startFrame": 317,
+      "endFrame": 381,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "A proposed Progressive service agent has prepared an update.",
+      "startFrame": 381,
+      "endFrame": 453,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "Before it writes, we deliberately remove the required permission.",
+      "startFrame": 453,
+      "endFrame": 531,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "This is a controlled rehearsal with test data.",
+      "startFrame": 531,
+      "endFrame": 586,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "Microsoft warns that standard-harness event triggers use the maker’s credentials.",
+      "startFrame": 586,
+      "endFrame": 683,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "The tenant owner therefore tests the actual connection identity.",
+      "startFrame": 683,
+      "endFrame": 760,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "Success means the write is denied, the request is preserved and the operator can explain why.",
+      "startFrame": 760,
+      "endFrame": 872,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "An eloquent answer is not the pass condition.",
+      "startFrame": 872,
+      "endFrame": 926,
+      "sourceSegmentIndex": 1,
+      "sceneId": "deny"
+    },
+    {
+      "text": "Now inspect the evidence.",
+      "startFrame": 942,
+      "endFrame": 974,
+      "sourceSegmentIndex": 2,
+      "sceneId": "packet"
+    },
+    {
+      "text": "Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state.",
+      "startFrame": 974,
+      "endFrame": 1154,
+      "sourceSegmentIndex": 2,
+      "sceneId": "packet"
+    },
+    {
+      "text": "It contains no secrets and no automatic retry that changes credentials.",
+      "startFrame": 1154,
+      "endFrame": 1245,
+      "sourceSegmentIndex": 2,
+      "sceneId": "packet"
+    },
+    {
+      "text": "Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure.",
+      "startFrame": 1245,
+      "endFrame": 1375,
+      "sourceSegmentIndex": 2,
+      "sceneId": "packet"
+    },
+    {
+      "text": "Route the packet to a named service owner in an approved collaboration surface.",
+      "startFrame": 1375,
+      "endFrame": 1477,
+      "sourceSegmentIndex": 2,
+      "sceneId": "packet"
+    },
+    {
+      "text": "The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "startFrame": 1477,
+      "endFrame": 1616,
+      "sourceSegmentIndex": 2,
+      "sceneId": "packet"
+    },
+    {
+      "text": "A person now owns the exception.",
+      "startFrame": 1633,
+      "endFrame": 1673,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "Microsoft documents live-agent handoff through an engagement hub, with integration work required.",
+      "startFrame": 1673,
+      "endFrame": 1795,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "That is a separate concern from repairing an application permission.",
+      "startFrame": 1795,
+      "endFrame": 1881,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "The service owner decides whether to cancel, restore an approved connection or return the task for more information.",
+      "startFrame": 1881,
+      "endFrame": 2027,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "The agent does not grant itself access.",
+      "startFrame": 2027,
+      "endFrame": 2076,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "Test the escalation route when the usual approver is absent.",
+      "startFrame": 2076,
+      "endFrame": 2152,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "startFrame": 2152,
+      "endFrame": 2280,
+      "sourceSegmentIndex": 3,
+      "sceneId": "supervise"
+    },
+    {
+      "text": "Restore only the approved permission.",
+      "startFrame": 2297,
+      "endFrame": 2344,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "Replay the same request, then replay it again.",
+      "startFrame": 2344,
+      "endFrame": 2402,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response.",
+      "startFrame": 2402,
+      "endFrame": 2545,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "Change the payload and prove that an old approval cannot authorize the new action.",
+      "startFrame": 2545,
+      "endFrame": 2648,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path.",
+      "startFrame": 2648,
+      "endFrame": 2813,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "It is not a forecast of Progressive results.",
+      "startFrame": 2813,
+      "endFrame": 2868,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "startFrame": 2868,
+      "endFrame": 3003,
+      "sourceSegmentIndex": 4,
+      "sceneId": "retry"
+    },
+    {
+      "text": "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt.",
+      "startFrame": 3020,
+      "endFrame": 3185,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Include the time and human effort required to recover.",
+      "startFrame": 3185,
+      "endFrame": 3254,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal.",
+      "startFrame": 3254,
+      "endFrame": 3427,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot.",
+      "startFrame": 3427,
+      "endFrame": 3579,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    },
+    {
+      "text": "If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.",
+      "startFrame": 3579,
+      "endFrame": 3723,
+      "sourceSegmentIndex": 5,
+      "sceneId": "decision"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 6,
+    "cueCount": 35
+  }
+}

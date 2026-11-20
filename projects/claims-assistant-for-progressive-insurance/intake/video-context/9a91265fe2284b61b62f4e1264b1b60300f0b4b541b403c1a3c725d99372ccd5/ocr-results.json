@@ -1,0 +1,54 @@
+{
+    "schemaVersion":  "1.0.0",
+    "attribution":  "Classic OS Windows.Media.Ocr invoked downstream of verified Yumlog image receipts; not Yumlog Windows AI OCR and not a speech transcription.",
+    "engine":  {
+                   "provider":  "Windows.Media.Ocr",
+                   "language":  "en-US",
+                   "osVersion":  "Microsoft Windows NT 10.0.26300.0",
+                   "fileVersion":  "10.0.26100.9278 (WinBuild.160101.0800)",
+                   "sha256":  "0db8e48e4f27055f7b7e45412761839b492f5b120b6245edadae61f3fe357ea1"
+               },
+    "frames":  [
+                   {
+                       "film":  "9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5",
+                       "frame":  "frames/frame-0001.png",
+                       "timestampSeconds":  0,
+                       "sourceFrameIndex":  0,
+                       "sha256":  "99889a6dec62e45e4f9869764fa826a87c28d597ad44db6c263fbd0dd93c5e3b",
+                       "provider":  "Windows.Media.Ocr",
+                       "isAvailable":  true,
+                       "text":  "KEYSTOPROGRES",
+                       "lines":  [
+                                     {
+                                         "text":  "KEYSTOPROGRES",
+                                         "words":  [
+                                                       {
+                                                           "text":  "KEYSTOPROGRES",
+                                                           "bounds":  {
+                                                                          "x":  745,
+                                                                          "y":  140,
+                                                                          "width":  215,
+                                                                          "height":  41
+                                                                      }
+                                                       }
+                                                   ]
+                                     }
+                                 ]
+                   },
+                   {
+                       "film":  "9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5",
+                       "frame":  "frames/frame-0002.png",
+                       "timestampSeconds":  7.966292,
+                       "sourceFrameIndex":  191,
+                       "sha256":  "4b5045896398a413bd93742d3ca59c4e285b9d366177605ca53665e8fad66817",
+                       "provider":  "Windows.Media.Ocr",
+                       "isAvailable":  true,
+                       "text":  "",
+                       "lines":  [
+
+                                 ]
+                   }
+               ],
+    "successfulFrames":  2,
+    "failedFrames":  0
+}

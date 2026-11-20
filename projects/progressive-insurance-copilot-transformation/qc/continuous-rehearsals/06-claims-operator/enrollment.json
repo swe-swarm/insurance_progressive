@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "workflow": "a2swe-avatar",
+  "jobId": "progressive-operator-06",
+  "startedAt": "2026-11-20T03:14:37.985Z",
+  "perspective": "Accountable claims operator answering the fictional claimant in connected short turns; original functional demo shows the actions rather than describing abstract controls.",
+  "scope": "Additional independently authored existing-project film; does not replace canonical inputs, revision05 or official release02. New Claims project remains uncreated.",
+  "words": 336
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "narrativeVariants": {
+    "enabled": false,
+    "mode": "classic",
+    "stylePreset": "deadpan-corporate",
+    "reviewRequired": true,
+    "demoPolicy": "authentic-only",
+    "durationTargetSeconds": 30,
+    "characterPackId": "a2swe-original-office-v1"
+  }
+}

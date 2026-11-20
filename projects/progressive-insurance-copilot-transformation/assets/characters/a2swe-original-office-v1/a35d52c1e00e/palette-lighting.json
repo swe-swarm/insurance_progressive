@@ -1,0 +1,30 @@
+{
+  "theme": {
+    "name": "progressive-02-control-room",
+    "background": "#071C33",
+    "foreground": "#F7FAFC",
+    "accent": "#8FD8F2",
+    "fontFamily": "'96 Sans', 'Segoe UI', Arial, sans-serif",
+    "headingFont": "'96 Sans Condensed', 'Segoe UI', Arial, sans-serif",
+    "radius": 10,
+    "palette": {
+      "primary": "#0077B3",
+      "header": "#071C33",
+      "deep": "#071C33",
+      "highlight": "#8FD8F2",
+      "paper": "#0D2844",
+      "line": "#BDD8E8",
+      "muted": "#B8CCDA",
+      "soft": "#153C5C",
+      "danger": "#B42318"
+    },
+    "source": {
+      "kind": "site",
+      "reference": "https://www.progressive.com/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z",
+      "basis": "Authored interpretation of the verified Progressive site palette: Progressive blue #0077B3 and light blue #8FD8F2, with treatment-specific neutral backgrounds. Not an official brand kit."
+    }
+  },
+  "lighting": "Soft flat illustration, fixed top-left highlight, no photographic realism.",
+  "source": "Original authored vector geometry and theme values; not Microsoft or Progressive artwork."
+}

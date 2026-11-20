@@ -1,0 +1,40 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "friction",
+    "pages": [
+      [
+        "friction"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Fictional dialogue used to frame the decision.",
+    "pages": [
+      [
+        "Fictional dialogue used to frame the decision."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [],
+    "pages": [],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

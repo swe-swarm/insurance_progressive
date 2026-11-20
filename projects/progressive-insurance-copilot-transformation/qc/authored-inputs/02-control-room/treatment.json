@@ -1,0 +1,12 @@
+{
+  "id": "02-control-room",
+  "title": "A Tenant Owner’s Production Shift",
+  "perspective": "Tenant owner and incident commander: event-to-action operating shift",
+  "energy": "Crisp, urgent, concrete and reassuring; short sentences and decisive beats",
+  "paceIntent": "Brisk narration at 1.08 with hard scene turns",
+  "voiceProfile": "flo_voice",
+  "speed": 1.08,
+  "eligibility": "candidate",
+  "visualStrategy": "Distinct authored Mermaid/Marp sources rendered through the native core pipeline; no reference recomposition used as a candidate",
+  "narrationWords": 472
+}

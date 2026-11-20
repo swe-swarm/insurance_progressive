@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-ebc-a049952d2a-content",
+  "domainDigest": "d2ac300482bafe39ba1da5c4aadd278535963613dd5a05a46665bb063bec9b32",
+  "title": "Progressive EBC: Responsible Copilot Adoption",
+  "audience": "Executive decision-makers",
+  "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+  "language": "en",
+  "summary": "The decision is whether to approve a small, governed Microsoft Copilot pilot. Progressive's stated purpose is helping customers make progress, and Microsoft's published responsible AI principles give a clear test for adoption: reliable, secure, and accountable.",
+  "claims": [
+    {
+      "claimId": "claim-prog-purpose",
+      "text": "Progressive states that at its heart is a dedication to helping customers make progress.",
+      "evidenceIds": [
+        "ev-prog-purpose"
+      ]
+    },
+    {
+      "claimId": "claim-prog-founded",
+      "text": "Progressive has operated since its founding in 1937.",
+      "evidenceIds": [
+        "ev-prog-founded"
+      ]
+    },
+    {
+      "claimId": "claim-rai-safe",
+      "text": "Microsoft says AI systems should perform reliably and safely.",
+      "evidenceIds": [
+        "ev-rai-safe"
+      ]
+    },
+    {
+      "claimId": "claim-rai-privacy",
+      "text": "Microsoft says AI systems should be secure and respect privacy.",
+      "evidenceIds": [
+        "ev-rai-privacy"
+      ]
+    },
+    {
+      "claimId": "claim-rai-account",
+      "text": "Microsoft says people should be accountable for AI systems.",
+      "evidenceIds": [
+        "ev-rai-account"
+      ]
+    },
+    {
+      "claimId": "claim-rai-memory",
+      "text": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security.",
+      "evidenceIds": [
+        "ev-rai-memory"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-prog-purpose",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-prog-founded",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-safe",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-privacy",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-account",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-memory",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "decision",
+      "title": "The decision",
+      "body": "The decision for today is whether to approve a small, governed Microsoft Copilot pilot. The recommendation is yes, with named owners and clear stop or scale criteria.",
+      "claimIds": [
+        "claim-prog-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Lead with the ask. Progressive's own page says at its heart is a dedication to helping customers make progress; the pilot is judged against that purpose. The recommendation itself is a proposal, not a sourced fact."
+    },
+    {
+      "sectionId": "why-now",
+      "title": "Why it matters",
+      "body": "Progressive has operated since 1937 by doing things differently. Adopting AI deliberately, rather than letting it spread informally, fits that record and keeps leadership in control of the pace.",
+      "claimIds": [
+        "claim-prog-founded",
+        "claim-prog-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "The sourced fact is the 1937 founding and the progress purpose. The framing about deliberate adoption is a recommendation."
+    },
+    {
+      "sectionId": "guardrails",
+      "title": "Three tests for responsible adoption",
+      "body": "Microsoft's published principles give three practical tests. AI systems should perform reliably and safely. They should be secure and respect privacy. And people should be accountable for them.",
+      "claimIds": [
+        "claim-rai-safe",
+        "claim-rai-privacy",
+        "claim-rai-account"
+      ],
+      "assetIds": [],
+      "speakerNotes": "These are quoted principles from Microsoft Responsible AI. We use them as the pilot's acceptance tests: reliability, privacy and security, accountability.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  A[Pilot request] --> B{Reliable and safe?}\n  B --> C{Secure and private?}\n  C --> D{Named accountable owner?}\n  D --> E[Scale or stop decision]",
+        "caption": "Three adoption tests from Microsoft's responsible AI principles feed one scale-or-stop decision."
+      }
+    },
+    {
+      "sectionId": "risk",
+      "title": "The risk that changes the decision",
+      "body": "The main risk is data handling. Microsoft documents that memory in Microsoft 365 Copilot retains information about users across conversations, and describes a privacy and security review for it. The pilot should therefore confirm what is retained before any sensitive data is in scope.",
+      "claimIds": [
+        "claim-rai-memory",
+        "claim-rai-privacy"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Sourced: Microsoft's case study on memory in Microsoft 365 Copilot. The data-scope condition is our recommendation."
+    },
+    {
+      "sectionId": "pilot",
+      "title": "A practical pilot",
+      "body": "Proposed pilot: one business team, a fixed time window, and non-sensitive work first. Each use case has a named owner, and human review stays in place for every output that reaches a customer.",
+      "claimIds": [
+        "claim-rai-account",
+        "claim-rai-safe"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Pilot design is a proposal for Progressive to refine; no Progressive-specific facts were supplied or sourced."
+    },
+    {
+      "sectionId": "outcomes",
+      "title": "Measurable outcomes and next actions",
+      "body": "Before launch, leadership should set targets for time saved, review pass rate, and incidents, and agree the stop rule. Next actions: name the sponsor, choose the pilot team, and confirm data scope. Targets are for Progressive to set; none are claimed here.",
+      "claimIds": [
+        "claim-rai-account",
+        "claim-prog-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "No baseline or target numbers are invented. Executives should set them in the first week."
+    }
+  ],
+  "voice": {
+    "style": "Calm, direct executive briefing",
+    "profileId": "am_michael",
+    "speed": 1,
+    "narration": "The decision is whether to approve a small, governed Microsoft Copilot pilot. Progressive's stated purpose is helping customers make progress, and Microsoft's published responsible AI principles give a clear test for adoption: reliable, secure, and accountable.\n\nThe recommendation is yes, with named owners and clear stop or scale criteria.\n\nProgressive has operated since 1937 by doing things differently. Adopting AI deliberately, rather than letting it spread informally, fits that record and keeps leadership in control of the pace.\n\nMicrosoft's published principles give three practical tests. AI systems should perform reliably and safely. They should be secure and respect privacy. And people should be accountable for them.\n\nThe main risk is data handling. Microsoft documents that memory in Microsoft 365 Copilot retains information about users across conversations, and describes a privacy and security review for it. The pilot should therefore confirm what is retained before any sensitive data is in scope.\n\nProposed pilot: one business team, a fixed time window, and non-sensitive work first. Each use case has a named owner, and human review stays in place for every output that reaches a customer.\n\nBefore launch, leadership should set targets for time saved, review pass rate, and incidents, and agree the stop rule. Next actions: name the sponsor, choose the pilot team, and confirm data scope. Targets are for Progressive to set; none are claimed here.",
+    "externalTransfer": false
+  },
+  "distribution": "external"
+}

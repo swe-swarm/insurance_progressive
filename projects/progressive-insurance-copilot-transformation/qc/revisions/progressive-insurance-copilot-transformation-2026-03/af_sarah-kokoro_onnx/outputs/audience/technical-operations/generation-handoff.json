@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-transform-03-investment-committee",
+    "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "authoringInstructions": "Target audience: Technical leaders and tenant owners. Context: Executive briefing context (EBC). Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns. Decision focus: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate. Keep research and canonical claim wording/evidence unchanged across audiences. Store perspective in agent/audience-perspective.json; use the overlay for narrative, questions and implications, never as a source of facts. EBC uses Present slides, humans use the wiki and agents use agent cards. Read release/outputs/audience/technical-operations/generation-handoff.json when adapting future video scripts, narration or presentations.",
+  "decision": {
+    "canonical": "Fund one reusable workflow capability and its evaluation system, with a business outcome owner and a joint technical/tenant release gate.",
+    "perspective": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate."
+  },
+  "title": "Progressive Insurance: The Agent Factory Investment Committee",
+  "summary": "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?",
+  "videoScript": {
+    "narrativeGuidance": "Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns.",
+    "canonicalNarration": "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?\n\nStart with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.\n\nThe number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.\n\nConsider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.\n\nAt Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.\n\nThe investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.\n\nFund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people.",
+    "scenes": [
+      {
+        "sectionId": "portfolio",
+        "title": "Fund the capability, then the portfolio",
+        "sourceNarration": "Start with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.",
+        "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+        "claimIds": [
+          "claim-factory",
+          "claim-purpose"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Fund the capability, then the portfolio: How do integration and security boundaries map to tenant permissions and policies?",
+            "Fund the capability, then the portfolio: Which engineering and tenant administration owners must validate prerequisites?",
+            "Fund the capability, then the portfolio: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "architecture",
+        "title": "Choose the smallest useful agent system",
+        "sourceNarration": "The number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.",
+        "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+        "claimIds": [
+          "claim-ask",
+          "claim-askarchitecture",
+          "claim-support"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Choose the smallest useful agent system: How do integration and security boundaries map to tenant permissions and policies?",
+            "Choose the smallest useful agent system: Which engineering and tenant administration owners must validate prerequisites?",
+            "Choose the smallest useful agent system: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "cross-system",
+        "title": "Make a cross-system handoff tangible",
+        "sourceNarration": "Consider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.",
+        "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+        "claimIds": [
+          "claim-channels",
+          "claim-crossplatform"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Make a cross-system handoff tangible: How do integration and security boundaries map to tenant permissions and policies?",
+            "Make a cross-system handoff tangible: Which engineering and tenant administration owners must validate prerequisites?",
+            "Make a cross-system handoff tangible: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "learning",
+        "title": "Treat evaluation as an owned asset",
+        "sourceNarration": "At Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.",
+        "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+        "claimIds": [
+          "claim-improvement",
+          "claim-direction"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Treat evaluation as an owned asset: How do integration and security boundaries map to tenant permissions and policies?",
+            "Treat evaluation as an owned asset: Which engineering and tenant administration owners must validate prerequisites?",
+            "Treat evaluation as an owned asset: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "economics",
+        "title": "Measure completed work and its burden",
+        "sourceNarration": "The investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.",
+        "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+        "claimIds": [
+          "claim-abn",
+          "claim-controls"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Measure completed work and its burden: How do integration and security boundaries map to tenant permissions and policies?",
+            "Measure completed work and its burden: Which engineering and tenant administration owners must validate prerequisites?",
+            "Measure completed work and its burden: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "investment-gate",
+        "title": "The investment committee decision",
+        "sourceNarration": "Fund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people.",
+        "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+        "claimIds": [
+          "claim-availability",
+          "claim-factory",
+          "claim-purpose"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "The investment committee decision: How do integration and security boundaries map to tenant permissions and policies?",
+            "The investment committee decision: Which engineering and tenant administration owners must validate prerequisites?",
+            "The investment committee decision: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      }
+    ]
+  },
+  "presentation": {
+    "view": "present.html",
+    "slideOrder": [
+      "portfolio",
+      "architecture",
+      "cross-system",
+      "learning",
+      "economics",
+      "investment-gate"
+    ]
+  },
+  "citations": [
+    {
+      "evidenceId": "ev-purpose",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-direction",
+      "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-availability",
+      "sourceTitle": "Copilot at Microsoft Ignite: Expanding what is possible with intelligence built for work",
+      "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-crossplatform",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-improvement",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-controls",
+      "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+      "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-abn",
+      "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-ask",
+      "sourceTitle": "Microsoft uses Copilot Studio to reshape customer experience and drive higher engagement",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/26166-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-askarchitecture",
+      "sourceTitle": "Microsoft uses Copilot Studio to reshape customer experience and drive higher engagement",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/26166-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-support",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-factory",
+      "sourceTitle": "The Microsoft Agent Factory, version 1.0",
+      "canonicalUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ]
+}

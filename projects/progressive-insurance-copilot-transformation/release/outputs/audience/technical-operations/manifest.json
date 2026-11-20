@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-transform-02-control-room",
+    "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "files": [
+    {
+      "name": "present.html",
+      "digest": "5bc936425ac7986a36dacd90af66a7bc4560dcaf5deaf6c4aee2fbaa57742a89"
+    },
+    {
+      "name": "wiki.html",
+      "digest": "57e258051fc067f81c118a51d10c0ec76ee4cd1e6bb1a621a0b4531bd948cf28"
+    },
+    {
+      "name": "wiki.md",
+      "digest": "4794512266627ec9c03e50be7718eb891a0e9f3d06abad2ba23a01b1e945448f"
+    },
+    {
+      "name": "agentcard.json",
+      "digest": "fe22e38586ab8dbfd8ddd332f427baaa157e92138ab55180048a4ac56debb00c"
+    },
+    {
+      "name": "generation-handoff.json",
+      "digest": "c3342bbe66e1b1e18234b5a660e64692b173a7d3d3930070d57c79d365ee4322"
+    }
+  ]
+}

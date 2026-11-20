@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "12cdd442f157106f98d9d0998c890e4af10104de66d5710ffe188875ecb5cbf3",
+  "entries": [
+    {
+      "assetId": "guardrails",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "guardrails",
+      "path": "outputs/remotion/visuals/03-guardrails.png",
+      "digest": "0acc4b149d2cec86f803686d9252791bdbe94b02f97925a7ef01739b382f0e4c",
+      "sourceDigest": "b8c0241f3e6d8e75d8326920cb65fbf9665d277bcb3e9cba1a083d8a045e7758"
+    }
+  ]
+}

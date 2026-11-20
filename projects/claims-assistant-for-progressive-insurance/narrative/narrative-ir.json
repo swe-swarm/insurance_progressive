@@ -1,0 +1,919 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "evidenceSnapshotDigest": "98982be07c02d22b62347c9e44701e8d4dd56c87a67ded662c50761b22203235",
+  "audience": "Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.",
+  "storyArc": {
+    "setup": "An illustrated conversation for Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.. Maya has a question.",
+    "friction": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+    "intervention": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps. Progressive states a purpose of helping people move forward and live fully.",
+    "outcome": "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot."
+  },
+  "claimRefs": [
+    "claim-report",
+    "claim-route",
+    "claim-schedule",
+    "claim-photo",
+    "claim-supplement",
+    "claim-total-loss",
+    "claim-pct",
+    "claim-yt",
+    "claim-rfi",
+    "claim-approvals",
+    "claim-multistage",
+    "claim-brand",
+    "claim-purpose"
+  ],
+  "characters": [
+    {
+      "characterId": "narrator",
+      "designAssetId": null,
+      "designOrigin": "original",
+      "name": "Narrator",
+      "role": "narrator",
+      "voiceProfileId": "af_heart",
+      "wardrobeLabel": "Narrator"
+    },
+    {
+      "characterId": "rae",
+      "designAssetId": null,
+      "designOrigin": "original",
+      "name": "Maya",
+      "role": "lead",
+      "voiceProfileId": "af_sarah",
+      "wardrobeLabel": "Driver"
+    },
+    {
+      "characterId": "quinn",
+      "designAssetId": null,
+      "designOrigin": "original",
+      "name": "Jordan",
+      "role": "guide",
+      "voiceProfileId": "am_eric",
+      "wardrobeLabel": "Claims adjuster"
+    }
+  ],
+  "beats": [
+    {
+      "beatId": "story-setup",
+      "kind": "setup",
+      "text": "An illustrated conversation for Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.. Maya has a question.",
+      "speakerId": "narrator",
+      "claimRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "characterIds": [
+        "rae"
+      ],
+      "sourceSectionId": null,
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+    },
+    {
+      "beatId": "story-friction",
+      "kind": "friction",
+      "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+      "speakerId": "rae",
+      "claimRefs": [],
+      "evidenceRefs": [],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": null,
+      "disclosure": "Fictional dialogue used to frame the decision."
+    },
+    {
+      "beatId": "story-01-stage-1-report",
+      "kind": "intervention",
+      "text": "I want to understand this first. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps. Progressive states a purpose of helping people move forward and live fully. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-report",
+        "claim-purpose"
+      ],
+      "evidenceRefs": [
+        "ev-purpose",
+        "ev-report"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-1-report",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-02-stage-2-assign",
+      "kind": "evidence",
+      "text": "Here is the documented point. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment. Let us connect that to our decision.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-rfi"
+      ],
+      "evidenceRefs": [
+        "ev-rfi"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-2-assign",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-03-stage-3-evidence",
+      "kind": "evidence",
+      "text": "I want to understand this first. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-photo",
+        "claim-yt"
+      ],
+      "evidenceRefs": [
+        "ev-photo",
+        "ev-yt"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-3-evidence",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-04-stage-4-routes",
+      "kind": "evidence",
+      "text": "Here is the documented point. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage. Let us connect that to our decision.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-route",
+        "claim-total-loss",
+        "claim-pct"
+      ],
+      "evidenceRefs": [
+        "ev-pct",
+        "ev-route",
+        "ev-total"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-4-routes",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-05-stage-5-authorize",
+      "kind": "evidence",
+      "text": "I want to understand this first. Progressive documents that its representative schedules repairs through a network shop or another shop. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-approvals",
+        "claim-schedule"
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-schedule"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-5-authorize",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-06-stage-6-supplement",
+      "kind": "evidence",
+      "text": "Here is the documented point. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned. Let us connect that to our decision.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-supplement",
+        "claim-multistage"
+      ],
+      "evidenceRefs": [
+        "ev-multi",
+        "ev-supp"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-6-supplement",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-07-stage-7-close",
+      "kind": "evidence",
+      "text": "I want to understand this first. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-brand"
+      ],
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "stage-7-close",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-outcome",
+      "kind": "outcome",
+      "text": "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": null,
+      "disclosure": "Proposed decision, not a claim of achieved results."
+    }
+  ],
+  "variantBeats": {
+    "character": [
+      {
+        "beatId": "story-setup",
+        "kind": "setup",
+        "text": "An illustrated conversation for Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.. Maya has a question.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-report",
+          "claim-route",
+          "claim-schedule",
+          "claim-photo",
+          "claim-supplement",
+          "claim-total-loss",
+          "claim-pct",
+          "claim-yt",
+          "claim-rfi",
+          "claim-approvals",
+          "claim-multistage",
+          "claim-brand",
+          "claim-purpose"
+        ],
+        "evidenceRefs": [
+          "ev-appr",
+          "ev-color",
+          "ev-multi",
+          "ev-pct",
+          "ev-photo",
+          "ev-purpose",
+          "ev-report",
+          "ev-rfi",
+          "ev-route",
+          "ev-schedule",
+          "ev-supp",
+          "ev-total",
+          "ev-voice",
+          "ev-yt"
+        ],
+        "characterIds": [
+          "rae"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+      },
+      {
+        "beatId": "story-friction",
+        "kind": "friction",
+        "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+        "speakerId": "rae",
+        "claimRefs": [],
+        "evidenceRefs": [],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Fictional dialogue used to frame the decision."
+      },
+      {
+        "beatId": "story-01-stage-1-report",
+        "kind": "intervention",
+        "text": "I want to understand this first. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps. Progressive states a purpose of helping people move forward and live fully. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-report",
+          "claim-purpose"
+        ],
+        "evidenceRefs": [
+          "ev-purpose",
+          "ev-report"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-1-report",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-02-stage-2-assign",
+        "kind": "evidence",
+        "text": "Here is the documented point. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-rfi"
+        ],
+        "evidenceRefs": [
+          "ev-rfi"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-2-assign",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-03-stage-3-evidence",
+        "kind": "evidence",
+        "text": "I want to understand this first. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-photo",
+          "claim-yt"
+        ],
+        "evidenceRefs": [
+          "ev-photo",
+          "ev-yt"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-3-evidence",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-04-stage-4-routes",
+        "kind": "evidence",
+        "text": "Here is the documented point. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-route",
+          "claim-total-loss",
+          "claim-pct"
+        ],
+        "evidenceRefs": [
+          "ev-pct",
+          "ev-route",
+          "ev-total"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-4-routes",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-05-stage-5-authorize",
+        "kind": "evidence",
+        "text": "I want to understand this first. Progressive documents that its representative schedules repairs through a network shop or another shop. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-approvals",
+          "claim-schedule"
+        ],
+        "evidenceRefs": [
+          "ev-appr",
+          "ev-schedule"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-5-authorize",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-06-stage-6-supplement",
+        "kind": "evidence",
+        "text": "Here is the documented point. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-supplement",
+          "claim-multistage"
+        ],
+        "evidenceRefs": [
+          "ev-multi",
+          "ev-supp"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-6-supplement",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-07-stage-7-close",
+        "kind": "evidence",
+        "text": "I want to understand this first. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-brand"
+        ],
+        "evidenceRefs": [
+          "ev-color",
+          "ev-voice"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "stage-7-close",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-outcome",
+        "kind": "outcome",
+        "text": "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-report",
+          "claim-route",
+          "claim-schedule",
+          "claim-photo",
+          "claim-supplement",
+          "claim-total-loss",
+          "claim-pct",
+          "claim-yt",
+          "claim-rfi",
+          "claim-approvals",
+          "claim-multistage",
+          "claim-brand",
+          "claim-purpose"
+        ],
+        "evidenceRefs": [
+          "ev-appr",
+          "ev-color",
+          "ev-multi",
+          "ev-pct",
+          "ev-photo",
+          "ev-purpose",
+          "ev-report",
+          "ev-rfi",
+          "ev-route",
+          "ev-schedule",
+          "ev-supp",
+          "ev-total",
+          "ev-voice",
+          "ev-yt"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Proposed decision, not a claim of achieved results."
+      }
+    ],
+    "hybrid": [
+      {
+        "beatId": "hybrid-decision-opener",
+        "kind": "setup",
+        "text": "Decision under review: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot. First, let us examine the evidence.",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-report",
+          "claim-route",
+          "claim-schedule",
+          "claim-photo",
+          "claim-supplement",
+          "claim-total-loss",
+          "claim-pct",
+          "claim-yt",
+          "claim-rfi",
+          "claim-approvals",
+          "claim-multistage",
+          "claim-brand",
+          "claim-purpose"
+        ],
+        "evidenceRefs": [
+          "ev-appr",
+          "ev-color",
+          "ev-multi",
+          "ev-pct",
+          "ev-photo",
+          "ev-purpose",
+          "ev-report",
+          "ev-rfi",
+          "ev-route",
+          "ev-schedule",
+          "ev-supp",
+          "ev-total",
+          "ev-voice",
+          "ev-yt"
+        ],
+        "characterIds": [
+          "rae"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result."
+      },
+      {
+        "beatId": "hybrid-card-01-claim-report",
+        "kind": "evidence",
+        "text": "Evidence 1. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-report"
+        ],
+        "evidenceRefs": [
+          "ev-report"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-1-report",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-02-claim-route",
+        "kind": "evidence",
+        "text": "Evidence 2. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-route"
+        ],
+        "evidenceRefs": [
+          "ev-route"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-4-routes",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-03-claim-schedule",
+        "kind": "evidence",
+        "text": "Evidence 3. Progressive documents that its representative schedules repairs through a network shop or another shop.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-schedule"
+        ],
+        "evidenceRefs": [
+          "ev-schedule"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-5-authorize",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-04-claim-photo",
+        "kind": "evidence",
+        "text": "Evidence 4. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-photo"
+        ],
+        "evidenceRefs": [
+          "ev-photo"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-3-evidence",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-05-claim-supplement",
+        "kind": "evidence",
+        "text": "Evidence 5. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-supplement"
+        ],
+        "evidenceRefs": [
+          "ev-supp"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-6-supplement",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-06-claim-total-loss",
+        "kind": "evidence",
+        "text": "Evidence 6. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-total-loss"
+        ],
+        "evidenceRefs": [
+          "ev-total"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-4-routes",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-07-claim-pct",
+        "kind": "evidence",
+        "text": "Evidence 7. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-pct"
+        ],
+        "evidenceRefs": [
+          "ev-pct"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-4-routes",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-08-claim-yt",
+        "kind": "evidence",
+        "text": "Evidence 8. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-yt"
+        ],
+        "evidenceRefs": [
+          "ev-yt"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-3-evidence",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-09-claim-rfi",
+        "kind": "evidence",
+        "text": "Evidence 9. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-rfi"
+        ],
+        "evidenceRefs": [
+          "ev-rfi"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-2-assign",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-10-claim-approvals",
+        "kind": "evidence",
+        "text": "Evidence 10. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-approvals"
+        ],
+        "evidenceRefs": [
+          "ev-appr"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-5-authorize",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-11-claim-multistage",
+        "kind": "evidence",
+        "text": "Evidence 11. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-multistage"
+        ],
+        "evidenceRefs": [
+          "ev-multi"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-6-supplement",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-12-claim-brand",
+        "kind": "evidence",
+        "text": "Evidence 12. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-brand"
+        ],
+        "evidenceRefs": [
+          "ev-color",
+          "ev-voice"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-7-close",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-13-claim-purpose",
+        "kind": "evidence",
+        "text": "Evidence 13. Progressive states a purpose of helping people move forward and live fully.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-purpose"
+        ],
+        "evidenceRefs": [
+          "ev-purpose"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "stage-1-report",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-cast-payoff",
+        "kind": "outcome",
+        "text": "The evidence is on the table. A question for this audience: Evaluate architecture and tenant governance together using the cited facts. We are reviewing a proposal, not promising results.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-report",
+          "claim-route",
+          "claim-schedule",
+          "claim-photo",
+          "claim-supplement",
+          "claim-total-loss",
+          "claim-pct",
+          "claim-yt",
+          "claim-rfi",
+          "claim-approvals",
+          "claim-multistage",
+          "claim-brand",
+          "claim-purpose"
+        ],
+        "evidenceRefs": [
+          "ev-appr",
+          "ev-color",
+          "ev-multi",
+          "ev-pct",
+          "ev-photo",
+          "ev-purpose",
+          "ev-report",
+          "ev-rfi",
+          "ev-route",
+          "ev-schedule",
+          "ev-supp",
+          "ev-total",
+          "ev-voice",
+          "ev-yt"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original fictional payoff and audience questions; no additional factual claims."
+      }
+    ]
+  },
+  "tone": "deadpan-corporate",
+  "sourceRefs": [
+    {
+      "evidenceId": "ev-report",
+      "sourceTitle": "Auto Insurance Claims Process",
+      "url": "https://www.progressive.com/claims/auto-process/",
+      "retrievedAt": "2026-11-20T03:15:52.855Z"
+    },
+    {
+      "evidenceId": "ev-route",
+      "sourceTitle": "Auto Insurance Claims Process",
+      "url": "https://www.progressive.com/claims/auto-process/",
+      "retrievedAt": "2026-11-20T03:15:52.855Z"
+    },
+    {
+      "evidenceId": "ev-schedule",
+      "sourceTitle": "Auto Insurance Claims Process",
+      "url": "https://www.progressive.com/claims/auto-process/",
+      "retrievedAt": "2026-11-20T03:15:52.855Z"
+    },
+    {
+      "evidenceId": "ev-photo",
+      "sourceTitle": "Guided Photo",
+      "url": "https://www.progressive.com/claims/faq/guided-photo/",
+      "retrievedAt": "2026-11-20T03:15:54.059Z"
+    },
+    {
+      "evidenceId": "ev-supp",
+      "sourceTitle": "Car Repair Estimates FAQ",
+      "url": "https://www.progressive.com/claims/faq/repair-estimates/",
+      "retrievedAt": "2026-11-20T03:15:55.427Z"
+    },
+    {
+      "evidenceId": "ev-total",
+      "sourceTitle": "Total Loss Claims",
+      "url": "https://www.progressive.com/claims/faq/total-loss/",
+      "retrievedAt": "2026-11-20T03:15:55.671Z"
+    },
+    {
+      "evidenceId": "ev-pct",
+      "sourceTitle": "Total Loss Claims",
+      "url": "https://www.progressive.com/claims/faq/total-loss/",
+      "retrievedAt": "2026-11-20T03:15:55.671Z"
+    },
+    {
+      "evidenceId": "ev-yt",
+      "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)",
+      "url": "https://www.youtube.com/watch?v=7LjBSAD5gZE",
+      "retrievedAt": "2026-11-20T03:15:55.755Z"
+    },
+    {
+      "evidenceId": "ev-rfi",
+      "sourceTitle": "Request information from human review in agent flows",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information",
+      "retrievedAt": "2026-11-20T03:16:06.161Z"
+    },
+    {
+      "evidenceId": "ev-appr",
+      "sourceTitle": "Create and test an approval workflow with Power Automate",
+      "url": "https://learn.microsoft.com/en-us/power-automate/modern-approvals",
+      "retrievedAt": "2026-11-20T03:16:06.273Z"
+    },
+    {
+      "evidenceId": "ev-multi",
+      "sourceTitle": "Multistage and AI approvals in agent flows (preview)",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals",
+      "retrievedAt": "2026-11-20T03:16:06.393Z"
+    },
+    {
+      "evidenceId": "ev-color",
+      "sourceTitle": "Brand.Progressive | Color",
+      "url": "https://design.progressive.com/color",
+      "retrievedAt": "2026-11-20T03:16:06.827Z"
+    },
+    {
+      "evidenceId": "ev-voice",
+      "sourceTitle": "Brand.Progressive | Brand Voice",
+      "url": "https://design.progressive.com/brand-voice",
+      "retrievedAt": "2026-11-20T03:16:07.456Z"
+    },
+    {
+      "evidenceId": "ev-purpose",
+      "sourceTitle": "Our Purpose",
+      "url": "https://www.progressive.com/about/purpose/",
+      "retrievedAt": "2026-11-20T03:16:07.838Z"
+    }
+  ],
+  "demoTrack": [],
+  "disclosures": [
+    "Fictional dialogue used to frame the decision.",
+    "No authentic demo supplied. Illustrated scenario — not product UI.",
+    "Original fictional payoff and audience questions; no additional factual claims.",
+    "Original illustrated scenario; not a claim of observed customer behavior.",
+    "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "Proposed decision, not a claim of achieved results."
+  ],
+  "assetRefs": []
+}

@@ -1,0 +1,226 @@
+                   
+ 
+                    Microsoft accelerates customer support with an agent built on Copilot Studio | Microsoft Customer Stories                                                                                                                                                       This is the Trace Id: 71f54281e3d0c3f8e502ce401ce57353                                         
+ 
+ 
+ 
+         Skip to main content 
+    
+ 
+         
+             
+         
+             
+  Customer Stories               
+ 
+
+
+ 
+
+
+     All stories 
+
+
+
+ 
+    
+
+             AI & Microsoft Copilot 
+             Azure 
+             Dynamics 365 
+             Microsoft 365 
+             Microsoft Security 
+             Microsoft Power Platform 
+             Microsoft Teams 
+
+
+ 
+
+
+ 
+    
+
+             Mercedes-AMG PETRONAS F1 Team 
+             NFL 
+             Premier League 
+
+
+ 
+
+
+ 
+    
+
+             Microsoft 365 
+             Dynamics 365 
+             Microsoft Power Platform 
+             Microsoft Teams 
+             Microsoft Security 
+             Nonprofit 
+
+
+      
+        
+ 
+    
+     
+             Microsoft Security 
+             Azure 
+             Dynamics 365 
+             Microsoft 365 
+             Microsoft Teams 
+             Windows 365 
+     
+
+         
+                     Microsoft AI 
+                     Azure Space 
+                     Mixed reality 
+                     Microsoft HoloLens 
+                     Microsoft Viva 
+                     Quantum computing 
+                     Sustainability 
+         
+         
+                     Education 
+                     Automotive 
+                     Financial services 
+                     Government 
+                     Healthcare 
+                     Manufacturing 
+                     Retail 
+         
+         
+                     Find a partner 
+                     Become a partner 
+                     Partner Network 
+                     Microsoft Marketplace 
+                     AppSource 
+         
+         
+                     Blog 
+                     Microsoft Advertising 
+                     Developer Center 
+                     Documentation 
+                     Events 
+                     Licensing 
+                     Microsoft Learn 
+                     Microsoft Research 
+         
+
+     
+         View Sitemap 
+     
+
+ 
+
+
+             
+             
+     
+                                              Dynamic Resolution Agent system                     Customers submit support requests in the Power Platform Admin Center which triggers a case in Dynamics 365 Customer Service and handoff to a Case Management agent. The Dynamics Resolution agent generates a response.                                            11/18/2026          Microsoft accelerates customer support with an agent built on Copilot Studio                                             Share the story                                           Share this story                               LinkedIn                         Facebook                         X                         WhatsApp                         Email                                                                                                                                Executive summary                                                   Executive summary                                       Read the story                                       Discover more details                                       Explore related stories                              Contact Sales                                                 Executive summary                         Microsoft Support wanted to build an agent to help its engineers serve customers more efficiently.                 Multiple agents on Copilot Studio were required to source vast amounts of support documentation. These agents were replaced with a single, more powerful agent designed with the Copilot harness.                 The new agent is able to resolve over three times more cases autonomously and better support technical support staff on more advanced cases.                                                                     READ THE STORY                                                                                                                 With Microsoft Support, ensuring that each case gets the time and attention it deserves is a top priority. But as Miguel Regateiro, Senior Supportability Manager at Microsoft says, “One of our biggest challenges is how to prioritize all customers' needs accordingly.”    To help address that challenge, the Business Applications division of Microsoft Support turned to Copilot Studio. “We wanted to develop an agent that could handle customer requests autonomously but also support our technical support staff on more advanced cases,” says Mandy Kartes, Director of Tech Support Engineering Management.   Copilot Studio was selected for its speed and efficiency as a development tool. Another benefit was its tight integration with Dynamics 365 Customer Service—the platform Microsoft Support uses to manage customer support cases. “We needed to integrate our agent across multiple workflows in Dynamics 365 and the pre-built integration paths in Copilot Studio really helped to streamline that work,” says Gabriel Outeiro, Software Engineer at Microsoft.     Achieving scalability with the Copilot harness    With the new, AI-assistant, Business Applications customers start by submitting a support request in the Power Platform Admin Center which triggers a case in Dynamics 365 Customer Service. This prompts a handoff to a Case Management agent which works in the background to manage customer messages, follow-ups, and case closure.    In the initial architecture, the agent used the  multi-agent orchestration capabilities  in Copilot Studio to route cases to specialized child agents to help resolve a case. Because of the complexity of many technical support topics—including the processing of huge amounts of supporting documentation—a separate agent was needed for each topic.    “Our first versions of the agent were very deterministic,” says Craig Lunde, Director of Supportability Management at Microsoft. “There was a problem and there was an answer.” Extending that pattern across the hundreds of topics needed for each product area would require just as many agents and extensive routing, testing, and maintenance. The team was up against a scalability wall.   The breakthrough came with the advanced Copilot Studio orchestration experience powered by the  Microsoft Copilot harness , the new foundation for building reasoning-heavy agents and workflows in Copilot Studio. This harness enabled development of what the team called its Dynamic Resolution Agent. Instead of following a pre-defined path for one topic, the agent can determine context as it works, select the right topic area, and provide a more informed answer.    With the standard harness, a request such as “I have a problem with my cloud flow” would have been too general for the agent to process effectively. Using the Copilot harness, the Dynamic Resolution Agent can draw on hundreds of topics and match the issue to a customer profile. The agent then uses skills—procedural playbooks developed by the support team—along with technical documentation to better understand the case. In this example, the agent could effectively distinguish performance problems related to the customer's cloud flow from infrastructure issues, failed actions, or a service outage.   The new agent impressed the team even at the early testing stage. As Ricardo Alexandre, a Senior Tech Support Engineer, recalls, “We were right next to the screen, rooting for the agent to do the right thing. The moment the answer came up on the screen, we all cheered because we knew that was exactly what we wanted.”                                                    More about this diagram                                                         The agent can also follow an investigation across multiple products. That difference matters because a Dynamics 365 issue, for example, may also involve Power Automate, Power Apps, or other Dynamics 365 and Power Platform products. Rather than sending the case to a narrowly defined agent, the Dynamic Resolution Agent can reason across the capabilities it needs. “With the Microsoft Copilot harness in Copilot Studio, we went from building one agent per support scenario to one super-agent for all scenarios,” says Regateiro.    Another important design update was to stored skills outside the agent in an Azure DevOps repository. Under the previous approach, adding or changing a skill could require changing the agent, retesting it, and redeploying it. With the newer design, the production agent keeps its general instructions while retrieving only the skills relevant to the current case. New skills can be added, reviewed, and approved without redeploying the agent itself. As Outeiro explains, “We detached the brain from the infrastructure and tools to build a more agile, more scalable architecture.”                                                         “With the Microsoft Copilot harness in Copilot Studio, we went from building one agent per support scenario to one super-agent for all scenarios.”           Miguel Regateiro, Senior Supportability Manager, Microsoft                                                         Maintaining accuracy with human-in-the loop architecture    To help ensure accuracy, the system includes a Peer Review agent that checks all responses before they are sent to a customer. It makes sure the content is grounded to approved sources such as Microsoft Learn and that it meets specific criteria for accuracy, conciseness and other factors. If not, or if the agent is unable to handle the query, the case (along with supporting notes) is graduated to a Support Engineer for follow up.    The system also includes advanced monitoring capabilities with Azure App Insights. This enables the support team to closely monitor cases, review sentiment, and perform quality checks on cases the agent closes autonomously.    This human-in-the loop architecture is critical to maintaining the high standards set by Microsoft Support. As Kartes says, “Building human oversight into our agentic platform has been an important part of maintaining the trust we have with customers.”    Scaling in weeks instead of months   The scalability achieved with the Microsoft Copilot harness dramatically changed the pace of rollout. Using the earlier version of Copilot Studio, it took over 5 months to develop agents for just three topics. With the Copilot harness, the team was able to develop the new Dynamic Resolution Agent in just a few weeks. A similar agent for another Business Application product was completed a week later, followed by agents for several other products at the same pace.    The Dynamic Resolution Agent has also set new performance standards. Where the previous agent could only resolve about 10% of cases autonomously, the new agent resolves nearly 35% of cases. Even with cases requiring a support engineer, the agent can help there as well, providing information to help dive into a case and help them resolve issues faster. As Lunde adds, “It’s not just fast resolution; it’s fast resolution that solves the customer’s problems.”   With multiple agents successfully deployed, the team is already on track to deploy similar agents for the remaining products not already supported in the Business Applications suite. The next logical step is to develop Dynamic Resolution Agents to cover all products across Microsoft. “AI support is the future of support,” says Isaac Olson, a Senior Support Engineer at Microsoft. With Copilot Studio and the Microsoft Copilot harness, that future is now.                                                       Discover more details                    CUSTOMER              Microsoft                        PRODUCTS                              Microsoft Copilot Studio                             Dynamics 365 Customer Service                             Azure DevOps                             Power Apps                             Power Automate                        SERVICES AND SUPPORT                                                                       ORGANIZATION SIZE              10,000+ employees                    COUNTRY/REGION              United States                        BUSINESS NEED              AI and Agents                    INDUSTRY              Software, Data and Platforms                             Share the story                                                               Explore related stories                                                       Stories in this industry         Stories about this customer                 "Previous"         "Next"                                           Showing   32   of   98   categories           Showing 1-2 of 2 slides       Previous slide       Next slide                                                                     We are Microsoft        Empowering others            Our mission is to empower every person and every organization on the planet to achieve more.                       Microsoft                 Apple                 Google           Label                                                                         We are Microsoft        Empowering others            Our mission is to empower every person and every organization on the planet to achieve more.                 Label                   Back to carousel navigation controls                 Load more                                                                  Take the next step          Fuel innovation with Microsoft                                                         Explore more customer stories                Find out how customers are achieving more with Microsoft products and solutions.                Search all stories                                                             Talk to an expert about custom solutions                Let us help you create customized solutions and achieve your unique business goals.                          Contact Sales                                                  Microsoft 365                                                   Dynamics 365                                                   Microsoft Power Platform                                                   Microsoft Teams                                                   Microsoft Security                                                   Nonprofit                                                                                Transform work with Microsoft AI                Bring intelligence into the flow of work and help your organization achieve its goals with secure, scalable AI solutions.                      Explore AI solutions                                                                                              Follow Microsoft                                                                                                                                                                         
+ 
+     
+    
+ 
+             
+                     
+                                 Surface Book 3                             
+                                 Surface Pro                             
+                                 Explore Copilot                             
+                                 Microsoft 365                             
+                                 Windows 11 apps                             
+                     
+                     
+                                 Account profile                             
+                                 Download Center                             
+                                 Microsoft Store Support                             
+                                 Extended holiday returns                             
+                                 Order tracking                             
+                                 Support                             
+                     
+                     
+                                 Microsoft in education                             
+                                 Devices for education                             
+                                 Microsoft Teams for Education                             
+                                 Microsoft 365 Education                             
+                                 Office Education                             
+                                 Educator training and development                             
+                                 Deals for students and parents                             
+                                 Azure for students                             
+                     
+             
+             
+                     
+                                 Microsoft AI                             
+                                 Microsoft Security                             
+                                 Azure                             
+                                 Dynamics 365                             
+                                 Microsoft 365                             
+                                 Microsoft Advertising                             
+                                 Microsoft Copilot                             
+                                 Microsoft Teams                             
+                     
+                     
+                                 Microsoft Developer                             
+                                 Microsoft Learn                             
+                                 Support for AI marketplace apps                             
+                                 Microsoft Tech Community                             
+                                 Microsoft Marketplace                             
+                                 Microsoft Power Platform                             
+                                 Software companies                             
+                                 Visual Studio                             
+                     
+                     
+                                 Careers                             
+                                 About Microsoft                             
+                                 Company news                             
+                                 Privacy at Microsoft                             
+                                 Investors                             
+                                 Diversity and inclusion                             
+                                 Accessibility                             
+                                 Sustainability                             
+                     
+             
+ 
+         English (WW) 
+     
+        
+ 
+     
+     Your Privacy Choices Opt-Out Icon 
+     
+     
+     
+     
+     
+     Your Privacy Choices 
+ 
+         
+            
+ 
+     
+     Your Privacy Choices Opt-Out Icon 
+     
+     
+     
+     
+     
+     Your Privacy Choices 
+ 
+         
+     
+     Consumer Health Privacy 
+    
+ 
+             Contact Microsoft 
+             Privacy  
+             Manage cookies 
+             Terms of use 
+             Trademarks 
+             About our ads 
+ 
+ 
+ 
+     
+                                                                              

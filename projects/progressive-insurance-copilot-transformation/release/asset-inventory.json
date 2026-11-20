@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "entries": [
+    {
+      "assetId": "arrival",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "arrival",
+      "path": "outputs/remotion/visuals/01-arrival.png",
+      "digest": "1b5b773050467f368afbc9d65701f197791e75e9f201d2d3b2685b3b3652840c",
+      "sourceDigest": "18e9fdb7b6de4f0892f4db041972c9a3d26279688f324e1e96954fa7632e26d1"
+    },
+    {
+      "assetId": "identity-check",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "identity-check",
+      "path": "outputs/remotion/visuals/02-identity-check.png",
+      "digest": "7b40075a1f5f07ac2ebe18c4ca703f389cc00b2f7e9be9991f17651df5de73c0",
+      "sourceDigest": "12a3004f27d0ffaaed0e56bbc1320609045662b737ea2925e1a1b7c118f69bcd"
+    },
+    {
+      "assetId": "review",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "review",
+      "path": "outputs/remotion/visuals/03-review.png",
+      "digest": "9af56ab5a04cac9465f1cd347ab0742f9637bf1c334da621df91010bb200c072",
+      "sourceDigest": "023f801dfbc71bea2575f76d683826f09b45c1abffa2d8ae997622bb20198e75"
+    },
+    {
+      "assetId": "exception",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "exception",
+      "path": "outputs/remotion/visuals/04-exception.png",
+      "digest": "798158e0be67c40da7b0f25649282f37dda161f38b1e6754bedc8d41569459ea",
+      "sourceDigest": "ba56b4030a7656769dc641892c1e59e09860550fae7d59f532e0298c584c5622"
+    },
+    {
+      "assetId": "watch",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "watch",
+      "path": "outputs/remotion/visuals/05-watch.png",
+      "digest": "97bcf2f7d383e3622f35ae212ba23f6e09bc48c55f42a3e0673ac0bc52c99b16",
+      "sourceDigest": "b38af5ba7a065c963942565421430443fddf12918a3fb09dc1e9425a95f4f1f0"
+    },
+    {
+      "assetId": "rehearsal",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "rehearsal",
+      "path": "outputs/remotion/visuals/06-rehearsal.png",
+      "digest": "7f787f8a5a8c6678bcc3aabed772e21cbd1832581a4567bd2abd121f5646fe88",
+      "sourceDigest": "a52c01bd7f1f9bff949d3ebe25360a779476f79699852695593fa4ecb1a455ff"
+    }
+  ]
+}

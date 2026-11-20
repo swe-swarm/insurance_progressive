@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "id": "af_heart",
+    "name": "Heart (stock, US)",
+    "language": "a",
+    "speed": 0.98,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "narrationSha256": "905996480c3cc268b2e83b956d08005d7c169214f4c0d40a671a6c2fc2dc328b",
+  "voiceTensorSha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+  "phonemesSha256": "0aa6da5cb0d6725244050053ad1f2790dc9997a2ea84434ee295eab2cdbb4147",
+  "cleanup": "off",
+  "waveformParity": "not_expected_independent_stochastic_excitation",
+  "outputs": [
+    {
+      "engine": "kokoro_onnx",
+      "audio": "kokoro_onnx.wav",
+      "metadata": "kokoro_onnx.json",
+      "sha256": "5bdddc72637838498e4ac3739002fb056d47375aae371a99d7079b5b7ce308dd",
+      "durationSeconds": 6.85,
+      "rawAudio": {
+        "dc": 0.000012025414023655852,
+        "peak": 0.4200720191001892,
+        "rms": 0.045915236022649374
+      }
+    }
+  ]
+}

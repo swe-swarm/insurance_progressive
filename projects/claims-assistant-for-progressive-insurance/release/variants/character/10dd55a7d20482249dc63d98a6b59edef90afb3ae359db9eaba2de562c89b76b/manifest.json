@@ -1,0 +1,183 @@
+{
+  "id": "character",
+  "status": "ready",
+  "formats": {
+    "html": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/html/index.html",
+      "sha256": "35df7dfa630079d59d06578283c8d008ec7d095101ea5490d70f0083ba6f0976",
+      "bytes": 2167408
+    },
+    "adaptiveDeck": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/adaptiveDeck/deck.deck.json",
+      "sha256": "8e3d47f0a511d7fe3eccece090b988aa87e6547d8a30bc34617cae2f2a275180",
+      "bytes": 2200457
+    },
+    "pptx": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/pptx/deck.pptx",
+      "sha256": "aba87b1fa8d93cb224feb7b9bb0866608204392d9c1a26e61e8b86c7da3cdf64",
+      "bytes": 1788083
+    },
+    "docx": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/docx/document.docx",
+      "sha256": "406e24257b4eac15ace1ce661a0ad63d24526ad5293364d442486f8228ccea85",
+      "bytes": 1658115
+    },
+    "pdf": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/pdf/document.pdf",
+      "sha256": "ddd7bab9550a3f6ac8d8b1620d305613c2a939fef56456b9712aeb5dc40f43d7",
+      "bytes": 1239263
+    },
+    "png": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/png/raster.png",
+      "sha256": "6f2c9bfafaf1b5c5c8898e9f15faeca9f62130db1f44e153a1259f063e84115e",
+      "bytes": 242932
+    },
+    "jpeg": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/jpeg/raster.jpg",
+      "sha256": "0f473f287dc4e61449c2847ce089ac272ca1b7edcb72ffa51db31f2997c6413e",
+      "bytes": 259325
+    },
+    "mp4": {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/mp4/character.mp4",
+      "sha256": "512a93689b7fa2d7fe54365a076b06737aa155498539bffdc1a7723d7e4ec8dd",
+      "bytes": 9713992
+    }
+  },
+  "claimIds": [
+    "claim-approvals",
+    "claim-brand",
+    "claim-multistage",
+    "claim-pct",
+    "claim-photo",
+    "claim-purpose",
+    "claim-report",
+    "claim-rfi",
+    "claim-route",
+    "claim-schedule",
+    "claim-supplement",
+    "claim-total-loss",
+    "claim-yt"
+  ],
+  "sourceIds": [
+    "ev-appr",
+    "ev-color",
+    "ev-multi",
+    "ev-pct",
+    "ev-photo",
+    "ev-purpose",
+    "ev-report",
+    "ev-rfi",
+    "ev-route",
+    "ev-schedule",
+    "ev-supp",
+    "ev-total",
+    "ev-voice",
+    "ev-yt"
+  ],
+  "evidenceDigest": "8e23443f9b2054abf8a4954d9665fa7115699703a33a7583790e9a567f4f73d7",
+  "scenes": [
+    {
+      "sceneId": "character-story-setup",
+      "startSeconds": 0,
+      "endSeconds": 12.9
+    },
+    {
+      "sceneId": "character-story-friction",
+      "startSeconds": 12.9,
+      "endSeconds": 20.233333333333334
+    },
+    {
+      "sceneId": "character-story-01-stage-1-report",
+      "startSeconds": 20.233333333333334,
+      "endSeconds": 37
+    },
+    {
+      "sceneId": "character-story-02-stage-2-assign",
+      "startSeconds": 37,
+      "endSeconds": 51.266666666666666
+    },
+    {
+      "sceneId": "character-story-03-stage-3-evidence",
+      "startSeconds": 51.266666666666666,
+      "endSeconds": 73.7
+    },
+    {
+      "sceneId": "character-story-04-stage-4-routes",
+      "startSeconds": 73.7,
+      "endSeconds": 96.2
+    },
+    {
+      "sceneId": "character-story-05-stage-5-authorize",
+      "startSeconds": 96.2,
+      "endSeconds": 115.1
+    },
+    {
+      "sceneId": "character-story-06-stage-6-supplement",
+      "startSeconds": 115.1,
+      "endSeconds": 135.36666666666667
+    },
+    {
+      "sceneId": "character-story-07-stage-7-close",
+      "startSeconds": 135.36666666666667,
+      "endSeconds": 147.76666666666668
+    },
+    {
+      "sceneId": "character-story-outcome",
+      "startSeconds": 147.76666666666668,
+      "endSeconds": 158
+    }
+  ],
+  "disclosures": [
+    "Fictional dialogue used to frame the decision.",
+    "No authentic demo supplied. Illustrated scenario — not product UI.",
+    "Original fictional payoff and audience questions; no additional factual claims.",
+    "Original illustrated scenario; not a claim of observed customer behavior.",
+    "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "Proposed decision, not a claim of achieved results."
+  ],
+  "captions": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/captions.vtt",
+  "contactSheet": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/contact-sheet.png",
+  "attachments": [
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/captions.vtt",
+      "sha256": "4f46c4f002f9ee42d2cab1e9ce3147051b87123078ac607cc671cc34714da505",
+      "bytes": 4155
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/contact-sheet.png",
+      "sha256": "80651a552c4be1ee0a8c7ea94392568dd581617cc9931de766e3086245f680e2",
+      "bytes": 58142
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/qc.json",
+      "sha256": "466948c975005c577f311496893a9c45ed307557b739ea837eb1a865cadec983",
+      "bytes": 740
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/source-to-scene.json",
+      "sha256": "a87c3539b6eb0ded207f6052c952d461703ecc428b2ec4bed33d75766146428e",
+      "bytes": 43541
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/avatar-timeline.json",
+      "sha256": "a5025820aa72090fb653d78f896e691f97c9f317ef32caf9330ec1725acd3c86",
+      "bytes": 7021
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/performance-receipt.json",
+      "sha256": "0b0e176b0a2d1b3d02285067ebe283b195b9bd4ffdf0af6fff9a0910163f934e",
+      "bytes": 12465
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/review/content-ir.json",
+      "sha256": "2ece4e5bb594c84412af3056b4eb6639709f363e71aeb1fb8ad64534fa836748",
+      "bytes": 22888
+    },
+    {
+      "path": "release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/video-qc.json",
+      "sha256": "6e105bbf35f7adeba73425db62dc91e152ceac577b686b9d651cf3c8a698e763",
+      "bytes": 18661
+    }
+  ]
+}

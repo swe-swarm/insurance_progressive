@@ -1,0 +1,360 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "plans": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "inputDigests": {
+        "content": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+        "renderSpec": "c4c371c3740fef773fea8c02f776f54f84b481fb6490e7cd7519fd332964a6c8",
+        "approval": "c46e4d497cafdbe1b2d6145fe6203c8937dc680b25151badcc59d6b209bd7619",
+        "generationSpec": "4a9b65166b6e1653955abcca76e1611354e38c7e35ea9ba89e72b81c66607db6",
+        "narrative": null
+      },
+      "sceneOrder": [
+        "classic-source-01-narration",
+        "classic-source-02-decision",
+        "classic-source-03-building-blocks",
+        "classic-source-04-risks-evidence",
+        "classic-source-05-next-action"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-classic-pass-through-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "5fde9269bf6e8eab99944e722ff53941eb9cdb7ad26c99ca67b5e1ce907d1cf4"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "classic-source-01-narration",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "c75436e21fa9906e6861da9146acf3c24a3d8f175e08b0bcc6be9ab23f3257d8"
+        },
+        {
+          "id": "classic-source-02-decision",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9112cb27bcaaa90d039707549379fd735b70ef973b0311a5eeb0cb22b83501ad"
+        },
+        {
+          "id": "classic-source-03-building-blocks",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "37e04584ca80b45aea5fca311914c248c1500743e93cd47cca4f82be808a9ce8"
+        },
+        {
+          "id": "classic-source-04-risks-evidence",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9dbaca476890b285adba3aafccb384dd2517b29ad91fa8cdbc002ba765a98c00"
+        },
+        {
+          "id": "classic-source-05-next-action",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "372721bbe6b49bcd1ac09573409cd243d0daaa1bdec79b1a5228d41603da701d"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "inputDigests": {
+        "content": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+        "renderSpec": "c4c371c3740fef773fea8c02f776f54f84b481fb6490e7cd7519fd332964a6c8",
+        "approval": "c46e4d497cafdbe1b2d6145fe6203c8937dc680b25151badcc59d6b209bd7619",
+        "generationSpec": "4a9b65166b6e1653955abcca76e1611354e38c7e35ea9ba89e72b81c66607db6",
+        "narrative": "3519187a5a57b58647d03fdbf77f55b20b9301a90f4a37acc6d22e9f72910d4a"
+      },
+      "sceneOrder": [
+        "character-story-setup",
+        "character-story-friction",
+        "character-story-01-decision",
+        "character-story-02-building-blocks",
+        "character-story-03-risks-evidence",
+        "character-story-04-next-action",
+        "character-story-outcome"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-character-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "5fde9269bf6e8eab99944e722ff53941eb9cdb7ad26c99ca67b5e1ce907d1cf4"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "character-story-setup",
+          "dependsOn": [
+            "character-narrator",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7c87caa9ad5bc7f00ee31b1674a8487f9803ab60c0bacfc25964af2ba839f6dd"
+        },
+        {
+          "id": "character-story-friction",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "cdafec84f030d8d4c2600b8623e41bfcf1788e1181ecd8b24d476413fb8322a5"
+        },
+        {
+          "id": "character-story-01-decision",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "d9074db9c2426b6fb96c2dfccce8a4ff8634f1ca74858bbb6fd0f81fa7730cdb"
+        },
+        {
+          "id": "character-story-02-building-blocks",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "2850c7bdf410a6984baaaa0cc2775a6e5d147ba3e87c7033f82cbacc5c890814"
+        },
+        {
+          "id": "character-story-03-risks-evidence",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "544bd42ea8a2b5213920c27f899976d982445d4f2167e37cb7137a97b6c7a6fb"
+        },
+        {
+          "id": "character-story-04-next-action",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7237656079ab6db816d51a0326df20dc3989c255241964396eb7377d0e0c36b3"
+        },
+        {
+          "id": "character-story-outcome",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "086ab23b5adeba18b06325b8322df6925102158a00105e6de6d320079cd43144"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "inputDigests": {
+        "content": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+        "renderSpec": "c4c371c3740fef773fea8c02f776f54f84b481fb6490e7cd7519fd332964a6c8",
+        "approval": "c46e4d497cafdbe1b2d6145fe6203c8937dc680b25151badcc59d6b209bd7619",
+        "generationSpec": "4a9b65166b6e1653955abcca76e1611354e38c7e35ea9ba89e72b81c66607db6",
+        "narrative": "3519187a5a57b58647d03fdbf77f55b20b9301a90f4a37acc6d22e9f72910d4a"
+      },
+      "sceneOrder": [
+        "hybrid-hybrid-decision-opener",
+        "hybrid-hybrid-card-01-c1",
+        "hybrid-hybrid-card-02-c2",
+        "hybrid-hybrid-card-03-c3",
+        "hybrid-hybrid-card-04-c4",
+        "hybrid-hybrid-card-05-c5",
+        "hybrid-hybrid-cast-payoff"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-hybrid-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "5fde9269bf6e8eab99944e722ff53941eb9cdb7ad26c99ca67b5e1ce907d1cf4"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "hybrid-hybrid-decision-opener",
+          "dependsOn": [
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "5447f43b5264161836ea1224d3104c45497ea0c5c7412dcf56ec5847ec846857"
+        },
+        {
+          "id": "hybrid-hybrid-card-01-c1",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "0be2da2c488ca621ae10b13f18336940633668c6c790f29d06c038c2bfec3251"
+        },
+        {
+          "id": "hybrid-hybrid-card-02-c2",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "e11be6f268676c79e6509703c7acab266bc79fa2c924f234686d6dbd6abdf003"
+        },
+        {
+          "id": "hybrid-hybrid-card-03-c3",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "0c2b16f42b838b634abb6213fc29cce2e15b759ba1c2b85bf8212c3f86debb7e"
+        },
+        {
+          "id": "hybrid-hybrid-card-04-c4",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "cc9b228a940b78952f7a939c56c583177764f70ad82e7b07be1e896f14abc5e1"
+        },
+        {
+          "id": "hybrid-hybrid-card-05-c5",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "fb378dab0ddc6c2b3f2129103a4e108364bc25a3a83d46a5e72bb0d2f3d80927"
+        },
+        {
+          "id": "hybrid-hybrid-cast-payoff",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "d194edfb84b240783661ab3aa9fcf940552a477768344b313339adbd5050f4bb"
+        }
+      ],
+      "status": "review"
+    }
+  ]
+}

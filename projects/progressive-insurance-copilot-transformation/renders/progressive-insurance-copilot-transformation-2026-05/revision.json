@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "title": "progressive-insurance-copilot-transformation-2026-05",
+  "year": 2026,
+  "number": 5,
+  "createdAt": "2026-11-20T02:49:43.643Z",
+  "pipeline": "core-release",
+  "status": "current",
+  "source": "qc/revisions/progressive-insurance-copilot-transformation-2026-05",
+  "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+  "outputs": [
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "2623a01732289a3d9f1905766f09674ac1a223464cc7c96c7238a9ed841be6b4",
+      "byteSize": 4088,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "0d016eb9eaf4f64600ce54e87833516844bb476bac84c35848809875ecadcded",
+      "byteSize": 20580533,
+      "mediaType": "video/mp4",
+      "durationSeconds": 165.291,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_eric",
+        "voiceName": "Eric (stock, US)"
+      },
+      "releaseDigest": "e1eef3eb14a087757a232b0ce336c888894c743fba82cf68f97d34ffe09f7b48",
+      "package": "qc/revisions/progressive-insurance-copilot-transformation-2026-05/am_eric-kokoro_onnx",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 13.2
+        },
+        {
+          "id": "blocked",
+          "startSeconds": 13.2,
+          "endSeconds": 42.733
+        },
+        {
+          "id": "owner",
+          "startSeconds": 42.733,
+          "endSeconds": 73
+        },
+        {
+          "id": "approval",
+          "startSeconds": 73,
+          "endSeconds": 103.567
+        },
+        {
+          "id": "duplicate",
+          "startSeconds": 103.567,
+          "endSeconds": 133.967
+        },
+        {
+          "id": "decision",
+          "startSeconds": 133.967,
+          "endSeconds": 165.233
+        }
+      ],
+      "captions": "progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Workshop facilitator and independent operator readback: follow fictional SR-17 and explain the safe state, accountable owner, versioned approval and zero/one/one receipt outcomes.",
+    "Measured target150–165 words per minute after full narration preflight; actual decoded media governs acceptance.",
+    "Bounded existing-project rehearsal. Preserve official approved release02; no automatic promotion.",
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps)."
+  ]
+}

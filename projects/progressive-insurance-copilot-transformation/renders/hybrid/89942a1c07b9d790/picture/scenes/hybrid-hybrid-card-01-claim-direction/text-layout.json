@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Before tomorrow — rehearse recovery",
+    "pages": [
+      [
+        "Before tomorrow — rehearse recovery"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-direction",
+        "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+        "evidenceIds": [
+          "ev-direction"
+        ],
+        "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-direction",
+        "claimLines": [
+          "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the",
+          "supply of intelligence."
+        ],
+        "sourceLines": [
+          "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript"
+        ],
+        "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+        "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+        "evidenceIds": [
+          "ev-direction"
+        ],
+        "startFrame": 0,
+        "endFrame": 376
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 4.4
+  }
+}

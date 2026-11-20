@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "purpose": "Full narration measured pacing preflight before native unpromoted revision05 encoding",
+  "words": 444,
+  "durationSeconds": 160.9,
+  "wpm": 165.56867619639527,
+  "speed": 0.92,
+  "targetWpm": [
+    150,
+    165
+  ],
+  "passed": false,
+  "directory": "C:\\Users\\dayour\\Documents\\Codex\\2026-11-19\\g-a2swe\\work\\progressive-transformation\\treatments\\05-guided-rehearsal\\qc\\audio\\am_eric",
+  "profile": {
+    "id": "am_eric",
+    "name": "Eric (stock, US)",
+    "language": "a",
+    "speed": 0.92,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "narrationSha256": "31be65714ab961ca37d88eb9be1ddb2483e82faf1946243fde6e0fb9318f417f",
+  "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832",
+  "phonemesSha256": "954ebc77558d46b914231219ae56688bf5e6030f406abe27e3d704be0bf06570",
+  "cleanup": "off",
+  "waveformParity": "not_expected_independent_stochastic_excitation",
+  "outputs": [
+    {
+      "engine": "kokoro_onnx",
+      "audio": "kokoro_onnx.wav",
+      "metadata": "kokoro_onnx.json",
+      "sha256": "0b1b121c26f1a2dc1cdf87a88c805b391a77ac9f9387e74dd65929c66cd25346",
+      "durationSeconds": 160.9,
+      "rawAudio": {
+        "dc": 0.000011293048225256825,
+        "peak": 0.46411821246147156,
+        "rms": 0.0551313795664837
+      }
+    }
+  ]
+}

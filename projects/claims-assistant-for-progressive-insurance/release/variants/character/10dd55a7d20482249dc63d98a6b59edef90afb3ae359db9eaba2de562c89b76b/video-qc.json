@@ -1,0 +1,576 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "512a93689b7fa2d7fe54365a076b06737aa155498539bffdc1a7723d7e4ec8dd",
+  "captionSha256": "4f46c4f002f9ee42d2cab1e9ce3147051b87123078ac607cc671cc34714da505",
+  "durationSeconds": 158,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 42,
+    "maximumLineWidthPixels": 1319.4301,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": {
+      "family": "A2SWE Caption Noto Sans SC",
+      "path": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licensePath": "template/public/fonts/LICENSE.md"
+    },
+    "measuredDurationSeconds": 158,
+    "cues": [
+      {
+        "startSeconds": 0.133,
+        "endSeconds": 4.3,
+        "text": "An illustrated conversation for Progressive claims leaders, technical leaders",
+        "lines": [
+          "An illustrated conversation for Progressive claims leaders, technical leaders"
+        ],
+        "maximumWidthPixels": 1045.76
+      },
+      {
+        "startSeconds": 4.3,
+        "endSeconds": 8.467,
+        "text": "and tenant owners, with a Microsoft presenter in an",
+        "lines": [
+          "and tenant owners, with a Microsoft presenter in an"
+        ],
+        "maximumWidthPixels": 717.38
+      },
+      {
+        "startSeconds": 8.467,
+        "endSeconds": 12.667,
+        "text": "executive briefing and demonstration context.. Maya has a question.",
+        "lines": [
+          "executive briefing and demonstration context.. Maya has a question."
+        ],
+        "maximumWidthPixels": 948.32
+      },
+      {
+        "startSeconds": 13.033,
+        "endSeconds": 16.5,
+        "text": "Before we decide, let me ask: How do integration",
+        "lines": [
+          "Before we decide, let me ask: How do integration"
+        ],
+        "maximumWidthPixels": 683.07
+      },
+      {
+        "startSeconds": 16.5,
+        "endSeconds": 19.967,
+        "text": "and security boundaries map to tenant permissions and policies?",
+        "lines": [
+          "and security boundaries map to tenant permissions and policies?"
+        ],
+        "maximumWidthPixels": 914.63
+      },
+      {
+        "startSeconds": 20.367,
+        "endSeconds": 23.633,
+        "text": "I want to understand this first. Progressive documents that a",
+        "lines": [
+          "I want to understand this first. Progressive documents that a"
+        ],
+        "maximumWidthPixels": 837.79
+      },
+      {
+        "startSeconds": 23.633,
+        "endSeconds": 26.9,
+        "text": "customer can file an auto claim online, in the mobile",
+        "lines": [
+          "customer can file an auto claim online, in the mobile"
+        ],
+        "maximumWidthPixels": 734.27
+      },
+      {
+        "startSeconds": 26.9,
+        "endSeconds": 30.167,
+        "text": "app or by phone; this is the first of its",
+        "lines": [
+          "app or by phone; this is the first of its"
+        ],
+        "maximumWidthPixels": 511.78
+      },
+      {
+        "startSeconds": 30.167,
+        "endSeconds": 33.433,
+        "text": "published claim steps. Progressive states a purpose of helping people",
+        "lines": [
+          "published claim steps. Progressive states a purpose of helping people"
+        ],
+        "maximumWidthPixels": 971.11
+      },
+      {
+        "startSeconds": 33.433,
+        "endSeconds": 36.733,
+        "text": "move forward and live fully. What should we check next?",
+        "lines": [
+          "move forward and live fully. What should we check next?"
+        ],
+        "maximumWidthPixels": 785.28
+      },
+      {
+        "startSeconds": 37.133,
+        "endSeconds": 40.6,
+        "text": "Here is the documented point. Microsoft documents a Copilot Studio",
+        "lines": [
+          "Here is the documented point. Microsoft documents a Copilot Studio"
+        ],
+        "maximumWidthPixels": 965.31
+      },
+      {
+        "startSeconds": 40.6,
+        "endSeconds": 44.067,
+        "text": "request-information action that collects input from designated human reviewers before",
+        "lines": [
+          "request-information action that collects input from designated human reviewers before"
+        ],
+        "maximumWidthPixels": 1219.11
+      },
+      {
+        "startSeconds": 44.067,
+        "endSeconds": 47.533,
+        "text": "a flow proceeds; here it is a proposed pattern, not",
+        "lines": [
+          "a flow proceeds; here it is a proposed pattern, not"
+        ],
+        "maximumWidthPixels": 691.04
+      },
+      {
+        "startSeconds": 47.533,
+        "endSeconds": 51.033,
+        "text": "a Progressive deployment. Let us connect that to our decision.",
+        "lines": [
+          "a Progressive deployment. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 870.08
+      },
+      {
+        "startSeconds": 51.4,
+        "endSeconds": 55.8,
+        "text": "I want to understand this first. Progressive documents Guided Photo as a",
+        "lines": [
+          "I want to understand this first. Progressive documents Guided Photo as a"
+        ],
+        "maximumWidthPixels": 1013.99
+      },
+      {
+        "startSeconds": 55.8,
+        "endSeconds": 60.2,
+        "text": "way to upload photos and videos of vehicle damage to the Progressive",
+        "lines": [
+          "way to upload photos and videos of vehicle damage to the Progressive"
+        ],
+        "maximumWidthPixels": 984.64
+      },
+      {
+        "startSeconds": 60.2,
+        "endSeconds": 64.6,
+        "text": "app to share with the representative. Progressive publishes a Guided Photo video",
+        "lines": [
+          "app to share with the representative. Progressive publishes a Guided Photo video"
+        ],
+        "maximumWidthPixels": 1131.59
+      },
+      {
+        "startSeconds": 64.6,
+        "endSeconds": 69,
+        "text": "about next steps after a repair estimate; only its public title metadata",
+        "lines": [
+          "about next steps after a repair estimate; only its public title metadata"
+        ],
+        "maximumWidthPixels": 956.16
+      },
+      {
+        "startSeconds": 69,
+        "endSeconds": 73.433,
+        "text": "was reviewed, not its footage or speech. What should we check next?",
+        "lines": [
+          "was reviewed, not its footage or speech. What should we check next?"
+        ],
+        "maximumWidthPixels": 956.93
+      },
+      {
+        "startSeconds": 73.833,
+        "endSeconds": 77.067,
+        "text": "Here is the documented point. Progressive documents that a representative asks",
+        "lines": [
+          "Here is the documented point. Progressive documents that a representative asks"
+        ],
+        "maximumWidthPixels": 1126.24
+      },
+      {
+        "startSeconds": 77.067,
+        "endSeconds": 80.3,
+        "text": "whether the customer wants repairs completed or payment, so repair and",
+        "lines": [
+          "whether the customer wants repairs completed or payment, so repair and"
+        ],
+        "maximumWidthPixels": 1028.45
+      },
+      {
+        "startSeconds": 80.3,
+        "endSeconds": 83.567,
+        "text": "payment are distinct choices. Progressive documents total loss as a separate",
+        "lines": [
+          "payment are distinct choices. Progressive documents total loss as a separate"
+        ],
+        "maximumWidthPixels": 1066.85
+      },
+      {
+        "startSeconds": 83.567,
+        "endSeconds": 86.8,
+        "text": "route, generally when the cost to return a vehicle to pre-loss",
+        "lines": [
+          "route, generally when the cost to return a vehicle to pre-loss"
+        ],
+        "maximumWidthPixels": 833.54
+      },
+      {
+        "startSeconds": 86.8,
+        "endSeconds": 90.033,
+        "text": "condition exceeds its value. Progressive notes that some states may apply",
+        "lines": [
+          "condition exceeds its value. Progressive notes that some states may apply"
+        ],
+        "maximumWidthPixels": 1026.47
+      },
+      {
+        "startSeconds": 90.033,
+        "endSeconds": 93,
+        "text": "a percentage threshold for total loss, so this demonstration applies",
+        "lines": [
+          "a percentage threshold for total loss, so this demonstration applies"
+        ],
+        "maximumWidthPixels": 932.16
+      },
+      {
+        "startSeconds": 93,
+        "endSeconds": 95.967,
+        "text": "no universal percentage. Let us connect that to our decision.",
+        "lines": [
+          "no universal percentage. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 842.02
+      },
+      {
+        "startSeconds": 96.333,
+        "endSeconds": 100.033,
+        "text": "I want to understand this first. Progressive documents that its",
+        "lines": [
+          "I want to understand this first. Progressive documents that its"
+        ],
+        "maximumWidthPixels": 852.93
+      },
+      {
+        "startSeconds": 100.033,
+        "endSeconds": 103.733,
+        "text": "representative schedules repairs through a network shop or another shop.",
+        "lines": [
+          "representative schedules repairs through a network shop or another shop."
+        ],
+        "maximumWidthPixels": 1033.73
+      },
+      {
+        "startSeconds": 103.733,
+        "endSeconds": 107.433,
+        "text": "Microsoft documents Power Automate approvals added with a Start and",
+        "lines": [
+          "Microsoft documents Power Automate approvals added with a Start and"
+        ],
+        "maximumWidthPixels": 1007.97
+      },
+      {
+        "startSeconds": 107.433,
+        "endSeconds": 111.133,
+        "text": "wait for an approval action; here they are a proposed",
+        "lines": [
+          "wait for an approval action; here they are a proposed"
+        ],
+        "maximumWidthPixels": 737.86
+      },
+      {
+        "startSeconds": 111.133,
+        "endSeconds": 114.833,
+        "text": "pattern, not a Progressive deployment. What should we check next?",
+        "lines": [
+          "pattern, not a Progressive deployment. What should we check next?"
+        ],
+        "maximumWidthPixels": 943.07
+      },
+      {
+        "startSeconds": 115.233,
+        "endSeconds": 119.2,
+        "text": "Here is the documented point. Progressive documents that additional damage is sometimes",
+        "lines": [
+          "Here is the documented point. Progressive documents that additional damage is sometimes"
+        ],
+        "maximumWidthPixels": 1291.65
+      },
+      {
+        "startSeconds": 119.2,
+        "endSeconds": 123.167,
+        "text": "found during repairs, which is why an estimate can be updated; the",
+        "lines": [
+          "found during repairs, which is why an estimate can be updated; the"
+        ],
+        "maximumWidthPixels": 935.75
+      },
+      {
+        "startSeconds": 123.167,
+        "endSeconds": 127.167,
+        "text": "demonstration uses this to explain versioned approval. Microsoft documents multistage and AI",
+        "lines": [
+          "demonstration uses this to explain versioned approval. Microsoft documents multistage and AI"
+        ],
+        "maximumWidthPixels": 1319.4301
+      },
+      {
+        "startSeconds": 127.167,
+        "endSeconds": 131.133,
+        "text": "approvals in agent flows as preview functionality combining human and AI review,",
+        "lines": [
+          "approvals in agent flows as preview functionality combining human and AI review,"
+        ],
+        "maximumWidthPixels": 1145.67
+      },
+      {
+        "startSeconds": 131.133,
+        "endSeconds": 135.133,
+        "text": "so important decisions stay human-owned. Let us connect that to our decision.",
+        "lines": [
+          "so important decisions stay human-owned. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 1105.15
+      },
+      {
+        "startSeconds": 135.5,
+        "endSeconds": 139.6,
+        "text": "I want to understand this first. Progressive publishes brand guidance describing",
+        "lines": [
+          "I want to understand this first. Progressive publishes brand guidance describing"
+        ],
+        "maximumWidthPixels": 1107.4301
+      },
+      {
+        "startSeconds": 139.6,
+        "endSeconds": 143.733,
+        "text": "blue and white as its primary palette and a customer-commitment voice,",
+        "lines": [
+          "blue and white as its primary palette and a customer-commitment voice,"
+        ],
+        "maximumWidthPixels": 1015.55
+      },
+      {
+        "startSeconds": 143.733,
+        "endSeconds": 147.5,
+        "text": "used here for style only. What should we check next?",
+        "lines": [
+          "used here for style only. What should we check next?"
+        ],
+        "maximumWidthPixels": 729.63
+      },
+      {
+        "startSeconds": 147.9,
+        "endSeconds": 151.4,
+        "text": "Then here is the proposal to evaluate: Agree architectural fit",
+        "lines": [
+          "Then here is the proposal to evaluate: Agree architectural fit"
+        ],
+        "maximumWidthPixels": 831.11
+      },
+      {
+        "startSeconds": 151.4,
+        "endSeconds": 154.567,
+        "text": "and tenant readiness, name engineering and administration owners, and",
+        "lines": [
+          "and tenant readiness, name engineering and administration owners, and"
+        ],
+        "maximumWidthPixels": 1018.37
+      },
+      {
+        "startSeconds": 154.567,
+        "endSeconds": 157.767,
+        "text": "define a shared validation gate for a proposed pilot.",
+        "lines": [
+          "define a shared validation gate for a proposed pilot."
+        ],
+        "maximumWidthPixels": 720.77
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 0.9,
+        "endSeconds": 4.6,
+        "durationSeconds": 3.7
+      },
+      {
+        "startSeconds": 4.7,
+        "endSeconds": 9.1,
+        "durationSeconds": 4.4
+      },
+      {
+        "startSeconds": 9.2,
+        "endSeconds": 12.9,
+        "durationSeconds": 3.7
+      }
+    ],
+    "decodedFrames": 1580,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 0,
+        "endSeconds": 12.9,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "character-story-friction",
+        "startSeconds": 12.9,
+        "endSeconds": 20.233333333333334,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 13.033333333333333,
+            "endSeconds": 19.966666666666665
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-01-stage-1-report",
+        "startSeconds": 20.233333333333334,
+        "endSeconds": 37,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 20.366666666666667,
+            "endSeconds": 36.733333333333334
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-02-stage-2-assign",
+        "startSeconds": 37,
+        "endSeconds": 51.266666666666666,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 37.13333333333333,
+            "endSeconds": 51.03333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-03-stage-3-evidence",
+        "startSeconds": 51.266666666666666,
+        "endSeconds": 73.7,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 51.4,
+            "endSeconds": 73.43333333333334
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-04-stage-4-routes",
+        "startSeconds": 73.7,
+        "endSeconds": 96.2,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 73.83333333333333,
+            "endSeconds": 95.96666666666667
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-05-stage-5-authorize",
+        "startSeconds": 96.2,
+        "endSeconds": 115.1,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 96.33333333333333,
+            "endSeconds": 114.83333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-06-stage-6-supplement",
+        "startSeconds": 115.1,
+        "endSeconds": 135.36666666666667,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 115.23333333333333,
+            "endSeconds": 135.13333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-07-stage-7-close",
+        "startSeconds": 135.36666666666667,
+        "endSeconds": 147.76666666666668,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 135.5,
+            "endSeconds": 147.5
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-outcome",
+        "startSeconds": 147.76666666666668,
+        "endSeconds": 158,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 147.9,
+            "endSeconds": 157.76666666666668
+          }
+        ]
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 0.9,
+        "endSeconds": 4.6,
+        "durationSeconds": 3.7,
+        "disposition": "intentional",
+        "reason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 4.7,
+        "endSeconds": 9.1,
+        "durationSeconds": 4.4,
+        "disposition": "intentional",
+        "reason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 9.2,
+        "endSeconds": 12.9,
+        "durationSeconds": 3.7,
+        "disposition": "intentional",
+        "reason": "Documented off-screen narration over authored illustration"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

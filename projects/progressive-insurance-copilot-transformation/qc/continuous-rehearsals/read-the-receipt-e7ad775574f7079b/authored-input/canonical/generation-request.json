@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "progressive-insurance-copilot-transformation",
+  "name": "Progressive Insurance Copilot Transformation",
+  "kind": "company",
+  "brief": "Bounded editorial revision05 after actual review04: 150–165 measured words per minute, short question headings, concrete SR-17 exception packet, large zero/one/one outcome cards, no unrelated support statistic. Audience-led readback perspective. Preserve official release02 and all originals; native full30fps unpromoted revision with eight formats.",
+  "audience": "Progressive Insurance technical leaders and tenant owners; Microsoft presenter in an executive briefing context",
+  "sources": [
+    "https://www.progressive.com/about/",
+    "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+    "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+    "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+    "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+    "https://www.microsoft.com/en/customers/story/26166-microsoft-microsoft-copilot-studio",
+    "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf"
+  ],
+  "libraryPaths": [],
+  "voiceProfile": "am_eric",
+  "speed": 0.88,
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "mode": "auto",
+  "brandUrl": "https://www.progressive.com/",
+  "distribution": "external"
+}

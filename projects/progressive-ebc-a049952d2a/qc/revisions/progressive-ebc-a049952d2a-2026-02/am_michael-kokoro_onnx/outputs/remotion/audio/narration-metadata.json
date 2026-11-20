@@ -1,0 +1,180 @@
+{
+  "audioCleanup": {
+    "actions": [
+      "speech_dc_highpass",
+      "speech_boundary_fade"
+    ],
+    "after": {
+      "dcOffset": -1.5659676680379597e-11,
+      "highFrequencyRatio8k": 0.0018657856572338895,
+      "rmsDbfs": -27.953837342292474,
+      "spectralFlatness": 1.6200765728577113e-07
+    },
+    "before": {
+      "dcOffset": 1.6825068087200634e-05,
+      "highFrequencyRatio8k": 0.001865488140818346,
+      "rmsDbfs": -27.95324717599952,
+      "spectralFlatness": 1.5285009365600636e-07
+    },
+    "mode": "auto",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "auto"
+    }
+  },
+  "audioFile": "public/assets/progressive-ebc-a049952d2a-content/audio.wav",
+  "audioSha256": "3f355965b2e454744d26203f772d37acb3156b305bd5998b1c6c46ac94246fd3",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "auto"
+  },
+  "contentDigest": "c41e7b471e5d76804f18c053cb41d7fa7e2104d2d4ac2c76577f32548c1de004",
+  "durationSeconds": 40.6,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 8.32,
+    "inputLufs": -24.08,
+    "limitedSampleRatio": 0.0335,
+    "maxLimiterReductionDb": 4.58,
+    "outputLufs": -16.04,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "31471030b608cd4a5758a4d46b1575bd25591f75f2d8e9a98c7e934c50157916",
+  "producer": "scripts/synthesize-audio.py",
+  "producerSha256": "85140d3af81d8462d2bc183ad3062e535f6dcbdfbea931231965983834e19f8b",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 1.6825077432995412e-05,
+    "peak": 0.5359794497489929,
+    "rms": 0.04002779693042623
+  },
+  "requestedDurationSeconds": 100.0,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 6.85,
+      "index": 0,
+      "sceneId": "title",
+      "startSeconds": 0.25,
+      "text": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today."
+    },
+    {
+      "endSeconds": 15.4,
+      "index": 1,
+      "sceneId": "decision",
+      "startSeconds": 7.4,
+      "text": "The recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress."
+    },
+    {
+      "endSeconds": 25.275,
+      "index": 2,
+      "sceneId": "stages",
+      "startSeconds": 15.95,
+      "text": "Stage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision."
+    },
+    {
+      "endSeconds": 34.85,
+      "index": 3,
+      "sceneId": "risk",
+      "startSeconds": 25.825,
+      "text": "Microsoft documents that Copilot memory retains information across conversations. Confirm what is retained first."
+    },
+    {
+      "endSeconds": 40.1,
+      "index": 4,
+      "sceneId": "next",
+      "startSeconds": 35.4,
+      "text": "Name the sponsor, choose the pilot team, and agree the stop rule."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "\u0259p\u0279\u02c8uv \u0250 \u03b8\u0279\u02ccist\u02c8A\u02a4, \u0261\u02c8\u028cv\u0259\u0279nd m\u02c8Ik\u0279\u0259s\u02cc\u0251ft k\u02c8Op\u02ccIl\u0259t p\u02c8Il\u0259t, \u00e6nd n\u02c8Am \u026ats \u02c8On\u0259\u0279 t\u0259d\u02c8A."
+      ],
+      [
+        "\u00f0\u0259 \u0279\u02cc\u025bk\u0259m\u0259nd\u02c8A\u0283\u0259n \u026az j\u02c8\u025bs. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av s\u02c8\u025bz \u00e6t \u026ats h\u02c8\u0251\u0279t \u026az \u0250 d\u02cc\u025bd\u0259k\u02c8A\u0283\u0259n t\u0259 h\u02c8\u025blp\u026a\u014b k\u02c8\u028cst\u0259m\u0259\u0279z m\u02ccAk p\u0279\u02c8\u0251\u0261\u0279\u0259s."
+      ],
+      [
+        "st\u02c8A\u02a4 w\u02c8\u028cn k\u0259nf\u02c8\u025c\u0279mz d\u02c8AT\u0259 sk\u02c8Op. st\u02c8A\u02a4 t\u02c8u \u0279\u02c8\u028cnz w\u02c8\u028cn t\u02c8im w\u026a\u00f0 hj\u02c8um\u0259n \u0279\u0259vj\u02c8u. st\u02c8A\u02a4 \u03b8\u0279\u02c8i \u026az \u0250 sk\u02c8Al \u0254\u0279 st\u02c8\u0251p d\u0259s\u02c8\u026a\u0292\u1d4an."
+      ],
+      [
+        "m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u02c8\u0251kj\u0259m\u0259nts \u00f0\u00e6t k\u02c8Op\u02ccIl\u0259t m\u02c8\u025bm\u0259\u0279i \u0279\u0259t\u02c8Anz \u02cc\u026anf\u0259\u0279m\u02c8A\u0283\u0259n \u0259k\u0279\u02c8\u0254s k\u02cc\u0251nv\u0259\u0279s\u02c8A\u0283\u0259nz. k\u0259nf\u02c8\u025c\u0279m w\u02cc\u028ct \u026az \u0279\u0259t\u02c8And f\u02c8\u025c\u0279st."
+      ],
+      [
+        "n\u02c8Am \u00f0\u0259 sp\u02c8\u0251ns\u0259\u0279, \u02a7\u02c8uz \u00f0\u0259 p\u02c8Il\u0259t t\u02c8im, \u00e6nd \u0259\u0261\u0279\u02c8i \u00f0\u0259 st\u02c8\u0251p \u0279\u02c8ul."
+      ]
+    ],
+    "phonemesSha256": "c53c451a83bd33ca9987c06ff47a9349b4a57a8c14cae464aaca159c0c577ac3",
+    "phonemizer": "misaki",
+    "profileId": "am_michael",
+    "speed": 1,
+    "spokenSegments": [
+      "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.",
+      "The recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.",
+      "Stage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.",
+      "Microsoft documents that Copilot memory retains information across conversations. Confirm what is retained first.",
+      "Name the sponsor, choose the pilot team, and agree the stop rule."
+    ],
+    "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+  },
+  "voiceProfile": {
+    "id": "am_michael",
+    "language": "a",
+    "name": "Michael",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 1
+  }
+}

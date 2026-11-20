@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "plans": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "inputDigests": {
+        "content": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+        "renderSpec": "5217ab611cd125c4bf10b32cbcd975dedd63a94719776821aa12bbbc1d515353",
+        "approval": "1fa22fd088efbdf1528aae71998172a2fe2941026f2e39ee28ecaecc54c99a26",
+        "generationSpec": "4e02e43cdce0f7732eebc62a7ba886245a8a5e45d0b9c3f9b28e6a5167e199c5",
+        "narrative": null
+      },
+      "sceneOrder": [
+        "classic-source-01-narration",
+        "classic-source-02-arrival",
+        "classic-source-03-identity-check",
+        "classic-source-04-review",
+        "classic-source-05-exception",
+        "classic-source-06-watch",
+        "classic-source-07-rehearsal"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-classic-pass-through-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "160d0534c8200331aea9af8eb9e6862b1a30855cbeb5b664805ac32792d94c98"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "2569f0e8395aee30b6ba9fe2fe4d90a7e5fac6aaca3b01eafd4d876b4082fa7c"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "classic-source-01-narration",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "48f85d61c091d756f6ab9348753414ac670e339c59d8a91f1ea660af9dae9829"
+        },
+        {
+          "id": "classic-source-02-arrival",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "37f1a90d9ab3ff14761b26794fa4f635baa8db4c73efe7c973b8e6b4f0027ba3"
+        },
+        {
+          "id": "classic-source-03-identity-check",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "203bed893251e5841075c46465ff6a630d41432a3a0e946eca864715cc65ac6f"
+        },
+        {
+          "id": "classic-source-04-review",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "984564ac419311607ca23d4709021aaa5dc602615ca05ae03634f236645036b0"
+        },
+        {
+          "id": "classic-source-05-exception",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9dbe1be14df18d389aae88200dc2a7c1ce4c71fa058e2784b3c8b91e40c9fb64"
+        },
+        {
+          "id": "classic-source-06-watch",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "4df763a6c12fdc6361f201311e8cb9156c4da57bb6a22d3db91d0953c6343891"
+        },
+        {
+          "id": "classic-source-07-rehearsal",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9be692666d9627e3089e5f0a8ee381dc0698727cd17ce4c72f6c4e7cf1232c8c"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "inputDigests": {
+        "content": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+        "renderSpec": "5217ab611cd125c4bf10b32cbcd975dedd63a94719776821aa12bbbc1d515353",
+        "approval": "1fa22fd088efbdf1528aae71998172a2fe2941026f2e39ee28ecaecc54c99a26",
+        "generationSpec": "4e02e43cdce0f7732eebc62a7ba886245a8a5e45d0b9c3f9b28e6a5167e199c5",
+        "narrative": "1d91a293888c36e78ad045a866638472726b30592cd31f97dc0b95a4dd7a3f60"
+      },
+      "sceneOrder": [
+        "character-story-setup",
+        "character-story-friction",
+        "character-story-01-arrival",
+        "character-story-02-identity-check",
+        "character-story-03-review",
+        "character-story-04-exception",
+        "character-story-05-watch",
+        "character-story-06-rehearsal",
+        "character-story-outcome"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-character-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "160d0534c8200331aea9af8eb9e6862b1a30855cbeb5b664805ac32792d94c98"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "2569f0e8395aee30b6ba9fe2fe4d90a7e5fac6aaca3b01eafd4d876b4082fa7c"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "character-story-setup",
+          "dependsOn": [
+            "character-narrator",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "3cc94265486ca1b7bc6cf91d5544a4f3c79ad0d4eb7a6101548631c75ee3b6b1"
+        },
+        {
+          "id": "character-story-friction",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "88284c19a81bb2560921dc55e07a177b865bc4d0729396aba3756d0cbb0a4aba"
+        },
+        {
+          "id": "character-story-01-arrival",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "94eabbf6a01306c442cea2afd149836330f9c71e0ca3634ac13f03d59aa3de36"
+        },
+        {
+          "id": "character-story-02-identity-check",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "813b30a6beeaf88edcae2cb3d5cefdd807ce1c4fdda64065cdc3b8b2ec245744"
+        },
+        {
+          "id": "character-story-03-review",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "cd317049f6f42a7b79c5d7b1ebb59fd53effafc9701afb447336784b16d2379b"
+        },
+        {
+          "id": "character-story-04-exception",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "f1b84ea8dd5336dd953c4200b088c88b8998d7fcb2cd8f8b3c1e6e5b86613330"
+        },
+        {
+          "id": "character-story-05-watch",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "465f02155a458b631184073b74dd29d5099c83be05172e22985209dd7652f5bd"
+        },
+        {
+          "id": "character-story-06-rehearsal",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "ee376d835c7f487af72fbb6e6131713fc4804c2aad3363e617daf299215a872a"
+        },
+        {
+          "id": "character-story-outcome",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "641c8c9026c81dd280009f1327213a04277b5d1b2299a93571b2b334a4ce99c4"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "inputDigests": {
+        "content": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+        "renderSpec": "5217ab611cd125c4bf10b32cbcd975dedd63a94719776821aa12bbbc1d515353",
+        "approval": "1fa22fd088efbdf1528aae71998172a2fe2941026f2e39ee28ecaecc54c99a26",
+        "generationSpec": "4e02e43cdce0f7732eebc62a7ba886245a8a5e45d0b9c3f9b28e6a5167e199c5",
+        "narrative": "1d91a293888c36e78ad045a866638472726b30592cd31f97dc0b95a4dd7a3f60"
+      },
+      "sceneOrder": [
+        "hybrid-hybrid-decision-opener",
+        "hybrid-hybrid-card-01-claim-direction",
+        "hybrid-hybrid-card-02-claim-controls",
+        "hybrid-hybrid-card-03-claim-event",
+        "hybrid-hybrid-card-04-claim-identity",
+        "hybrid-hybrid-card-05-claim-channels",
+        "hybrid-hybrid-card-06-claim-handoff",
+        "hybrid-hybrid-card-07-claim-abn",
+        "hybrid-hybrid-card-08-claim-support",
+        "hybrid-hybrid-cast-payoff"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-hybrid-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "160d0534c8200331aea9af8eb9e6862b1a30855cbeb5b664805ac32792d94c98"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "2569f0e8395aee30b6ba9fe2fe4d90a7e5fac6aaca3b01eafd4d876b4082fa7c"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "hybrid-hybrid-decision-opener",
+          "dependsOn": [
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "4aa7594469942749c63c46f0ca0a94f254dd1129b8a0ad500495ec01629bd6e1"
+        },
+        {
+          "id": "hybrid-hybrid-card-01-claim-direction",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "3d00d0eb6a363c698d4c3d40d2ca32f42c9e7f5a53ca1beb09b6a98166144a32"
+        },
+        {
+          "id": "hybrid-hybrid-card-02-claim-controls",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "11b6c87b9400e2c2ca670d5d9a32f3371494b515cdf202a5570233c36875ef06"
+        },
+        {
+          "id": "hybrid-hybrid-card-03-claim-event",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "b0623ce2d7d4fd8a626e41b1ba36b143450a4e210c0ddd900794fa78d3fa109a"
+        },
+        {
+          "id": "hybrid-hybrid-card-04-claim-identity",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "383cfc28f7ae31dd2490c4b670a11ad25b7144054733ceefc5da4840e06db794"
+        },
+        {
+          "id": "hybrid-hybrid-card-05-claim-channels",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "ed3e85201c95b06d237e6b2039ac3d7311e1170a406e14d1a26e26900b35ac33"
+        },
+        {
+          "id": "hybrid-hybrid-card-06-claim-handoff",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "11fc1c138b9f825d8fd19779be4a6135b9dea18d26f98c51f6cdf43afc63381b"
+        },
+        {
+          "id": "hybrid-hybrid-card-07-claim-abn",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "ed76d521a262e73258515e4e89f698d88500796f0f2602c7bebdff88137ce065"
+        },
+        {
+          "id": "hybrid-hybrid-card-08-claim-support",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7303d13b7b8dc7cb6de4f1cdb65e34a1cdde5032ddf5f47f0518f6a274069e50"
+        },
+        {
+          "id": "hybrid-hybrid-cast-payoff",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "44e8628062d9d2c63d39f9e7fe2c5d45b86bc245c140396050bbfd889e15d48e"
+        }
+      ],
+      "status": "review"
+    }
+  ]
+}

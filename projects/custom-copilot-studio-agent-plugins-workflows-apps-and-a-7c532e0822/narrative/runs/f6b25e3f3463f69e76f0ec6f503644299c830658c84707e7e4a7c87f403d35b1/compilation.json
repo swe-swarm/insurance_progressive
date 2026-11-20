@@ -1,0 +1,2804 @@
+{
+  "generationSpec": {
+    "schemaVersion": "1.0.0",
+    "narrativeVariants": {
+      "enabled": true,
+      "mode": "all",
+      "stylePreset": "deadpan-corporate",
+      "reviewRequired": true,
+      "demoPolicy": "authentic-only",
+      "durationTargetSeconds": 30,
+      "characterPackId": "a2swe-original-office-v1",
+      "cast": [
+        {
+          "characterId": "narrator",
+          "designAssetId": null,
+          "designOrigin": "original",
+          "name": "Narrator",
+          "role": "narrator",
+          "voiceProfileId": "af_heart",
+          "wardrobeLabel": "Narrator"
+        },
+        {
+          "characterId": "rae",
+          "designAssetId": null,
+          "designOrigin": "original",
+          "name": "Rae",
+          "role": "lead",
+          "voiceProfileId": "af_sarah",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "designAssetId": null,
+          "designOrigin": "original",
+          "name": "Quinn",
+          "role": "guide",
+          "voiceProfileId": "am_eric",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "speech": {
+        "provider": "kokoro_onnx",
+        "roleVoices": [
+          {
+            "speakerId": "narrator",
+            "voiceProfileId": "af_heart"
+          },
+          {
+            "speakerId": "rae",
+            "voiceProfileId": "af_sarah"
+          },
+          {
+            "speakerId": "quinn",
+            "voiceProfileId": "am_eric"
+          }
+        ],
+        "voiceClone": false
+      },
+      "storyboardStyle": "cutout-office",
+      "tone": "deadpan-corporate"
+    }
+  },
+  "narrative": {
+    "schemaVersion": "1.0.0",
+    "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+    "evidenceSnapshotDigest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883",
+    "audience": "Executive decision-makers",
+    "storyArc": {
+      "setup": "An illustrated conversation for Executive decision-makers. Rae has a question.",
+      "friction": "Before we decide, let me ask: Which measurable business outcome justifies a decision now?",
+      "intervention": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+      "outcome": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed."
+    },
+    "claimRefs": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+    ],
+    "characters": [
+      {
+        "characterId": "narrator",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Narrator",
+        "role": "narrator",
+        "voiceProfileId": "af_heart",
+        "wardrobeLabel": "Narrator"
+      },
+      {
+        "characterId": "rae",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Rae",
+        "role": "lead",
+        "voiceProfileId": "af_sarah",
+        "wardrobeLabel": "Team"
+      },
+      {
+        "characterId": "quinn",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Quinn",
+        "role": "guide",
+        "voiceProfileId": "am_eric",
+        "wardrobeLabel": "Guide"
+      }
+    ],
+    "beats": [
+      {
+        "beatId": "story-setup",
+        "kind": "setup",
+        "text": "An illustrated conversation for Executive decision-makers. Rae has a question.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "evidenceRefs": [
+          "ev-apps-preview",
+          "ev-autonomous",
+          "ev-connectors",
+          "ev-flows",
+          "ev-hitl",
+          "ev-prog-claims",
+          "ev-prog-products",
+          "ev-publish",
+          "ev-what"
+        ],
+        "characterIds": [
+          "rae"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+      },
+      {
+        "beatId": "story-friction",
+        "kind": "friction",
+        "text": "Before we decide, let me ask: Which measurable business outcome justifies a decision now?",
+        "speakerId": "rae",
+        "claimRefs": [],
+        "evidenceRefs": [],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Fictional dialogue used to frame the decision."
+      },
+      {
+        "beatId": "story-01-decision",
+        "kind": "intervention",
+        "text": "I want to understand this first. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "c1",
+          "c5"
+        ],
+        "evidenceRefs": [
+          "ev-prog-claims",
+          "ev-prog-products",
+          "ev-publish",
+          "ev-what"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "decision",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-02-building-blocks",
+        "kind": "evidence",
+        "text": "Here is the documented point. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "c2",
+          "c3",
+          "c4"
+        ],
+        "evidenceRefs": [
+          "ev-apps-preview",
+          "ev-autonomous",
+          "ev-connectors",
+          "ev-flows",
+          "ev-hitl"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "building-blocks",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-03-risks-evidence",
+        "kind": "evidence",
+        "text": "I want to understand this first. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "c3",
+          "c4"
+        ],
+        "evidenceRefs": [
+          "ev-apps-preview",
+          "ev-autonomous",
+          "ev-hitl"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "risks-evidence",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-04-next-action",
+        "kind": "evidence",
+        "text": "Here is the documented point. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "c1",
+          "c3"
+        ],
+        "evidenceRefs": [
+          "ev-autonomous",
+          "ev-hitl",
+          "ev-publish",
+          "ev-what"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "next-action",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-outcome",
+        "kind": "outcome",
+        "text": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "evidenceRefs": [
+          "ev-apps-preview",
+          "ev-autonomous",
+          "ev-connectors",
+          "ev-flows",
+          "ev-hitl",
+          "ev-prog-claims",
+          "ev-prog-products",
+          "ev-publish",
+          "ev-what"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Proposed decision, not a claim of achieved results."
+      }
+    ],
+    "variantBeats": {
+      "character": [
+        {
+          "beatId": "story-setup",
+          "kind": "setup",
+          "text": "An illustrated conversation for Executive decision-makers. Rae has a question.",
+          "speakerId": "narrator",
+          "claimRefs": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview",
+            "ev-autonomous",
+            "ev-connectors",
+            "ev-flows",
+            "ev-hitl",
+            "ev-prog-claims",
+            "ev-prog-products",
+            "ev-publish",
+            "ev-what"
+          ],
+          "characterIds": [
+            "rae"
+          ],
+          "sourceSectionId": null,
+          "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+        },
+        {
+          "beatId": "story-friction",
+          "kind": "friction",
+          "text": "Before we decide, let me ask: Which measurable business outcome justifies a decision now?",
+          "speakerId": "rae",
+          "claimRefs": [],
+          "evidenceRefs": [],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": null,
+          "disclosure": "Fictional dialogue used to frame the decision."
+        },
+        {
+          "beatId": "story-01-decision",
+          "kind": "intervention",
+          "text": "I want to understand this first. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate. What should we check next?",
+          "speakerId": "rae",
+          "claimRefs": [
+            "c1",
+            "c5"
+          ],
+          "evidenceRefs": [
+            "ev-prog-claims",
+            "ev-prog-products",
+            "ev-publish",
+            "ev-what"
+          ],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": "decision",
+          "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+        },
+        {
+          "beatId": "story-02-building-blocks",
+          "kind": "evidence",
+          "text": "Here is the documented point. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. Let us connect that to our decision.",
+          "speakerId": "quinn",
+          "claimRefs": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview",
+            "ev-autonomous",
+            "ev-connectors",
+            "ev-flows",
+            "ev-hitl"
+          ],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": "building-blocks",
+          "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+        },
+        {
+          "beatId": "story-03-risks-evidence",
+          "kind": "evidence",
+          "text": "I want to understand this first. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. What should we check next?",
+          "speakerId": "rae",
+          "claimRefs": [
+            "c3",
+            "c4"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview",
+            "ev-autonomous",
+            "ev-hitl"
+          ],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": "risks-evidence",
+          "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+        },
+        {
+          "beatId": "story-04-next-action",
+          "kind": "evidence",
+          "text": "Here is the documented point. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. Let us connect that to our decision.",
+          "speakerId": "quinn",
+          "claimRefs": [
+            "c1",
+            "c3"
+          ],
+          "evidenceRefs": [
+            "ev-autonomous",
+            "ev-hitl",
+            "ev-publish",
+            "ev-what"
+          ],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": "next-action",
+          "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+        },
+        {
+          "beatId": "story-outcome",
+          "kind": "outcome",
+          "text": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+          "speakerId": "quinn",
+          "claimRefs": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview",
+            "ev-autonomous",
+            "ev-connectors",
+            "ev-flows",
+            "ev-hitl",
+            "ev-prog-claims",
+            "ev-prog-products",
+            "ev-publish",
+            "ev-what"
+          ],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": null,
+          "disclosure": "Proposed decision, not a claim of achieved results."
+        }
+      ],
+      "hybrid": [
+        {
+          "beatId": "hybrid-decision-opener",
+          "kind": "setup",
+          "text": "Decision under review: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed. First, let us examine the evidence.",
+          "speakerId": "rae",
+          "claimRefs": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview",
+            "ev-autonomous",
+            "ev-connectors",
+            "ev-flows",
+            "ev-hitl",
+            "ev-prog-claims",
+            "ev-prog-products",
+            "ev-publish",
+            "ev-what"
+          ],
+          "characterIds": [
+            "rae"
+          ],
+          "sourceSectionId": null,
+          "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result."
+        },
+        {
+          "beatId": "hybrid-card-01-c1",
+          "kind": "evidence",
+          "text": "Evidence 1. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "speakerId": "narrator",
+          "claimRefs": [
+            "c1"
+          ],
+          "evidenceRefs": [
+            "ev-what",
+            "ev-publish"
+          ],
+          "characterIds": [],
+          "sourceSectionId": "decision",
+          "disclosure": null
+        },
+        {
+          "beatId": "hybrid-card-02-c2",
+          "kind": "evidence",
+          "text": "Evidence 2. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "speakerId": "narrator",
+          "claimRefs": [
+            "c2"
+          ],
+          "evidenceRefs": [
+            "ev-connectors",
+            "ev-flows"
+          ],
+          "characterIds": [],
+          "sourceSectionId": "building-blocks",
+          "disclosure": null
+        },
+        {
+          "beatId": "hybrid-card-03-c3",
+          "kind": "evidence",
+          "text": "Evidence 3. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "speakerId": "narrator",
+          "claimRefs": [
+            "c3"
+          ],
+          "evidenceRefs": [
+            "ev-autonomous",
+            "ev-hitl"
+          ],
+          "characterIds": [],
+          "sourceSectionId": "building-blocks",
+          "disclosure": null
+        },
+        {
+          "beatId": "hybrid-card-04-c4",
+          "kind": "evidence",
+          "text": "Evidence 4. The app creation experience in Copilot Studio is documented as being in preview.",
+          "speakerId": "narrator",
+          "claimRefs": [
+            "c4"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview"
+          ],
+          "characterIds": [],
+          "sourceSectionId": "building-blocks",
+          "disclosure": null
+        },
+        {
+          "beatId": "hybrid-card-05-c5",
+          "kind": "evidence",
+          "text": "Evidence 5. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "speakerId": "narrator",
+          "claimRefs": [
+            "c5"
+          ],
+          "evidenceRefs": [
+            "ev-prog-products",
+            "ev-prog-claims"
+          ],
+          "characterIds": [],
+          "sourceSectionId": "decision",
+          "disclosure": null
+        },
+        {
+          "beatId": "hybrid-cast-payoff",
+          "kind": "outcome",
+          "text": "The evidence is on the table. A question for this audience: Evaluate value, exposure and time to outcome against the cited facts. We are reviewing a proposal, not promising results.",
+          "speakerId": "quinn",
+          "claimRefs": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "evidenceRefs": [
+            "ev-apps-preview",
+            "ev-autonomous",
+            "ev-connectors",
+            "ev-flows",
+            "ev-hitl",
+            "ev-prog-claims",
+            "ev-prog-products",
+            "ev-publish",
+            "ev-what"
+          ],
+          "characterIds": [
+            "rae",
+            "quinn"
+          ],
+          "sourceSectionId": null,
+          "disclosure": "Original fictional payoff and audience questions; no additional factual claims."
+        }
+      ]
+    },
+    "tone": "deadpan-corporate",
+    "sourceRefs": [
+      {
+        "evidenceId": "ev-what",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-publish",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-connectors",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-autonomous",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-hitl",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-apps-preview",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-flows",
+        "sourceTitle": "Copilot Studio overview",
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "retrievedAt": "2026-11-20T03:06:14.416Z"
+      },
+      {
+        "evidenceId": "ev-prog-products",
+        "sourceTitle": "Investor Relations | Progressive",
+        "url": "https://investors.progressive.com/",
+        "retrievedAt": "2026-11-20T03:06:15.048Z"
+      },
+      {
+        "evidenceId": "ev-prog-claims",
+        "sourceTitle": "Investor Relations | Progressive",
+        "url": "https://investors.progressive.com/",
+        "retrievedAt": "2026-11-20T03:06:15.048Z"
+      }
+    ],
+    "demoTrack": [],
+    "disclosures": [
+      "Fictional dialogue used to frame the decision.",
+      "No authentic demo supplied. Illustrated scenario — not product UI.",
+      "Original fictional payoff and audience questions; no additional factual claims.",
+      "Original illustrated scenario; not a claim of observed customer behavior.",
+      "Original illustrated setup; the decision is proposed, not an achieved result.",
+      "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "Proposed decision, not a claim of achieved results."
+    ],
+    "assetRefs": []
+  },
+  "scenes": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-01-narration",
+      "beatId": "source-01-narration",
+      "startFrame": 0,
+      "durationFrames": 96,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "fade",
+      "label": "evidence",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-02-decision",
+      "beatId": "source-02-decision",
+      "startFrame": 96,
+      "durationFrames": 233,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-03-building-blocks",
+      "beatId": "source-03-building-blocks",
+      "startFrame": 329,
+      "durationFrames": 229,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-04-risks-evidence",
+      "beatId": "source-04-risks-evidence",
+      "startFrame": 558,
+      "durationFrames": 185,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "3. Risks and the evidence to require",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-05-next-action",
+      "beatId": "source-05-next-action",
+      "startFrame": 743,
+      "durationFrames": 157,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c3"
+      ],
+      "transition": "cut",
+      "label": "4. Next executive action",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-setup",
+      "beatId": "story-setup",
+      "startFrame": 0,
+      "durationFrames": 27,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "fade",
+      "label": "setup",
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-friction",
+      "beatId": "story-friction",
+      "startFrame": 27,
+      "durationFrames": 38,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "think",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "think",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "friction",
+      "disclosure": "Fictional dialogue used to frame the decision."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-01-decision",
+      "beatId": "story-01-decision",
+      "startFrame": 65,
+      "durationFrames": 194,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-02-building-blocks",
+      "beatId": "story-02-building-blocks",
+      "startFrame": 259,
+      "durationFrames": 205,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-03-risks-evidence",
+      "beatId": "story-03-risks-evidence",
+      "startFrame": 464,
+      "durationFrames": 140,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "3. Risks and the evidence to require",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-04-next-action",
+      "beatId": "story-04-next-action",
+      "startFrame": 604,
+      "durationFrames": 200,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c3"
+      ],
+      "transition": "cut",
+      "label": "4. Next executive action",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-outcome",
+      "beatId": "story-outcome",
+      "startFrame": 804,
+      "durationFrames": 96,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "outcome",
+      "disclosure": "Proposed decision, not a claim of achieved results."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "beatId": "hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 160,
+      "shotType": "hybrid",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "fade",
+      "label": "setup",
+      "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-01-c1",
+      "beatId": "hybrid-card-01-c1",
+      "startFrame": 160,
+      "durationFrames": 160,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-what",
+        "ev-publish"
+      ],
+      "overlayRefs": [
+        "c1"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-02-c2",
+      "beatId": "hybrid-card-02-c2",
+      "startFrame": 320,
+      "durationFrames": 112,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-connectors",
+        "ev-flows"
+      ],
+      "overlayRefs": [
+        "c2"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-03-c3",
+      "beatId": "hybrid-card-03-c3",
+      "startFrame": 432,
+      "durationFrames": 134,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c3"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-04-c4",
+      "beatId": "hybrid-card-04-c4",
+      "startFrame": 566,
+      "durationFrames": 67,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview"
+      ],
+      "overlayRefs": [
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-05-c5",
+      "beatId": "hybrid-card-05-c5",
+      "startFrame": 633,
+      "durationFrames": 129,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-prog-products",
+        "ev-prog-claims"
+      ],
+      "overlayRefs": [
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "beatId": "hybrid-cast-payoff",
+      "startFrame": 762,
+      "durationFrames": 138,
+      "shotType": "hybrid",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "outcome",
+      "disclosure": "Original fictional payoff and audience questions; no additional factual claims."
+    }
+  ],
+  "performances": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-01-narration-utterance",
+      "sceneId": "classic-source-01-narration",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "startFrame": 0,
+      "durationFrames": 96,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-02-decision-utterance",
+      "sceneId": "classic-source-02-decision",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "startFrame": 96,
+      "durationFrames": 233,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-03-building-blocks-utterance",
+      "sceneId": "classic-source-03-building-blocks",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "startFrame": 329,
+      "durationFrames": 229,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-04-risks-evidence-utterance",
+      "sceneId": "classic-source-04-risks-evidence",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "startFrame": 558,
+      "durationFrames": 185,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-hitl"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-05-next-action-utterance",
+      "sceneId": "classic-source-05-next-action",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "startFrame": 743,
+      "durationFrames": 157,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-setup-utterance",
+      "sceneId": "character-story-setup",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "An illustrated conversation for Executive decision-makers. Rae has a question.",
+      "startFrame": 0,
+      "durationFrames": 27,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-friction-utterance",
+      "sceneId": "character-story-friction",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Before we decide, let me ask: Which measurable business outcome justifies a decision now?",
+      "startFrame": 27,
+      "durationFrames": 38,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-01-decision-utterance",
+      "sceneId": "character-story-01-decision",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate. What should we check next?",
+      "startFrame": 65,
+      "durationFrames": 194,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-02-building-blocks-utterance",
+      "sceneId": "character-story-02-building-blocks",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. Let us connect that to our decision.",
+      "startFrame": 259,
+      "durationFrames": 205,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-03-risks-evidence-utterance",
+      "sceneId": "character-story-03-risks-evidence",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. What should we check next?",
+      "startFrame": 464,
+      "durationFrames": 140,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-hitl"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-04-next-action-utterance",
+      "sceneId": "character-story-04-next-action",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. Let us connect that to our decision.",
+      "startFrame": 604,
+      "durationFrames": 200,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-outcome-utterance",
+      "sceneId": "character-story-outcome",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 804,
+      "durationFrames": 96,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Decision under review: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed. First, let us examine the evidence.",
+      "startFrame": 0,
+      "durationFrames": 160,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-01-c1-utterance",
+      "sceneId": "hybrid-hybrid-card-01-c1",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 1. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+      "startFrame": 160,
+      "durationFrames": 160,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-what",
+        "ev-publish"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-02-c2-utterance",
+      "sceneId": "hybrid-hybrid-card-02-c2",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 2. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+      "startFrame": 320,
+      "durationFrames": 112,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-connectors",
+        "ev-flows"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-03-c3-utterance",
+      "sceneId": "hybrid-hybrid-card-03-c3",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 3. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+      "startFrame": 432,
+      "durationFrames": 134,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-04-c4-utterance",
+      "sceneId": "hybrid-hybrid-card-04-c4",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 4. The app creation experience in Copilot Studio is documented as being in preview.",
+      "startFrame": 566,
+      "durationFrames": 67,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-05-c5-utterance",
+      "sceneId": "hybrid-hybrid-card-05-c5",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 5. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+      "startFrame": 633,
+      "durationFrames": 129,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-prog-products",
+        "ev-prog-claims"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "The evidence is on the table. A question for this audience: Evaluate value, exposure and time to outcome against the cited facts. We are reviewing a proposal, not promising results.",
+      "startFrame": 762,
+      "durationFrames": 138,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    }
+  ],
+  "variantPlans": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "inputDigests": {
+        "content": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+        "renderSpec": "c4c371c3740fef773fea8c02f776f54f84b481fb6490e7cd7519fd332964a6c8",
+        "approval": "c46e4d497cafdbe1b2d6145fe6203c8937dc680b25151badcc59d6b209bd7619",
+        "generationSpec": "4a9b65166b6e1653955abcca76e1611354e38c7e35ea9ba89e72b81c66607db6",
+        "narrative": null
+      },
+      "sceneOrder": [
+        "classic-source-01-narration",
+        "classic-source-02-decision",
+        "classic-source-03-building-blocks",
+        "classic-source-04-risks-evidence",
+        "classic-source-05-next-action"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-classic-pass-through-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "5fde9269bf6e8eab99944e722ff53941eb9cdb7ad26c99ca67b5e1ce907d1cf4"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "classic-source-01-narration",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "c75436e21fa9906e6861da9146acf3c24a3d8f175e08b0bcc6be9ab23f3257d8"
+        },
+        {
+          "id": "classic-source-02-decision",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9112cb27bcaaa90d039707549379fd735b70ef973b0311a5eeb0cb22b83501ad"
+        },
+        {
+          "id": "classic-source-03-building-blocks",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "37e04584ca80b45aea5fca311914c248c1500743e93cd47cca4f82be808a9ce8"
+        },
+        {
+          "id": "classic-source-04-risks-evidence",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9dbaca476890b285adba3aafccb384dd2517b29ad91fa8cdbc002ba765a98c00"
+        },
+        {
+          "id": "classic-source-05-next-action",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "372721bbe6b49bcd1ac09573409cd243d0daaa1bdec79b1a5228d41603da701d"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "inputDigests": {
+        "content": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+        "renderSpec": "c4c371c3740fef773fea8c02f776f54f84b481fb6490e7cd7519fd332964a6c8",
+        "approval": "c46e4d497cafdbe1b2d6145fe6203c8937dc680b25151badcc59d6b209bd7619",
+        "generationSpec": "4a9b65166b6e1653955abcca76e1611354e38c7e35ea9ba89e72b81c66607db6",
+        "narrative": "3519187a5a57b58647d03fdbf77f55b20b9301a90f4a37acc6d22e9f72910d4a"
+      },
+      "sceneOrder": [
+        "character-story-setup",
+        "character-story-friction",
+        "character-story-01-decision",
+        "character-story-02-building-blocks",
+        "character-story-03-risks-evidence",
+        "character-story-04-next-action",
+        "character-story-outcome"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-character-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "5fde9269bf6e8eab99944e722ff53941eb9cdb7ad26c99ca67b5e1ce907d1cf4"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "character-story-setup",
+          "dependsOn": [
+            "character-narrator",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7c87caa9ad5bc7f00ee31b1674a8487f9803ab60c0bacfc25964af2ba839f6dd"
+        },
+        {
+          "id": "character-story-friction",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "cdafec84f030d8d4c2600b8623e41bfcf1788e1181ecd8b24d476413fb8322a5"
+        },
+        {
+          "id": "character-story-01-decision",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "d9074db9c2426b6fb96c2dfccce8a4ff8634f1ca74858bbb6fd0f81fa7730cdb"
+        },
+        {
+          "id": "character-story-02-building-blocks",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "2850c7bdf410a6984baaaa0cc2775a6e5d147ba3e87c7033f82cbacc5c890814"
+        },
+        {
+          "id": "character-story-03-risks-evidence",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "544bd42ea8a2b5213920c27f899976d982445d4f2167e37cb7137a97b6c7a6fb"
+        },
+        {
+          "id": "character-story-04-next-action",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7237656079ab6db816d51a0326df20dc3989c255241964396eb7377d0e0c36b3"
+        },
+        {
+          "id": "character-story-outcome",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "086ab23b5adeba18b06325b8322df6925102158a00105e6de6d320079cd43144"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "inputDigests": {
+        "content": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+        "renderSpec": "c4c371c3740fef773fea8c02f776f54f84b481fb6490e7cd7519fd332964a6c8",
+        "approval": "c46e4d497cafdbe1b2d6145fe6203c8937dc680b25151badcc59d6b209bd7619",
+        "generationSpec": "4a9b65166b6e1653955abcca76e1611354e38c7e35ea9ba89e72b81c66607db6",
+        "narrative": "3519187a5a57b58647d03fdbf77f55b20b9301a90f4a37acc6d22e9f72910d4a"
+      },
+      "sceneOrder": [
+        "hybrid-hybrid-decision-opener",
+        "hybrid-hybrid-card-01-c1",
+        "hybrid-hybrid-card-02-c2",
+        "hybrid-hybrid-card-03-c3",
+        "hybrid-hybrid-card-04-c4",
+        "hybrid-hybrid-card-05-c5",
+        "hybrid-hybrid-cast-payoff"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-hybrid-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "3d51f380a52272ee0b930eaceb7a5d0dc228711aa2c273975739adfee5272883"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "5fde9269bf6e8eab99944e722ff53941eb9cdb7ad26c99ca67b5e1ce907d1cf4"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "e7f4edf3f954d56f55107bfc3bd2168341ad1a6268e0f4fb9b6ea2b6ef3c2fc4"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "48ec6cc3ea3cccb26d5d019dab57c1d3985e1d2960e9aef08cbde9ca0fe2389e"
+        },
+        {
+          "id": "hybrid-hybrid-decision-opener",
+          "dependsOn": [
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "5447f43b5264161836ea1224d3104c45497ea0c5c7412dcf56ec5847ec846857"
+        },
+        {
+          "id": "hybrid-hybrid-card-01-c1",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "0be2da2c488ca621ae10b13f18336940633668c6c790f29d06c038c2bfec3251"
+        },
+        {
+          "id": "hybrid-hybrid-card-02-c2",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "e11be6f268676c79e6509703c7acab266bc79fa2c924f234686d6dbd6abdf003"
+        },
+        {
+          "id": "hybrid-hybrid-card-03-c3",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "0c2b16f42b838b634abb6213fc29cce2e15b759ba1c2b85bf8212c3f86debb7e"
+        },
+        {
+          "id": "hybrid-hybrid-card-04-c4",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "cc9b228a940b78952f7a939c56c583177764f70ad82e7b07be1e896f14abc5e1"
+        },
+        {
+          "id": "hybrid-hybrid-card-05-c5",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "fb378dab0ddc6c2b3f2129103a4e108364bc25a3a83d46a5e72bb0d2f3d80927"
+        },
+        {
+          "id": "hybrid-hybrid-cast-payoff",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "d194edfb84b240783661ab3aa9fcf940552a477768344b313339adbd5050f4bb"
+        }
+      ],
+      "status": "review"
+    }
+  ],
+  "variants": {
+    "classic": {
+      "schemaVersion": "1.0.0",
+      "contentId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+      "domainDigest": "7a0638887c2cc85a5e6cfae4af516dbf894d36cde27f3fd7aaf4d2a3c83dd270",
+      "title": "Progressive: approve a bounded Copilot Studio agent pilot",
+      "audience": "Executive decision-makers",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "language": "en",
+      "summary": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "claims": [
+        {
+          "claimId": "c1",
+          "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "evidenceIds": [
+            "ev-what",
+            "ev-publish"
+          ]
+        },
+        {
+          "claimId": "c2",
+          "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "evidenceIds": [
+            "ev-connectors",
+            "ev-flows"
+          ]
+        },
+        {
+          "claimId": "c3",
+          "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "evidenceIds": [
+            "ev-autonomous",
+            "ev-hitl"
+          ]
+        },
+        {
+          "claimId": "c4",
+          "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+          "evidenceIds": [
+            "ev-apps-preview"
+          ]
+        },
+        {
+          "claimId": "c5",
+          "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "evidenceIds": [
+            "ev-prog-products",
+            "ev-prog-claims"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-what",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-publish",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-connectors",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-apps-preview",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-flows",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-prog-products",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/",
+          "retrievedAt": "2026-11-20T03:06:15.048Z"
+        },
+        {
+          "evidenceId": "ev-prog-claims",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/",
+          "retrievedAt": "2026-11-20T03:06:15.048Z"
+        }
+      ],
+      "assets": [],
+      "sections": [
+        {
+          "sectionId": "decision",
+          "title": "1. The decision: one bounded pilot",
+          "body": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+          "claimIds": [
+            "c1",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Evidence: Microsoft Learn Copilot Studio overview and Progressive site, retrieved 2026-11-20. The selection of a single process, sponsor and ceiling is a recommendation, not a source fact. No Progressive-specific deployment evidence was found.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart LR\n  sponsor[\"SPONSOR\\nNamed executive\"] --> process[\"PROCESS\\nOne use case\"]\n  process --> pilot[\"PILOT\\nAgent + workflow\"]\n  pilot --> gate[\"GATE\\nEvidence review\"]\n  gate --> scale[\"SCALE OR STOP\\nExecutive call\"]",
+            "caption": "One sponsor, one process, one evidence gate before any expansion."
+          }
+        },
+        {
+          "sectionId": "building-blocks",
+          "title": "2. What Copilot Studio can supply",
+          "body": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+          "claimIds": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Evidence: Copilot Studio overview sections What you can build and Workflows, retrieved 2026-11-20. The page does not describe plugins or insurance use; mapping to Progressive processes is a recommendation. App creation is documented as preview.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart TB\n  studio[\"COPILOT STUDIO\"] --> agents[\"AGENTS\\nConversation + tasks\"]\n  studio --> flows[\"WORKFLOWS\\nHuman review\"]\n  studio --> apps[\"APPS\\nPreview\"]\n  agents --> conn[\"CONNECTORS\\nData + systems\"]\n  flows --> conn",
+            "caption": "Documented building blocks; apps are in preview."
+          }
+        },
+        {
+          "sectionId": "risks-evidence",
+          "title": "3. Risks and the evidence to require",
+          "body": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+          "claimIds": [
+            "c3",
+            "c4"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Known gaps: no Progressive-specific evidence, no ROI or pricing, no insurance regulatory coverage in selected sources. These requirements are recommendations. Retrieved 2026-11-20.",
+          "visual": {
+            "kind": "marp",
+            "source": "# EVIDENCE TO REQUIRE\n\n| BASELINE | CONTROLS | LIMITS |\n|---|---|---|\n| Current cycle time and volume | Human review on customer-affecting steps | Spending ceiling |\n| Named process owner | Security and compliance sign-off | Stop-or-expand review |",
+            "caption": "Evidence and limits to agree before commitment."
+          }
+        },
+        {
+          "sectionId": "next-action",
+          "title": "4. Next executive action",
+          "body": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+          "claimIds": [
+            "c1",
+            "c3"
+          ],
+          "assetIds": [],
+          "speakerNotes": "This section is a recommendation; no source states Progressive plans. Sponsor, ceiling and timeline are for executive decision.",
+          "visual": {
+            "kind": "marp",
+            "source": "# NEXT ACTION\n\n| WHO | WHAT | WHEN |\n|---|---|---|\n| Executive sponsor | Name process and ceiling | Next planning cycle |\n| Risk and security | Architecture review | Before data access |\n| Sponsor | Stop-or-expand decision | After pilot evidence |",
+            "caption": "Three decisions to make now."
+          }
+        }
+      ],
+      "voice": {
+        "style": "calm, decisive executive briefing",
+        "profileId": "am_michael",
+        "speed": 1,
+        "pronunciations": {},
+        "narration": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.\n\nDecide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.\n\nAgents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.\n\nSources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.\n\nWithin the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+        "externalTransfer": false
+      },
+      "distribution": "external"
+    },
+    "character": {
+      "schemaVersion": "1.0.0",
+      "contentId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c5-character",
+      "domainDigest": "7a0638887c2cc85a5e6cfae4af516dbf894d36cde27f3fd7aaf4d2a3c83dd270",
+      "title": "Progressive: approve a bounded Copilot Studio agent pilot — Character Story",
+      "audience": "Executive decision-makers",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "language": "en",
+      "summary": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "claims": [
+        {
+          "claimId": "c1",
+          "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "evidenceIds": [
+            "ev-what",
+            "ev-publish"
+          ]
+        },
+        {
+          "claimId": "c2",
+          "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "evidenceIds": [
+            "ev-connectors",
+            "ev-flows"
+          ]
+        },
+        {
+          "claimId": "c3",
+          "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "evidenceIds": [
+            "ev-autonomous",
+            "ev-hitl"
+          ]
+        },
+        {
+          "claimId": "c4",
+          "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+          "evidenceIds": [
+            "ev-apps-preview"
+          ]
+        },
+        {
+          "claimId": "c5",
+          "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "evidenceIds": [
+            "ev-prog-products",
+            "ev-prog-claims"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-what",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-publish",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-connectors",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-apps-preview",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-flows",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-prog-products",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/",
+          "retrievedAt": "2026-11-20T03:06:15.048Z"
+        },
+        {
+          "evidenceId": "ev-prog-claims",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/",
+          "retrievedAt": "2026-11-20T03:06:15.048Z"
+        }
+      ],
+      "assets": [],
+      "sections": [
+        {
+          "sectionId": "character-story-setup",
+          "claimIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker narrator.  Original illustrated scenario; not a claim of observed customer behavior.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "title": "The illustrated situation",
+          "body": "An illustrated conversation for Executive decision-makers. Rae has a question.\n\nOriginal illustrated scenario; not a claim of observed customer behavior."
+        },
+        {
+          "sectionId": "character-story-friction",
+          "claimIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker rae.  Fictional dialogue used to frame the decision. Claim links identify decision context only; this beat is explicitly fictional framing, not a factual assertion. Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "title": "The question",
+          "body": "Before we decide, let me ask: Which measurable business outcome justifies a decision now?\n\nFictional dialogue used to frame the decision."
+        },
+        {
+          "sectionId": "character-story-01-decision",
+          "title": "1. The decision: one bounded pilot",
+          "body": "I want to understand this first. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate. What should we check next?\n\nOriginal role dialogue; factual sentences retain the exact supported claim wording.",
+          "claimIds": [
+            "c1",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker rae. Evidence: Microsoft Learn Copilot Studio overview and Progressive site, retrieved 2026-11-20. The selection of a single process, sponsor and ceiling is a recommendation, not a source fact. No Progressive-specific deployment evidence was found. Original role dialogue; factual sentences retain the exact supported claim wording.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart LR\n  sponsor[\"SPONSOR\\nNamed executive\"] --> process[\"PROCESS\\nOne use case\"]\n  process --> pilot[\"PILOT\\nAgent + workflow\"]\n  pilot --> gate[\"GATE\\nEvidence review\"]\n  gate --> scale[\"SCALE OR STOP\\nExecutive call\"]",
+            "caption": "One sponsor, one process, one evidence gate before any expansion."
+          }
+        },
+        {
+          "sectionId": "character-story-02-building-blocks",
+          "title": "2. What Copilot Studio can supply",
+          "body": "Here is the documented point. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. Let us connect that to our decision.\n\nOriginal role dialogue; factual sentences retain the exact supported claim wording.",
+          "claimIds": [
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker quinn. Evidence: Copilot Studio overview sections What you can build and Workflows, retrieved 2026-11-20. The page does not describe plugins or insurance use; mapping to Progressive processes is a recommendation. App creation is documented as preview. Original role dialogue; factual sentences retain the exact supported claim wording.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart TB\n  studio[\"COPILOT STUDIO\"] --> agents[\"AGENTS\\nConversation + tasks\"]\n  studio --> flows[\"WORKFLOWS\\nHuman review\"]\n  studio --> apps[\"APPS\\nPreview\"]\n  agents --> conn[\"CONNECTORS\\nData + systems\"]\n  flows --> conn",
+            "caption": "Documented building blocks; apps are in preview."
+          }
+        },
+        {
+          "sectionId": "character-story-03-risks-evidence",
+          "title": "3. Risks and the evidence to require",
+          "body": "I want to understand this first. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. What should we check next?\n\nOriginal role dialogue; factual sentences retain the exact supported claim wording.",
+          "claimIds": [
+            "c3",
+            "c4"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker rae. Known gaps: no Progressive-specific evidence, no ROI or pricing, no insurance regulatory coverage in selected sources. These requirements are recommendations. Retrieved 2026-11-20. Original role dialogue; factual sentences retain the exact supported claim wording.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "marp",
+            "source": "# EVIDENCE TO REQUIRE\n\n| BASELINE | CONTROLS | LIMITS |\n|---|---|---|\n| Current cycle time and volume | Human review on customer-affecting steps | Spending ceiling |\n| Named process owner | Security and compliance sign-off | Stop-or-expand review |",
+            "caption": "Evidence and limits to agree before commitment."
+          }
+        },
+        {
+          "sectionId": "character-story-04-next-action",
+          "title": "4. Next executive action",
+          "body": "Here is the documented point. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. Let us connect that to our decision.\n\nOriginal role dialogue; factual sentences retain the exact supported claim wording.",
+          "claimIds": [
+            "c1",
+            "c3"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker quinn. This section is a recommendation; no source states Progressive plans. Sponsor, ceiling and timeline are for executive decision. Original role dialogue; factual sentences retain the exact supported claim wording.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "marp",
+            "source": "# NEXT ACTION\n\n| WHO | WHAT | WHEN |\n|---|---|---|\n| Executive sponsor | Name process and ceiling | Next planning cycle |\n| Risk and security | Architecture review | Before data access |\n| Sponsor | Stop-or-expand decision | After pilot evidence |",
+            "caption": "Three decisions to make now."
+          }
+        },
+        {
+          "sectionId": "character-story-outcome",
+          "claimIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Original character story; speaker quinn.  Proposed decision, not a claim of achieved results.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "title": "The proposed decision",
+          "body": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.\n\nProposed decision, not a claim of achieved results."
+        }
+      ],
+      "voice": {
+        "style": "calm, decisive executive briefing",
+        "profileId": "am_michael",
+        "speed": 1,
+        "pronunciations": {},
+        "narration": "An illustrated conversation for Executive decision-makers. Rae has a question.\n\nBefore we decide, let me ask: Which measurable business outcome justifies a decision now?\n\nI want to understand this first. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate. What should we check next?\n\nHere is the documented point. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. Let us connect that to our decision.\n\nI want to understand this first. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. What should we check next?\n\nHere is the documented point. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. Let us connect that to our decision.\n\nThen here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+        "externalTransfer": false
+      },
+      "distribution": "external"
+    },
+    "hybrid": {
+      "schemaVersion": "1.0.0",
+      "contentId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c5-hybrid",
+      "domainDigest": "7a0638887c2cc85a5e6cfae4af516dbf894d36cde27f3fd7aaf4d2a3c83dd270",
+      "title": "Progressive: approve a bounded Copilot Studio agent pilot — Hybrid",
+      "audience": "Executive decision-makers",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "language": "en",
+      "summary": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "claims": [
+        {
+          "claimId": "c1",
+          "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "evidenceIds": [
+            "ev-what",
+            "ev-publish"
+          ]
+        },
+        {
+          "claimId": "c2",
+          "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "evidenceIds": [
+            "ev-connectors",
+            "ev-flows"
+          ]
+        },
+        {
+          "claimId": "c3",
+          "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "evidenceIds": [
+            "ev-autonomous",
+            "ev-hitl"
+          ]
+        },
+        {
+          "claimId": "c4",
+          "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+          "evidenceIds": [
+            "ev-apps-preview"
+          ]
+        },
+        {
+          "claimId": "c5",
+          "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "evidenceIds": [
+            "ev-prog-products",
+            "ev-prog-claims"
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-what",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-publish",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-connectors",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-apps-preview",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-flows",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+          "retrievedAt": "2026-11-20T03:06:14.416Z"
+        },
+        {
+          "evidenceId": "ev-prog-products",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/",
+          "retrievedAt": "2026-11-20T03:06:15.048Z"
+        },
+        {
+          "evidenceId": "ev-prog-claims",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/",
+          "retrievedAt": "2026-11-20T03:06:15.048Z"
+        }
+      ],
+      "assets": [],
+      "sections": [
+        {
+          "sectionId": "hybrid-hybrid-decision-opener",
+          "claimIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker rae.  Original illustrated setup; the decision is proposed, not an achieved result.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "title": "The illustrated situation",
+          "body": "Decision under review: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed. First, let us examine the evidence.\n\nOriginal illustrated setup; the decision is proposed, not an achieved result."
+        },
+        {
+          "sectionId": "hybrid-hybrid-card-01-c1",
+          "title": "1. The decision: one bounded pilot",
+          "body": "Evidence 1. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "claimIds": [
+            "c1"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker narrator. Evidence: Microsoft Learn Copilot Studio overview and Progressive site, retrieved 2026-11-20. The selection of a single process, sponsor and ceiling is a recommendation, not a source fact. No Progressive-specific deployment evidence was found.   Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart LR\n  sponsor[\"SPONSOR\\nNamed executive\"] --> process[\"PROCESS\\nOne use case\"]\n  process --> pilot[\"PILOT\\nAgent + workflow\"]\n  pilot --> gate[\"GATE\\nEvidence review\"]\n  gate --> scale[\"SCALE OR STOP\\nExecutive call\"]",
+            "caption": "One sponsor, one process, one evidence gate before any expansion."
+          }
+        },
+        {
+          "sectionId": "hybrid-hybrid-card-02-c2",
+          "title": "2. What Copilot Studio can supply",
+          "body": "Evidence 2. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "claimIds": [
+            "c2"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker narrator. Evidence: Copilot Studio overview sections What you can build and Workflows, retrieved 2026-11-20. The page does not describe plugins or insurance use; mapping to Progressive processes is a recommendation. App creation is documented as preview.   Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart TB\n  studio[\"COPILOT STUDIO\"] --> agents[\"AGENTS\\nConversation + tasks\"]\n  studio --> flows[\"WORKFLOWS\\nHuman review\"]\n  studio --> apps[\"APPS\\nPreview\"]\n  agents --> conn[\"CONNECTORS\\nData + systems\"]\n  flows --> conn",
+            "caption": "Documented building blocks; apps are in preview."
+          }
+        },
+        {
+          "sectionId": "hybrid-hybrid-card-03-c3",
+          "title": "2. What Copilot Studio can supply",
+          "body": "Evidence 3. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "claimIds": [
+            "c3"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker narrator. Evidence: Copilot Studio overview sections What you can build and Workflows, retrieved 2026-11-20. The page does not describe plugins or insurance use; mapping to Progressive processes is a recommendation. App creation is documented as preview.   Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart TB\n  studio[\"COPILOT STUDIO\"] --> agents[\"AGENTS\\nConversation + tasks\"]\n  studio --> flows[\"WORKFLOWS\\nHuman review\"]\n  studio --> apps[\"APPS\\nPreview\"]\n  agents --> conn[\"CONNECTORS\\nData + systems\"]\n  flows --> conn",
+            "caption": "Documented building blocks; apps are in preview."
+          }
+        },
+        {
+          "sectionId": "hybrid-hybrid-card-04-c4",
+          "title": "2. What Copilot Studio can supply",
+          "body": "Evidence 4. The app creation experience in Copilot Studio is documented as being in preview.",
+          "claimIds": [
+            "c4"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker narrator. Evidence: Copilot Studio overview sections What you can build and Workflows, retrieved 2026-11-20. The page does not describe plugins or insurance use; mapping to Progressive processes is a recommendation. App creation is documented as preview.   Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart TB\n  studio[\"COPILOT STUDIO\"] --> agents[\"AGENTS\\nConversation + tasks\"]\n  studio --> flows[\"WORKFLOWS\\nHuman review\"]\n  studio --> apps[\"APPS\\nPreview\"]\n  agents --> conn[\"CONNECTORS\\nData + systems\"]\n  flows --> conn",
+            "caption": "Documented building blocks; apps are in preview."
+          }
+        },
+        {
+          "sectionId": "hybrid-hybrid-card-05-c5",
+          "title": "1. The decision: one bounded pilot",
+          "body": "Evidence 5. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "claimIds": [
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker narrator. Evidence: Microsoft Learn Copilot Studio overview and Progressive site, retrieved 2026-11-20. The selection of a single process, sponsor and ceiling is a recommendation, not a source fact. No Progressive-specific deployment evidence was found.   Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "visual": {
+            "kind": "mermaid",
+            "source": "flowchart LR\n  sponsor[\"SPONSOR\\nNamed executive\"] --> process[\"PROCESS\\nOne use case\"]\n  process --> pilot[\"PILOT\\nAgent + workflow\"]\n  pilot --> gate[\"GATE\\nEvidence review\"]\n  gate --> scale[\"SCALE OR STOP\\nExecutive call\"]",
+            "caption": "One sponsor, one process, one evidence gate before any expansion."
+          }
+        },
+        {
+          "sectionId": "hybrid-hybrid-cast-payoff",
+          "claimIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ],
+          "assetIds": [],
+          "speakerNotes": "Hybrid evidence card with original character framing; speaker quinn.  Original fictional payoff and audience questions; no additional factual claims.  Tone direction: deadpan-corporate; dialogue and facial direction, not an unsupported provider acting control.",
+          "title": "The proposed decision",
+          "body": "The evidence is on the table. A question for this audience: Evaluate value, exposure and time to outcome against the cited facts. We are reviewing a proposal, not promising results.\n\nOriginal fictional payoff and audience questions; no additional factual claims."
+        }
+      ],
+      "voice": {
+        "style": "calm, decisive executive briefing",
+        "profileId": "am_michael",
+        "speed": 1,
+        "pronunciations": {},
+        "narration": "Decision under review: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed. First, let us examine the evidence.\n\nEvidence 1. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.\n\nEvidence 2. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.\n\nEvidence 3. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.\n\nEvidence 4. The app creation experience in Copilot Studio is documented as being in preview.\n\nEvidence 5. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.\n\nThe evidence is on the table. A question for this audience: Evaluate value, exposure and time to outcome against the cited facts. We are reviewing a proposal, not promising results.",
+        "externalTransfer": false
+      },
+      "distribution": "external"
+    }
+  },
+  "assets": [],
+  "speech": {
+    "provider": "kokoro_onnx",
+    "roleVoices": [
+      {
+        "speakerId": "narrator",
+        "voiceProfileId": "af_heart"
+      },
+      {
+        "speakerId": "rae",
+        "voiceProfileId": "af_sarah"
+      },
+      {
+        "speakerId": "quinn",
+        "voiceProfileId": "am_eric"
+      }
+    ],
+    "voiceClone": false
+  },
+  "warnings": [
+    "Authentic demo footage absent; all new scenes use clearly labeled illustrated framing."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "claims-assistant-for-progressive-insurance-demo-a17",
+    "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+    "domainDigest": "7e579784d754233c34d2d248341ecc54bdbe1ff5c36ee11e36dee33217022c66",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "files": [
+    {
+      "name": "present.html",
+      "digest": "b722145091938fe443c5acd8276728bd4309c21b0ad257b209546dd6c1a2b492"
+    },
+    {
+      "name": "wiki.html",
+      "digest": "97b972c2f726c98b5df73f83236988bded24756b7c57f99705021ab1dfab6635"
+    },
+    {
+      "name": "wiki.md",
+      "digest": "22f6f2b9107bb2e543360edb796e0d9895370eb861c3e5111c51d2e04836334d"
+    },
+    {
+      "name": "agentcard.json",
+      "digest": "a5d43ca24db3b2ff3d448281d28a1c98b5aa35fa6ac9404e284fdf1bcf5438eb"
+    },
+    {
+      "name": "generation-handoff.json",
+      "digest": "56df85862fd5461cc0601bc3428ab12b1232756f3c7dfacddbaa17821bfb4dd0"
+    }
+  ]
+}

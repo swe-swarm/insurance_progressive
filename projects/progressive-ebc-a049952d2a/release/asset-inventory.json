@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "8dbf1cc4e409d147b914c70ddd8123b000768148bf95b5c2f549dcb6694c6317",
+  "entries": [
+    {
+      "assetId": "handoff",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "handoff",
+      "path": "outputs/remotion/visuals/02-handoff.png",
+      "digest": "36eddc2a4c7c09acd52527a7b91a2cdf9a0a374b4c5d86bcae32f35824c70a9e",
+      "sourceDigest": "e3420ad2c1a032dd435fd98683ffdac6934ba094a4c22075943a3d3d5860e02f"
+    },
+    {
+      "assetId": "scorecard",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "scorecard",
+      "path": "outputs/remotion/visuals/03-scorecard.png",
+      "digest": "9a467b7d0606c2637d3a3f539bd2b775d714da5b4e940025934cb390f5df0abd",
+      "sourceDigest": "d2bc997f5c66ce25a2a98e25a50cc4f7fbf05df1a7d2c2eecffe8f2836ac7db0"
+    }
+  ]
+}

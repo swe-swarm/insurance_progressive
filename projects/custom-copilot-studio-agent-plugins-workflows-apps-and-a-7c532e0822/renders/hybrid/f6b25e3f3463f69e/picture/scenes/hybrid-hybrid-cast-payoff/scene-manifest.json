@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "30eb25206b8478a7ed02b6d64c620183ae0998f9a5d002e05c6e99bd6442cd25",
+  "sceneId": "hybrid-hybrid-cast-payoff",
+  "startFrame": 0,
+  "durationFrames": 328,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-apps-preview",
+    "ev-autonomous",
+    "ev-connectors",
+    "ev-flows",
+    "ev-hitl",
+    "ev-prog-claims",
+    "ev-prog-products",
+    "ev-publish",
+    "ev-what"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original fictional payoff and audience questions; no additional factual claims.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "dbe7231bca6b15f25ef84cc219ad42f3153eeab85c2f3db634201f0936e5d56d"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "f536df4884b51e219a68252a1e31e0c0134f467e828f691295b038ff3aae34b0"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "785abebec33385f6adb29f4147206b770da48cd820ff24a0c439558ea6179dea"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "ce0cab257fdba56da703b58f50b3011aa7a35b464db896a00f48d6ae10189942"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "6d5d530893e0e72199150d0d08ea05eb0ecd6a23c3c5d613a7b84db77f1c0bbc"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "bb64ae79602e4f8b2c088c94c3d6a1367ff3f9728963a63c9529505282ab811b"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "2bc94d11e715923a0b17259190b6b3c760e66794324293aecec42eb885c67f08"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "fps": 30,
+  "totalFrames": 2809,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Decision under review: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed. First, let us examine the evidence.",
+      "startFrame": 5,
+      "durationFrames": 528,
+      "sourceSha256": "b34758f4549e0faa3722ff101f4c099e9ccceaef63b85b16ba19866ce79e0eab",
+      "metadata": "speech/dffc703ecdfa8eae41e5e9f80106116c72afc45fa02340853dfc405b5211610d/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-01-c1-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 1. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+      "startFrame": 543,
+      "durationFrames": 503,
+      "sourceSha256": "4630618b4bef3b87192446ffb48f8b50129286741cea4817033c2b34756c6adb",
+      "metadata": "speech/bd23c9e5625f0856009b6cad34388f6b994811857e1b6c82058199bcac5c389b/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-02-c2-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 2. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+      "startFrame": 1056,
+      "durationFrames": 345,
+      "sourceSha256": "4630618b4bef3b87192446ffb48f8b50129286741cea4817033c2b34756c6adb",
+      "metadata": "speech/bd23c9e5625f0856009b6cad34388f6b994811857e1b6c82058199bcac5c389b/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-03-c3-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 3. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+      "startFrame": 1411,
+      "durationFrames": 418,
+      "sourceSha256": "4630618b4bef3b87192446ffb48f8b50129286741cea4817033c2b34756c6adb",
+      "metadata": "speech/bd23c9e5625f0856009b6cad34388f6b994811857e1b6c82058199bcac5c389b/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-04-c4-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 4. The app creation experience in Copilot Studio is documented as being in preview.",
+      "startFrame": 1839,
+      "durationFrames": 214,
+      "sourceSha256": "4630618b4bef3b87192446ffb48f8b50129286741cea4817033c2b34756c6adb",
+      "metadata": "speech/bd23c9e5625f0856009b6cad34388f6b994811857e1b6c82058199bcac5c389b/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-05-c5-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 5. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+      "startFrame": 2063,
+      "durationFrames": 413,
+      "sourceSha256": "4630618b4bef3b87192446ffb48f8b50129286741cea4817033c2b34756c6adb",
+      "metadata": "speech/bd23c9e5625f0856009b6cad34388f6b994811857e1b6c82058199bcac5c389b/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "The evidence is on the table. A question for this audience: Evaluate value, exposure and time to outcome against the cited facts. We are reviewing a proposal, not promising results.",
+      "startFrame": 2486,
+      "durationFrames": 318,
+      "sourceSha256": "0e5f22327a707a589bafdacc50eab04ba9c9870b2bbde31822e9d1bfa9f0d0bf",
+      "metadata": "speech/8f558126bf61e57c2c0d498d9457a85b101901d248acca924b1541395f70abb5/qc/audio/am_eric/kokoro_onnx.json"
+    }
+  ],
+  "sha256": "9afb0edd19bf23014f2b92e010b7e38bd4714aa229c160014fff88afa4abf8f2"
+}

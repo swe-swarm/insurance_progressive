@@ -1,0 +1,64 @@
+{
+    "schemaVersion":  "1.0.0",
+    "attribution":  "Classic OS Windows.Media.Ocr invoked downstream of verified Yumlog image receipts; not Yumlog Windows AI OCR and not a speech transcription.",
+    "engine":  {
+                   "provider":  "Windows.Media.Ocr",
+                   "language":  "en-US",
+                   "osVersion":  "Microsoft Windows NT 10.0.26300.0",
+                   "fileVersion":  "10.0.26100.9278 (WinBuild.160101.0800)",
+                   "sha256":  "0db8e48e4f27055f7b7e45412761839b492f5b120b6245edadae61f3fe357ea1"
+               },
+    "frames":  [
+                   {
+                       "film":  "227f84fba306c95f5d431238e3fee045b486a175137d42037f83f36b6578fddb",
+                       "frame":  "thumbnail.png",
+                       "timestampSeconds":  null,
+                       "sourceFrameIndex":  null,
+                       "sha256":  "9960da58d67b18bddf78dccc0a2669924c39ba5c64f8d4a54c8b97f0b1f5d97e",
+                       "provider":  "Windows.Media.Ocr",
+                       "isAvailable":  true,
+                       "text":  "After you estimate",
+                       "lines":  [
+                                     {
+                                         "text":  "After you",
+                                         "words":  [
+                                                       {
+                                                           "text":  "After",
+                                                           "bounds":  {
+                                                                          "x":  144,
+                                                                          "y":  139,
+                                                                          "width":  95,
+                                                                          "height":  31
+                                                                      }
+                                                       },
+                                                       {
+                                                           "text":  "you",
+                                                           "bounds":  {
+                                                                          "x":  248,
+                                                                          "y":  149,
+                                                                          "width":  67,
+                                                                          "height":  30
+                                                                      }
+                                                       }
+                                                   ]
+                                     },
+                                     {
+                                         "text":  "estimate",
+                                         "words":  [
+                                                       {
+                                                           "text":  "estimate",
+                                                           "bounds":  {
+                                                                          "x":  155,
+                                                                          "y":  177,
+                                                                          "width":  166,
+                                                                          "height":  31
+                                                                      }
+                                                       }
+                                                   ]
+                                     }
+                                 ]
+                   }
+               ],
+    "successfulFrames":  1,
+    "failedFrames":  0
+}

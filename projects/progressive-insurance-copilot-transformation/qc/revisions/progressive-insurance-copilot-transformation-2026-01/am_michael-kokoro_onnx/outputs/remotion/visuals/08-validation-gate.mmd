@@ -1,0 +1,4 @@
+flowchart LR
+  t["TENANT OWNER CHECKS"] --> g{"GATE"}
+  e["ENGINEERING OWNER CHECKS"] --> g
+  g --> pilot["PILOT"] --> m["MONITOR"] --> rb["ROLLBACK IF BREACH"]

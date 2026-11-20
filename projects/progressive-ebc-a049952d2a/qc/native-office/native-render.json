@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "checkedAt": "2026-11-19T22:20:19.361Z",
+  "pptx": {
+    "renderer": "Microsoft PowerPoint",
+    "version": "16.0",
+    "slides": 5,
+    "overflow": [],
+    "sha256": "a734f143c8e487c5d37001fc38d8e8c190fb7b36b2fc20b803c4ef1a4927b764",
+    "preview": "qc/native-office/slides-contact.jpg"
+  },
+  "docx": {
+    "renderer": "Microsoft Word",
+    "version": "16.0",
+    "pages": 3,
+    "sha256": "6e3773b1431207fca028ad6ce8def35e63967d747fd933f6e87868dada347d7f",
+    "pdf": "qc/native-office/document-native.pdf",
+    "preview": "qc/native-office/word-contact.jpg"
+  },
+  "corePdf": {
+    "pages": 3,
+    "preview": "qc/native-office/core-contact.jpg"
+  }
+}

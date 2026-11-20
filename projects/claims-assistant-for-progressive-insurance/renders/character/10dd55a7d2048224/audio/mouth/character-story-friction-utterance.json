@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "1.0.0",
+  "timing": "utterance-relative",
+  "method": "decoded_audio_energy_envelope",
+  "forcedPhonemeAlignment": false,
+  "fps": 30,
+  "durationFrames": 208,
+  "sourceOffsetSeconds": 0.3999999999999999,
+  "thresholdDbfs": -48,
+  "cues": [
+    {
+      "startFrame": 0,
+      "endFrame": 2,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 2,
+      "endFrame": 3,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 3,
+      "endFrame": 4,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 4,
+      "endFrame": 5,
+      "shape": "a"
+    },
+    {
+      "startFrame": 5,
+      "endFrame": 7,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 7,
+      "endFrame": 10,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 10,
+      "endFrame": 12,
+      "shape": "a"
+    },
+    {
+      "startFrame": 12,
+      "endFrame": 13,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 13,
+      "endFrame": 18,
+      "shape": "a"
+    },
+    {
+      "startFrame": 18,
+      "endFrame": 20,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 20,
+      "endFrame": 28,
+      "shape": "a"
+    },
+    {
+      "startFrame": 28,
+      "endFrame": 30,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 30,
+      "endFrame": 37,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 37,
+      "endFrame": 39,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 39,
+      "endFrame": 50,
+      "shape": "a"
+    },
+    {
+      "startFrame": 50,
+      "endFrame": 51,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 51,
+      "endFrame": 53,
+      "shape": "a"
+    },
+    {
+      "startFrame": 53,
+      "endFrame": 57,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 57,
+      "endFrame": 73,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 73,
+      "endFrame": 75,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 75,
+      "endFrame": 78,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 78,
+      "endFrame": 85,
+      "shape": "a"
+    },
+    {
+      "startFrame": 85,
+      "endFrame": 87,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 87,
+      "endFrame": 91,
+      "shape": "a"
+    },
+    {
+      "startFrame": 91,
+      "endFrame": 92,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 92,
+      "endFrame": 93,
+      "shape": "a"
+    },
+    {
+      "startFrame": 93,
+      "endFrame": 97,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 97,
+      "endFrame": 103,
+      "shape": "a"
+    },
+    {
+      "startFrame": 103,
+      "endFrame": 105,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 105,
+      "endFrame": 111,
+      "shape": "a"
+    },
+    {
+      "startFrame": 111,
+      "endFrame": 115,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 115,
+      "endFrame": 116,
+      "shape": "a"
+    },
+    {
+      "startFrame": 116,
+      "endFrame": 119,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 119,
+      "endFrame": 122,
+      "shape": "a"
+    },
+    {
+      "startFrame": 122,
+      "endFrame": 123,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 123,
+      "endFrame": 124,
+      "shape": "a"
+    },
+    {
+      "startFrame": 124,
+      "endFrame": 125,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 125,
+      "endFrame": 140,
+      "shape": "a"
+    },
+    {
+      "startFrame": 140,
+      "endFrame": 142,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 142,
+      "endFrame": 145,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 145,
+      "endFrame": 147,
+      "shape": "a"
+    },
+    {
+      "startFrame": 147,
+      "endFrame": 150,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 151,
+      "shape": "a"
+    },
+    {
+      "startFrame": 151,
+      "endFrame": 155,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 155,
+      "endFrame": 156,
+      "shape": "a"
+    },
+    {
+      "startFrame": 156,
+      "endFrame": 159,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 159,
+      "endFrame": 160,
+      "shape": "a"
+    },
+    {
+      "startFrame": 160,
+      "endFrame": 163,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 163,
+      "endFrame": 164,
+      "shape": "a"
+    },
+    {
+      "startFrame": 164,
+      "endFrame": 168,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 168,
+      "endFrame": 170,
+      "shape": "a"
+    },
+    {
+      "startFrame": 170,
+      "endFrame": 172,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 172,
+      "endFrame": 185,
+      "shape": "a"
+    },
+    {
+      "startFrame": 185,
+      "endFrame": 187,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 187,
+      "endFrame": 188,
+      "shape": "a"
+    },
+    {
+      "startFrame": 188,
+      "endFrame": 192,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 192,
+      "endFrame": 203,
+      "shape": "a"
+    },
+    {
+      "startFrame": 203,
+      "endFrame": 205,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 205,
+      "endFrame": 208,
+      "shape": "rest"
+    }
+  ],
+  "sourceWavSha256": "512e46d7d7632f3f3855a51d13ef994215647e4a767f0d832b75baff917c4911",
+  "utteranceId": "character-story-friction-utterance"
+}

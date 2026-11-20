@@ -1,0 +1,216 @@
+{
+  "audioCleanup": {
+    "actions": [
+      "speech_dc_highpass",
+      "speech_boundary_fade"
+    ],
+    "after": {
+      "dcOffset": 4.555735671520067e-13,
+      "highFrequencyRatio8k": 0.030473133942548053,
+      "rmsDbfs": -24.586092371814303,
+      "spectralFlatness": 6.102969446830022e-07
+    },
+    "before": {
+      "dcOffset": 4.583174813888036e-06,
+      "highFrequencyRatio8k": 0.030473019900952095,
+      "rmsDbfs": -24.58605396784385,
+      "spectralFlatness": 5.900244205984057e-07
+    },
+    "mode": "auto",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "auto"
+    }
+  },
+  "audioFile": "public/assets/progressive-transform-03-investment-committee/audio.wav",
+  "audioSha256": "6f54faaaaffee77748c33ddbaa7f87789a59c3b3105f430f70dc9fd304ea8046",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "auto"
+  },
+  "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+  "durationSeconds": 286.2,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 4.95,
+    "inputLufs": -20.95,
+    "limitedSampleRatio": 0.01805,
+    "maxLimiterReductionDb": 4.87,
+    "outputLufs": -16.07,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "8645f7403cfc03bd52dc0a7a05947fc28f2dcec53209772495638ed762543f43",
+  "producer": "scripts/synthesize-audio.py",
+  "producerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 4.583179507198121e-06,
+    "peak": 0.8265471458435059,
+    "rms": 0.05898016809189966
+  },
+  "requestedDurationSeconds": 204.0,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 22.775,
+      "index": 0,
+      "sceneId": "title",
+      "startSeconds": 0.25,
+      "text": "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?"
+    },
+    {
+      "endSeconds": 64.3,
+      "index": 1,
+      "sceneId": "portfolio",
+      "startSeconds": 23.325,
+      "text": "Start with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases."
+    },
+    {
+      "endSeconds": 109.3,
+      "index": 2,
+      "sceneId": "architecture",
+      "startSeconds": 64.85,
+      "text": "The number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation."
+    },
+    {
+      "endSeconds": 156.125,
+      "index": 3,
+      "sceneId": "cross-system",
+      "startSeconds": 109.85,
+      "text": "Consider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses."
+    },
+    {
+      "endSeconds": 200.175,
+      "index": 4,
+      "sceneId": "learning",
+      "startSeconds": 156.675,
+      "text": "At Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations."
+    },
+    {
+      "endSeconds": 243.825,
+      "index": 5,
+      "sceneId": "economics",
+      "startSeconds": 200.725,
+      "text": "The investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings."
+    },
+    {
+      "endSeconds": 285.7,
+      "index": 6,
+      "sceneId": "investment-gate",
+      "startSeconds": 244.375,
+      "text": "Fund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz n\u02c8\u025bkst k\u02c8Op\u02ccIl\u0259t \u026anv\u02c8\u025bstm\u1d4ant \u0283\u02cc\u028ad b\u02c8I \u0250 \u0279\u0259p\u02c8iT\u0259b\u1d4al \u0259b\u02c8\u026al\u0259Ti t\u0259 f\u02c8\u026an\u0259\u0283 w\u02c8\u025c\u0279k. \u02cc\u00e6z j\u028a\u0279 m\u02c8Ik\u0279\u0259s\u02cc\u0251ft b\u0279\u02c8if\u026a\u014b t\u02c8im, wi p\u0279\u0259p\u02c8Oz \u0250n \u02c8A\u02a4\u1d4ant f\u02c8\u00e6kt\u0259\u0279i d\u0259s\u02c8\u026a\u0292\u1d4an: w\u02cc\u026a\u02a7 k\u02ccAp\u0259b\u02c8\u026al\u0259Ti d\u0259z\u02c8\u025c\u0279vz f\u02c8\u028cnd\u026a\u014b, w\u02cc\u026a\u02a7 t\u02c8im w\u026al \u02c8On \u026ats \u02c8Wtk\u02cc\u028cmz, \u00e6nd w\u02cc\u028ct \u02c8\u025bv\u0259d\u1d4ans w\u028ad \u02a4\u02c8\u028cst\u0259f\u02ccI \u0250 s\u02c8\u025bk\u0259nd d\u0259pl\u02c8Ym\u0259nt?"
+      ],
+      [
+        "st\u02c8\u0251\u0279t w\u026a\u00f0 \u00f0i \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b m\u02c8\u0251d\u1d4al. m\u02c8Ik\u0279\u0259s\u02cc\u0251fts \u02c8A\u02a4\u1d4ant f\u02c8\u00e6kt\u0259\u0279i w\u02c8It p\u02c8Ap\u0259\u0279 b\u0279\u02c8\u026a\u014bz t\u0259\u0261\u02c8\u025b\u00f0\u0259\u0279 b\u02c8\u026ald\u0259\u0279 pl\u02c8\u00e6tf\u02cc\u0254\u0279mz, k\u02c8\u0251nt\u025bkst, \u0261\u02c8\u028cv\u0259\u0279n\u0259ns \u00e6nd \u026an\u02c8Ab\u1d4alm\u0259nt. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av m\u02c8\u0251d\u1d4al \u026az f\u02c8\u025bd\u0259\u0279\u02ccAT\u1d7bd: \u00f0\u0259 pl\u02c8\u00e6tf\u02cc\u0254\u0279m t\u02c8im s\u0259pl\u02c8Iz t\u0279\u02c8\u028cst\u1d7bd k\u0259n\u02c8\u025bk\u0283\u0259nz, \u0279ij\u02c8uz\u0259b\u1d4al \u0259v\u02cc\u00e6lj\u028a\u02c8A\u0283\u0259n \u00e6nd \u0250 \u0279\u0259l\u02c8is p\u02c8\u00e6\u03b8; dOm\u02c8An t\u02c8imz \u02c8On \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO \u00e6nd \u026ats j\u02c8usf\u0259ln\u0259s. b\u0259\u0261\u02c8\u026an w\u026a\u00f0 \u02cc\u025bmpl\u02ccY\u02c8i s\u02c8\u025c\u0279v\u0259s, \u00f0\u02c8\u025bn k\u0259ns\u02c8\u026ad\u0259\u0279 \u0250 d\u02c8\u0251kj\u0259m\u0259nt\u0279\u0259vj\u02ccu \u0254\u0279 \u02cc\u0251p\u0259\u0279\u02c8A\u0283\u0259nz\u0259s\u02cc\u026ast\u1d4ans \u02a4\u02c8\u025c\u0279ni.",
+        "\u0279ij\u02c8uz \u0250 p\u0279\u02c8uv\u0259n b\u02c8Wnd\u0259\u0279i \u02c8Onli \u02c8\u00e6ft\u0259\u0279 \u00f0\u0259 n\u02c8\u025bkst t\u02c8im h\u00e6z t\u02c8\u025bst\u1d7bd \u026ats \u02c8On d\u02c8AT\u0259 \u00e6nd \u026aks\u02c8\u025bp\u0283\u0259n k\u02c8As\u1d7bz."
+      ],
+      [
+        "\u00f0\u0259 n\u02c8\u028cmb\u0259\u0279 \u028cv \u02c8A\u02a4\u1d4ants \u026az \u0250n \u02cc\u0251\u0279k\u0259t\u02c8\u025bk\u02a7\u0259\u0279\u0259l k\u02c8\u0251ns\u0259kw\u0259ns. \u02c8\u00e6sk m\u02c8Ik\u0279\u0259s\u02cc\u0251ft sp\u02c8\u025b\u0283\u0259l\u02ccIzd \u026ats \u02c8A\u02a4\u1d4ants bI p\u0279\u02c8\u0251d\u02cc\u028ckt \u00e6nd t\u02c8\u00e6sk, k\u0259n\u02c8\u025bkt\u1d7bd t\u0259 f\u02c8Wnd\u0279i \u00e6nd \u02cc\u026ant\u0279\u0259d\u02c8ust f\u02c8\u0254lb\u02cc\u00e6k k\u0259nt\u0279\u02c8Olz. \u02cc\u026ats m\u02c8Ik\u0279\u0259s\u02cc\u0251ft \u03b8\u0279\u02c8i s\u02c8\u026akstif\u02ccIv s\u02c8It t\u02c8\u025bsts \u0279\u0259p\u02c8\u0254\u0279T\u1d7bd s\u02c8\u026akstiw\u02cc\u028cn p\u0259\u0279s\u02c8\u025bnt l\u02c8O\u0259\u0279 l\u02c8At\u1d4ansi. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u0259p\u02c8\u0254\u0279t f\u02c8Ast \u0250 d\u02c8\u026af\u0259\u0279\u0259nt p\u0279\u02c8\u0251bl\u0259m: t\u02c8u m\u02c8\u025bni t\u02cc\u0251p\u026aksp\u0259s\u02c8\u026af\u026ak \u02c8A\u02a4\u1d4ants t\u0259 mAnt\u02c8An. \u02cc\u026at k\u0259ns\u02c8\u0251l\u0259d\u02ccAT\u1d7bd \u0279\u02c8iz\u0259n\u026a\u014b w\u02ccIl \u0279\u1d7bt\u0279\u02c8iv\u026a\u014b \u0279\u0259vj\u02c8ud sk\u02c8\u026alz.",
+        "\u00f0\u02cciz \u026a\u0261z\u02c8\u00e6mp\u0259lz p\u02c8Ynt t\u0259 \u0250 p\u0279\u02c8\u00e6kt\u0259k\u1d4al \u0279\u02c8ul: k\u0259mp\u02c8\u025b\u0279 t\u02c8\u00e6sk k\u0259mpl\u02c8i\u0283\u0259n \u00e6nd \u02a7\u02c8An\u02a4 k\u02c8\u0254st b\u0259f\u02c8\u0254\u0279 \u0279\u0259w\u02c8\u0254\u0279d\u026a\u014b \u02c8i\u00f0\u0259\u0279 sp\u02cc\u025b\u0283\u0259l\u0259z\u02c8A\u0283\u0259n \u0254\u0279 k\u0259ns\u02cc\u0251l\u0259d\u02c8A\u0283\u0259n."
+      ],
+      [
+        "k\u0259ns\u02c8\u026ad\u0259\u0279 \u0250 p\u0279\u0259p\u02c8Ozd s\u02c8\u025c\u0279v\u0259s\u0279\u0259vj\u02ccu w\u02c8\u025c\u0279kfl\u02ccO. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft \u03b8\u0279\u02c8i s\u02c8\u026akstif\u02ccIv p\u0279\u0259v\u02c8Idz \u00f0\u0259 k\u0259l\u02cc\u00e6b\u0259\u0279\u02c8A\u0283\u0259n s\u02c8\u025c\u0279f\u0259s: t\u02c8imz f\u0254\u0279 \u00f0\u0259 d\u0259sk\u02c8\u028c\u0283\u0259n, \u0250 d\u02c8\u0251kj\u0259m\u0259nt f\u0254\u0279 \u02c8\u025bv\u0259d\u1d4ans \u00e6nd \u0250 d\u0259s\u02c8\u026a\u0292\u1d4an \u0279\u02c8\u025bk\u0259\u0279d f\u0254\u0279 \u00f0i \u02c8On\u0259\u0279. k\u02c8Op\u02ccIl\u0259t st\u02c8udiO kO\u02c8\u0254\u0279d\u0259n\u02ccAts \u0250n \u0259p\u0279\u02c8uvd fl\u02c8O \u00e6nd \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02c8\u00e6k\u0283\u0259n; f\u02c8Wnd\u0279i \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279\u026a\u014b k\u00e6n \u026akst\u02c8\u025bnd \u0279\u0259t\u0279\u02c8iv\u1d4al w\u02cc\u025bn n\u02c8id\u1d7bd. \u026a\u0261n\u02c8It \u02c8\u0254lsO \u02cc\u026ant\u0279\u0259d\u02c8ust s\u02c8Alzf\u02cc\u0254\u0279s \u026an k\u02c8Op\u02ccIl\u0259t \u026an p\u0279\u02c8ivj\u02ccu, j\u02c8uz\u026a\u014b \u026a\u0261z\u02c8\u026ast\u026a\u014b s\u02c8Alzf\u02cc\u0254\u0279s p\u0259\u0279m\u02c8\u026a\u0283\u0259nz \u03b8\u0279u \u0254\u03b8\u02c8\u025bnt\u0259k\u02ccAT\u1d7bd \u02c8\u00e6ks\u02cc\u025bs.",
+        "\u00f0\u02c8\u00e6t \u026a\u0261z\u02c8\u00e6mp\u0259l d\u02c8\u025bm\u0259nst\u0279\u02ccAts k\u0279\u02cc\u0254spl\u02c8\u00e6tf\u02cc\u0254\u0279m d\u0259\u0279\u02c8\u025bk\u0283\u0259n; \u026at d\u02c8\u028cz n\u02cc\u0251t \u0259st\u02c8\u00e6bl\u026a\u0283 w\u02cc\u026a\u02a7 s\u02cci\u02cc\u0251\u0279\u02c8\u025bm, l\u02c8Is\u1d4ans\u1d7bz \u0254\u0279 k\u0259n\u02c8\u025bk\u0283\u0259nz p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av j\u02c8us\u1d7bz."
+      ],
+      [
+        "\u02cc\u00e6t \u026a\u0261n\u02c8It, f\u02c8Wnd\u0279iz m\u02c8\u028cltit\u02cc\u025c\u0279n \u0259v\u02cc\u00e6lj\u028a\u02c8A\u0283\u0259n, p\u0279\u0259d\u02c8\u028ck\u0283\u0259n \u02c8\u026ans\u02ccIts \u00e6nd \u02c8A\u02a4\u1d4ant \u02c8\u0251pt\u026am\u02ccIz\u0259\u0279 w\u025c\u0279 \u02a4\u02c8\u025bn\u0259\u0279\u0259li \u0259v\u02c8Al\u0259b\u1d4al; hj\u02c8um\u0259n \u02cc\u00e6n\u0259t\u02c8A\u0283\u0259n \u00e6nd t\u0279\u02c8An\u026a\u014b \u0259d\u02c8\u026a\u0283\u0259nz w\u025c\u0279 p\u0279\u02c8ivj\u02ccuz. \u02ccW\u0259\u0279 \u0279\u02cc\u025bk\u0259m\u0259nd\u02c8A\u0283\u0259n \u026az t\u028a \u026anv\u02c8\u025bst \u026an \u00f0i \u0259v\u02cc\u00e6lj\u028a\u02c8A\u0283\u0259n s\u02c8\u025bt \u0259l\u02cc\u0254\u014bs\u02c8Id \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO. k\u02c8\u00e6p\u02a7\u0259\u0279 \u026a\u0261z\u02c8\u00e6mp\u0259lz \u00f0\u00e6t dOm\u02c8An \u02c8On\u0259\u0279z \u02a4\u02c8\u028c\u02a4 k\u0259\u0279\u02c8\u025bkt, \u02cc\u026ank\u0259mpl\u02c8it \u00e6nd \u02cc\u028cn\u0259ks\u02c8\u025bpt\u0259b\u1d4al. \u026ankl\u02c8ud m\u02c8\u028cltist\u02cc\u025bp f\u02c8Alj\u0259\u0279z \u00e6nd p\u0259\u0279m\u02c8\u026a\u0283\u0259n b\u02c8Wnd\u0259\u0279iz. k\u02c8\u00e6nd\u0259d\u02ccAt \u02a7\u02c8An\u02a4\u1d7bz \u0283\u02cc\u028ad b\u02c8it \u00f0\u0259 k\u02c8\u025c\u0279\u0259nt b\u02c8Asl\u02ccIn \u02cc\u0254n \u00f0\u0259 s\u02c8Am t\u02c8\u00e6sks b\u0259f\u02c8\u0254\u0279 d\u0259pl\u02c8Ym\u0259nt.",
+        "\u00f0\u02c8\u00e6t k\u0279i\u02c8Ats \u0279ij\u02c8uz\u0259b\u1d4al n\u02c8\u0251l\u0259\u02a4 \u0259b\u02c8Wt \u00f0\u0259 w\u02c8\u025c\u0279k, \u0279\u02c8\u00e6\u00f0\u0259\u0279 \u00f0\u0259n \u0250 k\u0259l\u02c8\u025bk\u0283\u0259n \u028cv \u0259mp\u0279\u02c8\u025bs\u026av d\u02cc\u025bm\u0259nst\u0279\u02c8A\u0283\u0259nz."
+      ],
+      [
+        "\u00f0i \u026anv\u02c8\u025bstm\u1d4ant k\u02c8As n\u02c8idz \u0250 d\u0259n\u02c8\u0251m\u0259n\u02ccAT\u0259\u0279. w\u02cci p\u0279\u0259p\u02c8Oz k\u02c8\u0254st p\u025c\u0279 s\u0259ks\u02c8\u025bsf\u0259li k\u0259mpl\u02c8iT\u1d7bd \u0279\u0259kw\u02c8\u025bst, \u0259l\u02cc\u0254\u014bs\u02c8Id k\u0259\u0279\u02c8\u025bk\u0283\u0259n \u0279\u02c8At, \u0259l\u02c8\u00e6pst h\u02c8\u00e6nd\u1d4al\u026a\u014b t\u02c8Im \u00e6nd \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n kw\u02c8\u0251l\u0259Ti. \u026ankl\u02c8ud m\u02c8Ant\u1d4an\u0259ns w\u02c8\u025c\u0279k \u00e6nd \u00f0\u0259 k\u02c8\u0254st \u028cv \u026aks\u02c8\u025bp\u0283\u0259nz. \u02ccAb\u02cci\u02c8\u025bn \u02ccA\u02cc\u025bm\u02cc\u0251\u0279\u02c8Oz \u0279\u0259p\u02c8\u0254\u0279T\u1d7bd k\u02c8\u0254st \u026amp\u0279\u02c8uvm\u0259nts k\u02c8Am w\u026a\u00f0 m\u02c8\u0251n\u026aT\u0259\u0279\u026a\u014b \u00e6nd d\u0259l\u02c8\u026av\u0259\u0279i d\u02c8\u026as\u0259pl\u0259n. \u026a\u0261n\u02c8Its \u02c8A\u02a4\u1d4ant \u03b8\u0279\u02c8i s\u02c8\u026akstif\u02ccIv b\u02c8\u026azn\u0259s \u02cc\u00e6n\u0259l\u02c8\u026aT\u026aks \u026az \u026an f\u0279\u02cc\u028cnt\u02c8\u026a\u0279 p\u0279\u02c8ivj\u02ccu; t\u0279\u02c8it \u026ats \u02c8\u025bst\u0259m\u0259ts \u00e6z d\u0259s\u02c8\u026a\u0292\u1d4an s\u0259p\u02c8\u0254\u0279t \u00e6nd k\u0259mp\u02c8\u025b\u0279 \u00f0\u02cc\u025bm w\u026a\u00f0 \u02cc\u0251p\u0259\u0279\u02c8A\u0283\u0259n\u1d4al m\u02c8\u025b\u0292\u0259\u0279m\u1d4ants.",
+        "n\u02c8O k\u02c8\u028cst\u0259m\u0259\u0279 \u0279\u0259z\u02c8\u028clt \u026an \u00f0\u026as b\u0279\u02c8if\u026a\u014b \u026az \u0250 f\u02c8\u0254\u0279k\u02cc\u00e6st \u028cv p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz s\u02c8Av\u026a\u014bz."
+      ],
+      [
+        "f\u02c8\u028cnd w\u02c8\u028cn w\u02c8\u025c\u0279kfl\u02ccO \u00e6nd \u00f0\u0259 k\u02ccAp\u0259b\u02c8\u026al\u0259Tiz n\u02c8id\u1d7bd t\u028a \u02c8\u0251p\u0259\u0279\u02ccAt \u026at. n\u02c8Am \u0250 b\u02c8\u026azn\u0259s \u02c8On\u0259\u0279, \u0250n \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279\u026a\u014b \u02c8On\u0259\u0279 \u00e6nd \u0250 t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279. \u0279\u0259kw\u02c8I\u0259\u0279 \u0250 d\u02c8\u025bm\u0259nst\u0279\u02ccAT\u1d7bd Id\u02c8\u025bnt\u0259Ti b\u02c8Wnd\u0259\u0279i, \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u0279\u0259s\u02c8it \u00e6nd t\u02c8\u025bst\u1d7bd \u0279\u02c8Olb\u02cc\u00e6k. s\u02c8\u025bp\u0259\u0279\u0259t \u02a4\u02c8\u025bn\u0259\u0279\u0259li \u0259v\u02c8Al\u0259b\u1d4al p\u0279\u0259d\u02c8\u028ck\u0283\u0259n k\u02ccAp\u0259b\u02c8\u026al\u0259Tiz f\u0279\u028cm p\u0279\u02c8ivj\u02ccuz. \u02cc\u00e6t \u00f0\u0259 n\u02c8\u025bkst \u0279\u0259vj\u02c8u, b\u0279\u02c8\u026a\u014b \u00f0\u0259 b\u02c8Asl\u02ccIn, k\u0259mpl\u02c8iT\u1d7bdw\u02cc\u025c\u0279k \u02c8\u025bv\u0259d\u1d4ans, \u02c8\u026ans\u0259d\u1d4ant \u0279\u02c8\u025bk\u0259\u0279d \u00e6nd f\u02c8\u028al k\u02c8\u0254st. k\u0259nt\u02c8\u026anju w\u02cc\u025bn \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO \u026az j\u02c8usf\u1d4al \u00e6nd \u0279\u0259p\u02c8iT\u0259b\u1d4al; \u0279\u02ccid\u0259z\u02c8In \u0254\u0279 st\u02c8\u0251p w\u02cc\u025bn \u00f0Oz k\u0259nd\u02c8\u026a\u0283\u0259nz \u0251\u0279 n\u02cc\u0251t m\u02c8\u025bt.",
+        "\u00f0\u02c8\u00e6t \u026az \u0250n \u02c8A\u02a4\u1d4ant f\u02c8\u00e6kt\u0259\u0279i d\u0259s\u02c8\u026a\u0292\u1d4an \u0261\u0279\u02c8Wnd\u1d7bd \u026an p\u0279\u02c8\u0251\u0261\u0279\u0259s f\u0254\u0279 p\u02c8ip\u1d4al."
+      ]
+    ],
+    "phonemesSha256": "945776a4219c65ff3873044b166247c3748179e1da4cf21b3f36e8031738f3e8",
+    "phonemizer": "misaki",
+    "profileId": "af_sarah",
+    "recipe": [
+      {
+        "voiceId": "af_sarah",
+        "weight": 1.0
+      }
+    ],
+    "speed": 0.8,
+    "spokenSegments": [
+      "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?",
+      "Start with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.",
+      "The number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.",
+      "Consider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.",
+      "At Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.",
+      "The investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.",
+      "Fund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people."
+    ],
+    "voiceTensorSha256": "4409fbc125afabacc615d94db5398d847006a737b0247d6892b7a9a0007a2f0a"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "af_sarah",
+    "kind": "stock",
+    "language": "a",
+    "name": "Sarah (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 0.8
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "fps": 30,
+  "totalFrames": 4230,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Decision under review: Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated. First, let us examine the evidence.",
+      "startFrame": 5,
+      "durationFrames": 403,
+      "sourceSha256": "595a1099f071c4f31559f11992dd3c2f11e42daf047577693d712c50cd068a5a",
+      "metadata": "speech/4789d69fcebd73ee258abcaed3e9218467e475fa706719d59fc37107d370ba92/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-01-claim-direction-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+      "startFrame": 418,
+      "durationFrames": 366,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-02-claim-controls-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 2. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+      "startFrame": 794,
+      "durationFrames": 536,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-03-claim-event-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 3. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+      "startFrame": 1340,
+      "durationFrames": 349,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-04-claim-identity-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 4. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "startFrame": 1699,
+      "durationFrames": 295,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-05-claim-channels-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "startFrame": 2004,
+      "durationFrames": 373,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-06-claim-handoff-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+      "startFrame": 2387,
+      "durationFrames": 411,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-07-claim-abn-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 7. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+      "startFrame": 2808,
+      "durationFrames": 510,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-08-claim-support-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+      "startFrame": 3328,
+      "durationFrames": 557,
+      "sourceSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+      "metadata": "speech/734e87a76f554fbf6aa35f1d89fff30bdd89e65f8ce61ba4e12f676b29d764bd/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "The evidence is on the table. A question for this audience: Evaluate architecture and tenant governance together using the cited facts. We are reviewing a proposal, not promising results.",
+      "startFrame": 3895,
+      "durationFrames": 330,
+      "sourceSha256": "d9cc9f64f25e46c5b3643f53bcd4be9d0f2b1dcd3d1e3875c17ca0ce8c82ceab",
+      "metadata": "speech/40d2beaf4233556e500dfe3ee48a802ff4d5624e0cf7ce0e8db07f6685e22b94/qc/audio/am_eric/kokoro_onnx.json"
+    }
+  ],
+  "sha256": "8dec9c03e9aecbe6e3747adc5ed649e07427341e2120f0e978a0550ff89b29cd"
+}

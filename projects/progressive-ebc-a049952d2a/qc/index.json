@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "status": "indexed_not_quality_approved",
+  "excludedRoots": [
+    "qc/revisions/"
+  ],
+  "entries": [
+    {
+      "path": "qc/alignment/alignment.json",
+      "digest": "b842671f2e9ea1e29a5f6a743230cde4c95c030af47921d1fe0695b953329485",
+      "byteSize": 11533
+    },
+    {
+      "path": "qc/alignment/report.md",
+      "digest": "b1e67aa9c58d7332c220466d60cd13e4889aa3d2e0986f9df8a10ba52cdda171",
+      "byteSize": 5038
+    },
+    {
+      "path": "qc/analysis/comparison.json",
+      "digest": "535a00825f1c8b738ae530e61f35451f455e5e6231e3b2f7251380730b288755",
+      "byteSize": 6247
+    },
+    {
+      "path": "qc/analysis/frames-grid.jpg",
+      "digest": "272a16519711dde47513025076097823dd7a428715d97e30b79eeede23f0ce9a",
+      "byteSize": 222826
+    },
+    {
+      "path": "qc/analysis/layers-stack.jpg",
+      "digest": "7b1aab58da2d517b7a4526f52f87d2004b9544a7409d5252aab145d84958be90",
+      "byteSize": 232222
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/analysis.json",
+      "digest": "415ae1ed0baa963c338b74d95f04a8f7687bca9230ada41ca638ed900d325cc1",
+      "byteSize": 17530
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/01-title.jpg",
+      "digest": "3d7fd15764468e0197a56bfb827f40ea28127b9ccd62d99c48d35ab868ab3d46",
+      "byteSize": 95867
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/02-decision.jpg",
+      "digest": "382932720abfc97a29fd453ac954d7a6e5c4368f3e02e6b3b10ec1045032260c",
+      "byteSize": 90304
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/03-why-now.jpg",
+      "digest": "81cfe66a5a1f67c39f39d9420a5bd2c2ad3639af3edba8bb0d4bd4f6d88f5165",
+      "byteSize": 93504
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/04-guardrails.jpg",
+      "digest": "e2427b28277c651934ba5154feeab0719a5b6d9af18c396de47856805dedaa58",
+      "byteSize": 89959
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/05-risk.jpg",
+      "digest": "ad7b7f7ae0375bd0a24a3064c953fe39a97cbfac8e8e0b3d260fddd068467af9",
+      "byteSize": 97041
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/06-pilot.jpg",
+      "digest": "2b7becbb95d8c3fe68567d3275566e3e7b8d16ff10b30f7506418956e8fbdaa5",
+      "byteSize": 90559
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/chunks/07-outcomes.jpg",
+      "digest": "ebc310ec0595a7cfaada2201b6c5307accd2433c0d3b7d8467943bf6f54fcb1d",
+      "byteSize": 93952
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/contact-sheet.jpg",
+      "digest": "80b5a199e50213e7226fe145523b8b310c43f617f90d5aaa560ad097a5e583e0",
+      "byteSize": 423761
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/frame-strip.jpg",
+      "digest": "e46800ef350a73a22b8e40b72d780c70396688a818b99f121ecc93b7221f37ea",
+      "byteSize": 31173
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/layers.png",
+      "digest": "67fea7ef8ab65c188d7937693f93a94174e4b4ba3866772a6481a08640eeedad",
+      "byteSize": 78793
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/spatial-spectrogram.jpg",
+      "digest": "63dbf03b5127509300c4bba83e9d658e6b18b6bcc039eba87c8c6a6700f46970",
+      "byteSize": 101619
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/spectrogram-speech.jpg",
+      "digest": "312a529966982b70a6720714c62464a671c4ff94bf2af362c8403165ada4d9e0",
+      "byteSize": 249110
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/spectrogram.jpg",
+      "digest": "87898b4150b268b74f38510ed1b68e071dc5e42f74f1f6b45e09176d649a1c7b",
+      "byteSize": 161701
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/video-spectrogram.jpg",
+      "digest": "9a2dc3ba0c3168c09566da6872767bc439bf0306a5c62826dea7de3e7e3fd295",
+      "byteSize": 74846
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01/waveform.png",
+      "digest": "89b3d759a3584e749b519bde921501bb322a504c4dd94e3e1f1e2e61c1831f0b",
+      "byteSize": 10702
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/analysis.json",
+      "digest": "191064abdfdc353cb2a018a2628ea11e5088531dec958f25dd1ecb6da3828be9",
+      "byteSize": 14516
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "f5bad11428365f32e63b1e3f23a8166c8203cd320eb98551c016ad0561fe1c4d",
+      "byteSize": 84339
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/chunks/02-decision.jpg",
+      "digest": "e16aaf841626273d22c7fe13711dd06419f39c422a3235049b3ef06be3f613f7",
+      "byteSize": 87190
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/chunks/03-stages.jpg",
+      "digest": "93a75ef0b2405a9e75e9e1bf32a56275235297f5ea8c9a28c4c9befe95419feb",
+      "byteSize": 87773
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/chunks/04-risk.jpg",
+      "digest": "ed75c4ce041976817683f980989ee39f577ab0473866f3231f01a50ed425c5de",
+      "byteSize": 88724
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/chunks/05-next.jpg",
+      "digest": "52b634f0cb417bdf71843e1c2d1c689402af0ca2619d6232e5e0d43754c1349d",
+      "byteSize": 77072
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/contact-sheet.jpg",
+      "digest": "890dbf5f90490dca57593c909fb9cdf1460e9817c40e645399c4729bc4a9c082",
+      "byteSize": 322406
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/frame-strip.jpg",
+      "digest": "53a1f55c40b54f2012dbb0530bede9893ffc3eaff39155dfeec6c7fc3354d4d7",
+      "byteSize": 36195
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/layers.png",
+      "digest": "99a51363021d5db6bcc254ffd4b1770314f869ca602b6dfaab48184edfe84942",
+      "byteSize": 72458
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "1a92869dfd41ec1d03fafec9de113cfe49b05cd4a1cbc29fd1a8ed3943414e3c",
+      "byteSize": 100818
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "91b8732a8dc9a30d80c0eab21ab6b80ab02b95894d613dafc18d10148fc3f99b",
+      "byteSize": 226914
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/spectrogram.jpg",
+      "digest": "e2767432815879572f964ed0aecec4f59cbc520e771ff7ac7f808654a7282bac",
+      "byteSize": 152447
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "3df045a52926bb460b376a8a98985475f75836bbe39a58b679773632b40e1ec5",
+      "byteSize": 69473
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx/waveform.png",
+      "digest": "8723ee7e9b0a38f0ad66ce90d19ef2f56ec2f9eac98f283307feab64163ffbe1",
+      "byteSize": 9206
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/analysis.json",
+      "digest": "4af5100622487d3a21088c6d977dfc771cd37c4d9cbdc605b2e62e2f5e62eb42",
+      "byteSize": 13719
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/chunks/01-title.jpg",
+      "digest": "d12f2a7eb741ae93468d0de6ec11778203f7404e27fadb3181e7f65e974612bf",
+      "byteSize": 82359
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/chunks/02-leader.jpg",
+      "digest": "bd6b3c3a1ed813f208a5aa23c88c2ad55f435d8a68fcd00a9cc5ce5c67fc8e11",
+      "byteSize": 80697
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/chunks/03-handoff.jpg",
+      "digest": "4ef71000e3d1e6f406bb85c6774cdc8a3f2e1c3a53292d8f0df65903e4c05616",
+      "byteSize": 91032
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/chunks/04-scorecard.jpg",
+      "digest": "13d3fdcd6eda1fac6db6053c77858992d9be6ae4a3e6981a8c4c7a6754f1477d",
+      "byteSize": 92578
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/contact-sheet.jpg",
+      "digest": "ccf53eb1d62bca29a0cdb6bd5038a7a9769b7475ad6dbca3ead1b8325bcb24c4",
+      "byteSize": 277595
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/frame-strip.jpg",
+      "digest": "684cc7e8f087cbba35569cbf0f56290d61b9c8eb9f80c4e74ce76ff7629314da",
+      "byteSize": 39039
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/layers.png",
+      "digest": "48c88a6375142413fc6aba7b39400ca9412ce2d5ac33f21cb7c6a62795225667",
+      "byteSize": 72296
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/spatial-spectrogram.jpg",
+      "digest": "354fb80c82d53911fc3f28fc240f7ea246e116f9ab1928c890c74ae396ecd2dd",
+      "byteSize": 100203
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/spectrogram-speech.jpg",
+      "digest": "8232ca8e3e2c19860d648354d054cf01ecbcf25580e913cb4dc91995cb6a55a5",
+      "byteSize": 235253
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/spectrogram.jpg",
+      "digest": "adbab4161cdddd4928fcc8b4b43b6add2b740920d017b51de929d46cd90270c5",
+      "byteSize": 156509
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/video-spectrogram.jpg",
+      "digest": "229d8bb27a011b5a59d4273cc183f2fb0d1efd17349004bdb9ba8f0913ca5e64",
+      "byteSize": 68357
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1/waveform.png",
+      "digest": "0d86faf67bab8b77ad1c5bfca0966a1d6a8349f0db4fb5244076e285dc05f3bc",
+      "byteSize": 9554
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/analysis.json",
+      "digest": "9f19f92446bd2b7c1bb7886197ba8ca05f54376c0cd9d3e4989d809883cc1338",
+      "byteSize": 13624
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/chunks/01-title.jpg",
+      "digest": "d12f2a7eb741ae93468d0de6ec11778203f7404e27fadb3181e7f65e974612bf",
+      "byteSize": 82359
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/chunks/02-leader.jpg",
+      "digest": "bd6b3c3a1ed813f208a5aa23c88c2ad55f435d8a68fcd00a9cc5ce5c67fc8e11",
+      "byteSize": 80697
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/chunks/03-handoff.jpg",
+      "digest": "4ef71000e3d1e6f406bb85c6774cdc8a3f2e1c3a53292d8f0df65903e4c05616",
+      "byteSize": 91032
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/chunks/04-scorecard.jpg",
+      "digest": "13d3fdcd6eda1fac6db6053c77858992d9be6ae4a3e6981a8c4c7a6754f1477d",
+      "byteSize": 92578
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/contact-sheet.jpg",
+      "digest": "b5c1985fc7ef3ca54fa847e115fd1ac51ab694bb664e17f7ff1903637511ea80",
+      "byteSize": 272050
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/frame-strip.jpg",
+      "digest": "bd6f3d91010afd82d63f341618ba5de76cac569d1046aad610f65c8f8b425c46",
+      "byteSize": 38860
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/layers.png",
+      "digest": "25d433c7deefedce014e3467b0832514c88ba1c5083328b94f1357e3de552a41",
+      "byteSize": 69834
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/spatial-spectrogram.jpg",
+      "digest": "8a876c97996f1e18b2c2326d09fd17139c97c70ef8dab96d39f3d0a5c1771689",
+      "byteSize": 96974
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/spectrogram-speech.jpg",
+      "digest": "8232ca8e3e2c19860d648354d054cf01ecbcf25580e913cb4dc91995cb6a55a5",
+      "byteSize": 235253
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/spectrogram.jpg",
+      "digest": "adbab4161cdddd4928fcc8b4b43b6add2b740920d017b51de929d46cd90270c5",
+      "byteSize": 156509
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/video-spectrogram.jpg",
+      "digest": "b7bcda3b5bb6ef382d9ce45458ac227d91a05305e78ae8e084c1784963fd6560",
+      "byteSize": 67352
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2/waveform.png",
+      "digest": "0d86faf67bab8b77ad1c5bfca0966a1d6a8349f0db4fb5244076e285dc05f3bc",
+      "byteSize": 9554
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/analysis.json",
+      "digest": "28e27919e718e280bff95a9bbed66df8f5e20a17803790d5c0c1338c05d7b9cd",
+      "byteSize": 13629
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "d12f2a7eb741ae93468d0de6ec11778203f7404e27fadb3181e7f65e974612bf",
+      "byteSize": 82359
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/chunks/02-leader.jpg",
+      "digest": "bd6b3c3a1ed813f208a5aa23c88c2ad55f435d8a68fcd00a9cc5ce5c67fc8e11",
+      "byteSize": 80697
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/chunks/03-handoff.jpg",
+      "digest": "4ef71000e3d1e6f406bb85c6774cdc8a3f2e1c3a53292d8f0df65903e4c05616",
+      "byteSize": 91032
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/chunks/04-scorecard.jpg",
+      "digest": "13d3fdcd6eda1fac6db6053c77858992d9be6ae4a3e6981a8c4c7a6754f1477d",
+      "byteSize": 92578
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/contact-sheet.jpg",
+      "digest": "3790bb90dbeecb2e8279f046678e1b63b11424f4c687fe8e9f345eec5dca7de1",
+      "byteSize": 272447
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/frame-strip.jpg",
+      "digest": "8a81cb27769afd8912bd94ba5e55d37da11a9457a3cdf78dfeb5408adc037e2f",
+      "byteSize": 38325
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/layers.png",
+      "digest": "807c2992e9845b81ff0c27468eadbdf1434d6fae0105e9e3e6dbf4d7c70d1ee5",
+      "byteSize": 73645
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "5dc6ee7f87ab22fd6bfb1a0a2c79bb2cebfb51ee4d6c5f9d6f3c5f8765a02b67",
+      "byteSize": 99772
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "8232ca8e3e2c19860d648354d054cf01ecbcf25580e913cb4dc91995cb6a55a5",
+      "byteSize": 235253
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/spectrogram.jpg",
+      "digest": "adbab4161cdddd4928fcc8b4b43b6add2b740920d017b51de929d46cd90270c5",
+      "byteSize": 156509
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "8aa7119717e2177777e270f4842d57384f9ca85a4448cdfc5dc2601d4de7c1df",
+      "byteSize": 65579
+    },
+    {
+      "path": "qc/analysis/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx/waveform.png",
+      "digest": "0d86faf67bab8b77ad1c5bfca0966a1d6a8349f0db4fb5244076e285dc05f3bc",
+      "byteSize": 9554
+    },
+    {
+      "path": "qc/analysis/report.md",
+      "digest": "d2f9ba2097b4289d6d4eda4dfb6466507ec1bc951c9722455d6bcfdffce86fb9",
+      "byteSize": 8415
+    },
+    {
+      "path": "qc/analysis/spatial-spectrogram-stack.jpg",
+      "digest": "7ff804bf8a484fdc00c3db4b551703ac774325c2bb43fa7223749ffe33227d7f",
+      "byteSize": 326971
+    },
+    {
+      "path": "qc/analysis/spectrogram-stack.jpg",
+      "digest": "43cd181c3f5ec4ff1165a2e7d922e1a598da9a708aa60a14622447d476835339",
+      "byteSize": 350955
+    },
+    {
+      "path": "qc/analysis/video-spectrogram-stack.jpg",
+      "digest": "5aee7de9cb313d75b4016099c9d5765a6d4a4cfa0ddb1812302a7688aea273e3",
+      "byteSize": 261272
+    },
+    {
+      "path": "qc/brand/brand-source.json",
+      "digest": "ae4b3d291b226ea69406aefaa9e44f60b216ca7441e542d109d82ab53c6b196a",
+      "byteSize": 4553
+    },
+    {
+      "path": "qc/genaid-audio/analysis.json",
+      "digest": "5c679a4d476188ff4de60dd47a43c3f556ab0fb39bad1c464f49a39e4c7ccfc3",
+      "byteSize": 5214
+    },
+    {
+      "path": "qc/native-office/core-contact.jpg",
+      "digest": "d3c5e52622e7f84ce8bb35e739fd15423f3046eb28f77b41d5baf4d9e1ed07ad",
+      "byteSize": 67958
+    },
+    {
+      "path": "qc/native-office/document-native.pdf",
+      "digest": "cc3d4bc88f9c072128f3aec75469b2271b55f043b9ec1740692dd5041f74a113",
+      "byteSize": 201632
+    },
+    {
+      "path": "qc/native-office/native-render.json",
+      "digest": "04180a5d6d232883ee109959f2e626663d826a6468c7480a6e8ab51d20d55e22",
+      "byteSize": 732
+    },
+    {
+      "path": "qc/native-office/pages/core-01.png",
+      "digest": "02011c52e1f45e92f157435a46d87d9538dd11c0ff97a9a29e7ec024107c8440",
+      "byteSize": 103806
+    },
+    {
+      "path": "qc/native-office/pages/core-02.png",
+      "digest": "622c666d9e4b26ebbc232e082bcd2a805e53c1b50fbd797fa49b399658ef51a9",
+      "byteSize": 68986
+    },
+    {
+      "path": "qc/native-office/pages/core-03.png",
+      "digest": "e5a52b50b395e963a6b483c4c4f71d24afae63940a6c6c3c774cc0b54eff6046",
+      "byteSize": 71299
+    },
+    {
+      "path": "qc/native-office/pages/word-01.png",
+      "digest": "91e9290153054929a3b39ad902648549c4ab41efbcb32b047b2d601b6f5466e4",
+      "byteSize": 80970
+    },
+    {
+      "path": "qc/native-office/pages/word-02.png",
+      "digest": "f6a69d0abe273a92c3b14cd310c64be4730f1eeee3645845441fcdc57d969843",
+      "byteSize": 84587
+    },
+    {
+      "path": "qc/native-office/pages/word-03.png",
+      "digest": "1f08431401ee948b680f893fb3d07f6d022bcd9ce5d7b8123d6847e267fc8cce",
+      "byteSize": 66784
+    },
+    {
+      "path": "qc/native-office/slides-contact.jpg",
+      "digest": "b8fbdebf6a6b47bc1f2da547c90699c481b7284f3b4500be092931a758dd0b0a",
+      "byteSize": 113335
+    },
+    {
+      "path": "qc/native-office/slides/Slide1.PNG",
+      "digest": "b1060c4bf76d17fd0b36149738ff516e73fa3c93941674ab82e01b5f2478d793",
+      "byteSize": 49195
+    },
+    {
+      "path": "qc/native-office/slides/Slide2.PNG",
+      "digest": "19d3fe10f2dff3b084a43a1efee35617b20bb71c9c2a95834d696ed18815ee98",
+      "byteSize": 18706
+    },
+    {
+      "path": "qc/native-office/slides/Slide3.PNG",
+      "digest": "37c65c9051728873516b079d5cf085b4788169e835c54fceae47f478c03b9ccd",
+      "byteSize": 102406
+    },
+    {
+      "path": "qc/native-office/slides/Slide4.PNG",
+      "digest": "00df74405c340093b5b9dfcf82bc9f76de18da9e1c4fcf569e41c4e6610bf8fe",
+      "byteSize": 113244
+    },
+    {
+      "path": "qc/native-office/slides/Slide5.PNG",
+      "digest": "6121254007f384819417d2b8108d160be944f97fafb32c02d442c0e2ab3ee7b4",
+      "byteSize": 16184
+    },
+    {
+      "path": "qc/native-office/word-contact.jpg",
+      "digest": "fda4be9f6bd35d4bdee06b0a49d924bff01aff2975c1a91346b68ebeab64c0d7",
+      "byteSize": 63528
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/comparison.jpg",
+      "digest": "e6e4369dd00d9a6b7e998eb46390f83e96ec829d5ea36b3a84ce2f235c6f632d",
+      "byteSize": 276706
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/fingerprint.json",
+      "digest": "61c0d86252d160abbc3105582d432addd10e57f540a9857a67af973322159251",
+      "byteSize": 21603
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/generation.json",
+      "digest": "f9e477b49182aabafdf240642154f14283852cc94ef4a9fdb445256b4ce70f63",
+      "byteSize": 1492
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/plan.json",
+      "digest": "74b32f0769dffb5ef0160bea2c3b453a50f2703fc329d69720901e80a4639173",
+      "byteSize": 2662
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/review.json",
+      "digest": "1a66cc55afba03f3378cbb635b44596541cc6b6e0073497e65f6cc1547d2c767",
+      "byteSize": 3863
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/stage.png",
+      "digest": "0ad41a42bd7e109a457b404fa472c21ccac3e547664a94440215d91fb11f6547",
+      "byteSize": 21643
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/editorial/style-comparison.json",
+      "digest": "c08ed6ecc277ca8bd35efbc7d9a09ac9c4a348bb07b80d08bdb91bcb818dafc7",
+      "byteSize": 281
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/original-revision.json",
+      "digest": "248ad2a3254ae8dc5adef82e17aa192b200a1f1d4bfaa9d107154a10f1cf2320",
+      "byteSize": 2145
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/reference-fingerprint.json",
+      "digest": "bc08142cb245a3c6a7ee7d2b42035a1c8cc604716dbc360d89136397508ecb6e",
+      "byteSize": 21638
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/comparison.jpg",
+      "digest": "293a628efc49bf9dfb2abc5ac475cc7d2e56fd7e365a7d2816f648a2b9821a04",
+      "byteSize": 268997
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/fingerprint.json",
+      "digest": "370973f163eba9b8c3571bd14c1d518a42c9c861d034ec0ac8f4bd8d6c38a090",
+      "byteSize": 21663
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/generation.json",
+      "digest": "992f0dd91cf88c2e9e878a551636fff8c8eabb21ad5fd0ccc21bc5580f298f9d",
+      "byteSize": 1492
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/plan.json",
+      "digest": "c026305f1f2a85fb04f444956e920e68433d29625bb7958fbbfc0f19a491b885",
+      "byteSize": 2659
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/review.json",
+      "digest": "e5988f6e72bb23dfcedd8e28cd44988ff93c3d7bb0d89e47a1417f2da7f186ff",
+      "byteSize": 3859
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/stage.png",
+      "digest": "1a24f466cfa3e23f6e9a342ef2eea9337fa6552bddea78132d5d9603a0109e8f",
+      "byteSize": 43476
+    },
+    {
+      "path": "qc/regenerations/progressive-ebc-a049952d2a-2026-03/22e387ed5ddb-95d5f0f12a87/studio/style-comparison.json",
+      "digest": "cb6b16cdd5cde647b6258201bd82504964c8e3bdf42764c6e435d3791de41f67",
+      "byteSize": 677
+    },
+    {
+      "path": "qc/regenerations/runtime/05a25b12a82a8953558b00bf3f6c8d38f05eb965d54a49abd53ea6db23b859c0/regeneration-review.ts",
+      "digest": "05a25b12a82a8953558b00bf3f6c8d38f05eb965d54a49abd53ea6db23b859c0",
+      "byteSize": 14817
+    },
+    {
+      "path": "qc/regenerations/runtime/15c76f727cfb5552d97efbdb80a3c489472c55049170d119bf372587b0b0e805/regenerations.ts",
+      "digest": "15c76f727cfb5552d97efbdb80a3c489472c55049170d119bf372587b0b0e805",
+      "byteSize": 20880
+    },
+    {
+      "path": "qc/regenerations/runtime/4747023ed8f3cb0e77fc7f93d3a9cac64902c2144d72d06ded4d621b860ba50f/visual-fingerprint.ts",
+      "digest": "4747023ed8f3cb0e77fc7f93d3a9cac64902c2144d72d06ded4d621b860ba50f",
+      "byteSize": 16789
+    },
+    {
+      "path": "qc/regenerations/runtime/4e1047cfcfe1dd1b5bffcfe590a1f54e95f5f8fb1e77819bf7881783e59c685c/regeneration-render.ts",
+      "digest": "4e1047cfcfe1dd1b5bffcfe590a1f54e95f5f8fb1e77819bf7881783e59c685c",
+      "byteSize": 6502
+    },
+    {
+      "path": "qc/review/grades-round-2.json",
+      "digest": "45afca2fd21483f20d8b320be55a244fb07230f24e713614397a8f5a715051d6",
+      "byteSize": 3434
+    },
+    {
+      "path": "qc/review/grades-round-3.json",
+      "digest": "9692ddf55f4ba3fe9c35d8ade5a03a49844ea53a929740a6d54c2ddda421ec45",
+      "byteSize": 3615
+    },
+    {
+      "path": "qc/review/grades-round-4.json",
+      "digest": "35bf48526347e488fa363120f47ff4a1582aada854b322ea93736d4be506bf9a",
+      "byteSize": 3615
+    },
+    {
+      "path": "qc/review/round-2.json",
+      "digest": "533415bb1087d58420e949be39b14a5850b3c4118aa106dafe0b44226dbe1dbf",
+      "byteSize": 1100
+    },
+    {
+      "path": "qc/review/round-3.json",
+      "digest": "5ef7ffc4223fa35bd97f9311626f431f0eb28f76137eca28be19f314407e1225",
+      "byteSize": 1369
+    },
+    {
+      "path": "qc/review/round-4.json",
+      "digest": "303d9ff43885b0f20edc46d7f23118511f9304256cfdede1f24c7bba806fbe0b",
+      "byteSize": 1201
+    },
+    {
+      "path": "qc/review/rounds.json",
+      "digest": "981ab6165e62cc2dd2da7b2d307d43ce05c28fcd236e10dbdb77f7702e844654",
+      "byteSize": 9064
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-qa.json",
+      "digest": "b39528d5d9d4d2495e3b279ab49e6b622e9a41087e51fa74d4cddcd13bcbf174",
+      "byteSize": 4331
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+      "digest": "8685f56da7ef84d83dfb043d79697d0f4212c92a02d1ce8b6475d1b9acf7c4d2",
+      "byteSize": 445662
+    },
+    {
+      "path": "release/outputs/remotion/qc/mp4-qc.json",
+      "digest": "a47bfc49235f3dfbe41c1be867b07b5709b8896e7b890b3b88e8851510112aee",
+      "byteSize": 3566
+    },
+    {
+      "path": "release/outputs/remotion/qc/render-receipt.json",
+      "digest": "099683e049dad4dcbb745a9e336ba79a53eb92184b4ddd073eb0faaef107a507",
+      "byteSize": 368
+    }
+  ]
+}

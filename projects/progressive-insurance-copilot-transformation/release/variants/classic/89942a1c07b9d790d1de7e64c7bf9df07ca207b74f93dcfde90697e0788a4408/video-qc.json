@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+  "captionSha256": "73dc8c36fd647b258f6a5109cb81fd26e62bcc29128e8b7863bde819d23e1b14",
+  "durationSeconds": 197.653,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 48,
+    "maximumLineWidthPixels": 1518.98,
+    "safeWidthPixels": 1528,
+    "maximumLines": 3,
+    "font": "700 40px '96 Sans', 'Segoe UI', Arial, sans-serif",
+    "measuredDurationSeconds": 197.653,
+    "cues": [
+      {
+        "startSeconds": 0.267,
+        "endSeconds": 1.4,
+        "text": "A request arrives.",
+        "lines": [
+          "A request arrives."
+        ],
+        "maximumWidthPixels": 327.62
+      },
+      {
+        "startSeconds": 1.4,
+        "endSeconds": 3.033,
+        "text": "The agent is ready to act.",
+        "lines": [
+          "The agent is ready to act."
+        ],
+        "maximumWidthPixels": 473.2
+      },
+      {
+        "startSeconds": 3.033,
+        "endSeconds": 8.967,
+        "text": "Now the real questions begin: under whose identity, against which data, and with what way back?",
+        "lines": [
+          "Now the real questions begin: under whose identity, against which data, and",
+          "with what way back?"
+        ],
+        "maximumWidthPixels": 1436.8199
+      },
+      {
+        "startSeconds": 8.967,
+        "endSeconds": 17.167,
+        "text": "Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.",
+        "lines": [
+          "Progressive tenant owners and technical leaders, let us run a proposed",
+          "production shift, from the first event to a verified result."
+        ],
+        "maximumWidthPixels": 1323.89
+      },
+      {
+        "startSeconds": 17.733,
+        "endSeconds": 18.5,
+        "text": "Eight thirty.",
+        "lines": [
+          "Eight thirty."
+        ],
+        "maximumWidthPixels": 221.91
+      },
+      {
+        "startSeconds": 18.5,
+        "endSeconds": 22.533,
+        "text": "A new employee-service request lands in an approved SharePoint list.",
+        "lines": [
+          "A new employee-service request lands in an approved SharePoint list."
+        ],
+        "maximumWidthPixels": 1307.4
+      },
+      {
+        "startSeconds": 22.533,
+        "endSeconds": 26.1,
+        "text": "This is our proposed Progressive rehearsal, using test data.",
+        "lines": [
+          "This is our proposed Progressive rehearsal, using test data."
+        ],
+        "maximumWidthPixels": 1101.72
+      },
+      {
+        "startSeconds": 26.1,
+        "endSeconds": 31.633,
+        "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration.",
+        "lines": [
+          "Microsoft documents event triggers for standard-harness agents with generative",
+          "orchestration."
+        ],
+        "maximumWidthPixels": 1518.98
+      },
+      {
+        "startSeconds": 31.633,
+        "endSeconds": 34.5,
+        "text": "The event can start work without a user message.",
+        "lines": [
+          "The event can start work without a user message."
+        ],
+        "maximumWidthPixels": 928.71
+      },
+      {
+        "startSeconds": 34.5,
+        "endSeconds": 36.467,
+        "text": "That changes the control problem.",
+        "lines": [
+          "That changes the control problem."
+        ],
+        "maximumWidthPixels": 648.36
+      },
+      {
+        "startSeconds": 36.467,
+        "endSeconds": 44.367,
+        "text": "Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+        "lines": [
+          "Before processing anything, identify the request, validate required fields and",
+          "define what happens when the same event arrives twice."
+        ],
+        "maximumWidthPixels": 1444.3199
+      },
+      {
+        "startSeconds": 44.9,
+        "endSeconds": 45.867,
+        "text": "Eight thirty-one.",
+        "lines": [
+          "Eight thirty-one."
+        ],
+        "maximumWidthPixels": 310.59
+      },
+      {
+        "startSeconds": 45.867,
+        "endSeconds": 47.7,
+        "text": "Stop at the credential boundary.",
+        "lines": [
+          "Stop at the credential boundary."
+        ],
+        "maximumWidthPixels": 607.27
+      },
+      {
+        "startSeconds": 47.7,
+        "endSeconds": 51.733,
+        "text": "Microsoft warns that these event triggers use the maker's credentials.",
+        "lines": [
+          "Microsoft warns that these event triggers use the maker's credentials."
+        ],
+        "maximumWidthPixels": 1307.3
+      },
+      {
+        "startSeconds": 51.733,
+        "endSeconds": 55.5,
+        "text": "Do not assume the employee's permissions follow a background run.",
+        "lines": [
+          "Do not assume the employee's permissions follow a background run."
+        ],
+        "maximumWidthPixels": 1289.86
+      },
+      {
+        "startSeconds": 55.5,
+        "endSeconds": 61.033,
+        "text": "Our proposed acceptance test uses a deliberately restricted connection and a denied-access case.",
+        "lines": [
+          "Our proposed acceptance test uses a deliberately restricted connection and a",
+          "denied-access case."
+        ],
+        "maximumWidthPixels": 1442.83
+      },
+      {
+        "startSeconds": 61.033,
+        "endSeconds": 65.533,
+        "text": "The tenant owner checks the payload, connector policy and output destinations.",
+        "lines": [
+          "The tenant owner checks the payload, connector policy and output destinations."
+        ],
+        "maximumWidthPixels": 1506.89
+      },
+      {
+        "startSeconds": 65.533,
+        "endSeconds": 71.367,
+        "text": "The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+        "lines": [
+          "The engineer proves that a permission failure stops the action and leaves an",
+          "understandable receipt."
+        ],
+        "maximumWidthPixels": 1426.39
+      },
+      {
+        "startSeconds": 71.9,
+        "endSeconds": 73,
+        "text": "Eight thirty-three.",
+        "lines": [
+          "Eight thirty-three."
+        ],
+        "maximumWidthPixels": 338.98
+      },
+      {
+        "startSeconds": 73,
+        "endSeconds": 75.633,
+        "text": "The draft reaches the request owner in Teams.",
+        "lines": [
+          "The draft reaches the request owner in Teams."
+        ],
+        "maximumWidthPixels": 865.94
+      },
+      {
+        "startSeconds": 75.633,
+        "endSeconds": 80.267,
+        "text": "The person sees the proposed change, its source and the record it would affect.",
+        "lines": [
+          "The person sees the proposed change, its source and the record it would affect."
+        ],
+        "maximumWidthPixels": 1489.36
+      },
+      {
+        "startSeconds": 80.267,
+        "endSeconds": 82.367,
+        "text": "Approval is specific to that change.",
+        "lines": [
+          "Approval is specific to that change."
+        ],
+        "maximumWidthPixels": 659.41
+      },
+      {
+        "startSeconds": 82.367,
+        "endSeconds": 88.333,
+        "text": "Then a deterministic flow writes through a narrow application interface and returns a durable receipt.",
+        "lines": [
+          "Then a deterministic flow writes through a narrow application interface and",
+          "returns a durable receipt."
+        ],
+        "maximumWidthPixels": 1425.33
+      },
+      {
+        "startSeconds": 88.333,
+        "endSeconds": 92.833,
+        "text": "This is the workflow we propose, not a statement about Progressive's systems.",
+        "lines": [
+          "This is the workflow we propose, not a statement about Progressive's systems."
+        ],
+        "maximumWidthPixels": 1469.39
+      },
+      {
+        "startSeconds": 92.833,
+        "endSeconds": 99.167,
+        "text": "Copilot Studio supports several channels; each channel and client still needs its own user-experience test.",
+        "lines": [
+          "Copilot Studio supports several channels; each channel and client still needs its",
+          "own user-experience test."
+        ],
+        "maximumWidthPixels": 1479.98
+      },
+      {
+        "startSeconds": 99.733,
+        "endSeconds": 100.9,
+        "text": "Eight thirty-five.",
+        "lines": [
+          "Eight thirty-five."
+        ],
+        "maximumWidthPixels": 309.92
+      },
+      {
+        "startSeconds": 100.9,
+        "endSeconds": 102.5,
+        "text": "The request is ambiguous.",
+        "lines": [
+          "The request is ambiguous."
+        ],
+        "maximumWidthPixels": 492.79
+      },
+      {
+        "startSeconds": 102.5,
+        "endSeconds": 107.633,
+        "text": "The agent packages the question, what it tried and the evidence, then escalates.",
+        "lines": [
+          "The agent packages the question, what it tried and the evidence, then escalates."
+        ],
+        "maximumWidthPixels": 1500.21
+      },
+      {
+        "startSeconds": 107.633,
+        "endSeconds": 114.3,
+        "text": "Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel.",
+        "lines": [
+          "Microsoft's documented live-service handoff requires an engagement hub such",
+          "as Dynamics 365 Omnichannel."
+        ],
+        "maximumWidthPixels": 1489.45
+      },
+      {
+        "startSeconds": 114.3,
+        "endSeconds": 117.5,
+        "text": "It is an integration, not a magic transfer button.",
+        "lines": [
+          "It is an integration, not a magic transfer button."
+        ],
+        "maximumWidthPixels": 898.87
+      },
+      {
+        "startSeconds": 117.5,
+        "endSeconds": 128.4,
+        "text": "Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent.",
+        "lines": [
+          "Microsoft Support's implementation adds peer review and engineer escalation;",
+          "its reported autonomous resolution rose from about ten percent to nearly",
+          "thirty-five percent."
+        ],
+        "maximumWidthPixels": 1483.85
+      },
+      {
+        "startSeconds": 128.4,
+        "endSeconds": 132.6,
+        "text": "That result belongs to Microsoft Support, not this proposed pilot.",
+        "lines": [
+          "That result belongs to Microsoft Support, not this proposed pilot."
+        ],
+        "maximumWidthPixels": 1234.59
+      },
+      {
+        "startSeconds": 133.167,
+        "endSeconds": 133.967,
+        "text": "Nine o'clock.",
+        "lines": [
+          "Nine o'clock."
+        ],
+        "maximumWidthPixels": 241.84
+      },
+      {
+        "startSeconds": 133.967,
+        "endSeconds": 136.733,
+        "text": "A second agent appears from another platform.",
+        "lines": [
+          "A second agent appears from another platform."
+        ],
+        "maximumWidthPixels": 898.07
+      },
+      {
+        "startSeconds": 136.733,
+        "endSeconds": 146.833,
+        "text": "Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview.",
+        "lines": [
+          "Ignite's Agent three sixty-five announcements address that estate: expanded",
+          "identity connections, dynamic risk in preview and Business Analytics in Frontier",
+          "preview."
+        ],
+        "maximumWidthPixels": 1490.39
+      },
+      {
+        "startSeconds": 146.833,
+        "endSeconds": 148.667,
+        "text": "Capabilities vary by platform.",
+        "lines": [
+          "Capabilities vary by platform."
+        ],
+        "maximumWidthPixels": 555.14
+      },
+      {
+        "startSeconds": 148.667,
+        "endSeconds": 154.833,
+        "text": "Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow.",
+        "lines": [
+          "Our proposed runbook records the owner, tools, access and spending limit for",
+          "every deployed workflow."
+        ],
+        "maximumWidthPixels": 1463.55
+      },
+      {
+        "startSeconds": 154.833,
+        "endSeconds": 158.8,
+        "text": "Track completed requests and corrections beside credits consumed.",
+        "lines": [
+          "Track completed requests and corrections beside credits consumed."
+        ],
+        "maximumWidthPixels": 1266.46
+      },
+      {
+        "startSeconds": 158.8,
+        "endSeconds": 161.3,
+        "text": "A cheap failed run is still a failed run.",
+        "lines": [
+          "A cheap failed run is still a failed run."
+        ],
+        "maximumWidthPixels": 697.11
+      },
+      {
+        "startSeconds": 161.3,
+        "endSeconds": 164.467,
+        "text": "Revoke or pause access when the boundary is crossed.",
+        "lines": [
+          "Revoke or pause access when the boundary is crossed."
+        ],
+        "maximumWidthPixels": 1017.64
+      },
+      {
+        "startSeconds": 165,
+        "endSeconds": 167.133,
+        "text": "Before tomorrow, replay the shift.",
+        "lines": [
+          "Before tomorrow, replay the shift."
+        ],
+        "maximumWidthPixels": 640.29
+      },
+      {
+        "startSeconds": 167.133,
+        "endSeconds": 168.567,
+        "text": "Send a duplicate event.",
+        "lines": [
+          "Send a duplicate event."
+        ],
+        "maximumWidthPixels": 437.11
+      },
+      {
+        "startSeconds": 168.567,
+        "endSeconds": 169.833,
+        "text": "Remove a permission.",
+        "lines": [
+          "Remove a permission."
+        ],
+        "maximumWidthPixels": 410.92
+      },
+      {
+        "startSeconds": 169.833,
+        "endSeconds": 171.9,
+        "text": "Make the application unavailable.",
+        "lines": [
+          "Make the application unavailable."
+        ],
+        "maximumWidthPixels": 633.24
+      },
+      {
+        "startSeconds": 171.9,
+        "endSeconds": 177.6,
+        "text": "Verify that the employee sees a clear status and the service owner gets a useful exception.",
+        "lines": [
+          "Verify that the employee sees a clear status and the service owner gets a useful",
+          "exception."
+        ],
+        "maximumWidthPixels": 1484.3199
+      },
+      {
+        "startSeconds": 177.6,
+        "endSeconds": 186.067,
+        "text": "ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson.",
+        "lines": [
+          "ABN AMRO's documented implementation pairs monitoring with continuous",
+          "delivery; that operational discipline is the transferable lesson."
+        ],
+        "maximumWidthPixels": 1446.62
+      },
+      {
+        "startSeconds": 186.067,
+        "endSeconds": 192.2,
+        "text": "We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence.",
+        "lines": [
+          "We ask for one bounded rehearsal, with engineering and tenant administration",
+          "sharing the evidence."
+        ],
+        "maximumWidthPixels": 1487.4
+      },
+      {
+        "startSeconds": 192.2,
+        "endSeconds": 197.067,
+        "text": "No expansion until the team can show the completed work and the recovery path.",
+        "lines": [
+          "No expansion until the team can show the completed work and the recovery",
+          "path."
+        ],
+        "maximumWidthPixels": 1436.5601
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 8.8,
+        "endSeconds": 14.1,
+        "durationSeconds": 5.3
+      },
+      {
+        "startSeconds": 22.2,
+        "endSeconds": 25,
+        "durationSeconds": 2.8
+      },
+      {
+        "startSeconds": 26.1,
+        "endSeconds": 31.6,
+        "durationSeconds": 5.5
+      },
+      {
+        "startSeconds": 33.9,
+        "endSeconds": 36.5,
+        "durationSeconds": 2.6
+      },
+      {
+        "startSeconds": 36.5,
+        "endSeconds": 41.7,
+        "durationSeconds": 5.2
+      },
+      {
+        "startSeconds": 41.7,
+        "endSeconds": 44.3,
+        "durationSeconds": 2.6
+      },
+      {
+        "startSeconds": 47.2,
+        "endSeconds": 49.7,
+        "durationSeconds": 2.5
+      },
+      {
+        "startSeconds": 50,
+        "endSeconds": 55.5,
+        "durationSeconds": 5.5
+      },
+      {
+        "startSeconds": 55.5,
+        "endSeconds": 58.3,
+        "durationSeconds": 2.8
+      },
+      {
+        "startSeconds": 58.4,
+        "endSeconds": 61,
+        "durationSeconds": 2.6
+      },
+      {
+        "startSeconds": 61,
+        "endSeconds": 65.2,
+        "durationSeconds": 4.2
+      },
+      {
+        "startSeconds": 65.5,
+        "endSeconds": 68.6,
+        "durationSeconds": 3.1
+      },
+      {
+        "startSeconds": 68.6,
+        "endSeconds": 71.3,
+        "durationSeconds": 2.7
+      },
+      {
+        "startSeconds": 75.1,
+        "endSeconds": 79.2,
+        "durationSeconds": 4.1
+      },
+      {
+        "startSeconds": 79.2,
+        "endSeconds": 82.4,
+        "durationSeconds": 3.2
+      },
+      {
+        "startSeconds": 83.4,
+        "endSeconds": 88.3,
+        "durationSeconds": 4.9
+      },
+      {
+        "startSeconds": 88.3,
+        "endSeconds": 91.7,
+        "durationSeconds": 3.4
+      },
+      {
+        "startSeconds": 92.8,
+        "endSeconds": 95.5,
+        "durationSeconds": 2.7
+      },
+      {
+        "startSeconds": 95.5,
+        "endSeconds": 99.1,
+        "durationSeconds": 3.6
+      },
+      {
+        "startSeconds": 102.1,
+        "endSeconds": 107.6,
+        "durationSeconds": 5.5
+      },
+      {
+        "startSeconds": 108.3,
+        "endSeconds": 111.2,
+        "durationSeconds": 2.9
+      },
+      {
+        "startSeconds": 111.2,
+        "endSeconds": 114.3,
+        "durationSeconds": 3.1
+      },
+      {
+        "startSeconds": 114.3,
+        "endSeconds": 116.7,
+        "durationSeconds": 2.4
+      },
+      {
+        "startSeconds": 117.6,
+        "endSeconds": 120.3,
+        "durationSeconds": 2.7
+      },
+      {
+        "startSeconds": 120.4,
+        "endSeconds": 125,
+        "durationSeconds": 4.6
+      },
+      {
+        "startSeconds": 125,
+        "endSeconds": 128.4,
+        "durationSeconds": 3.4
+      },
+      {
+        "startSeconds": 129.1,
+        "endSeconds": 132.6,
+        "durationSeconds": 3.5
+      },
+      {
+        "startSeconds": 138.7,
+        "endSeconds": 141.7,
+        "durationSeconds": 3
+      },
+      {
+        "startSeconds": 141.7,
+        "endSeconds": 146.8,
+        "durationSeconds": 5.1
+      },
+      {
+        "startSeconds": 148.7,
+        "endSeconds": 154.8,
+        "durationSeconds": 6.1
+      },
+      {
+        "startSeconds": 154.8,
+        "endSeconds": 158.3,
+        "durationSeconds": 3.5
+      },
+      {
+        "startSeconds": 160,
+        "endSeconds": 164.4,
+        "durationSeconds": 4.4
+      },
+      {
+        "startSeconds": 168.4,
+        "endSeconds": 171.9,
+        "durationSeconds": 3.5
+      },
+      {
+        "startSeconds": 171.9,
+        "endSeconds": 175,
+        "durationSeconds": 3.1
+      },
+      {
+        "startSeconds": 175.2,
+        "endSeconds": 183.3,
+        "durationSeconds": 8.1
+      },
+      {
+        "startSeconds": 183.4,
+        "endSeconds": 191.7,
+        "durationSeconds": 8.3
+      },
+      {
+        "startSeconds": 191.7,
+        "endSeconds": 197.1,
+        "durationSeconds": 5.4
+      }
+    ],
+    "decodedFrames": 1976,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "title",
+        "startSeconds": 0,
+        "endSeconds": 17.467,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "arrival",
+        "startSeconds": 17.467,
+        "endSeconds": 44.633,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 44.633,
+        "endSeconds": 71.633,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 71.633,
+        "endSeconds": 99.467,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 99.467,
+        "endSeconds": 132.9,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "watch",
+        "startSeconds": 132.9,
+        "endSeconds": 164.733,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "rehearsal",
+        "startSeconds": 164.733,
+        "endSeconds": 197.6,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "title",
+        "startSeconds": 8.8,
+        "endSeconds": 14.1,
+        "durationSeconds": 5.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "arrival",
+        "startSeconds": 22.2,
+        "endSeconds": 25,
+        "durationSeconds": 2.8,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "arrival",
+        "startSeconds": 26.1,
+        "endSeconds": 31.6,
+        "durationSeconds": 5.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "arrival",
+        "startSeconds": 33.9,
+        "endSeconds": 36.5,
+        "durationSeconds": 2.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "arrival",
+        "startSeconds": 36.5,
+        "endSeconds": 41.7,
+        "durationSeconds": 5.2,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "arrival",
+        "startSeconds": 41.7,
+        "endSeconds": 44.3,
+        "durationSeconds": 2.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 47.2,
+        "endSeconds": 49.7,
+        "durationSeconds": 2.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 50,
+        "endSeconds": 55.5,
+        "durationSeconds": 5.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 55.5,
+        "endSeconds": 58.3,
+        "durationSeconds": 2.8,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 58.4,
+        "endSeconds": 61,
+        "durationSeconds": 2.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 61,
+        "endSeconds": 65.2,
+        "durationSeconds": 4.2,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 65.5,
+        "endSeconds": 68.6,
+        "durationSeconds": 3.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "identity-check",
+        "startSeconds": 68.6,
+        "endSeconds": 71.3,
+        "durationSeconds": 2.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 75.1,
+        "endSeconds": 79.2,
+        "durationSeconds": 4.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 79.2,
+        "endSeconds": 82.4,
+        "durationSeconds": 3.2,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 83.4,
+        "endSeconds": 88.3,
+        "durationSeconds": 4.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 88.3,
+        "endSeconds": 91.7,
+        "durationSeconds": 3.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 92.8,
+        "endSeconds": 95.5,
+        "durationSeconds": 2.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "review",
+        "startSeconds": 95.5,
+        "endSeconds": 99.1,
+        "durationSeconds": 3.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 102.1,
+        "endSeconds": 107.6,
+        "durationSeconds": 5.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 108.3,
+        "endSeconds": 111.2,
+        "durationSeconds": 2.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 111.2,
+        "endSeconds": 114.3,
+        "durationSeconds": 3.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 114.3,
+        "endSeconds": 116.7,
+        "durationSeconds": 2.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 117.6,
+        "endSeconds": 120.3,
+        "durationSeconds": 2.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 120.4,
+        "endSeconds": 125,
+        "durationSeconds": 4.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 125,
+        "endSeconds": 128.4,
+        "durationSeconds": 3.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "exception",
+        "startSeconds": 129.1,
+        "endSeconds": 132.6,
+        "durationSeconds": 3.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "watch",
+        "startSeconds": 138.7,
+        "endSeconds": 141.7,
+        "durationSeconds": 3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "watch",
+        "startSeconds": 141.7,
+        "endSeconds": 146.8,
+        "durationSeconds": 5.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "watch",
+        "startSeconds": 148.7,
+        "endSeconds": 154.8,
+        "durationSeconds": 6.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "watch",
+        "startSeconds": 154.8,
+        "endSeconds": 158.3,
+        "durationSeconds": 3.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "watch",
+        "startSeconds": 160,
+        "endSeconds": 164.4,
+        "durationSeconds": 4.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "rehearsal",
+        "startSeconds": 168.4,
+        "endSeconds": 171.9,
+        "durationSeconds": 3.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "rehearsal",
+        "startSeconds": 171.9,
+        "endSeconds": 175,
+        "durationSeconds": 3.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "rehearsal",
+        "startSeconds": 175.2,
+        "endSeconds": 183.3,
+        "durationSeconds": 8.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "rehearsal",
+        "startSeconds": 183.4,
+        "endSeconds": 191.7,
+        "durationSeconds": 8.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "rehearsal",
+        "startSeconds": 191.7,
+        "endSeconds": 197.1,
+        "durationSeconds": 5.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

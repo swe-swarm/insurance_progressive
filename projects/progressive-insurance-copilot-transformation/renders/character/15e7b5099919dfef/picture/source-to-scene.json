@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFrameOrigin": 0,
+  "scenes": [
+    {
+      "sceneId": "character-story-setup",
+      "startFrame": 0,
+      "durationFrames": 193,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+    },
+    {
+      "sceneId": "character-story-friction",
+      "startFrame": 193,
+      "durationFrames": 250,
+      "evidenceRefs": [],
+      "demoClipRef": null,
+      "disclosure": "Fictional dialogue used to frame the decision."
+    },
+    {
+      "sceneId": "character-story-01-arrival",
+      "startFrame": 443,
+      "durationFrames": 421,
+      "evidenceRefs": [
+        "ev-event"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "sceneId": "character-story-02-identity-check",
+      "startFrame": 864,
+      "durationFrames": 331,
+      "evidenceRefs": [
+        "ev-identity"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "sceneId": "character-story-03-review",
+      "startFrame": 1195,
+      "durationFrames": 448,
+      "evidenceRefs": [
+        "ev-channels"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "sceneId": "character-story-04-exception",
+      "startFrame": 1643,
+      "durationFrames": 722,
+      "evidenceRefs": [
+        "ev-handoff",
+        "ev-support"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "sceneId": "character-story-05-watch",
+      "startFrame": 2365,
+      "durationFrames": 597,
+      "evidenceRefs": [
+        "ev-controls"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "sceneId": "character-story-06-rehearsal",
+      "startFrame": 2962,
+      "durationFrames": 666,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-direction"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "sceneId": "character-story-outcome",
+      "startFrame": 3628,
+      "durationFrames": 305,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Proposed decision, not a claim of achieved results."
+    }
+  ],
+  "performances": [
+    {
+      "utteranceId": "character-story-setup-utterance",
+      "sceneId": "character-story-setup",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 5,
+      "durationFrames": 183,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ]
+    },
+    {
+      "utteranceId": "character-story-friction-utterance",
+      "sceneId": "character-story-friction",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 198,
+      "durationFrames": 240,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "character-story-01-arrival-utterance",
+      "sceneId": "character-story-01-arrival",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 448,
+      "durationFrames": 411,
+      "evidenceRefs": [
+        "ev-event"
+      ]
+    },
+    {
+      "utteranceId": "character-story-02-identity-check-utterance",
+      "sceneId": "character-story-02-identity-check",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 869,
+      "durationFrames": 321,
+      "evidenceRefs": [
+        "ev-identity"
+      ]
+    },
+    {
+      "utteranceId": "character-story-03-review-utterance",
+      "sceneId": "character-story-03-review",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 1200,
+      "durationFrames": 438,
+      "evidenceRefs": [
+        "ev-channels"
+      ]
+    },
+    {
+      "utteranceId": "character-story-04-exception-utterance",
+      "sceneId": "character-story-04-exception",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 1648,
+      "durationFrames": 712,
+      "evidenceRefs": [
+        "ev-handoff",
+        "ev-support"
+      ]
+    },
+    {
+      "utteranceId": "character-story-05-watch-utterance",
+      "sceneId": "character-story-05-watch",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 2370,
+      "durationFrames": 587,
+      "evidenceRefs": [
+        "ev-controls"
+      ]
+    },
+    {
+      "utteranceId": "character-story-06-rehearsal-utterance",
+      "sceneId": "character-story-06-rehearsal",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 2967,
+      "durationFrames": 656,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-direction"
+      ]
+    },
+    {
+      "utteranceId": "character-story-outcome-utterance",
+      "sceneId": "character-story-outcome",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 3633,
+      "durationFrames": 295,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-setup/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-friction/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-01-decision/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-02-building-blocks/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-03-risks-evidence/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-04-next-action/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/scenes/character-story-outcome/scene.mkv'

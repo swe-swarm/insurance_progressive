@@ -1,0 +1,846 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "c5fb8f78f64727cf9516b92da51bc16896b93496dae88d5ea1cdec2b1f79d3b7",
+  "captionSha256": "cc01a2384370c04b7c134934bf652e33e6c9b0c53a949fd565b074e260ea006c",
+  "durationSeconds": 124.933,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 34,
+    "maximumLineWidthPixels": 1256.77,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": {
+      "family": "A2SWE Caption Noto Sans SC",
+      "path": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licensePath": "template/public/fonts/LICENSE.md"
+    },
+    "measuredDurationSeconds": 124.933,
+    "cues": [
+      {
+        "startSeconds": 0.133,
+        "endSeconds": 2.267,
+        "text": "Can the assistant just finish my claim?",
+        "lines": [
+          "Can the assistant just finish my claim?"
+        ],
+        "maximumWidthPixels": 527.39
+      },
+      {
+        "startSeconds": 2.533,
+        "endSeconds": 6.667,
+        "text": "No. In this fictional demonstration, I’m the claims representative. The assistant organizes",
+        "lines": [
+          "No. In this fictional demonstration, I’m the claims representative. The assistant organizes"
+        ],
+        "maximumWidthPixels": 1256.77
+      },
+      {
+        "startSeconds": 6.667,
+        "endSeconds": 10.833,
+        "text": "the work. I own the human decisions. Let’s follow one case, together.",
+        "lines": [
+          "the work. I own the human decisions. Let’s follow one case, together."
+        ],
+        "maximumWidthPixels": 982.95
+      },
+      {
+        "startSeconds": 11.2,
+        "endSeconds": 13.767,
+        "text": "I’ve reported the damage. What happens next?",
+        "lines": [
+          "I’ve reported the damage. What happens next?"
+        ],
+        "maximumWidthPixels": 673.67
+      },
+      {
+        "startSeconds": 14.033,
+        "endSeconds": 18.167,
+        "text": "Keep DEMO A seventeen on every packet. Here’s the report receipt, and",
+        "lines": [
+          "Keep DEMO A seventeen on every packet. Here’s the report receipt, and"
+        ],
+        "maximumWidthPixels": 1019.78
+      },
+      {
+        "startSeconds": 18.167,
+        "endSeconds": 22,
+        "text": "here’s your next step. These names and vehicle illustrations are synthetic.",
+        "lines": [
+          "here’s your next step. These names and vehicle illustrations are synthetic."
+        ],
+        "maximumWidthPixels": 1044.35
+      },
+      {
+        "startSeconds": 23.2,
+        "endSeconds": 26.6,
+        "text": "That button looks easy. Who’s responsible if it goes wrong?",
+        "lines": [
+          "That button looks easy. Who’s responsible if it goes wrong?"
+        ],
+        "maximumWidthPixels": 844.8
+      },
+      {
+        "startSeconds": 26.867,
+        "endSeconds": 30.5,
+        "text": "I am. The assistant prepares information; it doesn’t decide coverage",
+        "lines": [
+          "I am. The assistant prepares information; it doesn’t decide coverage"
+        ],
+        "maximumWidthPixels": 968.07
+      },
+      {
+        "startSeconds": 30.5,
+        "endSeconds": 34.167,
+        "text": "or send money. Microsoft warns that event triggers use the",
+        "lines": [
+          "or send money. Microsoft warns that event triggers use the"
+        ],
+        "maximumWidthPixels": 815.62
+      },
+      {
+        "startSeconds": 34.167,
+        "endSeconds": 37.467,
+        "text": "maker’s credentials. We must check the actual connection identity.",
+        "lines": [
+          "maker’s credentials. We must check the actual connection identity."
+        ],
+        "maximumWidthPixels": 957.22
+      },
+      {
+        "startSeconds": 37.833,
+        "endSeconds": 40.533,
+        "text": "Does a photo prove everything that needs repairing?",
+        "lines": [
+          "Does a photo prove everything that needs repairing?"
+        ],
+        "maximumWidthPixels": 731.04
+      },
+      {
+        "startSeconds": 40.8,
+        "endSeconds": 44.533,
+        "text": "No. Our original demonstration labels what’s present and what’s missing.",
+        "lines": [
+          "No. Our original demonstration labels what’s present and what’s missing."
+        ],
+        "maximumWidthPixels": 1069.7
+      },
+      {
+        "startSeconds": 44.533,
+        "endSeconds": 47.933,
+        "text": "A qualified person reviews the evidence. We don’t invent",
+        "lines": [
+          "A qualified person reviews the evidence. We don’t invent"
+        ],
+        "maximumWidthPixels": 812.16
+      },
+      {
+        "startSeconds": 47.933,
+        "endSeconds": 51.333,
+        "text": "unseen damage or pretend this is Progressive’s private software.",
+        "lines": [
+          "unseen damage or pretend this is Progressive’s private software."
+        ],
+        "maximumWidthPixels": 918.82
+      },
+      {
+        "startSeconds": 51.7,
+        "endSeconds": 54.733,
+        "text": "Are repair, payment and total loss all happening here?",
+        "lines": [
+          "Are repair, payment and total loss all happening here?"
+        ],
+        "maximumWidthPixels": 751.27
+      },
+      {
+        "startSeconds": 55,
+        "endSeconds": 58.733,
+        "text": "They’re alternative discussions. This fictional case follows repair. The other",
+        "lines": [
+          "They’re alternative discussions. This fictional case follows repair. The other"
+        ],
+        "maximumWidthPixels": 1063.23
+      },
+      {
+        "startSeconds": 58.733,
+        "endSeconds": 62.133,
+        "text": "routes need their own qualified review. We’re not calculating",
+        "lines": [
+          "routes need their own qualified review. We’re not calculating"
+        ],
+        "maximumWidthPixels": 869.12
+      },
+      {
+        "startSeconds": 62.133,
+        "endSeconds": 65.533,
+        "text": "a real settlement or using a universal total-loss percentage.",
+        "lines": [
+          "a real settlement or using a universal total-loss percentage."
+        ],
+        "maximumWidthPixels": 820.29
+      },
+      {
+        "startSeconds": 65.9,
+        "endSeconds": 68.433,
+        "text": "I clicked twice. Did I create two requests?",
+        "lines": [
+          "I clicked twice. Did I create two requests?"
+        ],
+        "maximumWidthPixels": 567.65
+      },
+      {
+        "startSeconds": 68.7,
+        "endSeconds": 72.5,
+        "text": "Watch the receipt. Jordan reviews the synthetic version-one packet for",
+        "lines": [
+          "Watch the receipt. Jordan reviews the synthetic version-one packet for"
+        ],
+        "maximumWidthPixels": 979.71
+      },
+      {
+        "startSeconds": 72.5,
+        "endSeconds": 76.3,
+        "text": "forty-two hundred dollars. Replaying that same command returns R A",
+        "lines": [
+          "forty-two hundred dollars. Replaying that same command returns R A"
+        ],
+        "maximumWidthPixels": 967.75
+      },
+      {
+        "startSeconds": 76.3,
+        "endSeconds": 79.767,
+        "text": "seventeen zero zero five. It doesn’t issue another action.",
+        "lines": [
+          "seventeen zero zero five. It doesn’t issue another action."
+        ],
+        "maximumWidthPixels": 803.23
+      },
+      {
+        "startSeconds": 80.133,
+        "endSeconds": 83.5,
+        "text": "The shop found more damage. Can the old approval cover it?",
+        "lines": [
+          "The shop found more damage. Can the old approval cover it?"
+        ],
+        "maximumWidthPixels": 854.63
+      },
+      {
+        "startSeconds": 83.767,
+        "endSeconds": 87.433,
+        "text": "No. The synthetic supplement is nine hundred dollars. Version two is",
+        "lines": [
+          "No. The synthetic supplement is nine hundred dollars. Version two is"
+        ],
+        "maximumWidthPixels": 956.71
+      },
+      {
+        "startSeconds": 87.433,
+        "endSeconds": 90.767,
+        "text": "fifty-one hundred. The prototype blocks closure until I review the",
+        "lines": [
+          "fifty-one hundred. The prototype blocks closure until I review the"
+        ],
+        "maximumWidthPixels": 903.14
+      },
+      {
+        "startSeconds": 90.767,
+        "endSeconds": 94.133,
+        "text": "new version. That’s a proposed control, not a product guarantee.",
+        "lines": [
+          "new version. That’s a proposed control, not a product guarantee."
+        ],
+        "maximumWidthPixels": 930.37
+      },
+      {
+        "startSeconds": 94.5,
+        "endSeconds": 97.267,
+        "text": "How do I know we didn’t lose the earlier decisions?",
+        "lines": [
+          "How do I know we didn’t lose the earlier decisions?"
+        ],
+        "maximumWidthPixels": 737.57
+      },
+      {
+        "startSeconds": 97.533,
+        "endSeconds": 101.833,
+        "text": "All seven receipts still belong to DEMO A seventeen. We can trace",
+        "lines": [
+          "All seven receipts still belong to DEMO A seventeen. We can trace"
+        ],
+        "maximumWidthPixels": 901.47
+      },
+      {
+        "startSeconds": 101.833,
+        "endSeconds": 105.8,
+        "text": "the report, owner, evidence, route and both packet versions. Proposed pilot",
+        "lines": [
+          "the report, owner, evidence, route and both packet versions. Proposed pilot"
+        ],
+        "maximumWidthPixels": 1054.15
+      },
+      {
+        "startSeconds": 105.8,
+        "endSeconds": 109.8,
+        "text": "measures include rework, recovery and full cost. No savings are promised.",
+        "lines": [
+          "measures include rework, recovery and full cost. No savings are promised."
+        ],
+        "maximumWidthPixels": 1032.1899
+      },
+      {
+        "startSeconds": 110.167,
+        "endSeconds": 113.067,
+        "text": "So the useful answer includes an owner and a receipt.",
+        "lines": [
+          "So the useful answer includes an owner and a receipt."
+        ],
+        "maximumWidthPixels": 752.39
+      },
+      {
+        "startSeconds": 113.3,
+        "endSeconds": 117.1,
+        "text": "Exactly. Copilot Studio supports Teams and other documented channels. Our",
+        "lines": [
+          "Exactly. Copilot Studio supports Teams and other documented channels. Our"
+        ],
+        "maximumWidthPixels": 1078.4301
+      },
+      {
+        "startSeconds": 117.1,
+        "endSeconds": 120.9,
+        "text": "proposed workflow still needs a tested handoff. Approve a limited",
+        "lines": [
+          "proposed workflow still needs a tested handoff. Approve a limited"
+        ],
+        "maximumWidthPixels": 915.11
+      },
+      {
+        "startSeconds": 120.9,
+        "endSeconds": 124.7,
+        "text": "pilot only after another operator can reproduce the safe state.",
+        "lines": [
+          "pilot only after another operator can reproduce the safe state."
+        ],
+        "maximumWidthPixels": 858.11
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 14.7,
+        "endSeconds": 16.7,
+        "durationSeconds": 2
+      },
+      {
+        "startSeconds": 17,
+        "endSeconds": 23.1,
+        "durationSeconds": 6.1
+      },
+      {
+        "startSeconds": 27.5,
+        "endSeconds": 29.9,
+        "durationSeconds": 2.4
+      },
+      {
+        "startSeconds": 29.9,
+        "endSeconds": 37.7,
+        "durationSeconds": 7.8
+      },
+      {
+        "startSeconds": 38.5,
+        "endSeconds": 40.5,
+        "durationSeconds": 2
+      },
+      {
+        "startSeconds": 41.7,
+        "endSeconds": 43.8,
+        "durationSeconds": 2.1
+      },
+      {
+        "startSeconds": 43.8,
+        "endSeconds": 51.6,
+        "durationSeconds": 7.8
+      },
+      {
+        "startSeconds": 52.4,
+        "endSeconds": 54.7,
+        "durationSeconds": 2.3
+      },
+      {
+        "startSeconds": 55.7,
+        "endSeconds": 58,
+        "durationSeconds": 2.3
+      },
+      {
+        "startSeconds": 58.3,
+        "endSeconds": 65.8,
+        "durationSeconds": 7.5
+      },
+      {
+        "startSeconds": 71.7,
+        "endSeconds": 73.8,
+        "durationSeconds": 2.1
+      },
+      {
+        "startSeconds": 75,
+        "endSeconds": 80,
+        "durationSeconds": 5
+      },
+      {
+        "startSeconds": 80.8,
+        "endSeconds": 83,
+        "durationSeconds": 2.2
+      },
+      {
+        "startSeconds": 84.4,
+        "endSeconds": 86.8,
+        "durationSeconds": 2.4
+      },
+      {
+        "startSeconds": 87,
+        "endSeconds": 91.7,
+        "durationSeconds": 4.7
+      },
+      {
+        "startSeconds": 91.7,
+        "endSeconds": 94.4,
+        "durationSeconds": 2.7
+      },
+      {
+        "startSeconds": 95.2,
+        "endSeconds": 97.3,
+        "durationSeconds": 2.1
+      },
+      {
+        "startSeconds": 100.5,
+        "endSeconds": 110,
+        "durationSeconds": 9.5
+      }
+    ],
+    "decodedFrames": 1249,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "operator06-opening",
+        "startSeconds": 0,
+        "endSeconds": 11.066666666666666,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 0.13333333333333333,
+            "endSeconds": 2.2666666666666666
+          },
+          {
+            "startSeconds": 2.533333333333333,
+            "endSeconds": 10.833333333333334
+          }
+        ]
+      },
+      {
+        "sceneId": "operator06-report",
+        "startSeconds": 11.066666666666666,
+        "endSeconds": 23.066666666666666,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 11.2,
+            "endSeconds": 13.766666666666667
+          },
+          {
+            "startSeconds": 14.033333333333333,
+            "endSeconds": 22
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 0,
+          "outSeconds": 12,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 0,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-assign",
+        "startSeconds": 23.066666666666666,
+        "endSeconds": 37.7,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 23.2,
+            "endSeconds": 26.6
+          },
+          {
+            "startSeconds": 26.866666666666667,
+            "endSeconds": 37.46666666666667
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 12,
+          "outSeconds": 24,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 120,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-evidence",
+        "startSeconds": 37.7,
+        "endSeconds": 51.56666666666667,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 37.833333333333336,
+            "endSeconds": 40.53333333333333
+          },
+          {
+            "startSeconds": 40.8,
+            "endSeconds": 51.333333333333336
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 24,
+          "outSeconds": 36,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 240,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-route",
+        "startSeconds": 51.56666666666667,
+        "endSeconds": 65.76666666666667,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 51.7,
+            "endSeconds": 54.733333333333334
+          },
+          {
+            "startSeconds": 55,
+            "endSeconds": 65.53333333333333
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 36,
+          "outSeconds": 48,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 360,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-authorize",
+        "startSeconds": 65.76666666666667,
+        "endSeconds": 80,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 65.9,
+            "endSeconds": 68.43333333333334
+          },
+          {
+            "startSeconds": 68.7,
+            "endSeconds": 79.76666666666667
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 48,
+          "outSeconds": 60,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 480,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-exception",
+        "startSeconds": 80,
+        "endSeconds": 94.36666666666666,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 80.13333333333334,
+            "endSeconds": 83.5
+          },
+          {
+            "startSeconds": 83.76666666666667,
+            "endSeconds": 94.13333333333334
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 60,
+          "outSeconds": 72,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 600,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-receipt",
+        "startSeconds": 94.36666666666666,
+        "endSeconds": 110.03333333333333,
+        "kind": "recorded",
+        "activeWindows": [
+          {
+            "startSeconds": 94.5,
+            "endSeconds": 97.26666666666667
+          },
+          {
+            "startSeconds": 97.53333333333333,
+            "endSeconds": 109.8
+          }
+        ],
+        "source": {
+          "path": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\qc\\continuous-rehearsals\\06-claims-operator\\source\\original-workspace.mp4",
+          "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+          "inSeconds": 72,
+          "outSeconds": 84,
+          "playbackRate": 1,
+          "cropKeyframes": [
+            {
+              "frame": 720,
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "sourceFps": 10
+        }
+      },
+      {
+        "sceneId": "operator06-closing",
+        "startSeconds": 110.03333333333333,
+        "endSeconds": 124.93333333333334,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 110.16666666666667,
+            "endSeconds": 113.06666666666666
+          },
+          {
+            "startSeconds": 113.3,
+            "endSeconds": 124.7
+          }
+        ]
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "operator06-report",
+        "startSeconds": 14.7,
+        "endSeconds": 16.7,
+        "durationSeconds": 2,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-report",
+        "startSeconds": 17,
+        "endSeconds": 23.066666666666666,
+        "durationSeconds": 6.0667,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-assign",
+        "startSeconds": 27.5,
+        "endSeconds": 29.9,
+        "durationSeconds": 2.4,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-assign",
+        "startSeconds": 29.9,
+        "endSeconds": 37.7,
+        "durationSeconds": 7.8,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-evidence",
+        "startSeconds": 38.5,
+        "endSeconds": 40.5,
+        "durationSeconds": 2,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-evidence",
+        "startSeconds": 41.7,
+        "endSeconds": 43.8,
+        "durationSeconds": 2.1,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-evidence",
+        "startSeconds": 43.8,
+        "endSeconds": 51.56666666666667,
+        "durationSeconds": 7.7667,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-route",
+        "startSeconds": 52.4,
+        "endSeconds": 54.7,
+        "durationSeconds": 2.3,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-route",
+        "startSeconds": 55.7,
+        "endSeconds": 58,
+        "durationSeconds": 2.3,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-route",
+        "startSeconds": 58.3,
+        "endSeconds": 65.76666666666667,
+        "durationSeconds": 7.4667,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-authorize",
+        "startSeconds": 71.7,
+        "endSeconds": 73.8,
+        "durationSeconds": 2.1,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-authorize",
+        "startSeconds": 75,
+        "endSeconds": 80,
+        "durationSeconds": 5,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-exception",
+        "startSeconds": 80.8,
+        "endSeconds": 83,
+        "durationSeconds": 2.2,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-exception",
+        "startSeconds": 84.4,
+        "endSeconds": 86.8,
+        "durationSeconds": 2.4,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-exception",
+        "startSeconds": 87,
+        "endSeconds": 91.7,
+        "durationSeconds": 4.7,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-exception",
+        "startSeconds": 91.7,
+        "endSeconds": 94.36666666666666,
+        "durationSeconds": 2.6667,
+        "disposition": "intentional",
+        "reason": "Documented hold after authorized source out-frame (EDL freeze or speech extension)"
+      },
+      {
+        "sceneId": "operator06-receipt",
+        "startSeconds": 95.2,
+        "endSeconds": 97.3,
+        "durationSeconds": 2.1,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      },
+      {
+        "sceneId": "operator06-receipt",
+        "startSeconds": 100.5,
+        "endSeconds": 110,
+        "durationSeconds": 9.5,
+        "disposition": "intentional",
+        "reason": "Verified static pixels in the authorized source recording"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

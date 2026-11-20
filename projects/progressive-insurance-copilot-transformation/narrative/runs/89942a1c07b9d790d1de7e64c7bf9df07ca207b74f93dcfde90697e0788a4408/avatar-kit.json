@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "a2swe-original-office-v1",
+  "directory": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\assets\\characters\\a2swe-original-office-v1\\a35d52c1e00e",
+  "rigVersion": "a2swe-avatar-1.0.0",
+  "characters": [
+    {
+      "id": "rae",
+      "name": "Rae",
+      "role": "Team lead",
+      "skin": "#B87550",
+      "hair": "#263446",
+      "costume": "#0077B3",
+      "accent": "#8FD8F2",
+      "glasses": true,
+      "wardrobeLabel": "Team"
+    },
+    {
+      "id": "quinn",
+      "name": "Quinn",
+      "role": "Platform guide",
+      "skin": "#E6B795",
+      "hair": "#46334B",
+      "costume": "#66479B",
+      "accent": "#D9C9F4",
+      "glasses": false,
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "files": [
+    {
+      "path": "rig.json",
+      "sha256": "e3c4fbdc2e61f324d2fe7f413ceb9a3a1061a495ef96ec4968cad3134a98ddb6"
+    },
+    {
+      "path": "characters/rae/definition.json",
+      "sha256": "aeab3a9d3c8d81e50302278d2232fb98a93e0835bbb9b1afdd0b5ec022a7130d"
+    },
+    {
+      "path": "characters/rae/front.svg",
+      "sha256": "c103aa6b2d46c2e66dd264ce178682a36a1d90ddb973ee3de967f2c393192a6d"
+    },
+    {
+      "path": "characters/rae/side.svg",
+      "sha256": "4ca41d58615c846dd83e75de7db4ac49b30dce9ba57d9bccac1a53114eee5802"
+    },
+    {
+      "path": "characters/rae/poses.svg",
+      "sha256": "dfcfda9973b40daced4902856910724285a0c95a1f42eb566bf2362c78b62599"
+    },
+    {
+      "path": "characters/rae/expressions.svg",
+      "sha256": "f10b42bf4b20de6b447abf831270a58ebb19da8eb7457394102ba9fc3459ec33"
+    },
+    {
+      "path": "characters/rae/mouths.svg",
+      "sha256": "9d019cbda5e4c88cc78cb624481e8e396d5896c758d03627b7f2e7d3d7af13af"
+    },
+    {
+      "path": "characters/quinn/definition.json",
+      "sha256": "ee0f788348066a718d33091bdfe0853857428f150ee7ffe760f69017124a5205"
+    },
+    {
+      "path": "characters/quinn/front.svg",
+      "sha256": "6f5e44edf2faf5e02ba96470b0047ee27ac5e43a30e5fdeef8aa24a62b000f71"
+    },
+    {
+      "path": "characters/quinn/side.svg",
+      "sha256": "3f98b5d5335d920aa7afe7535bea5188b0ca07e83992303c0bf38f5e9337e99c"
+    },
+    {
+      "path": "characters/quinn/poses.svg",
+      "sha256": "52dc7fe6b356763ffb1f83e29583573d7bd44e80584e0a4a17c1ce1197ab5141"
+    },
+    {
+      "path": "characters/quinn/expressions.svg",
+      "sha256": "6266b3d0cb4525ce0c605679b6492f4dd83132e33208c4611977f82bc8ae7df2"
+    },
+    {
+      "path": "characters/quinn/mouths.svg",
+      "sha256": "b9cf16a3ff2f81adab31679c4b4c11e6ebffffe07c3f3205bf25dbb00eb846d1"
+    },
+    {
+      "path": "props.svg",
+      "sha256": "17e3644efa543e3ef0166ae9aac3b3a54159f5150718a445a5d1622edc9a018c"
+    },
+    {
+      "path": "backgrounds/briefing-room.svg",
+      "sha256": "105be11c082ceb510d7b242ab1e9128f6d42dc7c11a62f32715625cf9c90dfa6"
+    },
+    {
+      "path": "palette-lighting.json",
+      "sha256": "f4ba1ed89a6b02caee47d63f761954794ab40abf2e521e61a1071d5d20f761ae"
+    },
+    {
+      "path": "character-bible.md",
+      "sha256": "fde9c7ae1102227c9ef90460b64a9923077aa9d309cf8cc57444a91fc2d80c35"
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "4dfa878d47a746a3dab9ae4be023809d69fdba4247510ec19ca8f8efc55fd831"
+    },
+    {
+      "path": "attribution.json",
+      "sha256": "208bbb898629d67ee56c2b0f2e7df572b592bdafdbf15228adfcd6e1d3e9bc20"
+    },
+    {
+      "path": "storyboard-template.json",
+      "sha256": "4e59741a08dea6e1c7624401ed2c982d586d838b6ab6ba6e896bc5f7c3895111"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "d983a99bf041915c47f73c69a043af4e77e62cb2b7a8fac7dcf6ace4c9a736f3"
+    }
+  ],
+  "inventoryDigest": "49e14cb4066feb43c2ca9cfbf657e6c77ed18a64d0bcdefa0763418cb31820fe",
+  "license": "CC0-1.0"
+}

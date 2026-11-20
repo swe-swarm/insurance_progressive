@@ -1,0 +1,8 @@
+sequenceDiagram
+ participant L as Approved list
+ participant A as Studio agent
+ participant F as Constrained flow
+ L->>A: New request and correlation ID
+ A->>A: Validate and deduplicate
+ A->>F: Prepare only
+ F-->>A: Draft and evidence

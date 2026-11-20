@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 1218,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Progressive EBC: Decision-First Executive Cut",
+      "body": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.",
+      "narration": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.",
+      "claims": [
+        "Progressive states that at its heart is a dedication to helping customers make progress.",
+        "Progressive has operated since its founding in 1937.",
+        "Microsoft says AI systems should perform reliably and safely.",
+        "Microsoft says AI systems should be secure and respect privacy.",
+        "Microsoft says people should be accountable for AI systems.",
+        "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security."
+      ],
+      "claimSources": [
+        "About Progressive",
+        "About Progressive",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-prog-purpose",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        },
+        {
+          "evidenceId": "ev-prog-founded",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        },
+        {
+          "evidenceId": "ev-rai-safe",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-privacy",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-account",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-memory",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 0,
+      "durationInFrames": 214,
+      "endFrame": 214,
+      "speechStartFrame": 8,
+      "speechEndFrame": 206
+    },
+    {
+      "id": "decision",
+      "kind": "section",
+      "title": "Decision: approve the pilot",
+      "body": "The recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.",
+      "narration": "The recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.",
+      "claims": [
+        "Progressive states that at its heart is a dedication to helping customers make progress.",
+        "Progressive has operated since its founding in 1937."
+      ],
+      "claimSources": [
+        "About Progressive",
+        "About Progressive"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-prog-purpose",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        },
+        {
+          "evidenceId": "ev-prog-founded",
+          "sourceTitle": "About Progressive",
+          "canonicalUrl": "https://www.progressive.com/about/"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 214,
+      "durationInFrames": 257,
+      "endFrame": 471,
+      "speechStartFrame": 222,
+      "speechEndFrame": 462
+    },
+    {
+      "id": "stages",
+      "kind": "section",
+      "title": "Three stages, one scale-or-stop call",
+      "body": "Stage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.",
+      "narration": "Stage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.",
+      "claims": [
+        "Microsoft says AI systems should perform reliably and safely.",
+        "Microsoft says AI systems should be secure and respect privacy.",
+        "Microsoft says people should be accountable for AI systems."
+      ],
+      "claimSources": [
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach",
+        "Microsoft Responsible AI: Principles and approach"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-rai-safe",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-privacy",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        },
+        {
+          "evidenceId": "ev-rai-account",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n  S1[Stage 1: confirm data scope] --> S2[Stage 2: one team, human review]\n  S2 --> S3{Stage 3: scale or stop}\n  S3 --> Y[Scale]\n  S3 --> N[Stop]",
+        "caption": "Three proposed pilot stages end in one scale-or-stop decision."
+      },
+      "visualId": "02-stages",
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 471,
+      "durationInFrames": 296,
+      "endFrame": 767,
+      "speechStartFrame": 479,
+      "speechEndFrame": 758
+    },
+    {
+      "id": "risk",
+      "kind": "section",
+      "title": "The risk that changes the decision",
+      "body": "Microsoft documents that Copilot memory retains information across conversations. Confirm what is retained first.",
+      "narration": "Microsoft documents that Copilot memory retains information across conversations. Confirm what is retained first.",
+      "claims": [
+        "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security."
+      ],
+      "claimSources": [
+        "Microsoft Responsible AI: Principles and approach"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-rai-memory",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 767,
+      "durationInFrames": 287,
+      "endFrame": 1054,
+      "speechStartFrame": 775,
+      "speechEndFrame": 1046
+    },
+    {
+      "id": "next",
+      "kind": "section",
+      "title": "Next actions",
+      "body": "Name the sponsor, choose the pilot team, and agree the stop rule.",
+      "narration": "Name the sponsor, choose the pilot team, and agree the stop rule.",
+      "claims": [
+        "Microsoft says people should be accountable for AI systems."
+      ],
+      "claimSources": [
+        "Microsoft Responsible AI: Principles and approach"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-rai-account",
+          "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+          "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+      "startFrame": 1054,
+      "durationInFrames": 164,
+      "endFrame": 1218,
+      "speechStartFrame": 1062,
+      "speechEndFrame": 1203
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.",
+      "startFrame": 8,
+      "endFrame": 206,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "The recommendation is yes.",
+      "startFrame": 222,
+      "endFrame": 280,
+      "sourceSegmentIndex": 1,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Progressive says at its heart is a dedication to helping customers make progress.",
+      "startFrame": 280,
+      "endFrame": 462,
+      "sourceSegmentIndex": 1,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Stage one confirms data scope.",
+      "startFrame": 479,
+      "endFrame": 554,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stages"
+    },
+    {
+      "text": "Stage two runs one team with human review.",
+      "startFrame": 554,
+      "endFrame": 659,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stages"
+    },
+    {
+      "text": "Stage three is a scale or stop decision.",
+      "startFrame": 659,
+      "endFrame": 758,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stages"
+    },
+    {
+      "text": "Microsoft documents that Copilot memory retains information across conversations.",
+      "startFrame": 775,
+      "endFrame": 971,
+      "sourceSegmentIndex": 3,
+      "sceneId": "risk"
+    },
+    {
+      "text": "Confirm what is retained first.",
+      "startFrame": 971,
+      "endFrame": 1046,
+      "sourceSegmentIndex": 3,
+      "sceneId": "risk"
+    },
+    {
+      "text": "Name the sponsor, choose the pilot team, and agree the stop rule.",
+      "startFrame": 1062,
+      "endFrame": 1203,
+      "sourceSegmentIndex": 4,
+      "sceneId": "next"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 5,
+    "cueCount": 9
+  }
+}

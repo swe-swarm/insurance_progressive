@@ -1,0 +1,352 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "18db869b980c846a79f1529f36c7171c666ef3b936eae5981bd29336ca9e3652",
+  "captionSha256": "8c4101b6b0b23ce68288df840f87958cb369f54fbb6ec190b5b5f1ed1c1275f3",
+  "durationSeconds": 93.633,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 20,
+    "maximumLineWidthPixels": 1284.1899,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": {
+      "family": "A2SWE Caption Noto Sans SC",
+      "path": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licensePath": "template/public/fonts/LICENSE.md"
+    },
+    "measuredDurationSeconds": 93.633,
+    "cues": [
+      {
+        "startSeconds": 0.167,
+        "endSeconds": 6.033,
+        "text": "Decision under review: Approve one bounded Copilot Studio pilot for a single",
+        "lines": [
+          "Decision under review: Approve one bounded Copilot Studio pilot for a single"
+        ],
+        "maximumWidthPixels": 1079.33
+      },
+      {
+        "startSeconds": 6.033,
+        "endSeconds": 11.9,
+        "text": "Progressive process only after a named executive sponsor, an investment ceiling, success",
+        "lines": [
+          "Progressive process only after a named executive sponsor, an investment ceiling, success"
+        ],
+        "maximumWidthPixels": 1239.78
+      },
+      {
+        "startSeconds": 11.9,
+        "endSeconds": 17.767,
+        "text": "evidence and human-review controls are agreed. First, let us examine the evidence.",
+        "lines": [
+          "evidence and human-review controls are agreed. First, let us examine the evidence."
+        ],
+        "maximumWidthPixels": 1160.39
+      },
+      {
+        "startSeconds": 18.1,
+        "endSeconds": 23.667,
+        "text": "Evidence 1. Microsoft describes Copilot Studio as a low-code studio for building",
+        "lines": [
+          "Evidence 1. Microsoft describes Copilot Studio as a low-code studio for building"
+        ],
+        "maximumWidthPixels": 1109.09
+      },
+      {
+        "startSeconds": 23.667,
+        "endSeconds": 29.267,
+        "text": "and managing AI-powered agents and workflows, which can be connected to organizational",
+        "lines": [
+          "and managing AI-powered agents and workflows, which can be connected to organizational"
+        ],
+        "maximumWidthPixels": 1284.1899
+      },
+      {
+        "startSeconds": 29.267,
+        "endSeconds": 34.867,
+        "text": "data and systems and published to the channels where users already work.",
+        "lines": [
+          "data and systems and published to the channels where users already work."
+        ],
+        "maximumWidthPixels": 1046.95
+      },
+      {
+        "startSeconds": 35.2,
+        "endSeconds": 39.333,
+        "text": "Evidence 2. Copilot Studio connects to other data sources",
+        "lines": [
+          "Evidence 2. Copilot Studio connects to other data sources"
+        ],
+        "maximumWidthPixels": 805.12
+      },
+      {
+        "startSeconds": 39.333,
+        "endSeconds": 43,
+        "text": "through prebuilt or custom connectors, and agent flows",
+        "lines": [
+          "through prebuilt or custom connectors, and agent flows"
+        ],
+        "maximumWidthPixels": 779.71
+      },
+      {
+        "startSeconds": 43,
+        "endSeconds": 46.7,
+        "text": "can call agents and include human review steps.",
+        "lines": [
+          "can call agents and include human review steps."
+        ],
+        "maximumWidthPixels": 676.07
+      },
+      {
+        "startSeconds": 47.033,
+        "endSeconds": 51.667,
+        "text": "Evidence 3. Some Copilot Studio agents can be given their",
+        "lines": [
+          "Evidence 3. Some Copilot Studio agents can be given their"
+        ],
+        "maximumWidthPixels": 811.87
+      },
+      {
+        "startSeconds": 51.667,
+        "endSeconds": 56.3,
+        "text": "own account to work proactively and take part in shared",
+        "lines": [
+          "own account to work proactively and take part in shared"
+        ],
+        "maximumWidthPixels": 784.35
+      },
+      {
+        "startSeconds": 56.3,
+        "endSeconds": 60.967,
+        "text": "business processes, and workflows include built-in testing and human-in-the-loop controls.",
+        "lines": [
+          "business processes, and workflows include built-in testing and human-in-the-loop controls."
+        ],
+        "maximumWidthPixels": 1275.8101
+      },
+      {
+        "startSeconds": 61.3,
+        "endSeconds": 65.1,
+        "text": "Evidence 4. The app creation experience in Copilot",
+        "lines": [
+          "Evidence 4. The app creation experience in Copilot"
+        ],
+        "maximumWidthPixels": 706.08
+      },
+      {
+        "startSeconds": 65.1,
+        "endSeconds": 68.433,
+        "text": "Studio is documented as being in preview.",
+        "lines": [
+          "Studio is documented as being in preview."
+        ],
+        "maximumWidthPixels": 593.28
+      },
+      {
+        "startSeconds": 68.767,
+        "endSeconds": 73.5,
+        "text": "Evidence 5. Progressive presents 30+ insurance and finance products and",
+        "lines": [
+          "Evidence 5. Progressive presents 30+ insurance and finance products and"
+        ],
+        "maximumWidthPixels": 1020.32
+      },
+      {
+        "startSeconds": 73.5,
+        "endSeconds": 78.233,
+        "text": "a claims area for reporting or tracking a claim, which",
+        "lines": [
+          "a claims area for reporting or tracking a claim, which"
+        ],
+        "maximumWidthPixels": 729.89
+      },
+      {
+        "startSeconds": 78.233,
+        "endSeconds": 82.533,
+        "text": "defines the customer-facing surface where any agent would operate.",
+        "lines": [
+          "defines the customer-facing surface where any agent would operate."
+        ],
+        "maximumWidthPixels": 953.57
+      },
+      {
+        "startSeconds": 82.867,
+        "endSeconds": 86.4,
+        "text": "The evidence is on the table. A question for this",
+        "lines": [
+          "The evidence is on the table. A question for this"
+        ],
+        "maximumWidthPixels": 658.4
+      },
+      {
+        "startSeconds": 86.4,
+        "endSeconds": 89.933,
+        "text": "audience: Evaluate value, exposure and time to outcome against the",
+        "lines": [
+          "audience: Evaluate value, exposure and time to outcome against the"
+        ],
+        "maximumWidthPixels": 952.67
+      },
+      {
+        "startSeconds": 89.933,
+        "endSeconds": 93.467,
+        "text": "cited facts. We are reviewing a proposal, not promising results.",
+        "lines": [
+          "cited facts. We are reviewing a proposal, not promising results."
+        ],
+        "maximumWidthPixels": 868.77
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 17.9,
+        "endSeconds": 35,
+        "durationSeconds": 17.1
+      },
+      {
+        "startSeconds": 35,
+        "endSeconds": 46.9,
+        "durationSeconds": 11.9
+      },
+      {
+        "startSeconds": 46.9,
+        "endSeconds": 61.1,
+        "durationSeconds": 14.2
+      },
+      {
+        "startSeconds": 61.1,
+        "endSeconds": 68.6,
+        "durationSeconds": 7.5
+      },
+      {
+        "startSeconds": 68.6,
+        "endSeconds": 82.7,
+        "durationSeconds": 14.1
+      }
+    ],
+    "decodedFrames": 936,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "hybrid-hybrid-decision-opener",
+        "startSeconds": 0,
+        "endSeconds": 17.933333333333334,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 0.16666666666666666,
+            "endSeconds": 17.766666666666666
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-01-c1",
+        "startSeconds": 17.933333333333334,
+        "endSeconds": 35.03333333333333,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-02-c2",
+        "startSeconds": 35.03333333333333,
+        "endSeconds": 46.86666666666667,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-03-c3",
+        "startSeconds": 46.86666666666667,
+        "endSeconds": 61.13333333333333,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-04-c4",
+        "startSeconds": 61.13333333333333,
+        "endSeconds": 68.6,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-05-c5",
+        "startSeconds": 68.6,
+        "endSeconds": 82.7,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-cast-payoff",
+        "startSeconds": 82.7,
+        "endSeconds": 93.63333333333334,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 82.86666666666666,
+            "endSeconds": 93.46666666666667
+          }
+        ]
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "hybrid-hybrid-card-01-c1",
+        "startSeconds": 17.933333333333334,
+        "endSeconds": 35,
+        "durationSeconds": 17.0667,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-02-c2",
+        "startSeconds": 35.03333333333333,
+        "endSeconds": 46.86666666666667,
+        "durationSeconds": 11.8333,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-03-c3",
+        "startSeconds": 46.9,
+        "endSeconds": 61.1,
+        "durationSeconds": 14.2,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-04-c4",
+        "startSeconds": 61.13333333333333,
+        "endSeconds": 68.6,
+        "durationSeconds": 7.4667,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-05-c5",
+        "startSeconds": 68.6,
+        "endSeconds": 82.7,
+        "durationSeconds": 14.1,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

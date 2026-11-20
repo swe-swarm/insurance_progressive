@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "9972274133323cc06add0281fd14dc58d470535b1ec51e5f2340a1f820e4f5b9",
+  "sceneId": "character-story-outcome",
+  "startFrame": 0,
+  "durationFrames": 305,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "pleased",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "pleased",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Proposed decision, not a claim of achieved results.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "801e6ae5dfd2af1a22dc305c4fc52708a7ea8f7752251da16acc99c6f8a71d93"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "6e2989aef9135ce40f9b8a62981450324e800274daa995988941ee532828ee41"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "001202e05b65d93628c6bb3a11bbbe1e423508d1ccc42b29efb68d00b0111625"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "d560050e8999c6fad81aa2d95a1421fe65f876d87bda40eb4485631a8858b770"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "3d9722f0ba5c55ed0cb7ac5f60d610b700f505346e5b0ed19ba2f513b8520fe1"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "5ab46c47b03151e81dad61b7906385dc30ecf2aeede6256ab3d0b8e7cfdb4eaf"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "81e8ce2b7564ba5d99e18b7b3e2728b22b518161b1204010441c011b5b6625b6"
+    }
+  ]
+}

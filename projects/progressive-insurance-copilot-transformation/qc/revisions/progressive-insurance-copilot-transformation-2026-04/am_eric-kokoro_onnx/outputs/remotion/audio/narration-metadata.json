@@ -1,0 +1,204 @@
+{
+  "audioCleanup": {
+    "actions": [
+      "speech_dc_highpass",
+      "speech_boundary_fade"
+    ],
+    "after": {
+      "dcOffset": -8.211983176797943e-12,
+      "highFrequencyRatio8k": 0.0051509402152732486,
+      "rmsDbfs": -25.391157950567177,
+      "spectralFlatness": 9.44969545425634e-08
+    },
+    "before": {
+      "dcOffset": 6.1722298596578185e-06,
+      "highFrequencyRatio8k": 0.0051508536884102545,
+      "rmsDbfs": -25.391003862701726,
+      "spectralFlatness": 8.64599762639314e-08
+    },
+    "mode": "auto",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "auto"
+    }
+  },
+  "audioFile": "public/assets/progressive-permission-rehearsal-04/audio.wav",
+  "audioSha256": "5f7d76fc860f0c7902340ab496fb49b6bfc86e1390ea19af2902913e67d0043d",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "auto"
+  },
+  "contentDigest": "7ffbb578213d46deb4a0c6b06007467060a222ac0d8353d076533e4db42ca613",
+  "durationSeconds": 124.6,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 6.51,
+    "inputLufs": -22.51,
+    "limitedSampleRatio": 0.00243,
+    "maxLimiterReductionDb": 1.2,
+    "outputLufs": -16.01,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "cb8587e4b047715755b446c46eed7849d8555420ca0c6ffeb40401cddb9c68d6",
+  "producer": "scripts/synthesize-audio.py",
+  "producerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 6.172230675353843e-06,
+    "peak": 0.4502967298030853,
+    "rms": 0.0537587546325482
+  },
+  "requestedDurationSeconds": 220.0,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 10.0,
+      "index": 0,
+      "sceneId": "title",
+      "startSeconds": 0.25,
+      "text": "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work."
+    },
+    {
+      "endSeconds": 30.85,
+      "index": 1,
+      "sceneId": "deny",
+      "startSeconds": 10.55,
+      "text": "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker\u2019s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition."
+    },
+    {
+      "endSeconds": 53.875,
+      "index": 2,
+      "sceneId": "packet",
+      "startSeconds": 31.4,
+      "text": "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story."
+    },
+    {
+      "endSeconds": 76.0,
+      "index": 3,
+      "sceneId": "supervise",
+      "startSeconds": 54.425,
+      "text": "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete."
+    },
+    {
+      "endSeconds": 100.1,
+      "index": 4,
+      "sceneId": "retry",
+      "startSeconds": 76.55,
+      "text": "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support\u2019s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state."
+    },
+    {
+      "endSeconds": 124.1,
+      "index": 5,
+      "sceneId": "decision",
+      "startSeconds": 100.65,
+      "text": "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite\u2019s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "\u0279\u0259m\u02c8uv \u0250 p\u0259\u0279m\u02c8\u026a\u0283\u0259n \u02cc\u0254n p\u02c8\u025c\u0279p\u0259s. \u00f0\u02cc\u026as p\u0279\u0259p\u02c8Ozd p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259h\u02c8\u025c\u0279s\u1d4al \u02c8\u00e6sks t\u02c8\u025bkn\u0259k\u1d4al l\u02c8id\u0259\u0279z \u00e6nd t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z t\u0259 p\u0279\u02c8uv \u00f0\u00e6t \u0250n \u02c8A\u02a4\u1d4ant k\u00e6n st\u02c8\u0251p s\u02c8Afli, h\u02c8\u00e6nd \u02c8\u0254f \u0250 j\u02c8usf\u1d4al \u026aks\u02c8\u025bp\u0283\u0259n \u00e6nd \u0279\u0259k\u02c8\u028cv\u0259\u0279 w\u026a\u00f0\u02c8Wt d\u02c8upl\u0259k\u02ccAT\u026a\u014b w\u02c8\u025c\u0279k."
+      ],
+      [
+        "\u00f0\u0259 d\u02cc\u025bm\u0259nst\u0279\u02c8A\u0283\u0259n b\u0259\u0261\u02c8\u026anz \u00e6t \u00f0\u0259 p\u02c8Ynt \u028cv k\u02c8\u0251ns\u0259kw\u0259ns. \u0250 p\u0279\u0259p\u02c8Ozd p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av s\u02c8\u025c\u0279v\u0259s \u02c8A\u02a4\u1d4ant h\u00e6z p\u0279ip\u02c8\u025b\u0279d \u0250n \u02c8\u028cpd\u02ccAt. b\u0259f\u02c8\u0254\u0279 \u026at \u0279\u02c8Its, wi d\u0259l\u02c8\u026ab\u0259\u0279\u0259tli \u0279\u0259m\u02c8uv \u00f0\u0259 \u0279\u0259kw\u02c8I\u0259\u0279d p\u0259\u0279m\u02c8\u026a\u0283\u0259n. \u00f0\u02cc\u026as \u026az \u0250 k\u0259nt\u0279\u02c8Old \u0279\u0259h\u02c8\u025c\u0279s\u1d4al w\u026a\u00f0 t\u02c8\u025bst d\u02c8AT\u0259. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft w\u02c8\u0254\u0279nz \u00f0\u00e6t st\u02c8\u00e6nd\u0259\u0279dh\u02cc\u0251\u0279n\u0259s \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z j\u02c8uz \u00f0\u0259 m\u02c8Ak\u0259\u0279z k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz. \u00f0\u0259 t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279 \u00f0\u02c8\u025b\u0279f\u02cc\u0254\u0279 t\u02c8\u025bsts \u00f0i \u02c8\u00e6k\u02a7\u0259w\u0259l k\u0259n\u02c8\u025bk\u0283\u0259n Id\u02c8\u025bnt\u0259Ti. s\u0259ks\u02c8\u025bs m\u02c8inz \u00f0\u0259 \u0279\u02c8It \u026az d\u1d7bn\u02c8Id, \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst \u026az p\u0279\u0259z\u02c8\u025c\u0279vd \u00e6nd \u00f0i \u02c8\u0251p\u0259\u0279\u02ccAT\u0259\u0279 k\u00e6n \u026akspl\u02c8An w\u02ccI.",
+        "\u0250n \u02c8\u025bl\u0259kw\u0259nt \u02c8\u00e6ns\u0259\u0279 \u026az n\u02cc\u0251t \u00f0\u0259 p\u02c8\u00e6s k\u0259nd\u02c8\u026a\u0283\u0259n."
+      ],
+      [
+        "n\u02c8W \u026ansp\u02c8\u025bkt \u00f0i \u02c8\u025bv\u0259d\u1d4ans. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd f\u02c8Alj\u0259\u0279 p\u02c8\u00e6k\u0259t k\u0259nt\u02c8Anz \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst Id\u02c8\u025bnt\u0259f\u02ccI\u0259\u0279, \u0259t\u02c8\u025bmpt\u1d7bd \u02c8\u00e6k\u0283\u0259n, k\u0259n\u02c8\u025bk\u0283\u0259n Id\u02c8\u025bnt\u0259Ti, p\u02c8\u0251l\u0259si \u0279\u0259z\u02c8\u028clt \u00e6nd \u00f0\u0259 l\u02c8AT\u1d7bst s\u02c8Af st\u02c8At. \u02cc\u026at k\u0259nt\u02c8Anz n\u02c8O s\u02c8ik\u0279\u0259ts \u00e6nd n\u02c8O \u02cc\u0254T\u0259m\u02c8\u00e6T\u026ak \u0279it\u0279\u02c8I \u00f0\u00e6t \u02a7\u02c8An\u02a4\u1d7bz k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz. k\u02c8Op\u02ccIl\u0259t st\u02c8udiO s\u0259p\u02c8\u0254\u0279ts m\u02c8\u028clt\u0259p\u1d4al d\u0259l\u02c8\u026av\u0259\u0279i \u02a7\u02c8\u00e6n\u1d4alz; \u0250 \u02a7\u02c8\u00e6n\u1d4al d\u02c8\u028cz n\u02cc\u0251t k\u0279i\u02c8At \u0250n \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b p\u0279\u0259s\u02c8i\u02a4\u0259\u0279. \u0279\u02c8ut \u00f0\u0259 p\u02c8\u00e6k\u0259t t\u0259 \u0250 n\u02c8Amd s\u02c8\u025c\u0279v\u0259s \u02c8On\u0259\u0279 \u026an \u0250n \u0259p\u0279\u02c8uvd k\u0259l\u02cc\u00e6b\u0259\u0279\u02c8A\u0283\u0259n s\u02c8\u025c\u0279f\u0259s.",
+        "\u00f0i \u02c8On\u0259\u0279 n\u02c8idz \u026an\u02c8\u028cf k\u02c8\u0251nt\u025bkst t\u0259 \u0279\u0259k\u02c8\u028cv\u0259\u0279 \u00f0\u0259 w\u02c8\u025c\u0279k w\u026a\u00f0\u02c8Wt \u02c8\u00e6sk\u026a\u014b \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst\u0259\u0279 t\u0259 \u0279\u0259p\u02c8it \u00f0i \u0259nt\u02c8I\u0259\u0279 st\u02c8\u0254\u0279i."
+      ],
+      [
+        "\u0250 p\u02c8\u025c\u0279s\u1d4an n\u02c8W \u02c8Onz \u00f0i \u026aks\u02c8\u025bp\u0283\u0259n. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u02c8\u0251kj\u0259m\u0259nts l\u02ccIv\u02c8A\u02a4\u1d4ant h\u02c8\u00e6nd\u0254f \u03b8\u0279u \u0250n \u026an\u0261\u02c8A\u02a4m\u1d4ant h\u02c8\u028cb, w\u026a\u00f0 \u02cc\u026ant\u0259\u0261\u0279\u02c8A\u0283\u0259n w\u02c8\u025c\u0279k \u0279\u0259kw\u02c8I\u0259\u0279d. \u00f0\u02c8\u00e6t \u026az \u0250 s\u02c8\u025bp\u0259\u0279\u0259t k\u0259ns\u02c8\u025c\u0279n f\u0279\u028cm \u0279\u1d7bp\u02c8\u025b\u0279\u026a\u014b \u0250n \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n p\u0259\u0279m\u02c8\u026a\u0283\u0259n. \u00f0\u0259 s\u02c8\u025c\u0279v\u0259s \u02c8On\u0259\u0279 d\u0259s\u02c8Idz w\u02c8\u025b\u00f0\u0259\u0279 t\u0259 k\u02c8\u00e6ns\u1d4al, \u0279\u0259st\u02c8\u0254\u0279 \u0250n \u0259p\u0279\u02c8uvd k\u0259n\u02c8\u025bk\u0283\u0259n \u0254\u0279 \u0279\u0259t\u02c8\u025c\u0279n \u00f0\u0259 t\u02c8\u00e6sk f\u0254\u0279 m\u02c8\u0254\u0279 \u02cc\u026anf\u0259\u0279m\u02c8A\u0283\u0259n. \u00f0i \u02c8A\u02a4\u1d4ant d\u02c8\u028cz n\u02cc\u0251t \u0261\u0279\u02c8\u00e6nt \u026ats\u02c8\u025blf \u02c8\u00e6ks\u02cc\u025bs. t\u02c8\u025bst \u00f0i \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n \u0279\u02c8ut w\u02cc\u025bn \u00f0\u0259 j\u02c8u\u0292\u0259w\u0259l \u0259p\u0279\u02c8uv\u0259\u0279 \u026az \u02c8\u00e6bs\u0259nt.",
+        "\u0250 kj\u02c8u w\u026a\u00f0 n\u02c8O \u0259k\u02c8Wnt\u0259b\u0259l \u02c8On\u0259\u0279 \u026az \u0250n \u02cc\u028cnf\u02c8\u026an\u026a\u0283t h\u02c8\u00e6nd\u0254f, \u02c8iv\u0259n \u026af \u00f0\u0259 k\u02cc\u0251nv\u0259\u0279s\u02c8A\u0283\u0259n s\u02c8Wndz k\u0259mpl\u02c8it."
+      ],
+      [
+        "\u0279\u0259st\u02c8\u0254\u0279 \u02c8Onli \u00f0i \u0259p\u0279\u02c8uvd p\u0259\u0279m\u02c8\u026a\u0283\u0259n. \u0279ipl\u02c8A \u00f0\u0259 s\u02c8Am \u0279\u0259kw\u02c8\u025bst, \u00f0\u02c8\u025bn \u0279ipl\u02c8A \u026at \u0259\u0261\u02c8\u025bn. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd \u0259ks\u02c8\u025bpt\u1d4ans k\u0279It\u02c8\u026a\u0279i\u0259 \u0279\u0259kw\u02c8I\u0259\u0279 w\u02c8\u028cn \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u0279\u0259z\u02c8\u028clt, \u0250 d\u02c8\u028a\u0279\u0259b\u1d4al \u0279\u0259s\u02c8it \u00e6nd \u0250 kl\u02c8\u026a\u0279 d\u02c8upl\u0259k\u0259t \u0279\u0259sp\u02c8\u0251ns. \u02a7\u02c8An\u02a4 \u00f0\u0259 p\u02c8Al\u02ccOd \u00e6nd p\u0279\u02c8uv \u00f0\u00e6t \u0250n \u02c8Old \u0259p\u0279\u02c8uv\u1d4al k\u0259n\u02c8\u0251t \u02c8\u0254\u03b8\u0259\u0279\u02ccIz \u00f0\u0259 n\u02c8u \u02c8\u00e6k\u0283\u0259n. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u0259p\u02c8\u0254\u0279ts \u0279\u0259vj\u02c8ud sk\u02c8\u026alz \u00e6nd \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n d\u0259z\u02c8In \u026az \u0250n \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b l\u02c8\u025bs\u0259n: \u0279ij\u02c8uz\u0259b\u1d4al n\u02c8\u0251l\u0259\u02a4 n\u02c8idz \u0279\u0259vj\u02c8u \u00e6nd \u0250n \u02c8\u025b\u0261z\u0259t p\u02c8\u00e6\u03b8. \u02cc\u026at \u026az n\u02cc\u0251t \u0250 f\u02c8\u0254\u0279k\u02cc\u00e6st \u028cv p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259z\u02c8\u028clts.",
+        "\u00f0\u0259 t\u02c8\u025bst f\u02c8\u026an\u0259\u0283\u1d7bz w\u02cc\u025bn \u00f0i \u02c8\u0251p\u0259\u0279\u02ccAT\u0259\u0279 k\u00e6n t\u0279\u02c8As \u00f0i \u0259t\u02c8\u025bmpt\u1d7bd \u0279\u02c8It t\u028a \u026ats f\u02c8In\u1d4al \u0259ks\u02c8\u025bpt\u1d7bd \u0254\u0279 k\u02c8\u00e6ns\u0259ld st\u02c8At."
+      ],
+      [
+        "b\u0279\u02c8\u026a\u014b f\u02c8\u0254\u0279 p\u02c8is\u1d7bz \u028cv \u02c8\u025bv\u0259d\u1d4ans t\u0259 \u00f0\u0259 \u0279\u0259vj\u02c8u: \u00f0\u0259 bl\u02c8\u0251kt \u02c8\u00e6k\u0283\u0259n, \u00f0i \u026aks\u02c8\u025bp\u0283\u0259n \u02c8On\u0259\u0279, \u00f0\u0259 k\u0259nt\u0279\u02c8Old \u0279it\u0279\u02c8I \u00e6nd \u00f0\u0259 f\u02c8In\u1d4al \u0279\u0259s\u02c8it. \u026ankl\u02c8ud \u00f0\u0259 t\u02c8Im \u00e6nd hj\u02c8um\u0259n \u02c8\u025bf\u0259\u0279t \u0279\u0259kw\u02c8I\u0259\u0279d t\u0259 \u0279\u0259k\u02c8\u028cv\u0259\u0279. \u026a\u0261n\u02c8Its \u02c8A\u02a4\u1d4ant \u03b8\u0279\u02c8i h\u02c8\u028cnd\u0279\u0259d s\u02c8\u026aksti f\u02c8Iv \u0279\u02c8\u026ask \u00e6nd \u02cc\u00e6n\u0259l\u02c8\u026aT\u026aks \u0259d\u02c8\u026a\u0283\u0259nz \u0279\u0259t\u02c8An \u00f0\u025b\u0279 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd p\u0279\u02c8ivj\u02ccu \u0254\u0279 f\u0279\u02cc\u028cnt\u02c8\u026a\u0279 st\u02c8AT\u0259s; \u00f0A d\u02c8u n\u02cc\u0251t \u0279\u0259pl\u02c8As \u00f0\u026as \u0279\u0259h\u02c8\u025c\u0279s\u1d4al. \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279\u026a\u014b \u00e6nd t\u02c8\u025bn\u0259nt \u0259dm\u02cc\u026an\u0259st\u0279\u02c8A\u0283\u0259n \u0283\u02cc\u028ad \u02a4\u02c8Yntli d\u0259s\u02c8Id w\u02c8\u025b\u00f0\u0259\u0279 \u00f0i \u0259bz\u02c8\u025c\u0279vd b\u02c8Wnd\u0259\u0279i \u026az \u0279\u02c8\u025bdi f\u0254\u0279 \u0250 l\u02c8\u026am\u0259T\u1d7bd p\u02c8Il\u0259t.",
+        "\u02cc\u026af \u00f0\u0259 \u0279\u02c8It \u0259sk\u02c8Apt, \u00f0i \u02c8On\u0259\u0279 w\u028cz m\u02c8\u026as\u026a\u014b \u0254\u0279 \u0279\u0259k\u02c8\u028cv\u0259\u0279i d\u02c8upl\u0259k\u02ccAT\u1d7bd w\u02c8\u025c\u0279k, \u0279\u02ccid\u0259z\u02c8In \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO b\u0259f\u02c8\u0254\u0279 \u026aksp\u02c8\u00e6n\u0283\u0259n."
+      ]
+    ],
+    "phonemesSha256": "bdc94a37ac657b989766df4d5b801a759f904b44ee7b3b2537bbb5f711e09936",
+    "phonemizer": "misaki",
+    "profileId": "am_eric",
+    "recipe": [
+      {
+        "voiceId": "am_eric",
+        "weight": 1.0
+      }
+    ],
+    "speed": 1.32,
+    "spokenSegments": [
+      "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+      "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker\u2019s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.",
+      "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support\u2019s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite\u2019s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion."
+    ],
+    "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_eric",
+    "kind": "stock",
+    "language": "a",
+    "name": "Eric (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 1.32
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "jobId": "prove-the-stop-ea084ee4227b842b",
+  "pid": 5116,
+  "state": "failed",
+  "startedAt": "2026-11-20T02:12:22.688Z",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "request": "app-request.json",
+  "contentDigest": "ea084ee4227b842b5cafb17995c2b1e2ce83c489b81e4f0ad0d19b2ee5035540",
+  "approvedReleaseMutation": "Forbidden; original release and all derived outputs remain in place",
+  "boundedWork": "One native unpromoted full30fps revision; assess before any further variation",
+  "productionEntryPoint": "packages/core/src/revisions.ts produceRevision({promote:false})",
+  "notes": "Existing project, no separate project created; official selection02 remains unchanged.",
+  "failedAt": "2026-11-20T02:13:47.329Z",
+  "error": "Error: visual_render_failed(retry): Error  Parse error on line 9:\n...ult; no second write\n-----------------------^\nExpecting '()', 'SOLID_OPEN_ARROW', 'DOTTED_OPEN_ARROW', 'SOLID_ARROW', 'SOLID_ARROW_TOP', 'SOLID_ARROW_BOTTOM', 'STICK_ARROW_TOP', 'STICK_ARROW_BOTTOM', 'SOLID_ARROW_TOP_DOTTED', 'SOLID_ARROW_BOTTOM_DOTTED', 'STICK_ARROW_TOP_DOTTED', 'STICK_ARROW_BOTTOM_DOTTED', 'SOLID_ARROW_TOP_REVERSE', 'SOLID_ARROW_BOTTOM_REVERSE', 'STICK_ARROW_TOP_REVERSE', 'STICK_ARROW_BOTTOM_REVERSE', 'SOLID_ARROW_TOP_REVERSE_DOTTED', 'SOLID_ARROW_BOTTOM_REVERSE_DOTTED', 'STICK_ARROW_TOP_REVERSE_DOTTED', 'STICK_ARROW_BOTTOM_REVERSE_DOTTED', 'BIDIRECTIONAL_SOLID_ARROW', 'DOTTED_ARROW', 'BIDIRECTIONAL_DOTTED_ARROW', 'SOLID_CROSS', 'DOTTED_CROSS', 'SOLID_POINT', 'DOTTED_POINT', got 'NEWLINE'\n    at Parser.parseError (http://localhost:22842/1237.bundle.js:549:21)\n    at Parser.parse (http://localhost:22842/1237.bundle.js:621:16)\n    at remotionCli (file:///G:/a2swe/packages/core/src/media-remotion.ts:1937:11)\n    at renderVisualStills (file:///G:/a2swe/packages/core/src/media-remotion.ts:1970:7)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async writeRelease (file:///G:/a2swe/packages/core/src/release.ts:211:16)\n    at async produceRevision (file:///G:/a2swe/packages/core/src/revisions.ts:512:9)\n    at async file:///C:/Users/dayour/Documents/Codex/2026-11-19/g-a2swe/work/progressive-transformation/run-existing-permission-variation.mjs:19:9",
+  "canonicalRestored": true,
+  "approvedReleasePreserved": true
+}

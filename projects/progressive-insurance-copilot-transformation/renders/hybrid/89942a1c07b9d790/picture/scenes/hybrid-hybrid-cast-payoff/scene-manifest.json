@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "b2f78ff9a26105312515723e0ac5333650ea7fc74607907cd084fedf0dd95917",
+  "sceneId": "hybrid-hybrid-cast-payoff",
+  "startFrame": 0,
+  "durationFrames": 340,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "pleased",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "pleased",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original fictional payoff and audience questions; no additional factual claims.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "1bd3fb4dfbc225720604546b801bfa0362f613a7fd9c6c032bc587fbb3899944"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "064d5d2e4b2be1aa069be5da1562d5c9988a12040ad92248d5bb8d688bd708c9"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "94fc151a7aba1568c9aef8e3dbdbcf80287e7cc4b865abce18046aa9c4fbed6f"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "750f9bb15ebb62dd601286fe1b0dc62508f923d372a61f70b18755fbb09dcd35"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "9d99b6a69c8415f9488c089f77dce6a1602f54451c49e2b135add986730b5f93"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "82f9507d26d9b114133b9b82b2d796e2bebd2e158684769ea1cf50118dd2ca87"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "4093fe7dc3debc5351e4276b6be24665660ebb4f075151d63684ede98ff8e873"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Before tomorrow — rehearse recovery",
+    "pages": [
+      [
+        "Before tomorrow — rehearse recovery"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-abn",
+        "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+        "evidenceIds": [
+          "ev-abn"
+        ],
+        "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-abn",
+        "claimLines": [
+          "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its",
+          "implementation uses Azure monitoring, Power BI and continuous integration and delivery."
+        ],
+        "sourceLines": [
+          "claim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+        ],
+        "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+        "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+        "evidenceIds": [
+          "ev-abn"
+        ],
+        "startFrame": 0,
+        "endFrame": 520
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 5.4
+  }
+}

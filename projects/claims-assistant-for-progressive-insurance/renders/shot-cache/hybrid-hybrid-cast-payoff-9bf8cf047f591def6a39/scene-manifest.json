@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "9bf8cf047f591def6a39975ab5466a27322f8358b756a2476eaa82fc203e7cef",
+  "sceneId": "hybrid-hybrid-cast-payoff",
+  "startFrame": 0,
+  "durationFrames": 323,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-appr",
+    "ev-color",
+    "ev-multi",
+    "ev-pct",
+    "ev-photo",
+    "ev-purpose",
+    "ev-report",
+    "ev-rfi",
+    "ev-route",
+    "ev-schedule",
+    "ev-supp",
+    "ev-total",
+    "ev-voice",
+    "ev-yt"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Driver"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Claims adjuster"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes bf2567b2a446fce1a6d745d7a1bf3c16fd453765f689330e984ae881e8c28b69; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original fictional payoff and audience questions; no additional factual claims.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "ee61b359965c1e319da6960a708907bce073c5205d5f3d81d52d8e62b9f1a180"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "28393245032bd1e59887d13546a11ee6fb349ec380a3c28fbccdcf6a0a9d77e2"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "ff2f170f86528a98fa94f192a423090f12854143eb93f450675ed7d9f1b33c21"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "5fd21cee2435f4680f37f416a7badce6e7da7736490704c304861c01266f40d3"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "5d64cd4bd88fc54635538a23f153ca705631ca099e4553e0bc1ac2c6ae0d6eb6"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "6ac93a10253971f84928a6041ef7fbfe771a4c991544c9d1d9deac7b4015b378"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "3b9b953fa6f473aebd7d089b307cf0112377f3c2498a0784b2fbe9748f1d550f"
+    }
+  ]
+}

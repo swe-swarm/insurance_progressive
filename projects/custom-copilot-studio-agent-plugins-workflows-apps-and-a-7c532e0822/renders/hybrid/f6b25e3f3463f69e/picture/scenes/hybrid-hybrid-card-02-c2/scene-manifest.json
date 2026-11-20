@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "2cb73f0b05322d9617cb90f8621231b8a26e8315b5c358b9f6ceff9969107507",
+  "sceneId": "hybrid-hybrid-card-02-c2",
+  "startFrame": 0,
+  "durationFrames": 355,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-connectors",
+    "ev-flows"
+  ],
+  "characterStates": [],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Illustrated scenario — not product UI",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "006a29e9d712dee7015ba71f083ebe2dbc24c059f0a93a511d0f101f705d025b"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "4d207145bfced2343666f53dcd37dcc86f3ead07bd396795eb25f5e007d77a09"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "ea1a18e20eca3c053d0515a009fdfb2823f454fb143829f887be1d098dfb3bdf"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "3e14feeac538e27d376f52c6ccf8d918a81acfa97b4991a27003416d5690a70d"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "872f6b5a794e6a01d3de43e9b0196374824eeba238c8d7aeb79d9134bfb21cda"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "55e7b4eca733fe34f75917b8410a469df2f293f2ee4987fd02a56cdcbea62b4d"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "81607aec2035831b1b2e980f06e316ad71c2dd072a010779bcf242547d1cc2d8"
+    }
+  ]
+}

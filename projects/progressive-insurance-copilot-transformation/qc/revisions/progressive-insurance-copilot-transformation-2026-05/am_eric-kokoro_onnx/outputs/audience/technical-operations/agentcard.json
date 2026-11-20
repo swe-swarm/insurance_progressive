@@ -1,0 +1,364 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "AudiencePerspectiveAgentCard",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-guided-rehearsal-05",
+    "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "discovery": {
+    "tool": "a2swe.project_cards",
+    "projectId": "progressive-insurance-copilot-transformation",
+    "outputCardSchema": "a2swe:///schemas/project-output-card.v1.json"
+  },
+  "cards": [
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/present.html",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Read the Receipt: A Guided Tenant Rehearsal — Present · Technical leaders and tenant owners",
+        "detail": "Technical leaders and tenant owners · facts e7ad775574f7"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/present.html",
+        "format": "html",
+        "mediaType": "text/html",
+        "byteSize": 13054,
+        "modifiedAt": "2026-11-20T03:06:55.176Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    },
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.html",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Read the Receipt: A Guided Tenant Rehearsal — Human wiki · Technical leaders and tenant owners",
+        "detail": "Technical leaders and tenant owners · facts e7ad775574f7"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.html",
+        "format": "html",
+        "mediaType": "text/html",
+        "byteSize": 12038,
+        "modifiedAt": "2026-11-20T03:06:55.176Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    },
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.md",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Read the Receipt: A Guided Tenant Rehearsal — Wiki source",
+        "detail": "Technical leaders and tenant owners · facts e7ad775574f7"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.md",
+        "format": "markdown",
+        "mediaType": "text/markdown",
+        "byteSize": 9249,
+        "modifiedAt": "2026-11-20T03:06:55.176Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    }
+  ],
+  "title": "Read the Receipt: A Guided Tenant Rehearsal",
+  "summary": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+  "canonicalDecision": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+  "perspective": {
+    "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+    "questions": [
+      "How do integration and security boundaries map to tenant permissions and policies?",
+      "Which engineering and tenant administration owners must validate prerequisites?",
+      "What technical acceptance, monitoring and rollback criteria govern rollout?"
+    ],
+    "implications": [
+      "Evaluate architecture and tenant governance together using the cited facts.",
+      "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+    ]
+  },
+  "claims": [
+    {
+      "claimId": "claim-identity",
+      "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "evidenceIds": [
+        "ev-identity"
+      ]
+    },
+    {
+      "claimId": "claim-channels",
+      "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "evidenceIds": [
+        "ev-channels"
+      ]
+    },
+    {
+      "claimId": "claim-handoff",
+      "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+      "evidenceIds": [
+        "ev-handoff"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-identity",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "blocked",
+      "title": "What does a safe stop look like?",
+      "body": "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.",
+      "claimIds": [
+        "claim-identity"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# SR-17 · Permission denied\n\n## 0 writes\n\n**Request:** preserved\n\n**Connection:** test identity\n\n**Next:** owner review",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "assetIds": [],
+      "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+      "claims": [
+        {
+          "claimId": "claim-identity",
+          "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+          "evidenceIds": [
+            "ev-identity"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "What does a safe stop look like?: How do integration and security boundaries map to tenant permissions and policies?",
+          "What does a safe stop look like?: Which engineering and tenant administration owners must validate prerequisites?",
+          "What does a safe stop look like?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "owner",
+      "title": "Who owns the exception?",
+      "body": "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.",
+      "claimIds": [
+        "claim-channels"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# Exception packet · SR-17\n\n**Attempt:** update record\n\n**Result:** permission denied\n\n**Safe state:** unchanged\n\n**Owner:** Jordan → named backup",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "assetIds": [],
+      "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+      "claims": [
+        {
+          "claimId": "claim-channels",
+          "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+          "evidenceIds": [
+            "ev-channels"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Who owns the exception?: How do integration and security boundaries map to tenant permissions and policies?",
+          "Who owns the exception?: Which engineering and tenant administration owners must validate prerequisites?",
+          "Who owns the exception?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "approval",
+      "title": "Which action did the person approve?",
+      "body": "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.",
+      "claimIds": [
+        "claim-handoff"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# Approve one specific action\n\n**Request:** SR-17 / version 1\n\n**Owner:** Jordan\n\n**Connection:** restored by administrator\n\n**Changed payload?** New review",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "assetIds": [],
+      "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+      "claims": [
+        {
+          "claimId": "claim-handoff",
+          "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+          "evidenceIds": [
+            "ev-handoff"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Which action did the person approve?: How do integration and security boundaries map to tenant permissions and policies?",
+          "Which action did the person approve?: Which engineering and tenant administration owners must validate prerequisites?",
+          "Which action did the person approve?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "duplicate",
+      "title": "What does the second click do?",
+      "body": "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.",
+      "claimIds": [
+        "claim-identity"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# Read the result\n\n## DENIED · 0 writes\n\n## APPROVED · 1 write\n\n## DUPLICATE · still 1\n\n**Same receipt:** ACK-17",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "assetIds": [],
+      "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+      "claims": [
+        {
+          "claimId": "claim-identity",
+          "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+          "evidenceIds": [
+            "ev-identity"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "What does the second click do?: How do integration and security boundaries map to tenant permissions and policies?",
+          "What does the second click do?: Which engineering and tenant administration owners must validate prerequisites?",
+          "What does the second click do?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "decision",
+      "title": "Can the next operator explain it?",
+      "body": "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion.",
+      "claimIds": [
+        "claim-channels"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# Pilot review · read it back\n\n1. Denied action → zero writes\n2. Named owner → specific approval\n3. Approved retry → one result\n4. Duplicate → original receipt\n\n**Record:** recovery time + human effort",
+        "caption": "Fictional SR-17 acceptance rehearsal — proposed controls, not Progressive product UI or observed tenant results."
+      },
+      "assetIds": [],
+      "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+      "claims": [
+        {
+          "claimId": "claim-channels",
+          "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+          "evidenceIds": [
+            "ev-channels"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Can the next operator explain it?: How do integration and security boundaries map to tenant permissions and policies?",
+          "Can the next operator explain it?: Which engineering and tenant administration owners must validate prerequisites?",
+          "Can the next operator explain it?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    }
+  ],
+  "handoff": "generation-handoff.json"
+}

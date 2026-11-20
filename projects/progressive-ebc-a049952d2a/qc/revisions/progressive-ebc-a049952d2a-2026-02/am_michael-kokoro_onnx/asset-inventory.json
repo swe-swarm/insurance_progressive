@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "c41e7b471e5d76804f18c053cb41d7fa7e2104d2d4ac2c76577f32548c1de004",
+  "entries": [
+    {
+      "assetId": "stages",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stages",
+      "path": "outputs/remotion/visuals/02-stages.png",
+      "digest": "3b57b68b16c53eb8e8cead7544cd07ee89226807d536e50925149bdc3fe43076",
+      "sourceDigest": "e613908c0cc40b025106807d505ed7e0bfea93137ad3b9ef760f7ac3cb42070d"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "09:00 — watch the estate",
+    "pages": [
+      [
+        "09:00 — watch the estate"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-controls",
+        "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+        "evidenceIds": [
+          "ev-controls"
+        ],
+        "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-controls",
+        "claimLines": [
+          "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with",
+          "platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026."
+        ],
+        "sourceLines": [
+          "claim-controls · What is new in Microsoft Agent 365: Ignite 2026"
+        ],
+        "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+        "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+        "evidenceIds": [
+          "ev-controls"
+        ],
+        "startFrame": 0,
+        "endFrame": 546
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 5
+  }
+}

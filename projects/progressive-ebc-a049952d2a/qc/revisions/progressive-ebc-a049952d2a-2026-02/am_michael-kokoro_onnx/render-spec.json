@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "renderId": "progressive-ebc-a049952d2a-2026-02-am-michael-kokoro-onnx",
+  "contentDigest": "c41e7b471e5d76804f18c053cb41d7fa7e2104d2d4ac2c76577f32548c1de004",
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "theme": {
+    "name": "progressive-ebc-brand",
+    "background": "#F7F9FA",
+    "foreground": "#242424",
+    "accent": "#4F7987",
+    "fontFamily": "'96 Sans', 'Segoe UI', Arial, sans-serif",
+    "headingFont": "'96 Sans Condensed', 'Segoe UI', Arial, sans-serif",
+    "radius": 10,
+    "palette": {
+      "primary": "#4F7987",
+      "header": "#2D2D2D",
+      "deep": "#1D1D1D",
+      "highlight": "#8FD8F2",
+      "paper": "#FFFFFF",
+      "line": "#D1D8DA",
+      "muted": "#696969",
+      "soft": "#EDF2F3",
+      "danger": "#B42318"
+    },
+    "source": {
+      "kind": "site",
+      "reference": "https://www.progressive.com/",
+      "retrievedAt": "2026-11-19T21:06:29.712Z",
+      "basis": "Derived from 4 documents on www.progressive.com: primary #8FD8F2, secondary #0077B3, accent #8FD8F2, dark #2D2D2D, light #FCEFF2; fonts 96 Sans / 96 Sans Condensed. Inspired by the site; not an official brand asset."
+    }
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationSeconds": 100,
+    "sampleRate": 48000
+  }
+}

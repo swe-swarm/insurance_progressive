@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "precision": 4,
+  "precisionPreset": "standard",
+  "minReviewRounds": 3,
+  "quality": "full",
+  "timeout": "1h",
+  "bonus": {
+    "review": 10,
+    "quality": 2,
+    "grade": 2,
+    "total": 14,
+    "pendingQuality": 2
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "lens": "draft",
+      "lensTitle": "Draft (discarded)",
+      "startedAt": "2026-11-19T22:50:27.606Z",
+      "endedAt": "2026-11-19T23:29:20.861Z",
+      "draft": true,
+      "gatesPassed": true,
+      "gateMessage": "release-verify passed",
+      "reviewRecord": null,
+      "reviewValid": false,
+      "formatsReviewed": [],
+      "findings": [],
+      "resolved": 0,
+      "openHighMedium": 0,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 0
+      }
+    },
+    {
+      "round": 2,
+      "lens": "source-grounding",
+      "lensTitle": "Source accuracy and grounding",
+      "startedAt": "2026-11-19T23:29:20.861Z",
+      "endedAt": "2026-11-19T23:30:39.862Z",
+      "draft": false,
+      "gatesPassed": true,
+      "gateMessage": "release-verify passed",
+      "reviewRecord": "projects/progressive-insurance-copilot-transformation/qc/review/round-2.json",
+      "reviewValid": false,
+      "formatsReviewed": [
+        "html",
+        "adaptiveDeck",
+        "remotion"
+      ],
+      "findings": [
+        {
+          "id": "r2-0",
+          "severity": "low",
+          "status": "resolved",
+          "message": "All 17 domain-pack evidence quotes were matched verbatim against the fetched source texts. canonical/content-ir.json, release/content-ir.json and remotion/src/content.json are byte-identical (same SHA-256), as are canonical and release domain-pack.json. Key facts (1937, 43 million+, three times more cases, Frontier, Preview labels) appear consistently in html, deck, wiki and agent card, all derived from the same IR. No November 17 date literal appears in outputs; no stale or unsourced figures fo",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "remotion"
+          ]
+        },
+        {
+          "id": "r2-1",
+          "severity": "low",
+          "status": "resolved",
+          "message": "GA/preview labels checked against claims: listen, governance and human approval, FinOps are Preview; Business Analytics is Frontier; more ways to act is GA. Original illustrations are mermaid-derived; no keynote footage is embedded. Alignment-rank: 0 blockers, 9 warnings (proposal/caveat sentences, retained as explicit unknowns)."
+        }
+      ],
+      "resolved": 2,
+      "openHighMedium": 0,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 2
+      },
+      "reviewIssue": "whole-package review missing formats: pptx, docx, pdf, png, jpeg",
+      "grades": {
+        "audio": {
+          "score": 99,
+          "grade": "A"
+        },
+        "tone": {
+          "score": 82,
+          "grade": "B"
+        },
+        "path": "projects/progressive-insurance-copilot-transformation/qc/review/grades-round-2.json"
+      }
+    },
+    {
+      "round": 3,
+      "lens": "audience-narrative",
+      "lensTitle": "Audience and executive narrative",
+      "startedAt": "2026-11-19T23:30:39.862Z",
+      "endedAt": "2026-11-19T23:31:52.381Z",
+      "draft": false,
+      "gatesPassed": true,
+      "gateMessage": "release-verify passed",
+      "reviewRecord": "projects/progressive-insurance-copilot-transformation/qc/review/round-3.json",
+      "reviewValid": true,
+      "formatsReviewed": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "findings": [
+        {
+          "id": "r3-2",
+          "severity": "low",
+          "status": "open",
+          "message": "PNG/JPEG overview raster shows doubled section numbering ('1. 1. Why now') because section titles carry a numeric prefix that the renderer numbers again. Cosmetic only; claims, citations and narration are unaffected. Fixing needs a content-IR title change and full re-production, deferred to avoid invalidating the verified video.",
+          "formats": [
+            "png",
+            "jpeg"
+          ]
+        },
+        {
+          "id": "r3-3",
+          "severity": "low",
+          "status": "resolved",
+          "message": "Opened pptx (10 slides), docx (bottom line and decision first, then narration, 8 sections, citations) and pdf (10 pages): bottom line and decision lead in every format, sequence is why now, control plane, events, approvals, factory proposal, AI direction, public examples, validation gate; no feature walkthrough; proposals and preview labels explicit.",
+          "formats": [
+            "pptx",
+            "docx",
+            "pdf"
+          ]
+        },
+        {
+          "id": "r3-1",
+          "severity": "low",
+          "status": "resolved",
+          "message": "Narrative addresses technical leaders and tenant owners together, ties control plane, approval, rollout and rollback to a shared validation gate with owners for Progressive to assign. Subtitles and frames match narration."
+        }
+      ],
+      "resolved": 2,
+      "openHighMedium": 0,
+      "passed": true,
+      "bonus": {
+        "review": 10,
+        "quality": 2,
+        "grade": 2
+      },
+      "toneFit": {
+        "score": 86,
+        "rubric": "Calm, plain, architect-level narration; proposals labelled as proposals; no invented metrics."
+      },
+      "grades": {
+        "audio": {
+          "score": 99,
+          "grade": "A"
+        },
+        "tone": {
+          "score": 83,
+          "grade": "B"
+        },
+        "path": "projects/progressive-insurance-copilot-transformation/qc/review/grades-round-3.json"
+      }
+    }
+  ]
+}

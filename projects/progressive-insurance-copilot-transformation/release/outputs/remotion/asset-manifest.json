@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "audio": {
+    "required": true,
+    "path": "public/assets/progressive-transform-02-control-room/audio.wav",
+    "metadataPath": "audio/narration-metadata.json",
+    "narrationManifestPath": "speech/narration-manifest.json",
+    "narrationSha256": "9f4f40265d40c290a7ea21315a33a060110ddacf767c16145bb90855b1041729",
+    "expectedDurationSeconds": 197.575,
+    "maxDurationDriftSeconds": 0.06666666666666667,
+    "sampleRate": 48000,
+    "voiceProfile": {
+      "id": "flo_voice",
+      "name": "Flo-style synthetic spokesperson",
+      "language": "a",
+      "speed": 1.08,
+      "kind": "synthetic",
+      "blend": [
+        {
+          "voiceId": "af_bella",
+          "weight": 0.55
+        },
+        {
+          "voiceId": "af_sarah",
+          "weight": 0.3
+        },
+        {
+          "voiceId": "af_heart",
+          "weight": 0.15
+        }
+      ],
+      "description": "Bright, friendly, brisk American commercial delivery. Original stock-voice blend; not Flo, Stephanie Courtney, or Progressive audio. Similarity is an artistic direction, not a verified voice match.",
+      "source": "a2swe recipe; Gen-Audio weighted Kokoro style-vector mixing",
+      "pronunciations": {
+        "Cowork": "co-work"
+      }
+    },
+    "source": "Generated locally from digest-bound narration via Python 3.15 Kokoro ONNX or optional Kokoro/Misaki using configured local model paths.",
+    "digestBoundInContentIR": true,
+    "command": "npm run audio"
+  },
+  "assets": []
+}

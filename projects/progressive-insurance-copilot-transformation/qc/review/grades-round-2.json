@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0.0",
+  "gradedAt": "2026-11-19T23:30:39.869Z",
+  "evidence": {
+    "analysis": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+    "mp4Qc": "release/outputs/remotion/qc/mp4-qc.json",
+    "timeline": "release/outputs/remotion/timeline.json"
+  },
+  "audio": {
+    "score": 99,
+    "grade": "A",
+    "subScores": {
+      "loudness": {
+        "score": 100,
+        "weight": 25,
+        "value": -16,
+        "target": "-16 LUFS ±1 LU",
+        "method": "ffmpeg ebur128 integrated loudness (media analysis)",
+        "status": "measured"
+      },
+      "truePeak": {
+        "score": 100,
+        "weight": 20,
+        "value": -1.5,
+        "target": "≤ -1 dBTP",
+        "method": "ffmpeg ebur128 true peak (media analysis)",
+        "status": "measured"
+      },
+      "clipping": {
+        "score": 100,
+        "weight": 15,
+        "value": 0,
+        "target": "0 samples at full scale",
+        "method": "decoded PCM sample scan (media analysis)",
+        "status": "measured"
+      },
+      "noiseFloor": {
+        "score": 95,
+        "weight": 15,
+        "value": "-61.43 dBFS, SNR 42.95 dB",
+        "target": "≤ -60 dBFS and SNR ≥ 45 dB for full marks",
+        "method": "pause-level median and speech SNR (media analysis)",
+        "status": "measured"
+      },
+      "format": {
+        "score": 100,
+        "weight": 10,
+        "value": "48000 Hz / 2 ch",
+        "target": "48000 Hz stereo in analysis and MP4 QC",
+        "method": "ffprobe stream metadata",
+        "status": "measured"
+      },
+      "durationSync": {
+        "score": 100,
+        "weight": 15,
+        "value": 0.053,
+        "target": "|audio - video| within one frame plus AAC priming",
+        "method": "encoded MP4 QC stream durations vs timeline frames",
+        "status": "measured"
+      },
+      "avOffset": {
+        "score": null,
+        "weight": 0,
+        "value": null,
+        "target": "lip-sync offset",
+        "method": "no per-event audio/visual offset measurement exists in the repository",
+        "status": "not measured"
+      }
+    }
+  },
+  "tone": {
+    "score": 82,
+    "grade": "B",
+    "subScores": {
+      "pace": {
+        "score": 64,
+        "weight": 35,
+        "value": 122,
+        "target": "140-170 wpm",
+        "method": "canonical narration words / shipped audio duration",
+        "status": "measured"
+      },
+      "pauses": {
+        "score": 100,
+        "weight": 20,
+        "value": "54 pauses, mean 0.635 s, longest 1.65 s",
+        "target": "mean 0.3-1.2 s, longest ≤ 2.5 s",
+        "method": "RMS activity pauses (media analysis)",
+        "status": "measured"
+      },
+      "prosody": {
+        "score": null,
+        "weight": 0,
+        "value": null,
+        "target": "pitch and emphasis variation",
+        "method": "no pitch or prosody tracker exists in the repository",
+        "status": "not measured"
+      },
+      "transcriptMatch": {
+        "score": 100,
+        "weight": 15,
+        "value": 1,
+        "target": "caption/narration word F1 ≥ 0.98",
+        "method": "caption alignment against canonical narration (no ASR available)",
+        "status": "measured"
+      },
+      "toneFit": {
+        "score": null,
+        "weight": 30,
+        "value": null,
+        "target": "rubric grade 0-100",
+        "method": "requires a toneFit grade in the review round record",
+        "status": "not measured"
+      }
+    }
+  },
+  "notMeasured": [
+    "audio.avOffset",
+    "tone.prosody",
+    "tone.toneFit"
+  ]
+}

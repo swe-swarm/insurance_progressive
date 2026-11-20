@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 5 — Authorize a specific packet version",
+    "pages": [
+      [
+        "Stage 5 — Authorize a specific packet version"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-approvals",
+        "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "evidenceIds": [
+          "ev-appr"
+        ],
+        "sourceTitle": "Create and test an approval workflow with Power Automate"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-approvals",
+        "claimLines": [
+          "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a",
+          "proposed pattern, not a Progressive deployment."
+        ],
+        "sourceLines": [
+          "claim-approvals · Create and test an approval workflow with Power Automate"
+        ],
+        "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "sourceTitle": "Create and test an approval workflow with Power Automate",
+        "evidenceIds": [
+          "ev-appr"
+        ],
+        "startFrame": 0,
+        "endFrame": 342
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 5
+  }
+}

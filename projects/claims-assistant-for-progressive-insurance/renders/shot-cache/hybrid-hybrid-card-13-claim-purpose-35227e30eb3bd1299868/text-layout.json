@@ -1,0 +1,66 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 1 — Report the claim",
+    "pages": [
+      [
+        "Stage 1 — Report the claim"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-purpose",
+        "text": "Progressive states a purpose of helping people move forward and live fully.",
+        "evidenceIds": [
+          "ev-purpose"
+        ],
+        "sourceTitle": "Our Purpose"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-purpose",
+        "claimLines": [
+          "Progressive states a purpose of helping people move forward and live fully."
+        ],
+        "sourceLines": [
+          "claim-purpose · Our Purpose"
+        ],
+        "text": "Progressive states a purpose of helping people move forward and live fully.",
+        "sourceTitle": "Our Purpose",
+        "evidenceIds": [
+          "ev-purpose"
+        ],
+        "startFrame": 0,
+        "endFrame": 184
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 2.4
+  }
+}

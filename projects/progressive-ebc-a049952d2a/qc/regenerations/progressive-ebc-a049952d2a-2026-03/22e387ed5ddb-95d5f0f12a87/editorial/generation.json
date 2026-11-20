@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "method": "reference-recomposition",
+  "sourcePath": "progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx.mp4",
+  "sourceDigest": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+  "designDigest": "6d39a9f0f1626afc4063ea32ab090c2f118615411c1889e93453799ffd610260",
+  "outputPath": "progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1.mp4",
+  "outputDigest": "74ff7cf988515a95358d3ebadefd804f7c60d4a45d731176561fb12266abe382",
+  "recipeDigest": "e1b452727171dc7c08c352b70ee735804b0c2b768cc81eb88e64b928895ec447",
+  "reviewStatus": "passed",
+  "editorialReview": "pending",
+  "preserved": [
+    "original source bytes",
+    "decoded narration audio",
+    "timing",
+    "burned captions and source picture"
+  ],
+  "evidence": [
+    "plan.json",
+    "review.json",
+    "comparison.jpg",
+    "fingerprint.json",
+    "style-comparison.json"
+  ],
+  "evidenceDigests": {
+    "plan.json": "74b32f0769dffb5ef0160bea2c3b453a50f2703fc329d69720901e80a4639173",
+    "review.json": "1a66cc55afba03f3378cbb635b44596541cc6b6e0073497e65f6cc1547d2c767",
+    "comparison.jpg": "e6e4369dd00d9a6b7e998eb46390f83e96ec829d5ea36b3a84ce2f235c6f632d",
+    "fingerprint.json": "61c0d86252d160abbc3105582d432addd10e57f540a9857a67af973322159251",
+    "style-comparison.json": "c08ed6ecc277ca8bd35efbc7d9a09ac9c4a348bb07b80d08bdb91bcb818dafc7",
+    "reference-fingerprint.json": "bc08142cb245a3c6a7ee7d2b42035a1c8cc604716dbc360d89136397508ecb6e"
+  }
+}

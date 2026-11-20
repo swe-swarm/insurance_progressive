@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "8f8d91146e2e97acd7745fa2f40dd5d11d67e5a48bca59b0706a63c14c349153",
+  "sceneId": "hybrid-hybrid-decision-opener",
+  "startFrame": 0,
+  "durationFrames": 418,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-appr",
+    "ev-color",
+    "ev-multi",
+    "ev-pct",
+    "ev-photo",
+    "ev-purpose",
+    "ev-report",
+    "ev-rfi",
+    "ev-route",
+    "ev-schedule",
+    "ev-supp",
+    "ev-total",
+    "ev-voice",
+    "ev-yt"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Driver"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes b766b5ede94b0f0c42086f284987279c402f0ab9d8cf580540727e0a22ad0989; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "402a291e798fd0619c7f6ee3dd7c0a4eee4ba92cef4566b763391d3e8514ab23"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "386d80988c1293d6ee8b038ce893bebca3bca40a6d26d93b420b90b7d368bfa1"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "f61dc2c417084c1b323f78cd77b1288334f3ced5ba1c90310174029b87484e97"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "a2c8f31c5fad91d24b676ad75481ec14d3fff9408dfa515d8d8eed67571ac4c4"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "482548ea2248d256823f2e468a77c5769995df8feb9b66d98c7e3f1183a75e54"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "4cec8394b3f2101dcf70655ea1bcb06936299614d33b1859f7d04e54548fc0ea"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "403133ba4fa4fc2322247e4e831dfe79166765641074d0ba532ccdf061e1780d"
+    }
+  ]
+}

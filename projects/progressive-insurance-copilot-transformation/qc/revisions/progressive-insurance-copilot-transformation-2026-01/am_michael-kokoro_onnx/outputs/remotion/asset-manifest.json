@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "audio": {
+    "required": true,
+    "path": "public/assets/progressive-insurance-copilot-transformation/audio.wav",
+    "metadataPath": "audio/narration-metadata.json",
+    "narrationManifestPath": "speech/narration-manifest.json",
+    "narrationSha256": "c190b667b0b2d750e54be86a17d1470c090084c1e262d1ad553d342c3de0d92e",
+    "expectedDurationSeconds": 189.05,
+    "maxDurationDriftSeconds": 0.06666666666666667,
+    "sampleRate": 48000,
+    "voiceProfile": {
+      "id": "am_michael",
+      "name": "Michael (stock, US)",
+      "language": "a",
+      "speed": 1,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack.",
+      "pronunciations": {
+        "Cowork": "co-work",
+        "Microsoft 365": "Microsoft three sixty five",
+        "AI": "A I",
+        "Agent 365": "Agent three sixty five",
+        "Entra": "Entra",
+        "FinOps": "Fin Ops",
+        "Copilot": "Copilot"
+      }
+    },
+    "source": "Generated locally from digest-bound narration via Python 3.15 Kokoro ONNX or optional Kokoro/Misaki using configured local model paths.",
+    "digestBoundInContentIR": true,
+    "command": "npm run audio"
+  },
+  "assets": []
+}

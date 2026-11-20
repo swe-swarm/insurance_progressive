@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "59013a4d436e0c54ef28910d355508479b7a91300a4ed349ab432a2a8952782c",
+  "sceneId": "hybrid-hybrid-card-03-claim-schedule",
+  "startFrame": 0,
+  "durationFrames": 230,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-schedule"
+  ],
+  "characterStates": [],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes 1cfb9c45a9dff215573a6020123687a2899a95fdd3c0625bc4876a45d93a522f; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Illustrated scenario — not product UI",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "40d85b8aad7b3db85fa8597e067d1a7ac75a6939bcb326835747d140578a698a"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "cef9c422f3d531194a9dc9f76280b32df7fb03ac4c183ed0c80520c05536153c"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "17c8f43cf75a3084e78ec72ef10bfa5553e74fde49263dd26313ff012d0824be"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "423b329671f6511dff694c8c0a2c7480333b660eb3ae82e09f3d6ba92c67cf43"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "8df61515e0a851dac5a21f3b9bf772f698525bdb81a6c7f0f24620895d0d716d"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "020fdbc89a091a92468728f9dd619422f5298df104b90f560ec3fe99d9084d92"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "6aae71756ce0dda86d793559083e8286f65e6ad9ea023bba6aec94729ef56ebd"
+    }
+  ]
+}

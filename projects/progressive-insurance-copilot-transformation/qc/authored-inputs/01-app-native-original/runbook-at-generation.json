@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "1.0.0",
+  "runbookId": "progressive-insurance-copilot-transformation",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "updatedAt": "2026-11-19T23:31:06.496Z",
+  "domainDigest": "55c13d8fb65137e374f791e791c1cb11347e6474f854f736ec52d6a6f07f18ea",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "stage": "delivery",
+  "gates": [
+    {
+      "name": "domain",
+      "status": "passed",
+      "evidencePath": "release/domain-pack.json",
+      "evidenceDigest": "3defc4f76524d024b3bf2aebff15ca9f2827ce8b0550b48a34ffaf56b82493e1"
+    },
+    {
+      "name": "content",
+      "status": "passed",
+      "evidencePath": "release/content-ir.json",
+      "evidenceDigest": "087d6150c09071985fdddc8e1b435e73d85f335bc56a3e84f1149351df2dee7d"
+    },
+    {
+      "name": "audio",
+      "status": "passed",
+      "evidencePath": "release/outputs/remotion/qc/audio-qa.json",
+      "evidenceDigest": "4f7be9ee2e77d427149175181ed5fb9c25cc035619e6ba53114f8e6a9c8a2307"
+    },
+    {
+      "name": "native-office",
+      "status": "passed",
+      "evidencePath": "qc/native-office/native-render.json",
+      "evidenceDigest": "576f6a26e06f8218866f5627951c698f817e38b2379c8526e11ac919cf588de7"
+    },
+    {
+      "name": "media-analysis",
+      "status": "passed",
+      "evidencePath": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+      "evidenceDigest": "87537360a86f13e71744381635632f39f5c1754e31e0303e02edb7d6dcdce2a8"
+    },
+    {
+      "name": "audience-alignment",
+      "status": "passed",
+      "evidencePath": "qc/alignment/alignment.json",
+      "evidenceDigest": "adf106189ead70a399f55e8964776fb74e6e7ce0dae2479783701e19a9f80e90"
+    },
+    {
+      "name": "release",
+      "status": "passed",
+      "evidencePath": "release/parity-manifest.json",
+      "evidenceDigest": "40e85c14c4272120c75b3a558350bdbeb99a89032fc604ba6966b5d345b8641c"
+    }
+  ],
+  "stages": [
+    {
+      "name": "scaffold",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [],
+      "evidencePaths": [
+        "agent/SWE_AGENT.md"
+      ]
+    },
+    {
+      "name": "research",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "scaffold"
+      ],
+      "evidencePaths": [
+        "canonical/domain-pack.json",
+        "release/domain-pack.json"
+      ]
+    },
+    {
+      "name": "content",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "research"
+      ],
+      "evidencePaths": [
+        "canonical/content-ir.json",
+        "release/content-ir.json",
+        "release/render-spec.json"
+      ]
+    },
+    {
+      "name": "render",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "content"
+      ],
+      "evidencePaths": [
+        "release/outputs/index.html",
+        "release/outputs/deck.deck.json",
+        "release/outputs/deck.pptx",
+        "release/outputs/document.docx",
+        "release/outputs/document.pdf",
+        "release/outputs/raster.png",
+        "release/outputs/raster.jpg",
+        "release/outputs/remotion/dist/render.mp4"
+      ]
+    },
+    {
+      "name": "qc",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "render"
+      ],
+      "evidencePaths": [
+        "release/outputs/remotion/qc/audio-qa.json",
+        "release/outputs/remotion/qc/audio-spectrogram.svg",
+        "release/parity-manifest.json",
+        "qc/native-office/native-render.json",
+        "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+        "qc/alignment/alignment.json"
+      ]
+    },
+    {
+      "name": "delivery",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "qc"
+      ],
+      "evidencePaths": [
+        "release/asset-inventory.json",
+        "release/release-plan.json"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "agent/SWE_AGENT.md",
+      "digest": "140699e0c93b800e1e1cb26bc69aa3aca07842fa13c8ea1c7d21489e3022a68c",
+      "mediaType": "text/markdown",
+      "stage": "scaffold"
+    },
+    {
+      "path": "canonical/domain-pack.json",
+      "digest": "3defc4f76524d024b3bf2aebff15ca9f2827ce8b0550b48a34ffaf56b82493e1",
+      "mediaType": "application/json",
+      "stage": "research"
+    },
+    {
+      "path": "release/domain-pack.json",
+      "digest": "3defc4f76524d024b3bf2aebff15ca9f2827ce8b0550b48a34ffaf56b82493e1",
+      "mediaType": "application/json",
+      "stage": "research"
+    },
+    {
+      "path": "canonical/content-ir.json",
+      "digest": "087d6150c09071985fdddc8e1b435e73d85f335bc56a3e84f1149351df2dee7d",
+      "mediaType": "application/json",
+      "stage": "content"
+    },
+    {
+      "path": "release/content-ir.json",
+      "digest": "087d6150c09071985fdddc8e1b435e73d85f335bc56a3e84f1149351df2dee7d",
+      "mediaType": "application/json",
+      "stage": "content"
+    },
+    {
+      "path": "release/render-spec.json",
+      "digest": "bc0c85681f257859dea3d71de041941054fe06955ccde5c49094284e44a187bc",
+      "mediaType": "application/json",
+      "stage": "content"
+    },
+    {
+      "path": "release/outputs/index.html",
+      "digest": "b3679c3379f450f7ecdb2f19864d1975a9fd6c732ad370d7d70159eca0960166",
+      "mediaType": "text/html",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/deck.deck.json",
+      "digest": "ad11bb28d8b44101aa2ca1b6ce81fea57c23f54a354fc0af0a7711d5fd2a690d",
+      "mediaType": "application/json",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/deck.pptx",
+      "digest": "20de9dd95b036817498ead03b6f4d3877d8186d3c99a1e10e57aa2a251110c99",
+      "mediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/document.docx",
+      "digest": "0d946dea1eeff816547abe707250199911cd48b89f09b490e4cf6b38ebf366b4",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/document.pdf",
+      "digest": "d27a7eaaa19f1c1c118e088a092cd31ef0dda4b8dd7da8e1e468576fd8f3cea1",
+      "mediaType": "application/pdf",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/raster.png",
+      "digest": "718f9d0899ac3043a6a3e7c4f68c9648c6186d16ff5b1cae896fe9011b6462bd",
+      "mediaType": "image/png",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/raster.jpg",
+      "digest": "f232c2d4d874afc1cc05304407485683c52be4fc2cc92b747007f711af75579e",
+      "mediaType": "image/jpeg",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/remotion/dist/render.mp4",
+      "digest": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+      "mediaType": "video/mp4",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-qa.json",
+      "digest": "4f7be9ee2e77d427149175181ed5fb9c25cc035619e6ba53114f8e6a9c8a2307",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+      "digest": "2c628101f8da39a6c0990df7a7c524a642d9bfcfd051d39cb4585733c1300b0f",
+      "mediaType": "image/svg+xml",
+      "stage": "qc"
+    },
+    {
+      "path": "release/parity-manifest.json",
+      "digest": "40e85c14c4272120c75b3a558350bdbeb99a89032fc604ba6966b5d345b8641c",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "qc/native-office/native-render.json",
+      "digest": "576f6a26e06f8218866f5627951c698f817e38b2379c8526e11ac919cf588de7",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+      "digest": "87537360a86f13e71744381635632f39f5c1754e31e0303e02edb7d6dcdce2a8",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "qc/alignment/alignment.json",
+      "digest": "adf106189ead70a399f55e8964776fb74e6e7ce0dae2479783701e19a9f80e90",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "release/asset-inventory.json",
+      "digest": "b6fc662742f9959ad7e9fcc702fc983e2ec7131034ba644b308acf666c97a755",
+      "mediaType": "application/json",
+      "stage": "delivery"
+    },
+    {
+      "path": "release/release-plan.json",
+      "digest": "2772902ed6643bd66ee65cbd2cadba26a9c99aa9513223796339b87b24857e83",
+      "mediaType": "application/json",
+      "stage": "delivery"
+    }
+  ],
+  "blockers": [],
+  "nextAction": "Use the verified release and revision renders for the executive decision; publication and distribution remain outside a2swe."
+}

@@ -1,0 +1,71 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 5 — Authorize a specific packet version",
+    "pages": [
+      [
+        "Stage 5 — Authorize a specific packet version"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-schedule",
+        "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+        "evidenceIds": [
+          "ev-schedule"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      },
+      {
+        "claimId": "claim-approvals",
+        "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "evidenceIds": [
+          "ev-appr"
+        ],
+        "sourceTitle": "Create and test an approval workflow with Power Automate"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-schedule · Auto Insurance Claims Process",
+          "claim-approvals · Create and test an approval workflow with Power Automate"
+        ],
+        "claimIds": [
+          "claim-schedule",
+          "claim-approvals"
+        ],
+        "text": "claim-schedule · Auto Insurance Claims Process\nclaim-approvals · Create and test an approval workflow with Power Automate",
+        "startFrame": 0,
+        "endFrame": 567
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "theme": {
+    "name": "progressive-claims-original-demo",
+    "background": "#F6FAFD",
+    "foreground": "#183B56",
+    "accent": "#0077B3",
+    "fontFamily": "Arial",
+    "radius": 18,
+    "palette": {
+      "primary": "#0077B3",
+      "header": "#0A3360",
+      "highlight": "#8FD8F2",
+      "deep": "#0A3360",
+      "paper": "#FFFFFF",
+      "line": "#C9DDEB",
+      "soft": "#EAF4FA",
+      "muted": "#536B80"
+    }
+  },
+  "lighting": "Soft flat illustration, fixed top-left highlight, no photographic realism.",
+  "source": "Original authored vector geometry and theme values; not Microsoft or Progressive artwork."
+}

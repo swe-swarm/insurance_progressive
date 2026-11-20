@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0.0",
+  "gradedAt": "2026-11-20T04:11:25.147Z",
+  "evidence": {
+    "analysis": null,
+    "mp4Qc": "release/outputs/remotion/qc/mp4-qc.json",
+    "timeline": "release/outputs/remotion/timeline.json"
+  },
+  "audio": {
+    "score": 100,
+    "grade": "A",
+    "subScores": {
+      "loudness": {
+        "score": null,
+        "weight": 25,
+        "value": null,
+        "target": "-16 LUFS ±1 LU",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "truePeak": {
+        "score": null,
+        "weight": 20,
+        "value": null,
+        "target": "≤ -1 dBTP",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "clipping": {
+        "score": null,
+        "weight": 15,
+        "value": null,
+        "target": "0 samples at full scale",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "noiseFloor": {
+        "score": null,
+        "weight": 15,
+        "value": null,
+        "target": "≤ -60 dBFS",
+        "method": "requires media analysis with detectable pauses",
+        "status": "not measured"
+      },
+      "format": {
+        "score": null,
+        "weight": 10,
+        "value": null,
+        "target": "48000 Hz stereo",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "durationSync": {
+        "score": 100,
+        "weight": 15,
+        "value": 0.051,
+        "target": "|audio - video| within one frame plus AAC priming",
+        "method": "encoded MP4 QC stream durations vs timeline frames",
+        "status": "measured"
+      },
+      "avOffset": {
+        "score": null,
+        "weight": 0,
+        "value": null,
+        "target": "lip-sync offset",
+        "method": "no per-event audio/visual offset measurement exists in the repository",
+        "status": "not measured"
+      }
+    }
+  },
+  "tone": {
+    "score": 83,
+    "grade": "B",
+    "subScores": {
+      "pace": {
+        "score": 80,
+        "weight": 35,
+        "value": 130,
+        "target": "140-170 wpm",
+        "method": "canonical narration words / shipped audio duration",
+        "status": "measured"
+      },
+      "pauses": {
+        "score": null,
+        "weight": 20,
+        "value": null,
+        "target": "mean 0.3-1.2 s",
+        "method": "requires media analysis",
+        "status": "not measured"
+      },
+      "prosody": {
+        "score": null,
+        "weight": 0,
+        "value": null,
+        "target": "pitch and emphasis variation",
+        "method": "no pitch or prosody tracker exists in the repository",
+        "status": "not measured"
+      },
+      "transcriptMatch": {
+        "score": 100,
+        "weight": 15,
+        "value": 1,
+        "target": "caption/narration word F1 ≥ 0.98",
+        "method": "caption alignment against canonical narration (no ASR available)",
+        "status": "measured"
+      },
+      "toneFit": {
+        "score": 78,
+        "weight": 30,
+        "value": 78,
+        "target": "rubric: confident, clear, not salesy, fits the brief and audience",
+        "method": "review-lens rubric grade: Narration is plain, confident and appropriately hedged (proposed patterns, preview status, no savings forecast, synthetic labels). It avoids sales language. Deductions: stage-by-stage walkthrough stru",
+        "status": "measured"
+      }
+    }
+  },
+  "notMeasured": [
+    "audio.loudness",
+    "audio.truePeak",
+    "audio.clipping",
+    "audio.noiseFloor",
+    "audio.format",
+    "audio.avOffset",
+    "tone.pauses",
+    "tone.prosody"
+  ]
+}

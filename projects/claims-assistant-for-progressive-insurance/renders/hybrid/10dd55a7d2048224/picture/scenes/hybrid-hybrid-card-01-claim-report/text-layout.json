@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 1 — Report the claim",
+    "pages": [
+      [
+        "Stage 1 — Report the claim"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-report",
+        "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "evidenceIds": [
+          "ev-report"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-report",
+        "claimLines": [
+          "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of",
+          "its published claim steps."
+        ],
+        "sourceLines": [
+          "claim-report · Auto Insurance Claims Process"
+        ],
+        "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "sourceTitle": "Auto Insurance Claims Process",
+        "evidenceIds": [
+          "ev-report"
+        ],
+        "startFrame": 0,
+        "endFrame": 324
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 5.4
+  }
+}

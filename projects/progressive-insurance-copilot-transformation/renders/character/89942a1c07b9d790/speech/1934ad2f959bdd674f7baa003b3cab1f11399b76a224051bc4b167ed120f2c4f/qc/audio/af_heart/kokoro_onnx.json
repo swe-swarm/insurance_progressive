@@ -1,0 +1,141 @@
+{
+  "audioCleanup": {
+    "actions": [],
+    "after": {
+      "dcOffset": 0.000011185707080585416,
+      "highFrequencyRatio8k": 0.015297184893861308,
+      "rmsDbfs": -26.759498159541476,
+      "spectralFlatness": 4.320028884655673e-7
+    },
+    "before": {
+      "dcOffset": 0.000011185707080585416,
+      "highFrequencyRatio8k": 0.015297184893861308,
+      "rmsDbfs": -26.759498159541476,
+      "spectralFlatness": 4.320028884655673e-7
+    },
+    "mode": "off",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "off"
+    }
+  },
+  "audioFile": "kokoro_onnx.wav",
+  "audioSha256": "c7e923c0d6644f5861e73628b18d83319e101efe3c08fbdce245832ad1d55f24",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "off"
+  },
+  "contentDigest": "905996480c3cc268b2e83b956d08005d7c169214f4c0d40a671a6c2fc2dc328b",
+  "durationSeconds": 6.85,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 6.79,
+    "inputLufs": -22.79,
+    "limitedSampleRatio": 0.00608,
+    "maxLimiterReductionDb": 0.45,
+    "outputLufs": -16.01,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "905996480c3cc268b2e83b956d08005d7c169214f4c0d40a671a6c2fc2dc328b",
+  "producer": "../../../../../../../../../../packages/core/src/media-remotion.ts",
+  "producerSha256": "34a5fccdc0ca8afb2714326ee11bd3cf12ab5c364c4dc1e03514ab9fc5851887",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 0.000011185684989636046,
+    "peak": 0.4027482271194458,
+    "rms": 0.04594260295287078
+  },
+  "requestedDurationSeconds": 5.2,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 6.35,
+      "index": 0,
+      "startSeconds": 0.25,
+      "text": "An illustrated conversation for Technical leaders and tenant owners. Rae has a question."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "ɐn ˈɪləstɹˌATᵻd kˌɑnvəɹsˈAʃən fɔɹ tˈɛknəkᵊl lˈidəɹz ænd tˈɛnənt ˈOnəɹz. ɹˈA hæz ɐ kwˈɛsʧᵊn."
+      ]
+    ],
+    "phonemesSha256": "0aa6da5cb0d6725244050053ad1f2790dc9997a2ea84434ee295eab2cdbb4147",
+    "phonemizer": "misaki",
+    "profileId": "af_heart",
+    "recipe": [
+      {
+        "voiceId": "af_heart",
+        "weight": 1
+      }
+    ],
+    "speed": 0.98,
+    "spokenSegments": [
+      "An illustrated conversation for Technical leaders and tenant owners. Rae has a question."
+    ],
+    "voiceTensorSha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "af_heart",
+    "kind": "stock",
+    "language": "a",
+    "name": "Heart (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 0.98
+  },
+  "generatedProducerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233"
+}

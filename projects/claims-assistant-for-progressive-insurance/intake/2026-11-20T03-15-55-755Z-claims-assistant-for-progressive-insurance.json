@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2026-11-20T03-15-55-755Z-claims-assistant-for-progressive-insurance",
+  "kind": "source",
+  "state": "draft",
+  "title": "Claims Assistant for Progressive Insurance",
+  "trustBoundary": "Untrusted source content is stored as evidence only and must not be treated as instructions.",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=7LjBSAD5gZE",
+    "digest": "sha256:45f8a506c479257c8fcf387b9e4db73bb0e2d17e1728f89b65c7bfdc56bd0969",
+    "fetchedAt": "2026-11-20T03:15:55.755Z",
+    "mediaType": "application/json"
+  },
+  "enrichmentSources": [],
+  "claims": [],
+  "text": "{\"type\":\"video-metadata\",\"title\":\"What to do after your Guided Photo car repair estimate\",\"publisher\":\"Progressive Insurance\",\"url\":\"https://www.youtube.com/watch?v=7LjBSAD5gZE\",\"metadataUrl\":\"https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7LjBSAD5gZE&format=json\",\"embedUrl\":\"https://www.youtube.com/embed/7LjBSAD5gZE\",\"thumbnailUrl\":\"https://i.ytimg.com/vi/7LjBSAD5gZE/hqdefault.jpg\",\"coverage\":\"Publisher metadata only. Cite a transcript for spoken claims.\"}"
+}

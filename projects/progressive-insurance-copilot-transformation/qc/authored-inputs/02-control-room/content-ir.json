@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-transform-02-control-room",
+  "domainDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "title": "Progressive Insurance: A Tenant Owner’s Production Shift",
+  "audience": "Progressive Insurance technical leaders and tenant owners; Microsoft presenter in an executive briefing context",
+  "decision": "Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated.",
+  "language": "en",
+  "summary": "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.",
+  "claims": [
+    {
+      "claimId": "claim-direction",
+      "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+      "evidenceIds": [
+        "ev-direction"
+      ]
+    },
+    {
+      "claimId": "claim-controls",
+      "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+      "evidenceIds": [
+        "ev-controls"
+      ]
+    },
+    {
+      "claimId": "claim-event",
+      "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+      "evidenceIds": [
+        "ev-event"
+      ]
+    },
+    {
+      "claimId": "claim-identity",
+      "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "evidenceIds": [
+        "ev-identity"
+      ]
+    },
+    {
+      "claimId": "claim-channels",
+      "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "evidenceIds": [
+        "ev-channels"
+      ]
+    },
+    {
+      "claimId": "claim-handoff",
+      "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+      "evidenceIds": [
+        "ev-handoff"
+      ]
+    },
+    {
+      "claimId": "claim-abn",
+      "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+      "evidenceIds": [
+        "ev-abn"
+      ]
+    },
+    {
+      "claimId": "claim-support",
+      "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+      "evidenceIds": [
+        "ev-support"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-direction",
+      "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-controls",
+      "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+      "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-event",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-identity",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-abn",
+      "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-support",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "arrival",
+      "title": "08:30 — the event arrives",
+      "body": "Eight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+      "claimIds": [
+        "claim-event"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n participant L as Approved list\n participant A as Studio agent\n participant F as Constrained flow\n L->>A: New request and correlation ID\n A->>A: Validate and deduplicate\n A->>F: Prepare only\n F-->>A: Draft and evidence",
+        "caption": "Proposed rehearsal sequence: no customer data and no automatic business commitment."
+      }
+    },
+    {
+      "sectionId": "identity-check",
+      "title": "08:31 — show the identity",
+      "body": "Eight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+      "claimIds": [
+        "claim-identity"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "marp",
+        "source": "# Control 01 · prove the authority\n\n**Whose credential?** Maker authentication for this trigger\n\n**Which boundary?** Restricted connection and approved destinations\n\n**Required evidence:** denied access stops the run",
+        "caption": "Standard-harness trigger limitation; acceptance tests are proposed."
+      }
+    },
+    {
+      "sectionId": "review",
+      "title": "08:33 — hand off to a person",
+      "body": "Eight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.",
+      "claimIds": [
+        "claim-channels"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "stateDiagram-v2\n [*] --> Prepared\n Prepared --> HumanReview\n HumanReview --> Approved: Accept this change\n HumanReview --> Rework: Correct details\n Approved --> Committed: Constrained write\n Committed --> Receipt\n Rework --> Prepared\n Receipt --> [*]",
+        "caption": "Proposed human-to-flow handoff; confirmation, write and receipt are separate states."
+      }
+    },
+    {
+      "sectionId": "exception",
+      "title": "08:35 — the exception matters",
+      "body": "Eight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.",
+      "claimIds": [
+        "claim-handoff",
+        "claim-support"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "marp",
+        "source": "# Control 02 · preserve the exception\n\n**Escalation packet:** request · evidence · attempted steps\n\n**Receiving owner:** named service team\n\n**Acceptance test:** human resumes without repeating discovery\n\n**Reported example:** Microsoft Support, ~10% → nearly 35% autonomous resolution",
+        "caption": "Implementation metric is Microsoft-reported; no Progressive uplift forecast."
+      }
+    },
+    {
+      "sectionId": "watch",
+      "title": "09:00 — watch the estate",
+      "body": "Nine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.",
+      "claimIds": [
+        "claim-controls"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n R[Agent registry and accountable owner] --> T[Tools and access]\n R --> S[Spend and completed work]\n R --> K[Risk and incident signals]\n T --> P[Pause or revoke]\n S --> P\n K --> P",
+        "caption": "Proposed operations view. Ignite preview capabilities require eligibility and feature checks."
+      }
+    },
+    {
+      "sectionId": "rehearsal",
+      "title": "Before tomorrow — rehearse recovery",
+      "body": "Before tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+      "claimIds": [
+        "claim-abn",
+        "claim-direction"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "marp",
+        "source": "# Control 03 · earn the next shift\n\nReplay duplicate event · denied permission · unavailable app\n\nCheck status · exception packet · durable receipt\n\nEngineering + tenant administration review the same evidence\n\nExpand only after completion and recovery are demonstrated",
+        "caption": "Proposed production rehearsal and decision gate."
+      }
+    }
+  ],
+  "voice": {
+    "style": "Crisp, urgent, concrete and reassuring; short sentences and decisive beats",
+    "profileId": "flo_voice",
+    "speed": 1.08,
+    "narration": "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.\n\nEight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.\n\nEight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.\n\nEight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.\n\nEight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.\n\nNine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.\n\nBefore tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+    "externalTransfer": false
+  },
+  "distribution": "external"
+}

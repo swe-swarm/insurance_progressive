@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "mode": "character",
+  "distribution": "external",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationFrames": 3933,
+  "audio": "Silent picture track; mux role takes before distribution.",
+  "scenes": [
+    {
+      "sceneId": "character-story-setup",
+      "startFrame": 0,
+      "durationFrames": 193,
+      "posterPath": "scenes/character-story-setup/poster.png",
+      "clipPath": "scenes/character-story-setup/scene.mkv",
+      "metadataPath": "scenes/character-story-setup/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-setup/contact-sheet.png",
+      "dependencyDigest": "44cdf0393b8a40e181635dc95be8c1d446ca39310bf6a99232b7186105cb7456",
+      "cacheHit": false,
+      "sha256": "76faa23766d730a44fda3f4dd64526cc68153bc833b70e2596dfe9fd0dfd90cf"
+    },
+    {
+      "sceneId": "character-story-friction",
+      "startFrame": 193,
+      "durationFrames": 250,
+      "posterPath": "scenes/character-story-friction/poster.png",
+      "clipPath": "scenes/character-story-friction/scene.mkv",
+      "metadataPath": "scenes/character-story-friction/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-friction/contact-sheet.png",
+      "dependencyDigest": "918052339e40e02dee04983844cac147033264e1b6221c54b2146a2027fe2bba",
+      "cacheHit": false,
+      "sha256": "46cf3ee353b8daa1b2a49281071bbeb74f4a27a5f6bd97801ab5a10133ed6ca6"
+    },
+    {
+      "sceneId": "character-story-01-arrival",
+      "startFrame": 443,
+      "durationFrames": 421,
+      "posterPath": "scenes/character-story-01-arrival/poster.png",
+      "clipPath": "scenes/character-story-01-arrival/scene.mkv",
+      "metadataPath": "scenes/character-story-01-arrival/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-01-arrival/contact-sheet.png",
+      "dependencyDigest": "5e7c87d5b88d225957aece3322a87824f30fba56e5da2509327ab8c3874dbecf",
+      "cacheHit": false,
+      "sha256": "f45d7f4b0c496abced6e915b8c3810aedaf63c3806063cffa5bc59f5d8ce2fa1"
+    },
+    {
+      "sceneId": "character-story-02-identity-check",
+      "startFrame": 864,
+      "durationFrames": 331,
+      "posterPath": "scenes/character-story-02-identity-check/poster.png",
+      "clipPath": "scenes/character-story-02-identity-check/scene.mkv",
+      "metadataPath": "scenes/character-story-02-identity-check/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-02-identity-check/contact-sheet.png",
+      "dependencyDigest": "7f160e0b87dad89efbf7c4275b882b0135db010df1b17c1f4138761bc03cf7ec",
+      "cacheHit": false,
+      "sha256": "c0e14442ef1d2dcd2d54f06e78ccf56e394763ef853471e176aff78f70d3cfd4"
+    },
+    {
+      "sceneId": "character-story-03-review",
+      "startFrame": 1195,
+      "durationFrames": 448,
+      "posterPath": "scenes/character-story-03-review/poster.png",
+      "clipPath": "scenes/character-story-03-review/scene.mkv",
+      "metadataPath": "scenes/character-story-03-review/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-03-review/contact-sheet.png",
+      "dependencyDigest": "4e247476331529fbeabb21c1bdbcd3b7eeed0e31835c4abd40e018c629addfbd",
+      "cacheHit": false,
+      "sha256": "8e754e46eeffb8f872d46fde15010274a78c1fb9f84100c5985429135ff48025"
+    },
+    {
+      "sceneId": "character-story-04-exception",
+      "startFrame": 1643,
+      "durationFrames": 722,
+      "posterPath": "scenes/character-story-04-exception/poster.png",
+      "clipPath": "scenes/character-story-04-exception/scene.mkv",
+      "metadataPath": "scenes/character-story-04-exception/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-04-exception/contact-sheet.png",
+      "dependencyDigest": "20391756b0cccdb1b24ab6c9b45c350ff0318744b485da6297374b927bff28d4",
+      "cacheHit": false,
+      "sha256": "2e7ccacd6ad7433e548c75d4390acfc6e9de6039d8fe24e8e73d21ed7ce82428"
+    },
+    {
+      "sceneId": "character-story-05-watch",
+      "startFrame": 2365,
+      "durationFrames": 597,
+      "posterPath": "scenes/character-story-05-watch/poster.png",
+      "clipPath": "scenes/character-story-05-watch/scene.mkv",
+      "metadataPath": "scenes/character-story-05-watch/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-05-watch/contact-sheet.png",
+      "dependencyDigest": "cb96048dfd83825cd6b85931daaf5f1439456e1038c2e4e8bfe9df8bacadc4d4",
+      "cacheHit": false,
+      "sha256": "b878453bc3b3cbf62dc5983a37c86f06fbb7f8894b25be8979d25b9f30f5a973"
+    },
+    {
+      "sceneId": "character-story-06-rehearsal",
+      "startFrame": 2962,
+      "durationFrames": 666,
+      "posterPath": "scenes/character-story-06-rehearsal/poster.png",
+      "clipPath": "scenes/character-story-06-rehearsal/scene.mkv",
+      "metadataPath": "scenes/character-story-06-rehearsal/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-06-rehearsal/contact-sheet.png",
+      "dependencyDigest": "7b6984015c83aa541d104fb78cde48999f7ecce9a686e72728f4cf23949319e0",
+      "cacheHit": false,
+      "sha256": "65a2dc108f11917f8269ebb89ac52d5afd487436355657845c534650326355cd"
+    },
+    {
+      "sceneId": "character-story-outcome",
+      "startFrame": 3628,
+      "durationFrames": 305,
+      "posterPath": "scenes/character-story-outcome/poster.png",
+      "clipPath": "scenes/character-story-outcome/scene.mkv",
+      "metadataPath": "scenes/character-story-outcome/scene-manifest.json",
+      "contactSheetPath": "scenes/character-story-outcome/contact-sheet.png",
+      "dependencyDigest": "9972274133323cc06add0281fd14dc58d470535b1ec51e5f2340a1f820e4f5b9",
+      "cacheHit": false,
+      "sha256": "801e6ae5dfd2af1a22dc305c4fc52708a7ea8f7752251da16acc99c6f8a71d93"
+    }
+  ],
+  "files": [
+    {
+      "path": "silent.mp4",
+      "sha256": "6a6468288d34d5d792778190d6282957a0dd8f5bfdac0088ba26c000d2b950d0"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "6aef13c01be0ec3aad81cd0fb6b177460b78de04a2783235b9378d71e7c483c4"
+    },
+    {
+      "path": "source-to-scene.json",
+      "sha256": "c057c46bfeff7518fa1fbb25bb4b4ec1d87f124ef90d72c0076213b34382c363"
+    }
+  ]
+}

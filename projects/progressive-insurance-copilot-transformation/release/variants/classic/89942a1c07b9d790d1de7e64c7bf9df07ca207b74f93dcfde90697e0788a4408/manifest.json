@@ -1,0 +1,128 @@
+{
+  "id": "classic",
+  "status": "ready",
+  "formats": {
+    "html": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/html/index.html",
+      "sha256": "b80d8d794516fcf3b1e00b4d26de9b95707fea20587e59c86e3f2d6d48e40b2b",
+      "bytes": 606912
+    },
+    "adaptiveDeck": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/adaptiveDeck/deck.deck.json",
+      "sha256": "e2ac36f02c417aa3d90c6f8c08e11fabba628690263fe2d18c2bef70f3c1098b",
+      "bytes": 620336
+    },
+    "pptx": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/pptx/deck.pptx",
+      "sha256": "a7f0cc231f29d3f1e8868bf5cd7d96c38434a74dac28cad933a517ceaec35a43",
+      "bytes": 548956
+    },
+    "docx": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/docx/document.docx",
+      "sha256": "21bf3a01bd859cc28abb29dd47eff6df5304718eb6b56e47f6906ecb5614b134",
+      "bytes": 473181
+    },
+    "pdf": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/pdf/document.pdf",
+      "sha256": "5a6acb24afb8be9eebddba5d3f37e420a5c34b7a093a9196d3e657e0a6767e85",
+      "bytes": 374630
+    },
+    "png": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/png/raster.png",
+      "sha256": "a417c9402570e7ccbf36189f9dded54f3f71ce696d140fa6b1c845acb26a069c",
+      "bytes": 248829
+    },
+    "jpeg": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/jpeg/raster.jpg",
+      "sha256": "61d2ee73d01520ee54e0f24643e17ca526252f89b4ef373f3abea73c4fd213f9",
+      "bytes": 284825
+    },
+    "mp4": {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/mp4/render.mp4",
+      "sha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+      "bytes": 24981854
+    }
+  },
+  "claimIds": [
+    "claim-abn",
+    "claim-channels",
+    "claim-controls",
+    "claim-direction",
+    "claim-event",
+    "claim-handoff",
+    "claim-identity",
+    "claim-support"
+  ],
+  "sourceIds": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "evidenceDigest": "b28ec905183dac053fe55f0779850d053627afcd171d338f5f453ebfe2549536",
+  "scenes": [
+    {
+      "sceneId": "title",
+      "startSeconds": 0,
+      "endSeconds": 17.467
+    },
+    {
+      "sceneId": "arrival",
+      "startSeconds": 17.467,
+      "endSeconds": 44.633
+    },
+    {
+      "sceneId": "identity-check",
+      "startSeconds": 44.633,
+      "endSeconds": 71.633
+    },
+    {
+      "sceneId": "review",
+      "startSeconds": 71.633,
+      "endSeconds": 99.467
+    },
+    {
+      "sceneId": "exception",
+      "startSeconds": 99.467,
+      "endSeconds": 132.9
+    },
+    {
+      "sceneId": "watch",
+      "startSeconds": 132.9,
+      "endSeconds": 164.733
+    },
+    {
+      "sceneId": "rehearsal",
+      "startSeconds": 164.733,
+      "endSeconds": 197.6
+    }
+  ],
+  "captions": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/captions.vtt",
+  "contactSheet": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/thumbnail.png",
+  "attachments": [
+    {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/captions.vtt",
+      "sha256": "73dc8c36fd647b258f6a5109cb81fd26e62bcc29128e8b7863bde819d23e1b14",
+      "bytes": 4721
+    },
+    {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/thumbnail.png",
+      "sha256": "dcfe57b801f5fa70265ffea534a50e953cd4d365952cc82a3aaefe32cbf6528d",
+      "bytes": 24920
+    },
+    {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/qc.json",
+      "sha256": "14a153b1d48fb3df64693b4f7c5f9b732ffbfd04b8f0e50236bafba6e25ff2df",
+      "bytes": 727
+    },
+    {
+      "path": "release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/video-qc.json",
+      "sha256": "c2810133529b9380530547eb4e8079b5c00ec8d6e98764a87fa26828d8b6369d",
+      "bytes": 31921
+    }
+  ]
+}

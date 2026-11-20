@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "entries": [
+    {
+      "assetId": "decision",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "decision",
+      "path": "outputs/remotion/visuals/01-decision.png",
+      "digest": "c047f38d0ade9c5e8fcb3d9152a8eb5f2a311878848601fd900e820825e231c3",
+      "sourceDigest": "88df76e0ed52c76d4e6b3b785cd9ac850133bf00dbe18bff2199ac3b238065dd"
+    },
+    {
+      "assetId": "building-blocks",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "building-blocks",
+      "path": "outputs/remotion/visuals/02-building-blocks.png",
+      "digest": "4dcea6435534ed8bc222bb16c6383177f3036d326550a7c660dec571270e34d1",
+      "sourceDigest": "aa35830b216241189c17b8cc18fdeb5a88759bcca27293191bcc4bd3c42a24dc"
+    },
+    {
+      "assetId": "risks-evidence",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "risks-evidence",
+      "path": "outputs/remotion/visuals/03-risks-evidence.png",
+      "digest": "fe793d1fdcf25ab69d6e4836dc8ebf2e5cb5e045a8e3fdd12544934c27379682",
+      "sourceDigest": "7ec895095d633e913375ee0af70c211b8322e6dc67bf53850e6da19d1574a03c"
+    },
+    {
+      "assetId": "next-action",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "next-action",
+      "path": "outputs/remotion/visuals/04-next-action.png",
+      "digest": "5a4cb6b86d2a8428664d02d124bb4b62809a87d0f060923ed6c4ecf35f939824",
+      "sourceDigest": "27360990286af9344f01b339506634fac921bb1af0a2058803fe41fcb65897a5"
+    }
+  ]
+}

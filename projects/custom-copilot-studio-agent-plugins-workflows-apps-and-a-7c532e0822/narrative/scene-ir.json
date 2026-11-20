@@ -1,0 +1,623 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "scenes": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-01-narration",
+      "beatId": "source-01-narration",
+      "startFrame": 0,
+      "durationFrames": 96,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "fade",
+      "label": "evidence",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-02-decision",
+      "beatId": "source-02-decision",
+      "startFrame": 96,
+      "durationFrames": 233,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-03-building-blocks",
+      "beatId": "source-03-building-blocks",
+      "startFrame": 329,
+      "durationFrames": 229,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-04-risks-evidence",
+      "beatId": "source-04-risks-evidence",
+      "startFrame": 558,
+      "durationFrames": 185,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "3. Risks and the evidence to require",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-05-next-action",
+      "beatId": "source-05-next-action",
+      "startFrame": 743,
+      "durationFrames": 157,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c3"
+      ],
+      "transition": "cut",
+      "label": "4. Next executive action",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-setup",
+      "beatId": "story-setup",
+      "startFrame": 0,
+      "durationFrames": 27,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "fade",
+      "label": "setup",
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-friction",
+      "beatId": "story-friction",
+      "startFrame": 27,
+      "durationFrames": 38,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "think",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "think",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "friction",
+      "disclosure": "Fictional dialogue used to frame the decision."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-01-decision",
+      "beatId": "story-01-decision",
+      "startFrame": 65,
+      "durationFrames": 194,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-02-building-blocks",
+      "beatId": "story-02-building-blocks",
+      "startFrame": 259,
+      "durationFrames": 205,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-03-risks-evidence",
+      "beatId": "story-03-risks-evidence",
+      "startFrame": 464,
+      "durationFrames": 140,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c3",
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "3. Risks and the evidence to require",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-04-next-action",
+      "beatId": "story-04-next-action",
+      "startFrame": 604,
+      "durationFrames": 200,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c3"
+      ],
+      "transition": "cut",
+      "label": "4. Next executive action",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-outcome",
+      "beatId": "story-outcome",
+      "startFrame": 804,
+      "durationFrames": 96,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "outcome",
+      "disclosure": "Proposed decision, not a claim of achieved results."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "beatId": "hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 160,
+      "shotType": "hybrid",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "fade",
+      "label": "setup",
+      "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-01-c1",
+      "beatId": "hybrid-card-01-c1",
+      "startFrame": 160,
+      "durationFrames": 160,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-what",
+        "ev-publish"
+      ],
+      "overlayRefs": [
+        "c1"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-02-c2",
+      "beatId": "hybrid-card-02-c2",
+      "startFrame": 320,
+      "durationFrames": 112,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-connectors",
+        "ev-flows"
+      ],
+      "overlayRefs": [
+        "c2"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-03-c3",
+      "beatId": "hybrid-card-03-c3",
+      "startFrame": 432,
+      "durationFrames": 134,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "overlayRefs": [
+        "c3"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-04-c4",
+      "beatId": "hybrid-card-04-c4",
+      "startFrame": 566,
+      "durationFrames": 67,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview"
+      ],
+      "overlayRefs": [
+        "c4"
+      ],
+      "transition": "cut",
+      "label": "2. What Copilot Studio can supply",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-05-c5",
+      "beatId": "hybrid-card-05-c5",
+      "startFrame": 633,
+      "durationFrames": 129,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-prog-products",
+        "ev-prog-claims"
+      ],
+      "overlayRefs": [
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "1. The decision: one bounded pilot",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "beatId": "hybrid-cast-payoff",
+      "startFrame": 762,
+      "durationFrames": 138,
+      "shotType": "hybrid",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Team"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Guide"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "overlayRefs": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "transition": "cut",
+      "label": "outcome",
+      "disclosure": "Original fictional payoff and audience questions; no additional factual claims."
+    }
+  ]
+}

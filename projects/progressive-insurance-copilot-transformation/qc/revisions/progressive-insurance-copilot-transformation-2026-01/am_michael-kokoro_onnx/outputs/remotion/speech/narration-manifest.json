@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-insurance-copilot-transformation",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "text": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.\n\nProgressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.\n\nMicrosoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.\n\nIn preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.\n\nAlso in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.\n\nProposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.\n\nThe keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.\n\nABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.\n\nProposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+  "segments": [
+    {
+      "text": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.",
+      "sceneId": "title"
+    },
+    {
+      "text": "Progressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.",
+      "sceneId": "why-now"
+    },
+    {
+      "text": "Microsoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.",
+      "sceneId": "control-plane"
+    },
+    {
+      "text": "In preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.",
+      "sceneId": "event-workflows"
+    },
+    {
+      "text": "Also in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.",
+      "sceneId": "human-approval"
+    },
+    {
+      "text": "Proposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.",
+      "sceneId": "agent-factory"
+    },
+    {
+      "text": "The keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.",
+      "sceneId": "direction"
+    },
+    {
+      "text": "ABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.",
+      "sceneId": "public-examples"
+    },
+    {
+      "text": "Proposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+      "sceneId": "validation-gate"
+    }
+  ],
+  "narrationSha256": "c190b667b0b2d750e54be86a17d1470c090084c1e262d1ad553d342c3de0d92e",
+  "language": "en",
+  "externalTransfer": false,
+  "voiceProfile": {
+    "id": "am_michael",
+    "name": "Michael (stock, US)",
+    "language": "a",
+    "speed": 1,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work",
+      "Microsoft 365": "Microsoft three sixty five",
+      "AI": "A I",
+      "Agent 365": "Agent three sixty five",
+      "Entra": "Entra",
+      "FinOps": "Fin Ops",
+      "Copilot": "Copilot"
+    }
+  },
+  "outputWav": "public/assets/progressive-insurance-copilot-transformation/audio.wav",
+  "metadataPath": "audio/narration-metadata.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "expectedDurationSeconds": 159,
+  "maxDurationDriftSeconds": 0.06666666666666667,
+  "allowedEngines": [
+    "kokoro",
+    "kokoro_onnx"
+  ],
+  "modelPathContract": {
+    "kokoro": [
+      "A2SWE_KOKORO_CONFIG",
+      "A2SWE_KOKORO_WEIGHTS",
+      "KOKORO_ONNX_VOICES"
+    ],
+    "kokoro_onnx": [
+      "KOKORO_ONNX_MODEL",
+      "KOKORO_ONNX_VOICES"
+    ]
+  }
+}

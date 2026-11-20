@@ -1,0 +1,116 @@
+{
+  "id": "classic",
+  "status": "ready",
+  "formats": {
+    "html": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/html/index.html",
+      "sha256": "71af6329a63eab92fcaaa47683900f01f2bf5e92205c39b58891e3509e3343e7",
+      "bytes": 324096
+    },
+    "adaptiveDeck": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/adaptiveDeck/deck.deck.json",
+      "sha256": "f8ad7e786f84d4b1b55a4b310a23b856a9b13e93bfa1a5e61fef802831e1f88b",
+      "bytes": 334389
+    },
+    "pptx": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/pptx/deck.pptx",
+      "sha256": "63f5db32600ffba2dcb7f37d0edcf9e286b56042b133a3275f24176d51881887",
+      "bytes": 315662
+    },
+    "docx": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/docx/document.docx",
+      "sha256": "c7e33e4b0ead6cd0120d6d4c386135f9466b569efe092b5f2cac8becf2838928",
+      "bytes": 253798
+    },
+    "pdf": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/pdf/document.pdf",
+      "sha256": "12086f779ebb969155aa35c2887082b8c293519bc7c8e77db443f72ae67366e7",
+      "bytes": 233357
+    },
+    "png": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/png/raster.png",
+      "sha256": "8e43d1cc59d04c5b36f7eddec636cf78a9331fb2dbcae5b014aac0d833d87417",
+      "bytes": 250224
+    },
+    "jpeg": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/jpeg/raster.jpg",
+      "sha256": "fb80b467b52a264a0c591add511e5ba18104e91ab9f70c5c44f8c4e26dbe2f56",
+      "bytes": 259684
+    },
+    "mp4": {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/mp4/render.mp4",
+      "sha256": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+      "bytes": 14604974
+    }
+  },
+  "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "sourceIds": [
+    "ev-apps-preview",
+    "ev-autonomous",
+    "ev-connectors",
+    "ev-flows",
+    "ev-hitl",
+    "ev-prog-claims",
+    "ev-prog-products",
+    "ev-publish",
+    "ev-what"
+  ],
+  "evidenceDigest": "c289fcff676af4b4561bf4d1f45082168303149aab2e1a07659e516e25c48638",
+  "scenes": [
+    {
+      "sceneId": "title",
+      "startSeconds": 0,
+      "endSeconds": 14.6
+    },
+    {
+      "sceneId": "decision",
+      "startSeconds": 14.6,
+      "endSeconds": 43.367
+    },
+    {
+      "sceneId": "building-blocks",
+      "startSeconds": 43.367,
+      "endSeconds": 71.6
+    },
+    {
+      "sceneId": "risks-evidence",
+      "startSeconds": 71.6,
+      "endSeconds": 97.733
+    },
+    {
+      "sceneId": "next-action",
+      "startSeconds": 97.733,
+      "endSeconds": 118.333
+    }
+  ],
+  "captions": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/captions.vtt",
+  "contactSheet": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/thumbnail.png",
+  "attachments": [
+    {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/captions.vtt",
+      "sha256": "43710134a4a01416283ef89075dbcf087c5bbfc7f141771da3eae3dc0c78ea75",
+      "bytes": 2081
+    },
+    {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/thumbnail.png",
+      "sha256": "95fbcb4bb1902037c06670a0d7002ec11f12e2709e2c2e6d5079f717fcb67885",
+      "bytes": 19392
+    },
+    {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/qc.json",
+      "sha256": "ae9cdeb1401f4837d6c020526594cd917a7dcc0bb775a6417f5be8a234925a7b",
+      "bytes": 726
+    },
+    {
+      "path": "release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/video-qc.json",
+      "sha256": "5806a4e262a2d563622e579bff94152a9582cf81308604a252323272d0b5be67",
+      "bytes": 16215
+    }
+  ]
+}

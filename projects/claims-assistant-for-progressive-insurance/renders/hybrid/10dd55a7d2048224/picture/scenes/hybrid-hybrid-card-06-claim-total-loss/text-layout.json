@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 4 — Inspect and discuss routes",
+    "pages": [
+      [
+        "Stage 4 — Inspect and discuss routes"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-total-loss",
+        "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "evidenceIds": [
+          "ev-total"
+        ],
+        "sourceTitle": "Total Loss Claims"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-total-loss",
+        "claimLines": [
+          "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition",
+          "exceeds its value."
+        ],
+        "sourceLines": [
+          "claim-total-loss · Total Loss Claims"
+        ],
+        "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "sourceTitle": "Total Loss Claims",
+        "evidenceIds": [
+          "ev-total"
+        ],
+        "startFrame": 0,
+        "endFrame": 307
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 4.4
+  }
+}

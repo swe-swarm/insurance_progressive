@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "title": "progressive-insurance-copilot-transformation-2026-01",
+  "year": 2026,
+  "number": 1,
+  "createdAt": "2026-11-19T22:54:34.072Z",
+  "pipeline": "core-release",
+  "status": "superseded",
+  "source": "qc/revisions/progressive-insurance-copilot-transformation-2026-01",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "outputs": [
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "1985676ae950afae6f2342057268c058e5c031ecec422cb553795e55e320d9db",
+      "byteSize": 3116,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+      "byteSize": 24042658,
+      "mediaType": "video/mp4",
+      "durationSeconds": 189.12,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael (stock, US)"
+      },
+      "releaseDigest": "e343d653a29b68a97767c032700ecf0aba298698cf0e76b4311a16c987911353",
+      "package": "release",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 17.467
+        },
+        {
+          "id": "why-now",
+          "startSeconds": 17.467,
+          "endSeconds": 36.967
+        },
+        {
+          "id": "control-plane",
+          "startSeconds": 36.967,
+          "endSeconds": 59.333
+        },
+        {
+          "id": "event-workflows",
+          "startSeconds": 59.333,
+          "endSeconds": 82
+        },
+        {
+          "id": "human-approval",
+          "startSeconds": 82,
+          "endSeconds": 103.133
+        },
+        {
+          "id": "agent-factory",
+          "startSeconds": 103.133,
+          "endSeconds": 123.433
+        },
+        {
+          "id": "direction",
+          "startSeconds": 123.433,
+          "endSeconds": 142.2
+        },
+        {
+          "id": "public-examples",
+          "startSeconds": 142.2,
+          "endSeconds": 166.9
+        },
+        {
+          "id": "validation-gate",
+          "startSeconds": 166.9,
+          "endSeconds": 189.067
+        }
+      ],
+      "captions": "progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps).",
+    "Promoted am_michael-kokoro_onnx to release/; the other variant packages remain local under qc/revisions/progressive-insurance-copilot-transformation-2026-01.",
+    "Run review: precision 4 (standard), passed at round 3; lenses 1:draft, 2:source-grounding, 3:audience-narrative+; bonus +14 (review 10, quality 2, grades 2).",
+    "Run grade: audio A (99), tone B (83); details projects/progressive-insurance-copilot-transformation/qc/review/grades-round-3.json.",
+    "Run budget: timeout 1h, quality full, module finalize 2m24s left of 2m24s · session 18m35s left · extra 16m11s · points 82/120 (+14 bonus) · review round 3/4."
+  ]
+}

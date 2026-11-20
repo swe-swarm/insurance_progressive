@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.133 --> 00:00:04.633
+Decision under review: Agree architectural fit and tenant readiness, name
+
+00:00:04.633 --> 00:00:09.167
+engineering and administration owners, and define a shared validation gate
+
+00:00:09.167 --> 00:00:13.700
+for a proposed pilot. First, let us examine the evidence.
+
+00:00:14.067 --> 00:00:17.633
+Evidence 1. Progressive documents that a customer can file an
+
+00:00:17.633 --> 00:00:21.233
+auto claim online, in the mobile app or by phone;
+
+00:00:21.233 --> 00:00:24.500
+this is the first of its published claim steps.
+
+00:00:24.867 --> 00:00:30.167
+Evidence 2. Progressive documents that a representative asks whether the customer wants
+
+00:00:30.167 --> 00:00:35.067
+repairs completed or payment, so repair and payment are distinct choices.
+
+00:00:35.433 --> 00:00:39.067
+Evidence 3. Progressive documents that its representative schedules
+
+00:00:39.067 --> 00:00:42.733
+repairs through a network shop or another shop.
+
+00:00:43.100 --> 00:00:46.600
+Evidence 4. Progressive documents Guided Photo as a way
+
+00:00:46.600 --> 00:00:50.133
+to upload photos and videos of vehicle damage to
+
+00:00:50.133 --> 00:00:53.300
+the Progressive app to share with the representative.
+
+00:00:53.667 --> 00:00:58.167
+Evidence 5. Progressive documents that additional damage is sometimes found
+
+00:00:58.167 --> 00:01:02.233
+during repairs, which is why an estimate can be
+
+00:01:02.233 --> 00:01:06.300
+updated; the demonstration uses this to explain versioned approval.
+
+00:01:06.667 --> 00:01:11.600
+Evidence 6. Progressive documents total loss as a separate route, generally when
+
+00:01:11.600 --> 00:01:16.533
+the cost to return a vehicle to pre-loss condition exceeds its value.
+
+00:01:16.900 --> 00:01:22.000
+Evidence 7. Progressive notes that some states may apply a percentage
+
+00:01:22.000 --> 00:01:27.133
+threshold for total loss, so this demonstration applies no universal percentage.
+
+00:01:27.500 --> 00:01:31.333
+Evidence 8. Progressive publishes a Guided Photo video about
+
+00:01:31.333 --> 00:01:35.200
+next steps after a repair estimate; only its public
+
+00:01:35.200 --> 00:01:39.067
+title metadata was reviewed, not its footage or speech.
+
+00:01:39.433 --> 00:01:44.233
+Evidence 9. Microsoft documents a Copilot Studio request-information action that
+
+00:01:44.233 --> 00:01:49.033
+collects input from designated human reviewers before a flow proceeds;
+
+00:01:49.033 --> 00:01:53.867
+here it is a proposed pattern, not a Progressive deployment.
+
+00:01:54.233 --> 00:01:57.900
+Evidence 10. Microsoft documents Power Automate approvals added with
+
+00:01:57.900 --> 00:02:01.567
+a Start and wait for an approval action; here
+
+00:02:01.567 --> 00:02:05.267
+they are a proposed pattern, not a Progressive deployment.
+
+00:02:05.633 --> 00:02:12.067
+Evidence 11. Microsoft documents multistage and AI approvals in agent flows as
+
+00:02:12.067 --> 00:02:18.500
+preview functionality combining human and AI review, so important decisions stay human-owned.
+
+00:02:18.867 --> 00:02:24.333
+Evidence 12. Progressive publishes brand guidance describing blue and white as its
+
+00:02:24.333 --> 00:02:29.367
+primary palette and a customer-commitment voice, used here for style only.
+
+00:02:29.733 --> 00:02:32.600
+Evidence 13. Progressive states a purpose of
+
+00:02:32.600 --> 00:02:35.500
+helping people move forward and live fully.
+
+00:02:35.867 --> 00:02:39.433
+The evidence is on the table. A question for this
+
+00:02:39.433 --> 00:02:43.033
+audience: Evaluate architecture and tenant governance together using the cited
+
+00:02:43.033 --> 00:02:46.267
+facts. We are reviewing a proposal, not promising results.

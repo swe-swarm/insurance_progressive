@@ -1,0 +1,11 @@
+{
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "contextId": "227f84fba306c95f5d431238e3fee045b486a175137d42037f83f36b6578fddb",
+  "manifestSha256": "9f1d3b60471161b45f8fcdec7e735c646793245410b7bdbc65fd3dbb66432e86",
+  "frameSha256": "9960da58d67b18bddf78dccc0a2669924c39ba5c64f8d4a54c8b97f0b1f5d97e",
+  "reviewer": "Codex source-bound reference reviewer",
+  "appearance": "Only the actual provider thumbnail was inspected: a blue/cyan frame, large white After your estimate text, a phone held by a person in the background and headphones around their neck. This is not a timed video frame. Yumlog verified thumbnail image bytes/dimensions; Windows.Media.Ocr returned incomplete text, so this description is reviewer observation.",
+  "tone": "Actual project intake separately contains the official untimed transcript at https://www.progressive.com/claims/faq/repair-estimates/ with source digest sha256:367a011cac0dd8eb2514fb13c507ec96643236f7c8edd751b89cf25e816a31be. Reviewer reading: calm, explanatory and choice-oriented, covering payment, repair and help from a representative. This is a reading of the written transcript, not an assessment of spoken delivery or a downloaded YouTube film.",
+  "roles": "The official written transcript uses voiceover and a claims representative as a helper. The thumbnail shows a person with a phone; no actor, employee, character identity or voice is identified. The YouTube film was not downloaded. No thumbnail, ad, performer or voice is approved for reuse; references support original educational treatment only.",
+  "reviewedAt": "2026-11-20T03:18:33.145Z"
+}

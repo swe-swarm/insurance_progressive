@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-14",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "input": "dist/render.mp4",
+  "inputSha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+  "sourceAudioSha256": "a24a1672c66ca9ca43a9448050d76a615d77a42f2d92fe5c4aa4b54080235585",
+  "sampleRate": 48000,
+  "durationSeconds": 197.653333,
+  "producer": "scripts/synthesize-audio.py",
+  "engine": "kokoro_onnx",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "ɐ ɹəkwˈɛst əɹˈIvz. ði ˈAʤᵊnt ɪz ɹˈɛdi tʊ ˈækt. nˈW ðə ɹˈiᵊl kwˈɛsʧᵊnz bəɡˈɪn: ˈʌndəɹ hˌuz IdˈɛntəTi, əɡˈɛnst wˌɪʧ dˈATə, ænd wɪð wˌʌt wˈA bˈæk? pɹəɡɹˈɛsɪv tˈɛnənt ˈOnəɹz ænd tˈɛknəkᵊl lˈidəɹz, lˈɛt ˌʌs ɹˈʌn ɐ pɹəpˈOzd pɹədˈʌkʃən ʃˈɪft, fɹʌm ðə fˈɜɹst əvˈɛnt tə ɐ vˈɛɹᵻfˌId ɹəzˈʌlt."
+      ],
+      [
+        "ˈAt θˈɜɹTi. ɐ nˈu ˌɛmplˌYˈisˌɜɹvəs ɹəkwˈɛst lˈændz ɪn ɐn əpɹˈuvd ʃˌɛɹpˈYnt lˈɪst. ðˌɪs ɪz ˌWəɹ pɹəpˈOzd pɹəɡɹˈɛsɪv ɹəhˈɜɹsᵊl, jˈuzɪŋ tˈɛst dˈATə. mˈIkɹəsˌɑft dˈɑkjəmənts əvˈɛnt tɹˈɪɡəɹz fɔɹ stˈændəɹdhˌɑɹnəs ˈAʤᵊnts wɪð ʤˈɛnəɹəTɪv ˌɔɹkəstɹˈAʃən. ði əvˈɛnt kæn stˈɑɹt wˈɜɹk wɪðˈWt ɐ jˈuzəɹ mˈɛsɪʤ. ðˈæt ʧˈAnʤᵻz ðə kəntɹˈOl pɹˈɑbləm. bəfˈɔɹ pɹˈɑsɛsɪŋ ˈɛniθˌɪŋ, IdˈɛntəfˌI ðə ɹəkwˈɛst, vˈælɪdˌAt ɹəkwˈIəɹd fˈildz ænd dəfˈIn wˌʌt hˈæpənz wˌɛn ðə sˈAm əvˈɛnt əɹˈIvz twˈIs."
+      ],
+      [
+        "ˈAt θˈɜɹTiwˌʌn. stˈɑp æt ðə kɹədˈɛnʧᵊl bˈWndəɹi. mˈIkɹəsˌɑft wˈɔɹnz ðæt ðiz əvˈɛnt tɹˈɪɡəɹz jˈuz ðə mˈAkəɹz kɹədˈɛnʧᵊlz. dˈu nˌɑt əsˈum ði ˌɛmplˌYˈiz pəɹmˈɪʃənz fˈɑlO ɐ bˈækɡɹˌWnd ɹˈʌn. ˌWəɹ pɹəpˈOzd əksˈɛptᵊns tˈɛst jˈuzᵻz ɐ dəlˈɪbəɹətli ɹəstɹˈɪktᵻd kənˈɛkʃən ænd ɐ dᵻnˈIdˈæksɛs kˈAs. ðə tˈɛnənt ˈOnəɹ ʧˈɛks ðə pˈAlˌOd, kənˈɛktəɹ pˈɑləsi ænd ˈWtpˌʊt dˌɛstənˈAʃənz. ði ˌɛnʤənˈɪɹ pɹˈuvz ðæt ɐ pəɹmˈɪʃən fˈAljəɹ stˈɑps ði ˈækʃən ænd lˈivz ɐn ˌʌndəɹstˈændəbᵊl ɹəsˈit."
+      ],
+      [
+        "ˈAt θˈɜɹTiθɹˌi. ðə dɹˈæft ɹˈiʧᵻz ðə ɹəkwˈɛst ˈOnəɹ ɪn tˈimz. ðə pˈɜɹsᵊn sˈiz ðə pɹəpˈOzd ʧˈAnʤ, ɪts sˈɔɹs ænd ðə ɹˈɛkəɹd ɪt wʊd əfˈɛkt. əpɹˈuvᵊl ɪz spəsˈɪfɪk tə ðˈæt ʧˈAnʤ. ðˈɛn ɐ dətˌɜɹmənˈɪstɪk flˈO ɹˈIts θɹu ɐ nˈɛɹO ˌæpləkˈAʃən ˈɪntəɹfˌAs ænd ɹətˈɜɹnz ɐ dˈʊɹəbᵊl ɹəsˈit. ðˌɪs ɪz ðə wˈɜɹkflˌO wi pɹəpˈOz, nˌɑt ɐ stˈAtmənt əbˈWt pɹəɡɹˈɛsɪvz sˈɪstəmz. kˈOpˌIlət stˈudiO səpˈɔɹts sˈɛvəɹəl ʧˈænᵊlz; ˈiʧ ʧˈænᵊl ænd klˈIənt stˈɪl nˈidz ɪts ˈOn jˌuzəɹɪkspˈɪɹiəns tˈɛst."
+      ],
+      [
+        "ˈAt θˈɜɹTifˌIv. ðə ɹəkwˈɛst ɪz æmbˈɪɡjəwəs. ði ˈAʤᵊnt pˈækɪʤᵻz ðə kwˈɛsʧᵊn, wˌʌt ɪt tɹˈId ænd ði ˈɛvədᵊns, ðˈɛn ˈɛskəlˌAts. mˈIkɹəsˌɑfts dˈɑkjəmˌɛntᵻd lˌIvsˈɜɹvəs hˈændɔf ɹəkwˈIəɹz ɐn ɪnɡˈAʤmᵊnt hˈʌb sˈʌʧ æz dInˈæmɪks θɹˈi hˈʌndɹəd sˈɪksti fˈIv ˈɑmnəʧˌænᵊl. ˌɪt ɪz ɐn ˌɪntəɡɹˈAʃən, nˌɑt ɐ mˈæʤɪk tɹˈænsfəɹ bˈʌtn. mˈIkɹəsˌɑft səpˈɔɹts ˌɪmpləməntˈAʃən ˈædz pˈɪɹ ɹəvjˈu ænd ˌɛnʤənˈɪɹ ˌɛskəlˈAʃən; ɪts ɹəpˈɔɹTᵻd ɔtˈɑnəməs ɹˌɛzəlˈuʃən ɹˈOz fɹʌm əbˈWt tˈɛn pəɹsˈɛnt tə nˈɪɹli θˈɜɹTifˌIv pəɹsˈɛnt.",
+        "ðˈæt ɹəzˈʌlt bəlˈɔŋz tə mˈIkɹəsˌɑft səpˈɔɹt, nˌɑt ðɪs pɹəpˈOzd pˈIlət."
+      ],
+      [
+        "nˈIn əklˈɑk. ɐ sˈɛkənd ˈAʤᵊnt əpˈɪɹz fɹʌm ənˈʌðəɹ plˈætfˌɔɹm. ɪɡnˈIts ˈAʤᵊnt θɹˈi sˈɪkstifˌIv ənˈWnsmənts ədɹˈɛs ðˈæt əstˈAt: ɪkspˈændᵻd IdˈɛntəTi kənˈɛkʃənz, dInˈæmɪk ɹˈɪsk ɪn pɹˈivjˌu ænd bˈɪznəs ˌænəlˈɪTɪks ɪn fɹˌʌntˈɪɹ pɹˈivjˌu. kˌApəbˈɪləTiz vˈɛɹi bI plˈætfˌɔɹm. ˌWəɹ pɹəpˈOzd ɹˈʌnbʊk ɹəkˈɔɹdz ði ˈOnəɹ, tˈulz, ˈæksˌɛs ænd spˈɛndɪŋ lˈɪmət fɔɹ ˈɛvəɹi dəplˈYd wˈɜɹkflˌO. tɹˈæk kəmplˈiTᵻd ɹəkwˈɛsts ænd kəɹˈɛkʃənz bəsˈId kɹˈɛdəts kənsˈumd. ɐ ʧˈip fˈAld ɹˈʌn ɪz stˈɪl ɐ fˈAld ɹˈʌn.",
+        "ɹəvˈOk ɔɹ pˈɔz ˈæksˌɛs wˌɛn ðə bˈWndəɹi ɪz kɹˈɔst."
+      ],
+      [
+        "bəfˈɔɹ təmˈɑɹO, ɹiplˈA ðə ʃˈɪft. sˈɛnd ɐ dˈupləkət əvˈɛnt. ɹəmˈuv ɐ pəɹmˈɪʃən. mˌAk ði ˌæpləkˈAʃən ˌʌnəvˈAləbᵊl. vˈɛɹəfˌI ðæt ði ˌɛmplˌYˈi sˈiz ɐ klˈɪɹ stˈATəs ænd ðə sˈɜɹvəs ˈOnəɹ ɡɛts ɐ jˈusfᵊl ɪksˈɛpʃən. ˌAbˌiˈɛn ˌAˌɛmˌɑɹˈOz dˈɑkjəmˌɛntᵻd ˌɪmpləməntˈAʃən pˈɛɹz mˈɑnɪTəɹɪŋ wɪð kəntˈɪnjəwəs dəlˈɪvəɹi; ðæt ˌɑpəɹˈAʃənᵊl dˈɪsəplən ɪz ðə tɹænsfˈɜɹəbᵊl lˈɛsən. wˌi ˈæsk fɔɹ wˈʌn bˈWndᵻd ɹəhˈɜɹsᵊl, wɪð ˌɛnʤənˈɪɹɪŋ ænd tˈɛnənt ədmˌɪnəstɹˈAʃən ʃˈɛɹɪŋ ði ˈɛvədᵊns.",
+        "nˈO ɪkspˈænʃən ˌʌntˈɪl ðə tˈim kæn ʃˈO ðə kəmplˈiTᵻd wˈɜɹk ænd ðə ɹəkˈʌvəɹi pˈæθ."
+      ]
+    ],
+    "phonemesSha256": "8cad1ceda331436bca233cc6e11be8b21c830aa7785e061f0629c51bbecb3440",
+    "phonemizer": "misaki",
+    "profileId": "flo_voice",
+    "recipe": [
+      {
+        "voiceId": "af_bella",
+        "weight": 0.55
+      },
+      {
+        "voiceId": "af_sarah",
+        "weight": 0.3
+      },
+      {
+        "voiceId": "af_heart",
+        "weight": 0.15
+      }
+    ],
+    "speed": 1.08,
+    "spokenSegments": [
+      "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.",
+      "Eight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+      "Eight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+      "Eight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.",
+      "Eight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.",
+      "Nine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.",
+      "Before tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path."
+    ],
+    "voiceTensorSha256": "f2b18b55bf39a64984e8befc54b2d9cd38f1ddfc17bf0c65af321463df3a3802"
+  },
+  "metrics": {
+    "overall": {
+      "label": "overall",
+      "durationSeconds": 197.653333,
+      "rmsDbfs": -19.363503,
+      "peakDbfs": -1.504052,
+      "highFrequencyRatio8k": 0.016041,
+      "spectralFlatness": 0.000001
+    },
+    "speech": {
+      "label": "speech",
+      "durationSeconds": 193.525,
+      "rmsDbfs": -19.271832,
+      "peakDbfs": -1.504052,
+      "highFrequencyRatio8k": 0.013733,
+      "spectralFlatness": 0.000001
+    },
+    "silence": {
+      "label": "nonSpeechGaps",
+      "durationSeconds": 4.128333,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "interiorSilence": {
+      "label": "nonSpeechGapInteriors",
+      "durationSeconds": 2.528333,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "sourceBoundaries": {
+      "label": "sourceSpeechBoundaries",
+      "segmentsChecked": 7,
+      "edgeWindowSeconds": 0.01,
+      "maxOnsetRmsDbfs": -240,
+      "maxTailRmsDbfs": -240,
+      "maxJumpDbfs": -240
+    },
+    "snrSpeechVsSilenceDb": 220.728168,
+    "loudness": {
+      "integratedLufs": -16.1,
+      "loudnessRangeLu": 3,
+      "truePeakDbtp": -1.5
+    }
+  },
+  "mastering": {
+    "gainDb": 5.82,
+    "inputLufs": -21.82,
+    "limitedSampleRatio": 0.00859,
+    "maxLimiterReductionDb": 6.12,
+    "outputLufs": -16.04,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "thresholds": {
+    "gapBoundaryGuardSeconds": 0.1,
+    "maxSourceBoundaryJumpDbfs": -55,
+    "maxSourceEdgeRmsDbfs": -60,
+    "maxSilenceRmsDbfs": -55,
+    "maxSpeechHighFrequencyRatio8k": 0.03,
+    "minSpeechVsSilenceSnrDb": 45,
+    "targetLufs": -16,
+    "maxLoudnessDeviationLu": 1,
+    "maxTruePeakDbtp": -1
+  },
+  "findings": [],
+  "valid": true,
+  "spectrogram": "qc/audio-spectrogram.svg"
+}

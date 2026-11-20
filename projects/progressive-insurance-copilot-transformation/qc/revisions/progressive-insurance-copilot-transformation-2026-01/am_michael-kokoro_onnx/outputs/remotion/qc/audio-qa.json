@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-14",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "input": "dist/render.mp4",
+  "inputSha256": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+  "sourceAudioSha256": "3dee8bc145acde8ea1e7240ad86ab7f0b34a339ead7d75f8d8b9a0499124d100",
+  "sampleRate": 48000,
+  "durationSeconds": 189.12,
+  "producer": "scripts/synthesize-audio.py",
+  "engine": "kokoro_onnx",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "bˈɑTəm lˈIn: ˈAʤᵊnts kæn fˈɪt pɹəɡɹˈɛsɪv ɪf əvˈɛnt tɹˈɪɡəɹz ænd hjˈumən əpɹˈuvᵊlz ɹˈʌn ɪnsˈId ði ɪɡzˈɪstɪŋ ɡˈʌvəɹnəns, IdˈɛntəTi ænd mˈɑnɪTəɹɪŋ bˈWndəɹi, ænd ɐ ʃˈɛɹd ˌɛnʤənˈɪɹɪŋ ænd tˈɛnənt vˌælɪdˈAʃən ɡˈAt ɪz əɡɹˈid bəfˈɔɹ ˈɛni pˈIlət."
+      ],
+      [
+        "pɹəɡɹˈɛsɪv sˈɛz ɪt hæz bɪn tɹˈʌstᵻd sˈɪns nˌIntˈin θˈɜɹTi sˈɛvən ænd bI mˈɔɹ ðən fˈɔɹTi θɹˈi mˈɪljᵊn pˈipᵊl. ˌæt ɪɡnˈIt, ðə kˈinˌOt fɹˈAmd tɹˈʌst æz əbzˌɜɹvəbˈɪlᵻTi æt ˈɛvəɹi lˈAəɹ ʌv ðə stˈæk. ði ˌɑɹkətˈɛkʧəɹəl kwˈɛsʧᵊn ɪz ðˈɛɹfˌɔɹ hˌW tʊ ˈæd ˈAʤᵊnts wɪðˈWt lˈusənɪŋ kəntɹˈOl."
+      ],
+      [
+        "mˈIkɹəsˌɑft dəskɹˈIbz ˈAʤᵊnt θɹˈi sˈɪksti fˈIv æz ðə kəntɹˈOl plˈAn ðæt ɪkstˈɛndz ɪɡzˈɪstɪŋ ɡˈʌvəɹnəns, IdˈɛntəTi, səkjˈʊɹəTi ænd mˈænɪʤmənt sˈɪstəmz tʊ ˈAʤᵊnts. fˌɔɹ tˈɛnənt ˈOnəɹz ðæt mˈinz ði ɪɡzˈɪstɪŋ ˈɛntɹə, səkjˈʊɹəTi ænd mˈænɪʤmənt pˈɑsʧəɹ ɪz ðə stˈɑɹTɪŋ pˈYnt, ænd pɹəɡɹˈɛsɪv mˈʌst kənfˈɜɹm wˌʌt ɪt ˌɔlɹˈɛdi hˈæz."
+      ],
+      [
+        "ɪn pɹˈivjˌu, ɐ lˈɪsᵊn kˌApəbˈɪləTi lˈɛts ˈAʤᵊnts ɹəspˈɑnd tə ɐ nˈu mˈɛsɪʤ ɔɹ bˈɪznəs əvˈɛnt ɪnstˈɛd ʌv wˈATɪŋ fɔɹ ɐ pˈɜɹsᵊn. mˈIkɹəsˌɑft səpˈɔɹt ʃˈOz ðə pˈæTəɹn ɪn pɹədˈʌkʃən: ɐ səpˈɔɹt ɹəkwˈɛst tɹˈɪɡəɹz ɐ dInˈæmɪks θɹˈi hˈʌndɹəd sˈɪksti fˈIv kˈAs ðæt ɪz hˈændᵻd tə ɐ kˈAs mˈænɪʤmənt ˈAʤᵊnt. pɹˈivjˌu mˈinz pˈIlət skˈOp ˈOnli."
+      ],
+      [
+        "ˈɔlsO ɪn pɹˈivjˌu, nˈu ɡˈʌvəɹnəns kˌApəbˈɪləTiz ˈæd ɡɹˈænjələɹ pˈɑləsiz ænd hjˈumən əpɹˈuvᵊl ˈɑpʃənz ˈOvəɹ wˌʌt ˈAʤᵊnts kæn ˈæksˌɛs ænd dˈu. pɹəpˈOzᵊl fɔɹ pɹəɡɹˈɛsɪv: ɹˈut ˈɛvəɹi stˌAtʧˈAnʤɪŋ ˈækʃən θɹu ɐ nˈAmd əpɹˈuvəɹ ænd kˈip ɹˈidˌOnli ˈækʃənz ɔtˈɑnəməs ˌʌntˈɪl ðə vˌælɪdˈAʃən ɡˈAt pˈæsᵻz."
+      ],
+      [
+        "pɹəpˈOzᵊl fɔɹ pɹəɡɹˈɛsɪv, nˌɑt ɐ mˈIkɹəsˌɑft klˈAm: tɹˈit ˈAʤᵊnt dəlˈɪvəɹi æz ɐ fˈæktəɹi wɪð ˈɪntˌAk, bˈɪld, vˈælɪdˌAt, pˈʌblɪʃ ænd ɹətˈIəɹ stˈAʤᵻz, ˈiʧ tˈId tə ðə kəntɹˈOl plˈAn. ðə sˈɔɹsᵻz dˈu nˌɑt dəfˈIn ɐn ˈAʤᵊnt fˈæktəɹi, sˌO ðɪs mˈɑdᵊl ɪz ˈWəɹz tʊ əɡɹˈi ænd ˈOn."
+      ],
+      [
+        "ðə kˈinˌOt pɹizˈɛnts ˈɔTOpˌIlət æz ɐn ɔtˈɑnəməs ˈAʤᵊnt ðæt kˈips mˈuvɪŋ wˈɜɹk twˈɛnti fˈɔɹ sˈɛvən, ænd ˈAʤᵊnt θɹˈi sˈɪksti fˈIv spˈɛnd kəntɹˈOlz ænd ˌænəlˈɪTɪks ɪkstˈɛnd tə kˈɔst. spˈɛnd kəntɹˈOlz ɑɹ pɹˈivjˌu ænd ˌænəlˈɪTɪks ɑɹ ɪn ðə fɹˌʌntˈɪɹ pɹˈOɡɹˌæm, sˌO plˈæn fɔɹ ʧˈAnʤ."
+      ],
+      [
+        "ˌAbˌiˈɛn ˌAˌɛmˌɑɹˈO jˈuzᵻz ˈæʒəɹ fɔɹ mˈɑnɪTəɹɪŋ ænd lˈIfsIkᵊl mˈænɪʤmənt ænd pˈWəɹ bˈI fɔɹ kˈOpˌIlət kˈi pəɹfˈɔɹməns ˈɪndəkˌATəɹz, ænd ɹəpˈɔɹts səɡnˈɪfəkəntli lˈOəɹ ˌɑpəɹˈAʃənᵊl ænd mˈAntᵊnəns kˈɔsts. mˈIkɹəsˌɑft səpˈɔɹt ɹəpˈɔɹts ˈOvəɹ θɹˈi tˈImz mˈɔɹ kˈAsᵻz ɹəzˈɔlvd ətˈɑnəməsli. ðˌiz ɑɹ nˌɑt ɪnʃˈʊɹəɹz, ænd ɹəzˈʌlts ɑɹ nˌɑt pɹidˈɪkʃənz fɔɹ pɹəɡɹˈɛsɪv."
+      ],
+      [
+        "pɹəpˈOzᵊl: tˈɛnənt ˈOnəɹz kənfˈɜɹm lˈIsᵊnsɪŋ, IdˈɛntəTi, dˈATə pˈɑləsi ænd mˈɑnɪTəɹɪŋ; ˌɛnʤənˈɪɹɪŋ ˈOnəɹz kənfˈɜɹm ði ˈAʤᵊnt dəzˈIn, ði əpɹˈuvᵊl pˈæθ ænd ɐ ɹˈOlbˌæk swˈɪʧ. ɹˈOl ˈWt tə wˈʌn pˈIlət wˈɜɹkflˌO, wˈɑʧ ɪt, ænd ɹˈOl bˈæk ˌɔn ˈɛni pˈɑləsi bɹˈiʧ. nˈAmd ˈOnəɹz ɑɹ fɔɹ pɹəɡɹˈɛsɪv tʊ əsˈIn."
+      ]
+    ],
+    "phonemesSha256": "328803d7dfdebe59319e4dc21539b852d1c3a160090ba598d66a16e5dd3d1adb",
+    "phonemizer": "misaki",
+    "profileId": "am_michael",
+    "recipe": [
+      {
+        "voiceId": "am_michael",
+        "weight": 1
+      }
+    ],
+    "speed": 1,
+    "spokenSegments": [
+      "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.",
+      "Progressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.",
+      "Microsoft describes Agent three sixty five as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.",
+      "In preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.",
+      "Also in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.",
+      "Proposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.",
+      "The keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent three sixty five spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.",
+      "ABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.",
+      "Proposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign."
+    ],
+    "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+  },
+  "metrics": {
+    "overall": {
+      "label": "overall",
+      "durationSeconds": 189.12,
+      "rmsDbfs": -19.442155,
+      "peakDbfs": -1.481692,
+      "highFrequencyRatio8k": 0.00244,
+      "spectralFlatness": 0.000001
+    },
+    "speech": {
+      "label": "speech",
+      "durationSeconds": 183.9,
+      "rmsDbfs": -19.320598,
+      "peakDbfs": -1.481692,
+      "highFrequencyRatio8k": 0.00336,
+      "spectralFlatness": 0.000001
+    },
+    "silence": {
+      "label": "nonSpeechGaps",
+      "durationSeconds": 5.22,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "interiorSilence": {
+      "label": "nonSpeechGapInteriors",
+      "durationSeconds": 3.22,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "sourceBoundaries": {
+      "label": "sourceSpeechBoundaries",
+      "segmentsChecked": 9,
+      "edgeWindowSeconds": 0.01,
+      "maxOnsetRmsDbfs": -240,
+      "maxTailRmsDbfs": -240,
+      "maxJumpDbfs": -240
+    },
+    "snrSpeechVsSilenceDb": 220.679402,
+    "loudness": {
+      "integratedLufs": -16,
+      "loudnessRangeLu": 3,
+      "truePeakDbtp": -1.5
+    }
+  },
+  "mastering": {
+    "gainDb": 8.71,
+    "inputLufs": -24.47,
+    "limitedSampleRatio": 0.02588,
+    "maxLimiterReductionDb": 6.83,
+    "outputLufs": -16.03,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "thresholds": {
+    "gapBoundaryGuardSeconds": 0.1,
+    "maxSourceBoundaryJumpDbfs": -55,
+    "maxSourceEdgeRmsDbfs": -60,
+    "maxSilenceRmsDbfs": -55,
+    "maxSpeechHighFrequencyRatio8k": 0.03,
+    "minSpeechVsSilenceSnrDb": 45,
+    "targetLufs": -16,
+    "maxLoudnessDeviationLu": 1,
+    "maxTruePeakDbtp": -1
+  },
+  "findings": [],
+  "valid": true,
+  "spectrogram": "qc/audio-spectrogram.svg"
+}

@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 3550,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Progressive: approve a bounded Copilot Studio agent pilot",
+      "body": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "narration": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "claims": [
+        "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+        "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+        "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+        "The app creation experience in Copilot Studio is documented as being in preview.",
+        "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate."
+      ],
+      "claimSources": [
+        "Copilot Studio overview",
+        "Copilot Studio overview",
+        "Copilot Studio overview",
+        "Copilot Studio overview",
+        "Investor Relations | Progressive"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-what",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-publish",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-connectors",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-apps-preview",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-flows",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-prog-products",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/"
+        },
+        {
+          "evidenceId": "ev-prog-claims",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 0,
+      "durationInFrames": 438,
+      "endFrame": 438,
+      "speechStartFrame": 8,
+      "speechEndFrame": 429
+    },
+    {
+      "id": "decision",
+      "kind": "section",
+      "title": "1. The decision: one bounded pilot",
+      "body": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "narration": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "claims": [
+        "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+        "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate."
+      ],
+      "claimSources": [
+        "Copilot Studio overview",
+        "Investor Relations | Progressive"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-what",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-publish",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-prog-products",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/"
+        },
+        {
+          "evidenceId": "ev-prog-claims",
+          "sourceTitle": "Investor Relations | Progressive",
+          "canonicalUrl": "https://investors.progressive.com/"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  sponsor[\"SPONSOR\\nNamed executive\"] --> process[\"PROCESS\\nOne use case\"]\n  process --> pilot[\"PILOT\\nAgent + workflow\"]\n  pilot --> gate[\"GATE\\nEvidence review\"]\n  gate --> scale[\"SCALE OR STOP\\nExecutive call\"]",
+        "caption": "One sponsor, one process, one evidence gate before any expansion."
+      },
+      "visualId": "01-decision",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 438,
+      "durationInFrames": 863,
+      "endFrame": 1301,
+      "speechStartFrame": 446,
+      "speechEndFrame": 1292
+    },
+    {
+      "id": "building-blocks",
+      "kind": "section",
+      "title": "2. What Copilot Studio can supply",
+      "body": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "narration": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "claims": [
+        "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+        "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+        "The app creation experience in Copilot Studio is documented as being in preview."
+      ],
+      "claimSources": [
+        "Copilot Studio overview",
+        "Copilot Studio overview",
+        "Copilot Studio overview"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-connectors",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-flows",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-apps-preview",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n  studio[\"COPILOT STUDIO\"] --> agents[\"AGENTS\\nConversation + tasks\"]\n  studio --> flows[\"WORKFLOWS\\nHuman review\"]\n  studio --> apps[\"APPS\\nPreview\"]\n  agents --> conn[\"CONNECTORS\\nData + systems\"]\n  flows --> conn",
+        "caption": "Documented building blocks; apps are in preview."
+      },
+      "visualId": "02-building-blocks",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 1301,
+      "durationInFrames": 847,
+      "endFrame": 2148,
+      "speechStartFrame": 1309,
+      "speechEndFrame": 2139
+    },
+    {
+      "id": "risks-evidence",
+      "kind": "section",
+      "title": "3. Risks and the evidence to require",
+      "body": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "narration": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "claims": [
+        "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+        "The app creation experience in Copilot Studio is documented as being in preview."
+      ],
+      "claimSources": [
+        "Copilot Studio overview",
+        "Copilot Studio overview"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-apps-preview",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# EVIDENCE TO REQUIRE\n\n| BASELINE | CONTROLS | LIMITS |\n|---|---|---|\n| Current cycle time and volume | Human review on customer-affecting steps | Spending ceiling |\n| Named process owner | Security and compliance sign-off | Stop-or-expand review |",
+        "caption": "Evidence and limits to agree before commitment."
+      },
+      "visualId": "03-risks-evidence",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 2148,
+      "durationInFrames": 784,
+      "endFrame": 2932,
+      "speechStartFrame": 2156,
+      "speechEndFrame": 2924
+    },
+    {
+      "id": "next-action",
+      "kind": "section",
+      "title": "4. Next executive action",
+      "body": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "narration": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "claims": [
+        "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+        "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls."
+      ],
+      "claimSources": [
+        "Copilot Studio overview",
+        "Copilot Studio overview"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-what",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-publish",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-autonomous",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-hitl",
+          "sourceTitle": "Copilot Studio overview",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "marp",
+        "source": "# NEXT ACTION\n\n| WHO | WHAT | WHEN |\n|---|---|---|\n| Executive sponsor | Name process and ceiling | Next planning cycle |\n| Risk and security | Architecture review | Before data access |\n| Sponsor | Stop-or-expand decision | After pilot evidence |",
+        "caption": "Three decisions to make now."
+      },
+      "visualId": "04-next-action",
+      "decision": "Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 2932,
+      "durationInFrames": 618,
+      "endFrame": 3550,
+      "speechStartFrame": 2940,
+      "speechEndFrame": 3535
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "startFrame": 8,
+      "endFrame": 429,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "Decide whether to sponsor a single pilot, not a platform program.",
+      "startFrame": 446,
+      "endFrame": 583,
+      "sourceSegmentIndex": 1,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work.",
+      "startFrame": 583,
+      "endFrame": 908,
+      "sourceSegmentIndex": 1,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process.",
+      "startFrame": 908,
+      "endFrame": 1167,
+      "sourceSegmentIndex": 1,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Recommendation: name one executive sponsor and one process.",
+      "startFrame": 1167,
+      "endFrame": 1292,
+      "sourceSegmentIndex": 1,
+      "sceneId": "decision"
+    },
+    {
+      "text": "Agents, workflows and agent flows are the documented building blocks.",
+      "startFrame": 1309,
+      "endFrame": 1451,
+      "sourceSegmentIndex": 2,
+      "sceneId": "building-blocks"
+    },
+    {
+      "text": "Connectors link other data sources, and agent flows can call agents and include human review steps.",
+      "startFrame": 1451,
+      "endFrame": 1654,
+      "sourceSegmentIndex": 2,
+      "sceneId": "building-blocks"
+    },
+    {
+      "text": "Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls.",
+      "startFrame": 1654,
+      "endFrame": 2026,
+      "sourceSegmentIndex": 2,
+      "sceneId": "building-blocks"
+    },
+    {
+      "text": "App creation is in preview, so apps are a later option.",
+      "startFrame": 2026,
+      "endFrame": 2139,
+      "sourceSegmentIndex": 2,
+      "sceneId": "building-blocks"
+    },
+    {
+      "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found.",
+      "startFrame": 2156,
+      "endFrame": 2389,
+      "sourceSegmentIndex": 3,
+      "sceneId": "risks-evidence"
+    },
+    {
+      "text": "Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data.",
+      "startFrame": 2389,
+      "endFrame": 2766,
+      "sourceSegmentIndex": 3,
+      "sceneId": "risks-evidence"
+    },
+    {
+      "text": "Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "startFrame": 2766,
+      "endFrame": 2924,
+      "sourceSegmentIndex": 3,
+      "sceneId": "risks-evidence"
+    },
+    {
+      "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review.",
+      "startFrame": 2940,
+      "endFrame": 3293,
+      "sourceSegmentIndex": 4,
+      "sceneId": "next-action"
+    },
+    {
+      "text": "Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "startFrame": 3293,
+      "endFrame": 3535,
+      "sourceSegmentIndex": 4,
+      "sceneId": "next-action"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 5,
+    "cueCount": 14
+  }
+}

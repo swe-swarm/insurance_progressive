@@ -1,0 +1,10 @@
+sequenceDiagram
+ participant T as Teams working group
+ participant D as Evidence document
+ participant A as Studio workflow
+ participant S as Approved system of record
+ T->>D: Review grounded recommendation
+ T->>A: Approve specific next action
+ A->>S: Call constrained interface
+ S-->>A: Record receipt
+ A-->>T: Report outcome and exceptions

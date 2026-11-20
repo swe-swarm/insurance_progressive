@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-ebc-a049952d2a-content",
+  "domainDigest": "d2ac300482bafe39ba1da5c4aadd278535963613dd5a05a46665bb063bec9b32",
+  "title": "Progressive EBC: Decision-First Executive Cut",
+  "audience": "Executive decision-makers",
+  "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+  "language": "en",
+  "summary": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.",
+  "claims": [
+    {
+      "claimId": "claim-prog-purpose",
+      "text": "Progressive states that at its heart is a dedication to helping customers make progress.",
+      "evidenceIds": [
+        "ev-prog-purpose"
+      ]
+    },
+    {
+      "claimId": "claim-prog-founded",
+      "text": "Progressive has operated since its founding in 1937.",
+      "evidenceIds": [
+        "ev-prog-founded"
+      ]
+    },
+    {
+      "claimId": "claim-rai-safe",
+      "text": "Microsoft says AI systems should perform reliably and safely.",
+      "evidenceIds": [
+        "ev-rai-safe"
+      ]
+    },
+    {
+      "claimId": "claim-rai-privacy",
+      "text": "Microsoft says AI systems should be secure and respect privacy.",
+      "evidenceIds": [
+        "ev-rai-privacy"
+      ]
+    },
+    {
+      "claimId": "claim-rai-account",
+      "text": "Microsoft says people should be accountable for AI systems.",
+      "evidenceIds": [
+        "ev-rai-account"
+      ]
+    },
+    {
+      "claimId": "claim-rai-memory",
+      "text": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security.",
+      "evidenceIds": [
+        "ev-rai-memory"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-prog-purpose",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-prog-founded",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-safe",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-privacy",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-account",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-memory",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "decision",
+      "title": "Decision: approve the pilot",
+      "body": "The recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.",
+      "claimIds": [
+        "claim-prog-purpose",
+        "claim-prog-founded"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Lead with the ask. The recommendation is a proposal; the purpose statement and the 1937 founding are sourced."
+    },
+    {
+      "sectionId": "stages",
+      "title": "Three stages, one scale-or-stop call",
+      "body": "Stage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.",
+      "claimIds": [
+        "claim-rai-safe",
+        "claim-rai-privacy",
+        "claim-rai-account"
+      ],
+      "assetIds": [],
+      "speakerNotes": "The three stages are a proposal. The three tests are quoted from Microsoft Responsible AI principles.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n  S1[Stage 1: confirm data scope] --> S2[Stage 2: one team, human review]\n  S2 --> S3{Stage 3: scale or stop}\n  S3 --> Y[Scale]\n  S3 --> N[Stop]",
+        "caption": "Three proposed pilot stages end in one scale-or-stop decision."
+      }
+    },
+    {
+      "sectionId": "risk",
+      "title": "The risk that changes the decision",
+      "body": "Microsoft documents that Copilot memory retains information across conversations. Confirm what is retained first.",
+      "claimIds": [
+        "claim-rai-memory"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Sourced: Microsoft's memory case study. The data-scope condition is our recommendation."
+    },
+    {
+      "sectionId": "next",
+      "title": "Next actions",
+      "body": "Name the sponsor, choose the pilot team, and agree the stop rule.",
+      "claimIds": [
+        "claim-rai-account"
+      ],
+      "assetIds": [],
+      "speakerNotes": "No baselines or targets are invented."
+    }
+  ],
+  "voice": {
+    "style": "Calm, direct executive briefing",
+    "profileId": "am_michael",
+    "speed": 1,
+    "narration": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.\n\nThe recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.\n\nStage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.\n\nMicrosoft documents that Copilot memory retains information across conversations. Confirm what is retained first.\n\nName the sponsor, choose the pilot team, and agree the stop rule.",
+    "externalTransfer": false
+  },
+  "distribution": "external"
+}

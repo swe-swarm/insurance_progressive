@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "08:35 — the exception matters",
+    "pages": [
+      [
+        "08:35 — the exception matters"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-handoff",
+        "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+        "evidenceIds": [
+          "ev-handoff"
+        ],
+        "sourceTitle": "Publish agents to channels and clients"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-handoff",
+        "claimLines": [
+          "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with",
+          "conversation context relayed through the integration."
+        ],
+        "sourceLines": [
+          "claim-handoff · Publish agents to channels and clients"
+        ],
+        "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+        "sourceTitle": "Publish agents to channels and clients",
+        "evidenceIds": [
+          "ev-handoff"
+        ],
+        "startFrame": 0,
+        "endFrame": 421
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 3.8
+  }
+}

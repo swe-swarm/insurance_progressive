@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "custom copilot studio agent, plugins, workflows, apps, and autopilot agents for Progressive insurance",
+  "kind": "topic",
+  "brief": "custom copilot studio agent, plugins, workflows, apps, and autopilot agents for Progressive insurance",
+  "audience": "Executive decision-makers",
+  "sources": [],
+  "libraryPaths": [],
+  "voiceProfile": "am_michael",
+  "speed": 1,
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "mode": "auto",
+  "narrativeVariants": {
+    "cast": [
+      {
+        "characterId": "narrator",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Narrator",
+        "role": "narrator",
+        "voiceProfileId": "af_heart",
+        "wardrobeLabel": "Narrator"
+      },
+      {
+        "characterId": "rae",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Rae",
+        "role": "lead",
+        "voiceProfileId": "af_sarah",
+        "wardrobeLabel": "Team"
+      },
+      {
+        "characterId": "quinn",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Quinn",
+        "role": "guide",
+        "voiceProfileId": "am_eric",
+        "wardrobeLabel": "Guide"
+      }
+    ],
+    "characterPackId": "a2swe-original-office-v1",
+    "demoPolicy": "authentic-only",
+    "durationTargetSeconds": 30,
+    "enabled": true,
+    "mode": "all",
+    "reviewRequired": true,
+    "speech": {
+      "provider": "kokoro_onnx",
+      "roleVoices": [
+        {
+          "speakerId": "narrator",
+          "voiceProfileId": "af_heart"
+        },
+        {
+          "speakerId": "rae",
+          "voiceProfileId": "af_sarah"
+        },
+        {
+          "speakerId": "quinn",
+          "voiceProfileId": "am_eric"
+        }
+      ],
+      "voiceClone": false
+    },
+    "storyboardStyle": "cutout-office",
+    "stylePreset": "deadpan-corporate",
+    "tone": "deadpan-corporate"
+  },
+  "id": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822"
+}

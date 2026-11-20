@@ -1,0 +1,490 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "8f4a48dbd27054c0958490ae62221f292870d48021de24f36b8e04063680bf81",
+  "captionSha256": "f297fbf743f931fa2b3dd684972e7d970d8532ecee2e0c8c1962a9a95a5f41bb",
+  "durationSeconds": 141,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 24,
+    "maximumLineWidthPixels": 1346.34,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": {
+      "family": "A2SWE Caption Noto Sans SC",
+      "path": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licensePath": "template/public/fonts/LICENSE.md"
+    },
+    "measuredDurationSeconds": 141,
+    "cues": [
+      {
+        "startSeconds": 0.167,
+        "endSeconds": 6.867,
+        "text": "Decision under review: Authorize a limited employee-service rehearsal only after identity, write",
+        "lines": [
+          "Decision under review: Authorize a limited employee-service rehearsal only after identity, write"
+        ],
+        "maximumWidthPixels": 1315.97
+      },
+      {
+        "startSeconds": 6.867,
+        "endSeconds": 13.6,
+        "text": "boundaries, escalation and rollback are demonstrated. First, let us examine the evidence.",
+        "lines": [
+          "boundaries, escalation and rollback are demonstrated. First, let us examine the evidence."
+        ],
+        "maximumWidthPixels": 1242.6899
+      },
+      {
+        "startSeconds": 13.933,
+        "endSeconds": 20.033,
+        "text": "Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued",
+        "lines": [
+          "Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued"
+        ],
+        "maximumWidthPixels": 1033.99
+      },
+      {
+        "startSeconds": 20.033,
+        "endSeconds": 26.133,
+        "text": "that authority over AI should be separated from the supply of intelligence.",
+        "lines": [
+          "that authority over AI should be separated from the supply of intelligence."
+        ],
+        "maximumWidthPixels": 1025.47
+      },
+      {
+        "startSeconds": 26.467,
+        "endSeconds": 32.4,
+        "text": "Evidence 2. Microsoft announced dynamic agent risk in preview,",
+        "lines": [
+          "Evidence 2. Microsoft announced dynamic agent risk in preview,"
+        ],
+        "maximumWidthPixels": 892.96
+      },
+      {
+        "startSeconds": 32.4,
+        "endSeconds": 38.367,
+        "text": "expanded connected-platform identity support with platform-dependent capabilities, and Agent",
+        "lines": [
+          "expanded connected-platform identity support with platform-dependent capabilities, and Agent"
+        ],
+        "maximumWidthPixels": 1346.34
+      },
+      {
+        "startSeconds": 38.367,
+        "endSeconds": 44.333,
+        "text": "365 Business Analytics in Frontier preview at Ignite 2026.",
+        "lines": [
+          "365 Business Analytics in Frontier preview at Ignite 2026."
+        ],
+        "maximumWidthPixels": 783.59
+      },
+      {
+        "startSeconds": 44.667,
+        "endSeconds": 50.767,
+        "text": "Evidence 3. Microsoft documents event triggers for standard-harness agents with",
+        "lines": [
+          "Evidence 3. Microsoft documents event triggers for standard-harness agents with"
+        ],
+        "maximumWidthPixels": 1125.38
+      },
+      {
+        "startSeconds": 50.767,
+        "endSeconds": 56.3,
+        "text": "generative orchestration, including SharePoint item creation and scheduled recurrence.",
+        "lines": [
+          "generative orchestration, including SharePoint item creation and scheduled recurrence."
+        ],
+        "maximumWidthPixels": 1221.12
+      },
+      {
+        "startSeconds": 56.633,
+        "endSeconds": 61.8,
+        "text": "Evidence 4. Microsoft warns that event triggers use the agent",
+        "lines": [
+          "Evidence 4. Microsoft warns that event triggers use the agent"
+        ],
+        "maximumWidthPixels": 843.3
+      },
+      {
+        "startSeconds": 61.8,
+        "endSeconds": 66.467,
+        "text": "maker's credentials and that trigger activity consumes Copilot Credits.",
+        "lines": [
+          "maker's credentials and that trigger activity consumes Copilot Credits."
+        ],
+        "maximumWidthPixels": 976.03
+      },
+      {
+        "startSeconds": 66.8,
+        "endSeconds": 73,
+        "text": "Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft",
+        "lines": [
+          "Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft"
+        ],
+        "maximumWidthPixels": 1280.51
+      },
+      {
+        "startSeconds": 73,
+        "endSeconds": 79.233,
+        "text": "Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+        "lines": [
+          "Copilot, SharePoint and Power Pages, and custom clients through Direct Line."
+        ],
+        "maximumWidthPixels": 1082.02
+      },
+      {
+        "startSeconds": 79.567,
+        "endSeconds": 86.733,
+        "text": "Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or",
+        "lines": [
+          "Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or"
+        ],
+        "maximumWidthPixels": 1280.83
+      },
+      {
+        "startSeconds": 86.733,
+        "endSeconds": 93.267,
+        "text": "another engagement hub, with conversation context relayed through the integration.",
+        "lines": [
+          "another engagement hub, with conversation context relayed through the integration."
+        ],
+        "maximumWidthPixels": 1182.34
+      },
+      {
+        "startSeconds": 93.6,
+        "endSeconds": 99.433,
+        "text": "Evidence 7. Microsoft reports that ABN AMRO reduced operational and",
+        "lines": [
+          "Evidence 7. Microsoft reports that ABN AMRO reduced operational and"
+        ],
+        "maximumWidthPixels": 980.26
+      },
+      {
+        "startSeconds": 99.433,
+        "endSeconds": 105.3,
+        "text": "maintenance costs after migrating to Copilot Studio; its implementation uses",
+        "lines": [
+          "maintenance costs after migrating to Copilot Studio; its implementation uses"
+        ],
+        "maximumWidthPixels": 1073.03
+      },
+      {
+        "startSeconds": 105.3,
+        "endSeconds": 110.6,
+        "text": "Azure monitoring, Power BI and continuous integration and delivery.",
+        "lines": [
+          "Azure monitoring, Power BI and continuous integration and delivery."
+        ],
+        "maximumWidthPixels": 954.91
+      },
+      {
+        "startSeconds": 110.933,
+        "endSeconds": 117.3,
+        "text": "Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous",
+        "lines": [
+          "Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous"
+        ],
+        "maximumWidthPixels": 1214.11
+      },
+      {
+        "startSeconds": 117.3,
+        "endSeconds": 123.667,
+        "text": "case resolution from about 10% to nearly 35%; its architecture combines",
+        "lines": [
+          "case resolution from about 10% to nearly 35%; its architecture combines"
+        ],
+        "maximumWidthPixels": 1012.42
+      },
+      {
+        "startSeconds": 123.667,
+        "endSeconds": 129.5,
+        "text": "reviewed skills, automated peer review and escalation to support engineers.",
+        "lines": [
+          "reviewed skills, automated peer review and escalation to support engineers."
+        ],
+        "maximumWidthPixels": 1062.05
+      },
+      {
+        "startSeconds": 129.833,
+        "endSeconds": 133.6,
+        "text": "The evidence is on the table. A question for this",
+        "lines": [
+          "The evidence is on the table. A question for this"
+        ],
+        "maximumWidthPixels": 658.4
+      },
+      {
+        "startSeconds": 133.6,
+        "endSeconds": 137.4,
+        "text": "audience: Evaluate architecture and tenant governance together using the cited",
+        "lines": [
+          "audience: Evaluate architecture and tenant governance together using the cited"
+        ],
+        "maximumWidthPixels": 1110.95
+      },
+      {
+        "startSeconds": 137.4,
+        "endSeconds": 140.833,
+        "text": "facts. We are reviewing a proposal, not promising results.",
+        "lines": [
+          "facts. We are reviewing a proposal, not promising results."
+        ],
+        "maximumWidthPixels": 791.91
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 13.8,
+        "endSeconds": 26.3,
+        "durationSeconds": 12.5
+      },
+      {
+        "startSeconds": 26.3,
+        "endSeconds": 30.4,
+        "durationSeconds": 4.1
+      },
+      {
+        "startSeconds": 30.4,
+        "endSeconds": 44.5,
+        "durationSeconds": 14.1
+      },
+      {
+        "startSeconds": 44.5,
+        "endSeconds": 55.4,
+        "durationSeconds": 10.9
+      },
+      {
+        "startSeconds": 56.5,
+        "endSeconds": 66.6,
+        "durationSeconds": 10.1
+      },
+      {
+        "startSeconds": 66.6,
+        "endSeconds": 72.1,
+        "durationSeconds": 5.5
+      },
+      {
+        "startSeconds": 72.1,
+        "endSeconds": 79.4,
+        "durationSeconds": 7.3
+      },
+      {
+        "startSeconds": 80.4,
+        "endSeconds": 93.4,
+        "durationSeconds": 13
+      },
+      {
+        "startSeconds": 93.4,
+        "endSeconds": 110.8,
+        "durationSeconds": 17.4
+      },
+      {
+        "startSeconds": 110.8,
+        "endSeconds": 113.8,
+        "durationSeconds": 3
+      },
+      {
+        "startSeconds": 113.8,
+        "endSeconds": 129.7,
+        "durationSeconds": 15.9
+      }
+    ],
+    "decodedFrames": 1410,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "hybrid-hybrid-decision-opener",
+        "startSeconds": 0,
+        "endSeconds": 13.766666666666667,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 0.16666666666666666,
+            "endSeconds": 13.6
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-01-claim-direction",
+        "startSeconds": 13.766666666666667,
+        "endSeconds": 26.3,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-02-claim-controls",
+        "startSeconds": 26.3,
+        "endSeconds": 44.5,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-03-claim-event",
+        "startSeconds": 44.5,
+        "endSeconds": 56.46666666666667,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-04-claim-identity",
+        "startSeconds": 56.46666666666667,
+        "endSeconds": 66.63333333333334,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-05-claim-channels",
+        "startSeconds": 66.63333333333334,
+        "endSeconds": 79.4,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-06-claim-handoff",
+        "startSeconds": 79.4,
+        "endSeconds": 93.43333333333334,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-07-claim-abn",
+        "startSeconds": 93.43333333333334,
+        "endSeconds": 110.76666666666667,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-08-claim-support",
+        "startSeconds": 110.76666666666667,
+        "endSeconds": 129.66666666666666,
+        "kind": "evidence",
+        "activeWindows": [],
+        "holdReason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-cast-payoff",
+        "startSeconds": 129.66666666666666,
+        "endSeconds": 141,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 129.83333333333334,
+            "endSeconds": 140.83333333333334
+          }
+        ]
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "hybrid-hybrid-card-01-claim-direction",
+        "startSeconds": 13.8,
+        "endSeconds": 26.3,
+        "durationSeconds": 12.5,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-02-claim-controls",
+        "startSeconds": 26.3,
+        "endSeconds": 30.4,
+        "durationSeconds": 4.1,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-02-claim-controls",
+        "startSeconds": 30.4,
+        "endSeconds": 44.5,
+        "durationSeconds": 14.1,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-03-claim-event",
+        "startSeconds": 44.5,
+        "endSeconds": 55.4,
+        "durationSeconds": 10.9,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-04-claim-identity",
+        "startSeconds": 56.5,
+        "endSeconds": 66.6,
+        "durationSeconds": 10.1,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-05-claim-channels",
+        "startSeconds": 66.63333333333334,
+        "endSeconds": 72.1,
+        "durationSeconds": 5.4667,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-05-claim-channels",
+        "startSeconds": 72.1,
+        "endSeconds": 79.4,
+        "durationSeconds": 7.3,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-06-claim-handoff",
+        "startSeconds": 80.4,
+        "endSeconds": 93.4,
+        "durationSeconds": 13,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-07-claim-abn",
+        "startSeconds": 93.43333333333334,
+        "endSeconds": 110.76666666666667,
+        "durationSeconds": 17.3333,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-08-claim-support",
+        "startSeconds": 110.8,
+        "endSeconds": 113.8,
+        "durationSeconds": 3,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      },
+      {
+        "sceneId": "hybrid-hybrid-card-08-claim-support",
+        "startSeconds": 113.8,
+        "endSeconds": 129.66666666666666,
+        "durationSeconds": 15.8667,
+        "disposition": "intentional",
+        "reason": "Documented authored evidence card"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "claims-assistant-for-progressive-insurance-demo-a17",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "text": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.\n\nMeet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI.\n\nNext, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment.\n\nMaya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.\n\nJordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path.\n\nJordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs.\n\nDuring repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.\n\nWe close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate.",
+  "segments": [
+    {
+      "text": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.",
+      "sceneId": "title"
+    },
+    {
+      "text": "Meet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI.",
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "Next, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment.",
+      "sceneId": "stage-2-assign"
+    },
+    {
+      "text": "Maya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.",
+      "sceneId": "stage-3-evidence"
+    },
+    {
+      "text": "Jordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path.",
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs.",
+      "sceneId": "stage-5-authorize"
+    },
+    {
+      "text": "During repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.",
+      "sceneId": "stage-6-supplement"
+    },
+    {
+      "text": "We close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate.",
+      "sceneId": "stage-7-close"
+    }
+  ],
+  "narrationSha256": "f52aaeb3e3daf45754eeb5153e39f5f4343fe94708bacc77de42ea01859dc9f8",
+  "language": "en",
+  "externalTransfer": false,
+  "voiceProfile": {
+    "id": "am_michael",
+    "name": "Michael (stock, US)",
+    "language": "a",
+    "speed": 1,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "outputWav": "public/assets/claims-assistant-for-progressive-insurance-demo-a17/audio.wav",
+  "metadataPath": "audio/narration-metadata.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "expectedDurationSeconds": 220,
+  "maxDurationDriftSeconds": 0.06666666666666667,
+  "allowedEngines": [
+    "kokoro",
+    "kokoro_onnx"
+  ],
+  "modelPathContract": {
+    "kokoro": [
+      "A2SWE_KOKORO_CONFIG",
+      "A2SWE_KOKORO_WEIGHTS",
+      "KOKORO_ONNX_VOICES"
+    ],
+    "kokoro_onnx": [
+      "KOKORO_ONNX_MODEL",
+      "KOKORO_ONNX_VOICES"
+    ]
+  }
+}

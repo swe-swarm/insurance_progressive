@@ -1,0 +1,243 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "precision": 4,
+  "precisionPreset": "standard",
+  "minReviewRounds": 3,
+  "quality": "full",
+  "timeout": "1h",
+  "bonus": {
+    "review": 0,
+    "quality": 0,
+    "grade": 0,
+    "total": 0,
+    "pendingQuality": 0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "lens": "draft",
+      "lensTitle": "Draft (discarded)",
+      "startedAt": "2026-11-19T21:17:55.281Z",
+      "endedAt": "2026-11-19T21:18:45.145Z",
+      "draft": true,
+      "gatesPassed": false,
+      "gateMessage": "core runbook-verify failed: {\"error\":\"runbook_digest_mismatch: canonical/domain-pack.json\"}\n",
+      "reviewRecord": null,
+      "reviewValid": false,
+      "formatsReviewed": [],
+      "findings": [],
+      "resolved": 0,
+      "openHighMedium": 0,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 0
+      }
+    },
+    {
+      "round": 2,
+      "lens": "source-grounding",
+      "lensTitle": "Source accuracy and grounding",
+      "startedAt": "2026-11-19T21:18:45.145Z",
+      "endedAt": "2026-11-19T21:18:58.346Z",
+      "draft": false,
+      "gatesPassed": false,
+      "gateMessage": "core runbook-verify failed: {\"error\":\"runbook_digest_mismatch: canonical/domain-pack.json\"}\n",
+      "reviewRecord": "projects/progressive-ebc-a049952d2a/qc/review/round-2.json",
+      "reviewValid": false,
+      "formatsReviewed": [],
+      "findings": [
+        {
+          "id": "sg-1",
+          "severity": "high",
+          "status": "open",
+          "message": "release/ does not exist; no output format could be opened. Re-verified: pip finds no onnxruntime distribution for Windows Python 3.15.2, kokoro-onnx/misaki require Python <3.14, core requires 3.14 exactly. No older interpreter or other voice engine substituted, per the brief. Cross-format citation parity cannot be checked.",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf",
+            "png",
+            "jpeg",
+            "remotion"
+          ]
+        },
+        {
+          "id": "sg-2",
+          "severity": "high",
+          "status": "open",
+          "message": "runbook-verify still fails: runbook_digest_mismatch: canonical/domain-pack.json (stale digest in agent/runbook.json). runbook-project needs release/parity-manifest.json, which needs a render. Digest not hand-edited.",
+          "formats": []
+        },
+        {
+          "id": "sg-3",
+          "severity": "low",
+          "status": "resolved",
+          "message": "All 6 claims in content-ir.json trace to cited evidence (progressive.com/about and microsoft.com/en-us/ai/principles-and-approach); pilot targets are labelled proposals; no invented numbers or dates.",
+          "formats": []
+        }
+      ],
+      "resolved": 1,
+      "openHighMedium": 2,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 0
+      },
+      "reviewIssue": "whole-package review missing formats: html, adaptiveDeck, pptx, docx, pdf, png, jpeg, remotion",
+      "grades": {
+        "audio": {
+          "score": null,
+          "grade": "not measured"
+        },
+        "tone": {
+          "score": null,
+          "grade": "not measured"
+        },
+        "path": "projects/progressive-ebc-a049952d2a/qc/review/grades-round-2.json"
+      }
+    },
+    {
+      "round": 3,
+      "lens": "audience-narrative",
+      "lensTitle": "Audience and executive narrative",
+      "startedAt": "2026-11-19T21:18:58.346Z",
+      "endedAt": "2026-11-19T21:19:14.212Z",
+      "draft": false,
+      "gatesPassed": false,
+      "gateMessage": "core runbook-verify failed: {\"error\":\"runbook_digest_mismatch: canonical/domain-pack.json\"}\n",
+      "reviewRecord": "projects/progressive-ebc-a049952d2a/qc/review/round-3.json",
+      "reviewValid": false,
+      "formatsReviewed": [],
+      "findings": [
+        {
+          "id": "an-1",
+          "severity": "high",
+          "status": "open",
+          "message": "release/ does not exist, so no output format could be opened or checked against content-ir.json. Blocker unchanged: Windows Python 3.15.2 has no onnxruntime distribution; kokoro-onnx/misaki require Python <3.14; core requires 3.14 exactly. No older interpreter or other voice engine substituted.",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf",
+            "png",
+            "jpeg",
+            "remotion"
+          ]
+        },
+        {
+          "id": "an-2",
+          "severity": "high",
+          "status": "open",
+          "message": "runbook-verify still fails with runbook_digest_mismatch: canonical/domain-pack.json; runbook-project needs release/parity-manifest.json, which needs a render.",
+          "formats": []
+        },
+        {
+          "id": "an-3",
+          "severity": "low",
+          "status": "resolved",
+          "message": "Canonical narration opened with the decision and then repeated the same sentence in the second paragraph. Removed the duplicate in content-ir.json narration so it moves from decision to recommendation to why-now, tests, risk, pilot and outcomes. Bottom line first, no feature walkthrough, proposals labelled as such.",
+          "formats": []
+        }
+      ],
+      "resolved": 1,
+      "openHighMedium": 2,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 0
+      },
+      "reviewIssue": "whole-package review missing formats: html, adaptiveDeck, pptx, docx, pdf, png, jpeg, remotion",
+      "toneFit": {
+        "score": 88,
+        "rubric": "Canonical narration (the only artifact reviewable) is calm, direct and decision-first, hedges proposals vs sourced facts, and avoids sales language; not graded on audio since no narration was rendered."
+      },
+      "grades": {
+        "audio": {
+          "score": null,
+          "grade": "not measured"
+        },
+        "tone": {
+          "score": 88,
+          "grade": "B"
+        },
+        "path": "projects/progressive-ebc-a049952d2a/qc/review/grades-round-3.json"
+      }
+    },
+    {
+      "round": 4,
+      "lens": "brand-theme",
+      "lensTitle": "Brand and theme fidelity",
+      "startedAt": "2026-11-19T21:19:14.212Z",
+      "endedAt": "2026-11-19T21:19:24.453Z",
+      "draft": false,
+      "gatesPassed": false,
+      "gateMessage": "core runbook-verify failed: {\"error\":\"runbook_digest_mismatch: canonical/domain-pack.json\"}\n",
+      "reviewRecord": "projects/progressive-ebc-a049952d2a/qc/review/round-4.json",
+      "reviewValid": false,
+      "formatsReviewed": [],
+      "findings": [
+        {
+          "id": "bt-1",
+          "severity": "high",
+          "status": "open",
+          "message": "release/ does not exist, so no format could be opened and no render could be checked against canonical/render-theme.json. Blocker unchanged: Windows Python 3.15.2 has no onnxruntime distribution; kokoro-onnx/misaki require Python <3.14; core requires 3.14 exactly. No older interpreter or other voice engine substituted.",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf",
+            "png",
+            "jpeg",
+            "remotion"
+          ]
+        },
+        {
+          "id": "bt-2",
+          "severity": "high",
+          "status": "open",
+          "message": "runbook-verify still fails with runbook_digest_mismatch: canonical/domain-pack.json (re-run this round); runbook-project needs release/parity-manifest.json, which needs a render. Digest not hand-edited.",
+          "formats": []
+        },
+        {
+          "id": "bt-3",
+          "severity": "low",
+          "status": "resolved",
+          "message": "canonical/render-theme.json is derived from www.progressive.com via brand-theme (bg #F7F9FA, fg #242424, accent #4F7987, header #2D2D2D, highlight #8FD8F2, 96 Sans with Segoe UI fallback) with source basis recorded and labelled 'inspired by the site; not an official brand asset'. No hand-picked tokens in canonical files.",
+          "formats": []
+        }
+      ],
+      "resolved": 1,
+      "openHighMedium": 2,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 0
+      },
+      "reviewIssue": "whole-package review missing formats: html, adaptiveDeck, pptx, docx, pdf, png, jpeg, remotion",
+      "toneFit": {
+        "score": 88,
+        "rubric": "Canonical narration (the only artifact reviewable) is calm, direct and decision-first, hedges proposals vs sourced facts, and avoids sales language; not graded on audio since no narration was rendered."
+      },
+      "grades": {
+        "audio": {
+          "score": null,
+          "grade": "not measured"
+        },
+        "tone": {
+          "score": 88,
+          "grade": "B"
+        },
+        "path": "projects/progressive-ebc-a049952d2a/qc/review/grades-round-4.json"
+      }
+    }
+  ]
+}

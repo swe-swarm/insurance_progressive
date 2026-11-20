@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "AudiencePerspectiveAgentCard",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-permission-rehearsal-04",
+    "contentDigest": "7ffbb578213d46deb4a0c6b06007467060a222ac0d8353d076533e4db42ca613",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "discovery": {
+    "tool": "a2swe.project_cards",
+    "projectId": "progressive-insurance-copilot-transformation",
+    "outputCardSchema": "a2swe:///schemas/project-output-card.v1.json"
+  },
+  "cards": [
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/present.html",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Progressive Insurance: Prove the Stop — Present · Technical leaders and tenant owners",
+        "detail": "Technical leaders and tenant owners · facts 7ffbb578213d"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/present.html",
+        "format": "html",
+        "mediaType": "text/html",
+        "byteSize": 13873,
+        "modifiedAt": "2026-11-20T02:30:59.992Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    },
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.html",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Progressive Insurance: Prove the Stop — Human wiki · Technical leaders and tenant owners",
+        "detail": "Technical leaders and tenant owners · facts 7ffbb578213d"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.html",
+        "format": "html",
+        "mediaType": "text/html",
+        "byteSize": 12852,
+        "modifiedAt": "2026-11-20T02:30:59.992Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    },
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.md",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Progressive Insurance: Prove the Stop — Wiki source",
+        "detail": "Technical leaders and tenant owners · facts 7ffbb578213d"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.md",
+        "format": "markdown",
+        "mediaType": "text/markdown",
+        "byteSize": 10001,
+        "modifiedAt": "2026-11-20T02:30:59.992Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    }
+  ],
+  "title": "Progressive Insurance: Prove the Stop",
+  "summary": "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+  "canonicalDecision": "Approve a limited rehearsal only when a denied write, accountable exception owner, controlled retry and final receipt are demonstrated.",
+  "perspective": {
+    "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+    "questions": [
+      "How do integration and security boundaries map to tenant permissions and policies?",
+      "Which engineering and tenant administration owners must validate prerequisites?",
+      "What technical acceptance, monitoring and rollback criteria govern rollout?"
+    ],
+    "implications": [
+      "Evaluate architecture and tenant governance together using the cited facts.",
+      "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+    ]
+  },
+  "claims": [
+    {
+      "claimId": "claim-controls",
+      "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+      "evidenceIds": [
+        "ev-controls"
+      ]
+    },
+    {
+      "claimId": "claim-identity",
+      "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "evidenceIds": [
+        "ev-identity"
+      ]
+    },
+    {
+      "claimId": "claim-channels",
+      "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "evidenceIds": [
+        "ev-channels"
+      ]
+    },
+    {
+      "claimId": "claim-handoff",
+      "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+      "evidenceIds": [
+        "ev-handoff"
+      ]
+    },
+    {
+      "claimId": "claim-support",
+      "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+      "evidenceIds": [
+        "ev-support"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-controls",
+      "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+      "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-identity",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-support",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "deny",
+      "title": "Start with the permission we remove",
+      "body": "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker’s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.",
+      "claimIds": [
+        "claim-identity"
+      ],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n E[Prepared request] --> I[Connection identity]\n I --> D{Required permission removed}\n D --> B[Write blocked]\n B --> P[Request preserved]",
+        "caption": "Proposed permission-failure rehearsal: a blocked write must preserve the request."
+      },
+      "assetIds": [],
+      "speakerNotes": "Original incident-commander perspective. All Progressive workflow controls are proposed rehearsal criteria, not actual tenant facts. Public Microsoft examples retain their named implementation and availability qualifications.",
+      "claims": [
+        {
+          "claimId": "claim-identity",
+          "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+          "evidenceIds": [
+            "ev-identity"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Start with the permission we remove: How do integration and security boundaries map to tenant permissions and policies?",
+          "Start with the permission we remove: Which engineering and tenant administration owners must validate prerequisites?",
+          "Start with the permission we remove: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "packet",
+      "title": "Demand a useful failure packet",
+      "body": "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "claimIds": [
+        "claim-channels"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# Failure packet\n\n- **Request:** one stable identifier\n- **Attempt:** action + connection identity\n- **Decision:** policy result + safe state\n- **Owner:** named service operator\n- **Next move:** review before retry",
+        "caption": "Proposed minimal exception packet. No credentials or private tenant configuration are shown."
+      },
+      "assetIds": [],
+      "speakerNotes": "Original incident-commander perspective. All Progressive workflow controls are proposed rehearsal criteria, not actual tenant facts. Public Microsoft examples retain their named implementation and availability qualifications.",
+      "claims": [
+        {
+          "claimId": "claim-channels",
+          "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+          "evidenceIds": [
+            "ev-channels"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Demand a useful failure packet: How do integration and security boundaries map to tenant permissions and policies?",
+          "Demand a useful failure packet: Which engineering and tenant administration owners must validate prerequisites?",
+          "Demand a useful failure packet: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "supervise",
+      "title": "Separate escalation from permission repair",
+      "body": "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "claimIds": [
+        "claim-handoff"
+      ],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n F[Exception packet] --> O[Accountable service owner]\n O --> C[Cancel with reason]\n O --> R[Restore approved connection]\n O --> Q[Request information]\n R --> A[Specific retry approval]",
+        "caption": "Proposed recovery choices belong to the accountable service owner."
+      },
+      "assetIds": [],
+      "speakerNotes": "Original incident-commander perspective. All Progressive workflow controls are proposed rehearsal criteria, not actual tenant facts. Public Microsoft examples retain their named implementation and availability qualifications.",
+      "claims": [
+        {
+          "claimId": "claim-handoff",
+          "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+          "evidenceIds": [
+            "ev-handoff"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Separate escalation from permission repair: How do integration and security boundaries map to tenant permissions and policies?",
+          "Separate escalation from permission repair: Which engineering and tenant administration owners must validate prerequisites?",
+          "Separate escalation from permission repair: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "retry",
+      "title": "Prove that recovery does not duplicate work",
+      "body": "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "claimIds": [
+        "claim-support"
+      ],
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n participant O as Service owner\n participant A as Agent\n participant S as Approved application\n O->>A: Approve specific retry\n A->>S: Same request key\n S-->>A: One result and receipt\n A->>S: Duplicate replay\n S-->>A: Existing result, no second write",
+        "caption": "Proposed replay contract: duplicate commands must not create duplicate work."
+      },
+      "assetIds": [],
+      "speakerNotes": "Original incident-commander perspective. All Progressive workflow controls are proposed rehearsal criteria, not actual tenant facts. Public Microsoft examples retain their named implementation and availability qualifications.",
+      "claims": [
+        {
+          "claimId": "claim-support",
+          "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+          "evidenceIds": [
+            "ev-support"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Prove that recovery does not duplicate work: How do integration and security boundaries map to tenant permissions and policies?",
+          "Prove that recovery does not duplicate work: Which engineering and tenant administration owners must validate prerequisites?",
+          "Prove that recovery does not duplicate work: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "decision",
+      "title": "Decide whether the boundary is ready",
+      "body": "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.",
+      "claimIds": [
+        "claim-controls"
+      ],
+      "visual": {
+        "kind": "marp",
+        "source": "# Release the boundary only after proof\n\n1. Blocked action is observable\n2. Exception has an accountable owner\n3. Retry matches the approved request\n4. Final receipt proves one result\n\n**Proposed decision:** limited pilot, redesign, or stop",
+        "caption": "Proposed technical/tenant release decision; no production result or customer approval is asserted."
+      },
+      "assetIds": [],
+      "speakerNotes": "Original incident-commander perspective. All Progressive workflow controls are proposed rehearsal criteria, not actual tenant facts. Public Microsoft examples retain their named implementation and availability qualifications.",
+      "claims": [
+        {
+          "claimId": "claim-controls",
+          "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+          "evidenceIds": [
+            "ev-controls"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Decide whether the boundary is ready: How do integration and security boundaries map to tenant permissions and policies?",
+          "Decide whether the boundary is ready: Which engineering and tenant administration owners must validate prerequisites?",
+          "Decide whether the boundary is ready: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    }
+  ],
+  "handoff": "generation-handoff.json"
+}

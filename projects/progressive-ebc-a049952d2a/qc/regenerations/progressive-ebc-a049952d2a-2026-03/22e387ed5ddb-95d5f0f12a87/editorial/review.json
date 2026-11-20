@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewedAt": "2026-11-19T22:19:13.873Z",
+  "method": "independent-local-media-comparison",
+  "source": {
+    "path": "G:\\a2swe\\projects\\progressive-ebc-a049952d2a\\renders\\progressive-ebc-a049952d2a-2026-03\\progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx.mp4",
+    "sha256": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+    "byteSize": 5542575,
+    "probe": {
+      "durationSeconds": 44.033333,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "frameCount": 1321
+      },
+      "audio": {
+        "sampleRate": 48000,
+        "channels": 2
+      }
+    }
+  },
+  "variant": {
+    "path": "G:\\a2swe\\projects\\progressive-ebc-a049952d2a\\qc\\regenerations\\progressive-ebc-a049952d2a-2026-03\\22e387ed5ddb-95d5f0f12a87\\editorial\\candidate.mp4",
+    "sha256": "74ff7cf988515a95358d3ebadefd804f7c60d4a45d731176561fb12266abe382",
+    "byteSize": 3502138,
+    "probe": {
+      "durationSeconds": 44.033333,
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "frameCount": 1321
+      },
+      "audio": {
+        "sampleRate": 48000,
+        "channels": 2
+      }
+    }
+  },
+  "audio": {
+    "sourceDecodedSha256": "d352e96d4b5de93b2e2259c23e0121c8825de3f168280f063eef8204a09f8588",
+    "variantDecodedSha256": "d352e96d4b5de93b2e2259c23e0121c8825de3f168280f063eef8204a09f8588",
+    "encoding": "pcm_f32le"
+  },
+  "checks": {
+    "audioParity": true,
+    "durationParity": true,
+    "frameRateParity": true,
+    "frameCountParity": true,
+    "resolution": true,
+    "visualChanged": true,
+    "newInteriorBlack": true
+  },
+  "thresholds": {
+    "durationToleranceSeconds": 0.05,
+    "frameRateTolerance": 0.001,
+    "maxNewInteriorBlackSeconds": 0.5,
+    "minMeanPixelDifference": 1
+  },
+  "frames": [
+    {
+      "timeSeconds": 3.669444,
+      "sourcePngSha256": "27522b0c8d7c061901906ac586dd655595366bd7801e4864055b5c1e51c14eb6",
+      "variantPngSha256": "926198f640ea22e60cddb70b1a5760c7f2189fcea562bd0d00570d2e97e32867",
+      "meanPixelDifference": 49.095177
+    },
+    {
+      "timeSeconds": 11.008333,
+      "sourcePngSha256": "77d953fa955feeed3f250594d8104c64f83e66ae425c69e176cc41bd3f4290d2",
+      "variantPngSha256": "c0f9c384f3930359e46df9049ffc21c9007153ac6fc0171206c52a443986b127",
+      "meanPixelDifference": 39.751142
+    },
+    {
+      "timeSeconds": 18.347222,
+      "sourcePngSha256": "90258259c1fba0fcbfa74669331b68203b60857eb372f16af0baabc788fa9f0b",
+      "variantPngSha256": "c28dc85b8af56738dc70897cbb3c6368b892927e6fd153202ee6b31b79da18ff",
+      "meanPixelDifference": 42.206389
+    },
+    {
+      "timeSeconds": 25.686111,
+      "sourcePngSha256": "9d249c0c2cebbec56fd2242914028a7e9a3f9c743aed57e8ec40fbe53352f78e",
+      "variantPngSha256": "e7713fe17e1b16837a03874e2b66b06bb91a2416eb3d91f9addf0500e633147b",
+      "meanPixelDifference": 42.304074
+    },
+    {
+      "timeSeconds": 33.025,
+      "sourcePngSha256": "22c056ab210b863d99724f40e32f0d79effdeca98c0d452d01f5c19c708ccb49",
+      "variantPngSha256": "fdf6e408a25518f34a5c18ebd80c20316b7acf4869ae1243ebe450351e0d31e9",
+      "meanPixelDifference": 44.231553
+    },
+    {
+      "timeSeconds": 40.363889,
+      "sourcePngSha256": "64bdbd8b070ab18bffebdafdf6c8797b9ef345b2d756f9ce150672ee5eb036fc",
+      "variantPngSha256": "2002159be58376a808988508a47ef1b61ef4d4c5de555d8d16cde99ee57ef157",
+      "meanPixelDifference": 44.224977
+    }
+  ],
+  "blackSegments": {
+    "source": [],
+    "variant": [],
+    "newInterior": []
+  },
+  "evidence": {
+    "comparison": {
+      "path": "comparison.jpg",
+      "sha256": "e6e4369dd00d9a6b7e998eb46390f83e96ec829d5ea36b3a84ce2f235c6f632d"
+    },
+    "sampleSize": {
+      "width": 480,
+      "height": 270
+    }
+  },
+  "findings": [],
+  "status": "passed",
+  "editorialReview": "pending"
+}

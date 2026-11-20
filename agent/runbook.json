@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "account": "Progressive Insurance",
+  "repository": "https://github.com/swe-swarm/progressive-insurance",
+  "stage": "migrated",
+  "gatesPassed": true,
+  "steps": [
+    "Select one of the five preserved project lineages.",
+    "Load canonical generation request, domain pack, and content IR.",
+    "Respect evidence boundaries, proposal labels, and synthetic-data labels.",
+    "Validate native outputs and release QC before publishing.",
+    "Keep account-specific changes in the private repository."
+  ]
+}

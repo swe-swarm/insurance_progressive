@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "timing": "utterance-relative",
+  "method": "decoded_audio_energy_envelope",
+  "forcedPhonemeAlignment": false,
+  "fps": 30,
+  "durationFrames": 64,
+  "sourceOffsetSeconds": 0.38,
+  "thresholdDbfs": -48,
+  "cues": [
+    {
+      "startFrame": 0,
+      "endFrame": 2,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 2,
+      "endFrame": 3,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 3,
+      "endFrame": 4,
+      "shape": "a"
+    },
+    {
+      "startFrame": 4,
+      "endFrame": 10,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 10,
+      "endFrame": 14,
+      "shape": "a"
+    },
+    {
+      "startFrame": 14,
+      "endFrame": 15,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 15,
+      "endFrame": 17,
+      "shape": "a"
+    },
+    {
+      "startFrame": 17,
+      "endFrame": 19,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 19,
+      "endFrame": 23,
+      "shape": "a"
+    },
+    {
+      "startFrame": 23,
+      "endFrame": 25,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 25,
+      "endFrame": 28,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 28,
+      "endFrame": 29,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 29,
+      "endFrame": 30,
+      "shape": "a"
+    },
+    {
+      "startFrame": 30,
+      "endFrame": 31,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 31,
+      "endFrame": 33,
+      "shape": "a"
+    },
+    {
+      "startFrame": 33,
+      "endFrame": 36,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 36,
+      "endFrame": 38,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 38,
+      "endFrame": 39,
+      "shape": "a"
+    },
+    {
+      "startFrame": 39,
+      "endFrame": 40,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 40,
+      "endFrame": 42,
+      "shape": "a"
+    },
+    {
+      "startFrame": 42,
+      "endFrame": 43,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 43,
+      "endFrame": 47,
+      "shape": "a"
+    },
+    {
+      "startFrame": 47,
+      "endFrame": 50,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 50,
+      "endFrame": 59,
+      "shape": "a"
+    },
+    {
+      "startFrame": 59,
+      "endFrame": 61,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 61,
+      "endFrame": 64,
+      "shape": "rest"
+    }
+  ],
+  "sourceWavSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+  "utteranceId": "operator06-opening-rae"
+}

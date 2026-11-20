@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": "1.0.0",
+  "jobId": "progressive-operator-06",
+  "mode": "hybrid",
+  "distribution": "internal",
+  "scenes": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-opening",
+      "beatId": "operator06-opening",
+      "startFrame": 0,
+      "durationFrames": 360,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": null,
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "Who owns this claim?",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-report",
+      "beatId": "operator06-report",
+      "startFrame": 360,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-0",
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "One case, one next step",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-assign",
+      "beatId": "operator06-assign",
+      "startFrame": 720,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-1",
+      "evidenceRefs": [
+        "ev-identity"
+      ],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "An owner before an action",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-evidence",
+      "beatId": "operator06-evidence",
+      "startFrame": 1080,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-2",
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "Review the same packet",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-route",
+      "beatId": "operator06-route",
+      "startFrame": 1440,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-3",
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "One path through the case",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-authorize",
+      "beatId": "operator06-authorize",
+      "startFrame": 1800,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-4",
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "Approve this version",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-exception",
+      "beatId": "operator06-exception",
+      "startFrame": 2160,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-5",
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "Changed facts, fresh review",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-receipt",
+      "beatId": "operator06-receipt",
+      "startFrame": 2520,
+      "durationFrames": 360,
+      "shotType": "demo",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": "operator06-demo-6",
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "Close with evidence",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "operator06-closing",
+      "beatId": "operator06-closing",
+      "startFrame": 2880,
+      "durationFrames": 360,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Customer"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-claims-workspace",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-channels"
+      ],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "Show the operator the safe state",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+    }
+  ],
+  "performances": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-opening-rae",
+      "sceneId": "operator06-opening",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Can the assistant just finish my claim?",
+      "startFrame": 0,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-opening-quinn",
+      "sceneId": "operator06-opening",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "No. In this fictional demonstration, I’m the claims representative. The assistant organizes the work. I own the human decisions. Let’s follow one case, together.",
+      "startFrame": 180,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-report-rae",
+      "sceneId": "operator06-report",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I’ve reported the damage. What happens next?",
+      "startFrame": 360,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-report-quinn",
+      "sceneId": "operator06-report",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Keep DEMO A seventeen on every packet. Here’s the report receipt, and here’s your next step. These names and vehicle illustrations are synthetic.",
+      "startFrame": 540,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-assign-rae",
+      "sceneId": "operator06-assign",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "That button looks easy. Who’s responsible if it goes wrong?",
+      "startFrame": 720,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-identity"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-assign-quinn",
+      "sceneId": "operator06-assign",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "I am. The assistant prepares information; it doesn’t decide coverage or send money. Microsoft warns that event triggers use the maker’s credentials. We must check the actual connection identity.",
+      "startFrame": 900,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-identity"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-evidence-rae",
+      "sceneId": "operator06-evidence",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Does a photo prove everything that needs repairing?",
+      "startFrame": 1080,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-evidence-quinn",
+      "sceneId": "operator06-evidence",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "No. Our original demonstration labels what’s present and what’s missing. A qualified person reviews the evidence. We don’t invent unseen damage or pretend this is Progressive’s private software.",
+      "startFrame": 1260,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-route-rae",
+      "sceneId": "operator06-route",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Are repair, payment and total loss all happening here?",
+      "startFrame": 1440,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-route-quinn",
+      "sceneId": "operator06-route",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "They’re alternative discussions. This fictional case follows repair. The other routes need their own qualified review. We’re not calculating a real settlement or using a universal total-loss percentage.",
+      "startFrame": 1620,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-authorize-rae",
+      "sceneId": "operator06-authorize",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I clicked twice. Did I create two requests?",
+      "startFrame": 1800,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-authorize-quinn",
+      "sceneId": "operator06-authorize",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Watch the receipt. Jordan reviews the synthetic version-one packet for forty-two hundred dollars. Replaying that same command returns R A seventeen zero zero five. It doesn’t issue another action.",
+      "startFrame": 1980,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-exception-rae",
+      "sceneId": "operator06-exception",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "The shop found more damage. Can the old approval cover it?",
+      "startFrame": 2160,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-exception-quinn",
+      "sceneId": "operator06-exception",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "No. The synthetic supplement is nine hundred dollars. Version two is fifty-one hundred. The prototype blocks closure until I review the new version. That’s a proposed control, not a product guarantee.",
+      "startFrame": 2340,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-receipt-rae",
+      "sceneId": "operator06-receipt",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "How do I know we didn’t lose the earlier decisions?",
+      "startFrame": 2520,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-receipt-quinn",
+      "sceneId": "operator06-receipt",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "All seven receipts still belong to DEMO A seventeen. We can trace the report, owner, evidence, route and both packet versions. Proposed pilot measures include rework, recovery and full cost. No savings are promised.",
+      "startFrame": 2700,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-closing-rae",
+      "sceneId": "operator06-closing",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "So the useful answer includes an owner and a receipt.",
+      "startFrame": 2880,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "curious",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-channels"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "operator06-closing-quinn",
+      "sceneId": "operator06-closing",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Exactly. Copilot Studio supports Teams and other documented channels. Our proposed workflow still needs a tested handoff. Approve a limited pilot only after another operator can reproduce the safe state.",
+      "startFrame": 3060,
+      "durationFrames": 180,
+      "phonemeTimingRef": null,
+      "emotionHint": "warm",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 20,
+          "gesture": "present"
+        },
+        {
+          "frame": 90,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-channels"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "original-workspace",
+      "path": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "authorization": "original",
+      "distribution": "internal",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording"
+    },
+    {
+      "sourceId": "authored-evidence-packet",
+      "path": "qc/continuous-rehearsals/06-claims-operator/source/evidence-packet.json",
+      "sha256": "a125a248a7c203484d2a1632851189742b8bdaa4318e9b04ddaeca41e73edca7",
+      "authorization": "original",
+      "distribution": "internal"
+    }
+  ],
+  "settings": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "characterPackId": "claims-conversation-v1",
+    "cast": [
+      {
+        "characterId": "rae",
+        "name": "Maya",
+        "role": "lead",
+        "voiceProfileId": "af_sarah",
+        "wardrobeLabel": "Customer",
+        "designOrigin": "original",
+        "designAssetId": null
+      },
+      {
+        "characterId": "quinn",
+        "name": "Jordan",
+        "role": "guide",
+        "voiceProfileId": "am_eric",
+        "wardrobeLabel": "Claims",
+        "designOrigin": "original",
+        "designAssetId": null
+      },
+      {
+        "characterId": "narrator",
+        "name": "Guide",
+        "role": "narrator",
+        "voiceProfileId": "af_heart",
+        "wardrobeLabel": "Narrator",
+        "designOrigin": "original",
+        "designAssetId": null
+      }
+    ],
+    "synthesizeSpeech": true,
+    "speech": {
+      "provider": "kokoro_onnx",
+      "roleVoices": [
+        {
+          "speakerId": "rae",
+          "voiceProfileId": "af_sarah",
+          "pace": 1
+        },
+        {
+          "speakerId": "quinn",
+          "voiceProfileId": "am_eric",
+          "pace": 0.98
+        },
+        {
+          "speakerId": "narrator",
+          "voiceProfileId": "af_heart",
+          "pace": 1
+        }
+      ]
+    },
+    "pronunciations": {
+      "Maya": "MY-uh",
+      "DEMO A seventeen": "Demo A seventeen"
+    }
+  },
+  "theme": {
+    "name": "progressive-claims-original-demo",
+    "background": "#F6FAFD",
+    "foreground": "#183B56",
+    "accent": "#0077B3",
+    "fontFamily": "Arial",
+    "radius": 18,
+    "palette": {
+      "primary": "#0077B3",
+      "header": "#0A3360",
+      "highlight": "#8FD8F2",
+      "deep": "#0A3360",
+      "paper": "#FFFFFF",
+      "line": "#C9DDEB",
+      "soft": "#EAF4FA",
+      "muted": "#536B80"
+    }
+  },
+  "demoAssets": [
+    {
+      "clipId": "operator06-demo-0",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 0,
+      "outFrame": 120,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    },
+    {
+      "clipId": "operator06-demo-1",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 120,
+      "outFrame": 240,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 120,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    },
+    {
+      "clipId": "operator06-demo-2",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 240,
+      "outFrame": 360,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 240,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    },
+    {
+      "clipId": "operator06-demo-3",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 360,
+      "outFrame": 480,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 360,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    },
+    {
+      "clipId": "operator06-demo-4",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 480,
+      "outFrame": 600,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 480,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    },
+    {
+      "clipId": "operator06-demo-5",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 600,
+      "outFrame": 720,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 600,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    },
+    {
+      "clipId": "operator06-demo-6",
+      "assetId": "operator06-workspace",
+      "sourcePath": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sourceSha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording",
+      "sourceFps": 10,
+      "sourceFrameCount": 840,
+      "inFrame": 720,
+      "outFrame": 840,
+      "playbackRate": 1,
+      "freezeHoldFrames": 0,
+      "cropKeyframes": [
+        {
+          "frame": 720,
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "callouts": [],
+      "evidenceRefs": [],
+      "distribution": "internal",
+      "approval": "approved",
+      "authentic": true,
+      "sourceKind": "recorded-demo"
+    }
+  ],
+  "evidenceCards": [
+    {
+      "claimId": "claim-identity",
+      "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "evidenceIds": [
+        "ev-identity"
+      ],
+      "sourceTitle": "Event trigger overview"
+    },
+    {
+      "claimId": "claim-channels",
+      "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "evidenceIds": [
+        "ev-channels"
+      ],
+      "sourceTitle": "Publish agents to channels and clients"
+    }
+  ],
+  "evidenceBindings": [
+    {
+      "evidenceId": "ev-identity",
+      "sourceId": "authored-evidence-packet",
+      "claimId": "claim-identity"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceId": "authored-evidence-packet",
+      "claimId": "claim-channels"
+    }
+  ]
+}

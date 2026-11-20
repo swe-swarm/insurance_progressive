@@ -1,0 +1,204 @@
+{
+  "audioCleanup": {
+    "actions": [
+      "speech_dc_highpass",
+      "speech_boundary_fade"
+    ],
+    "after": {
+      "dcOffset": 5.726879907796967e-12,
+      "highFrequencyRatio8k": 0.0018118834759755207,
+      "rmsDbfs": -25.140667752004934,
+      "spectralFlatness": 6.532736525655892e-08
+    },
+    "before": {
+      "dcOffset": 1.1160303074575495e-05,
+      "highFrequencyRatio8k": 0.0018118737562607683,
+      "rmsDbfs": -25.140519213920417,
+      "spectralFlatness": 5.7133168404708385e-08
+    },
+    "mode": "auto",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "auto"
+    }
+  },
+  "audioFile": "public/assets/progressive-guided-rehearsal-05/audio.wav",
+  "audioSha256": "79bf9f742732aa189e2c7a1e350b7447c7328fabc4c9f83d360311e5b1aa74f6",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "auto"
+  },
+  "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+  "durationSeconds": 165.225,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 6.18,
+    "inputLufs": -22.18,
+    "limitedSampleRatio": 0.00115,
+    "maxLimiterReductionDb": 1.31,
+    "outputLufs": -16.0,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "31be65714ab961ca37d88eb9be1ddb2483e82faf1946243fde6e0fb9318f417f",
+  "producer": "scripts/synthesize-audio.py",
+  "producerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 1.116031882896403e-05,
+    "peak": 0.479623407125473,
+    "rms": 0.05533162846249601
+  },
+  "requestedDurationSeconds": 240.0,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 12.9,
+      "index": 0,
+      "sceneId": "title",
+      "startSeconds": 0.25,
+      "text": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify."
+    },
+    {
+      "endSeconds": 42.45,
+      "index": 1,
+      "sceneId": "blocked",
+      "startSeconds": 13.45,
+      "text": "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant."
+    },
+    {
+      "endSeconds": 72.7,
+      "index": 2,
+      "sceneId": "owner",
+      "startSeconds": 43.0,
+      "text": "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable."
+    },
+    {
+      "endSeconds": 103.275,
+      "index": 3,
+      "sceneId": "approval",
+      "startSeconds": 73.25,
+      "text": "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action."
+    },
+    {
+      "endSeconds": 133.7,
+      "index": 4,
+      "sceneId": "duplicate",
+      "startSeconds": 103.825,
+      "text": "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary."
+    },
+    {
+      "endSeconds": 164.725,
+      "index": 5,
+      "sceneId": "decision",
+      "startSeconds": 134.25,
+      "text": "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "\u0279\u02c8id \u00f0\u0259 \u0279\u0259s\u02c8it b\u0259f\u02c8\u0254\u0279 ju \u026aksp\u02c8\u00e6nd \u00f0i \u02c8A\u02a4\u1d4ant. \u00f0\u02cc\u026as \u0261\u02c8Id\u1d7bd, f\u02c8\u026ak\u0283\u1d4an\u0259l p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259h\u02c8\u025c\u0279s\u1d4al \u0261\u02c8\u026avz t\u02c8\u025bkn\u0259k\u1d4al l\u02c8id\u0259\u0279z \u00e6nd t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z w\u02c8\u028cn \u0279\u0259kw\u02c8\u025bst t\u0259 f\u02c8\u0251lO, w\u02c8\u028cn \u0259k\u02c8Wnt\u0259b\u0259l \u02c8On\u0259\u0279 \u00e6nd \u03b8\u0279\u02c8i \u02c8Wtk\u02cc\u028cmz t\u0259 v\u02c8\u025b\u0279\u0259f\u02ccI."
+      ],
+      [
+        "l\u02c8\u025bts \u0279\u0259h\u02c8\u025c\u0279s w\u02c8\u028cn f\u02c8\u026ak\u0283\u1d4an\u0259l s\u02c8\u025c\u0279v\u0259s \u0279\u0259kw\u02c8\u025bst, \u02c8\u025bs \u02c8\u0251\u0279 s\u02cc\u025bv\u0259nt\u02c8in. \u00f0i \u02c8A\u02a4\u1d4ant \u026az \u0279\u02c8\u025bdi t\u028a \u02c8\u028cpd\u02ccAt \u0250n \u0259p\u0279\u02c8uvd \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n. w\u02cci \u0279\u0259m\u02c8uv \u026ats \u0279\u02c8It p\u0259\u0279m\u02c8\u026a\u0283\u0259n \u02cc\u0254n p\u02c8\u025c\u0279p\u0259s. \u00f0i \u026aksp\u02c8\u025bkt\u1d7bd \u0279\u0259z\u02c8\u028clt \u026az z\u02c8\u026a\u0279O \u0279\u02c8Its, w\u026a\u00f0 \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst st\u02c8\u026al \u0259v\u02c8Al\u0259b\u1d4al f\u0254\u0279 \u0279\u0259vj\u02c8u. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft w\u02c8\u0254\u0279nz \u00f0\u00e6t \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z j\u02c8uz \u00f0\u0259 m\u02c8Ak\u0259\u0279z k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz \u00e6nd k\u0259ns\u02c8um k\u02c8Op\u02ccIl\u0259t k\u0279\u02c8\u025bd\u0259ts. \u00f0\u0259 t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279 \u02a7\u02c8\u025bks \u00f0i \u02c8\u00e6k\u02a7\u0259w\u0259l k\u0259n\u02c8\u025bk\u0283\u0259n Id\u02c8\u025bnt\u0259Ti. b\u0259f\u02c8\u0254\u0279 wi m\u02c8uv \u02cc\u0254n, \u0279\u02c8id \u00f0\u0259 f\u02c8\u025c\u0279st \u0279\u0259s\u02c8it \u0259l\u02c8Wd: d\u1d7bn\u02c8Id, z\u02c8\u026a\u0279O \u0279\u02c8Its, \u0279\u0259kw\u02c8\u025bst p\u0279\u0259z\u02c8\u025c\u0279vd.",
+        "\u00f0\u02cc\u026as \u026az \u0250 p\u0279\u0259p\u02c8Ozd t\u02c8\u025bst, n\u02cc\u0251t \u0250 \u0279\u0259z\u02c8\u028clt f\u0279\u028cm p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz t\u02c8\u025bn\u0259nt."
+      ],
+      [
+        "\u02a4\u02c8\u0254\u0279d\u1d4an \u026az \u02ccW\u0259\u0279 f\u02c8\u026ak\u0283\u1d4an\u0259l s\u02c8\u025c\u0279v\u0259s \u02c8On\u0259\u0279 f\u0254\u0279 \u00f0\u026as \u0279\u0259h\u02c8\u025c\u0279s\u1d4al. \u00f0i \u026aks\u02c8\u025bp\u0283\u0259n p\u02c8\u00e6k\u0259t s\u02c8\u025bz: \u0279\u0259kw\u02c8\u025bst \u02c8\u025bs \u02c8\u0251\u0279 s\u02cc\u025bv\u0259nt\u02c8in, \u02c8\u00e6k\u0283\u0259n \u02c8\u028cpd\u02ccAt \u0279\u02c8\u025bk\u0259\u0279d, \u0279\u0259z\u02c8\u028clt p\u0259\u0279m\u02c8\u026a\u0283\u0259n d\u1d7bn\u02c8Id, s\u02c8Af st\u02c8At \u02cc\u028cn\u02a7\u02c8An\u02a4d. \u02a4\u02c8\u0254\u0279d\u1d4an \u0279\u0259s\u02c8ivz \u00f0\u0259 p\u02c8\u00e6k\u0259t w\u026a\u00f0 \u00f0\u0259 n\u02c8\u025bkst d\u0259s\u02c8\u026a\u0292\u1d4an \u0259t\u02c8\u00e6\u02a7t. k\u02c8Op\u02ccIl\u0259t st\u02c8udiO k\u00e6n d\u0259l\u02c8\u026av\u0259\u0279 \u03b8\u0279u t\u02c8imz \u00e6nd \u02c8\u028c\u00f0\u0259\u0279 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd \u02a7\u02c8\u00e6n\u1d4alz. w\u02cci p\u0279\u0259p\u02c8Oz t\u02c8imz f\u0254\u0279 \u00f0\u026as \u02c8\u025bks\u0259\u0279s\u02ccIz, b\u02cc\u028ct \u00f0\u0259 \u02a7\u02c8\u00e6n\u1d4al \u0259l\u02c8On d\u02c8\u028cz n\u02cc\u0251t \u0259s\u02c8In \u0259k\u02ccWnt\u0259b\u02c8\u026al\u0259Ti. \u02a4\u02c8\u0254\u0279d\u1d4an m\u02c8\u028cst \u0259kn\u02c8\u0251l\u0259\u02a4 \u02c8On\u0259\u0279\u0283\u02cc\u026ap \u0254\u0279 p\u02c8\u00e6s \u026at t\u0259 \u00f0\u0259 n\u02c8Amd b\u02c8\u00e6k\u02cc\u028cp.",
+        "p\u02c8\u0254z h\u02c8\u026a\u0279 \u00e6nd \u02c8\u00e6sk \u00f0\u0259 \u0279\u02c8um h\u02ccu \u02c8Onz \u00f0\u0259 w\u02c8\u025c\u0279k \u026af \u02a4\u02c8\u0254\u0279d\u1d4an \u026az \u02cc\u028cn\u0259v\u02c8Al\u0259b\u1d4al."
+      ],
+      [
+        "n\u02c8W s\u02c8\u025bp\u0259\u0279\u02ccAt t\u02c8u d\u0259s\u02c8\u026a\u0292\u1d4anz. \u0250 s\u02c8\u025c\u0279v\u0259s \u02c8On\u0259\u0279 m\u02c8A \u0259p\u0279\u02c8uv \u0250 p\u0259\u0279t\u02c8\u026akj\u0259l\u0259\u0279 \u0279it\u0279\u02c8I. \u0250 t\u02c8\u025bn\u0259nt \u0259dm\u02c8\u026an\u0259st\u0279\u02ccAT\u0259\u0279 m\u02c8A \u0279\u0259st\u02c8\u0254\u0279 \u0250n \u02c8\u0254\u03b8\u0259\u0279\u02ccIzd k\u0259n\u02c8\u025bk\u0283\u0259n. \u00f0i \u02c8A\u02a4\u1d4ant d\u02c8\u028cz n\u02c8i\u00f0\u0259\u0279 f\u0254\u0279 \u026ats\u02c8\u025blf. m\u02c8Ik\u0279\u0259s\u02cc\u0251fts l\u02ccIv\u02c8A\u02a4\u1d4ant h\u02c8\u00e6nd\u0254f \u0261\u02c8Id\u0259ns d\u0259sk\u0279\u02c8Ibz \u0250n \u026an\u0261\u02c8A\u02a4m\u1d4anth\u02cc\u028cb \u02cc\u026ant\u0259\u0261\u0279\u02c8A\u0283\u0259n \u00f0\u00e6t k\u02c8\u025b\u0279iz k\u02cc\u0251nv\u0259\u0279s\u02c8A\u0283\u0259n k\u02c8\u0251nt\u025bkst; \u026at \u026az n\u02cc\u0251t \u02cc\u0254T\u0259m\u02c8\u00e6T\u026ak p\u0259\u0279m\u02c8\u026a\u0283\u0259n \u0279\u0259p\u02c8\u025b\u0279. \u026an \u02ccW\u0259\u0279 t\u02c8\u025bst, \u02a4\u02c8\u0254\u0279d\u1d4an \u0259p\u0279\u02c8uvz \u00f0i \u02cc\u028cn\u02a7\u02c8An\u02a4d \u0279\u0259kw\u02c8\u025bst \u02c8\u00e6ft\u0259\u0279 \u00f0\u0259 k\u0259n\u02c8\u025bk\u0283\u0259n \u026az \u0279\u0259st\u02c8\u0254\u0279d. \u0250 \u02a7\u02c8An\u02a4d p\u02c8Al\u02ccOd \u0279\u0259t\u02c8\u025c\u0279nz f\u0254\u0279 \u0250 n\u02c8u \u0279\u0259vj\u02c8u.",
+        "\u0279\u02c8id \u00f0i \u0259p\u0279\u02c8uv\u1d4al b\u02c8\u00e6k \u0259\u0261\u02c8\u025bnst \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst Id\u02c8\u025bnt\u0259f\u02ccI\u0259\u0279 \u00e6nd v\u02c8\u025c\u0279\u0292\u0259n b\u0259f\u02c8\u0254\u0279 \u0259l\u02c8W\u026a\u014b \u00f0i \u02c8\u00e6k\u0283\u0259n."
+      ],
+      [
+        "\u00f0i \u0259p\u0279\u02c8uvd \u0279it\u0279\u02c8I k\u0279i\u02c8Ats w\u02c8\u028cn \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u0279\u0259z\u02c8\u028clt \u00e6nd \u0279\u0259s\u02c8it \u0250 s\u02c8i k\u02c8A s\u02cc\u025bv\u0259nt\u02c8in. s\u02c8\u025bnd \u00f0\u0259 s\u02c8Am \u0279\u0259kw\u02c8\u025bst \u0259\u0261\u02c8\u025bn. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd k\u02c8\u0251nt\u0279\u02cc\u00e6kt \u0279\u0259t\u02c8\u025c\u0279nz \u00f0\u00e6t \u026a\u0261z\u02c8\u026ast\u026a\u014b \u0279\u0259s\u02c8it \u00e6nd k\u02c8ips \u00f0\u0259 \u0279\u02c8It k\u02c8Wnt \u00e6t w\u02c8\u028cn. \u03b8\u0279\u02c8i l\u02c8\u0251\u0279\u02a4 \u02c8Wtk\u02cc\u028cmz \u02cc\u0254n \u00f0\u0259 sk\u0279\u02c8in t\u02c8\u025bl \u00f0\u0259 st\u02c8\u0254\u0279i: d\u1d7bn\u02c8Id m\u02c8inz z\u02c8\u026a\u0279O, \u0259p\u0279\u02c8uvd m\u02c8inz w\u02c8\u028cn, d\u02c8upl\u0259k\u0259t st\u02c8\u026al m\u02c8inz w\u02c8\u028cn. \u00f0\u02cciz \u0251\u0279 s\u026an\u03b8\u02c8\u025bT\u026ak \u0259ks\u02c8\u025bpt\u1d4ans k\u0279It\u02c8\u026a\u0279i\u0259, n\u02cc\u0251t \u0250 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd p\u0279\u02c8\u0251d\u02cc\u028ckt \u0261\u02cc\u025b\u0279\u0259nt\u02c8i. t\u02c8\u025bst \u00f0i \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259nz b\u0259h\u02c8Avj\u0259\u0279 \u00e6nd \u00f0i \u02cc\u026ant\u0259\u0261\u0279\u02c8A\u0283\u0259n t\u0259\u0261\u02c8\u025b\u00f0\u0259\u0279.",
+        "\u02cc\u026af \u00f0\u0259 s\u02c8\u025bk\u0259nd kl\u02c8\u026ak k\u0279i\u02c8Ats \u0259n\u02c8\u028c\u00f0\u0259\u0279 \u0279\u02c8\u025bk\u0259\u0279d, st\u02c8\u0251p \u00f0\u0259 p\u02c8Il\u0259t \u00e6nd \u0279\u0259p\u02c8\u025b\u0279 \u00f0\u02c8\u00e6t b\u02c8Wnd\u0259\u0279i."
+      ],
+      [
+        "f\u02c8\u026an\u0259\u0283 w\u026a\u00f0 \u0250 \u0279\u02c8idb\u00e6k, n\u02cc\u0251t \u0250 k\u02c8\u0251nf\u0259d\u1d4ans sk\u02c8\u0254\u0279. \u02c8\u00e6sk \u0259n\u02c8\u028c\u00f0\u0259\u0279 \u02c8\u0251p\u0259\u0279\u02ccAT\u0259\u0279 t\u0259 t\u0279\u02c8As \u00f0\u0259 bl\u02c8\u0251kt \u0259t\u02c8\u025bmpt, \u02a4\u02c8\u0254\u0279d\u1d4anz d\u0259s\u02c8\u026a\u0292\u1d4an, \u00f0i \u0259p\u0279\u02c8uvd \u0279it\u0279\u02c8I \u00e6nd \u00f0\u0259 f\u02c8In\u1d4al \u0279\u0259s\u02c8it. \u0279\u02c8\u025bk\u0259\u0279d \u0279\u0259k\u02c8\u028cv\u0259\u0279i t\u02c8Im \u00e6nd hj\u02c8um\u0259n \u02c8\u025bf\u0259\u0279t \u00e6z p\u0279\u0259p\u02c8Ozd p\u02c8Il\u0259t m\u02c8\u025b\u0292\u0259\u0279z. t\u02c8imz d\u0259l\u02c8\u026av\u0259\u0279i, \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02c8\u00e6k\u0283\u0259nz \u00e6nd hj\u02c8um\u0259n h\u02c8\u00e6nd\u0254f \u02c8i\u02a7 n\u02c8id \u0250n \u026akspl\u02c8\u026as\u0259t \u02c8On\u0259\u0279 \u00e6nd \u0250 t\u02c8\u025bst\u1d7bd k\u02c8\u0251nt\u0279\u02cc\u00e6kt. \u0250 l\u02c8\u026am\u0259T\u1d7bd p\u02c8Il\u0259t \u026az \u0279\u02c8\u025bdi \u02c8Onli w\u02cc\u025bn \u0250 n\u02c8u \u02c8\u0251p\u0259\u0279\u02ccAT\u0259\u0279 k\u00e6n \u026akspl\u02c8An \u00f0\u0259 s\u02c8Af st\u02c8At \u00e6nd \u0279\u02ccip\u0279\u0259d\u02c8us \u00f0\u0259 \u0279\u0259k\u02c8\u028cv\u0259\u0279i.",
+        "\u02cc\u026af \u02c8On\u0259\u0279\u0283\u02cc\u026ap, \u0259p\u0279\u02c8uv\u1d4al \u0254\u0279 d\u02c8upl\u0259k\u0259t h\u02c8\u00e6nd\u1d4al\u026a\u014b \u026az \u02cc\u028cnkl\u02c8\u026a\u0279, \u0279\u0259v\u02c8Iz \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO b\u0259f\u02c8\u0254\u0279 \u026aksp\u02c8\u00e6n\u0283\u0259n."
+      ]
+    ],
+    "phonemesSha256": "954ebc77558d46b914231219ae56688bf5e6030f406abe27e3d704be0bf06570",
+    "phonemizer": "misaki",
+    "profileId": "am_eric",
+    "recipe": [
+      {
+        "voiceId": "am_eric",
+        "weight": 1.0
+      }
+    ],
+    "speed": 0.88,
+    "spokenSegments": [
+      "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+      "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.",
+      "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.",
+      "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.",
+      "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.",
+      "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion."
+    ],
+    "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_eric",
+    "kind": "stock",
+    "language": "a",
+    "name": "Eric (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 0.88
+  }
+}

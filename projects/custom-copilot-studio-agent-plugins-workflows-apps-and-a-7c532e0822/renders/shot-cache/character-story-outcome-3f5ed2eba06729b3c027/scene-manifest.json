@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "3f5ed2eba06729b3c027fe0e092a7e8f70e65b1e0d09682334d5485f34fde872",
+  "sceneId": "character-story-outcome",
+  "startFrame": 0,
+  "durationFrames": 406,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-apps-preview",
+    "ev-autonomous",
+    "ev-connectors",
+    "ev-flows",
+    "ev-hitl",
+    "ev-prog-claims",
+    "ev-prog-products",
+    "ev-publish",
+    "ev-what"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Proposed decision, not a claim of achieved results.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "7c8fb902ce8cd1f0ba5c09fddecc6f16295c348b4abb0d748c7ddee239f147ef"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "e39c2eb7d3eaaa996fdb129c9d0cea0063affd9e3c1762981efc6f937174e1ff"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "beeb7c3e47b0476aa73d637fcd57097c2ab149f54329cb3706e4aabc0dc26d69"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "69db1fb142c6c0a7ebee8f7036bd0627b4cb4deea75bb13d8fb8ceb15029f034"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "252d29f49e250a59f51c690098463ee88d20386569303c889ebc84cfd9126fa6"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "a7030ddfe7b15403385b6862149c27e363d6950bf9dadcdcc8e4141be539c1a0"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "fb098e92ad0074d8de5ed31b8a5347309a75731ff405ca98f8aed9059d0c3e65"
+    }
+  ]
+}

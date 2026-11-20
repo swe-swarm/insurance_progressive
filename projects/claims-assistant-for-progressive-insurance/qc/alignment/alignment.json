@@ -1,0 +1,940 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "generatedAt": "2026-11-20T03:47:21.875Z",
+  "source": "release",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "domainDigest": "7e579784d754233c34d2d248341ecc54bdbe1ff5c36ee11e36dee33217022c66",
+  "declaredDistribution": "external",
+  "derivedDistribution": "external",
+  "effectiveDistribution": "external",
+  "model": {
+    "id": "a2swe-sentence-embedding",
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384
+  },
+  "profiles": {
+    "path": "library/assets/alignment/audience-profiles.json",
+    "digest": "cb096e2fb4d0569fce00b636ad65ff5a443f1213c60793605f6fa171d354933b"
+  },
+  "thresholds": {
+    "weakGrounding": 0.45,
+    "leakSimilarity": 0.6,
+    "leakMargin": 0.08,
+    "visualAligned": 0.45,
+    "visualWeak": 0.3,
+    "lowRelevance": 0.18
+  },
+  "sources": [
+    {
+      "sourceId": "src-auto-process",
+      "title": "Auto Insurance Claims Process",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-guided-photo",
+      "title": "Guided Photo",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-repair-estimates",
+      "title": "Car Repair Estimates FAQ",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-total-loss",
+      "title": "Total Loss Claims",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-youtube-guided-photo",
+      "title": "What to do after your Guided Photo car repair estimate (metadata only)",
+      "host": "www.youtube.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-rfi",
+      "title": "Request information from human review in agent flows",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-approvals",
+      "title": "Create and test an approval workflow with Power Automate",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-adv-approvals",
+      "title": "Multistage and AI approvals in agent flows (preview)",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-color",
+      "title": "Brand.Progressive | Color",
+      "host": "design.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-voice",
+      "title": "Brand.Progressive | Brand Voice",
+      "host": "design.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-purpose",
+      "title": "Our Purpose",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    }
+  ],
+  "audiences": {
+    "internal": {
+      "audience": "internal",
+      "label": "Internal: account team and leadership",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "stage-1-report: weakly grounded sentence (0.386): \"Meet DEMO-A17, a fictional auto claim.\"",
+        "stage-1-report: weakly grounded sentence (0.126): \"Maya reports it.\"",
+        "stage-1-report: weakly grounded sentence (0.382): \"Our demonstration starts there.\"",
+        "stage-1-report: weakly grounded sentence (0.238): \"The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions.\"",
+        "stage-1-report: weakly grounded sentence (0.32): \"This workspace is original, synthetic and not Progressive product UI.\"",
+        "stage-2-assign: weakly grounded sentence (0.171): \"Next, the case needs a named owner.\"",
+        "stage-2-assign: weakly grounded sentence (0.232): \"Jordan, a fictional claims representative, is assigned and accepts.\"",
+        "stage-2-assign: weakly grounded sentence (0.314): \"Here that is a proposed pattern, not a Progressive deployment.\"",
+        "stage-3-evidence: weakly grounded sentence (0.333): \"Maya shares photos.\"",
+        "stage-3-evidence: weakly grounded sentence (0.208): \"The assistant lists what arrived and what is missing, then asks Maya for it.\"",
+        "stage-3-evidence: weakly grounded sentence (0.154): \"It does not judge damage.\"",
+        "stage-4-routes: weakly grounded sentence (0.103): \"Jordan inspects and talks through routes.\"",
+        "stage-4-routes: weakly grounded sentence (0.245): \"In this story, Maya follows the repair path.\"",
+        "stage-5-authorize: weakly grounded sentence (0.397): \"Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars.\"",
+        "stage-5-authorize: weakly grounded sentence (0.403): \"The approval names that version.\"",
+        "stage-5-authorize: weakly grounded sentence (0.169): \"A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing.\"",
+        "stage-6-supplement: weakly grounded sentence (0.218): \"A nine hundred dollar supplement creates version two at fifty one hundred dollars.\"",
+        "stage-6-supplement: weakly grounded sentence (0.442): \"The version one approval does not carry over, so the work pauses.\"",
+        "stage-7-close: weakly grounded sentence (0.215): \"We close with receipts for every action.\"",
+        "stage-7-close: weakly grounded sentence (0.241): \"Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case.\"",
+        "stage-7-close: weakly grounded sentence (0.18): \"Baselines and targets are still to be agreed, and there is no savings forecast.\"",
+        "stage-7-close: weakly grounded sentence (0.26): \"Decision for owners: name engineering and administration owners and agree one validation gate.\""
+      ],
+      "eligibleEvidence": 14,
+      "totalEvidence": 14,
+      "leadClaim": "claim-multistage",
+      "recommendedOrder": [
+        "stage-7-close",
+        "stage-5-authorize",
+        "stage-4-routes",
+        "stage-2-assign",
+        "stage-6-supplement",
+        "stage-1-report",
+        "stage-3-evidence"
+      ],
+      "sections": [
+        {
+          "sectionId": "stage-7-close",
+          "title": "Stage 7 — Close with receipts and pilot measures",
+          "relevance": 0.391,
+          "intent": "engagement-progress",
+          "grounding": 0.317,
+          "decision": 0.519,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.594,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "We close with receipts for every action.",
+              "grounding": 0.215
+            },
+            {
+              "text": "Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case.",
+              "grounding": 0.241
+            },
+            {
+              "text": "Baselines and targets are still to be agreed, and there is no savings forecast.",
+              "grounding": 0.18
+            },
+            {
+              "text": "Decision for owners: name engineering and administration owners and agree one validation gate.",
+              "grounding": 0.26
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-5-authorize",
+          "title": "Stage 5 — Authorize a specific packet version",
+          "relevance": 0.34,
+          "intent": "accountability",
+          "grounding": 0.48,
+          "decision": 0.244,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.53,
+          "rank": 2,
+          "weakSentences": [
+            {
+              "text": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars.",
+              "grounding": 0.397
+            },
+            {
+              "text": "The approval names that version.",
+              "grounding": 0.403
+            },
+            {
+              "text": "A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing.",
+              "grounding": 0.169
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-4-routes",
+          "title": "Stage 4 — Inspect and discuss routes",
+          "relevance": 0.283,
+          "intent": "engagement-progress",
+          "grounding": 0.523,
+          "decision": 0.239,
+          "eligibleClaims": 3,
+          "claims": 3,
+          "leakage": 0,
+          "score": 0.511,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "Jordan inspects and talks through routes.",
+              "grounding": 0.103
+            },
+            {
+              "text": "In this story, Maya follows the repair path.",
+              "grounding": 0.245
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-2-assign",
+          "title": "Stage 2 — Assign an accountable representative",
+          "relevance": 0.359,
+          "intent": "decision",
+          "grounding": 0.395,
+          "decision": 0.282,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.505,
+          "rank": 4,
+          "weakSentences": [
+            {
+              "text": "Next, the case needs a named owner.",
+              "grounding": 0.171
+            },
+            {
+              "text": "Jordan, a fictional claims representative, is assigned and accepts.",
+              "grounding": 0.232
+            },
+            {
+              "text": "Here that is a proposed pattern, not a Progressive deployment.",
+              "grounding": 0.314
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-6-supplement",
+          "title": "Stage 6 — Pause and review the supplement",
+          "relevance": 0.257,
+          "intent": "platform-strategy",
+          "grounding": 0.57,
+          "decision": 0.175,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.492,
+          "rank": 5,
+          "weakSentences": [
+            {
+              "text": "A nine hundred dollar supplement creates version two at fifty one hundred dollars.",
+              "grounding": 0.218
+            },
+            {
+              "text": "The version one approval does not carry over, so the work pauses.",
+              "grounding": 0.442
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-1-report",
+          "title": "Stage 1 — Report the claim",
+          "relevance": 0.366,
+          "intent": "engagement-progress",
+          "grounding": 0.367,
+          "decision": 0.241,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.47,
+          "rank": 6,
+          "weakSentences": [
+            {
+              "text": "Meet DEMO-A17, a fictional auto claim.",
+              "grounding": 0.386
+            },
+            {
+              "text": "Maya reports it.",
+              "grounding": 0.126
+            },
+            {
+              "text": "Our demonstration starts there.",
+              "grounding": 0.382
+            },
+            {
+              "text": "The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions.",
+              "grounding": 0.238
+            },
+            {
+              "text": "This workspace is original, synthetic and not Progressive product UI.",
+              "grounding": 0.32
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-3-evidence",
+          "title": "Stage 3 — Gather evidence",
+          "relevance": 0.269,
+          "intent": "decision",
+          "grounding": 0.475,
+          "decision": 0.171,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.434,
+          "rank": 7,
+          "weakSentences": [
+            {
+              "text": "Maya shares photos.",
+              "grounding": 0.333
+            },
+            {
+              "text": "The assistant lists what arrived and what is missing, then asks Maya for it.",
+              "grounding": 0.208
+            },
+            {
+              "text": "It does not judge damage.",
+              "grounding": 0.154
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "claim-multistage",
+          "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+          "eligible": true,
+          "relevance": 0.358,
+          "intent": "decision",
+          "support": 0.766,
+          "decision": 0.327,
+          "score": 0.649,
+          "rank": 1
+        },
+        {
+          "claimId": "claim-schedule",
+          "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+          "eligible": true,
+          "relevance": 0.314,
+          "intent": "accountability",
+          "support": 0.576,
+          "decision": 0.222,
+          "score": 0.549,
+          "rank": 2
+        },
+        {
+          "claimId": "claim-report",
+          "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+          "eligible": true,
+          "relevance": 0.26,
+          "intent": "accountability",
+          "support": 0.668,
+          "decision": 0.139,
+          "score": 0.476,
+          "rank": 3
+        },
+        {
+          "claimId": "claim-supplement",
+          "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+          "eligible": true,
+          "relevance": 0.271,
+          "intent": "decision",
+          "support": 0.555,
+          "decision": 0.155,
+          "score": 0.466,
+          "rank": 4
+        },
+        {
+          "claimId": "claim-route",
+          "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+          "eligible": true,
+          "relevance": 0.212,
+          "intent": "platform-strategy",
+          "support": 0.619,
+          "decision": 0.212,
+          "score": 0.456,
+          "rank": 5
+        },
+        {
+          "claimId": "claim-approvals",
+          "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+          "eligible": true,
+          "relevance": 0.239,
+          "intent": "accountability",
+          "support": 0.521,
+          "decision": 0.213,
+          "score": 0.437,
+          "rank": 6
+        },
+        {
+          "claimId": "claim-brand",
+          "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+          "eligible": true,
+          "relevance": 0.294,
+          "intent": "platform-strategy",
+          "support": 0.392,
+          "decision": 0.181,
+          "score": 0.401,
+          "rank": 7
+        },
+        {
+          "claimId": "claim-rfi",
+          "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+          "eligible": true,
+          "relevance": 0.2,
+          "intent": "governance",
+          "support": 0.491,
+          "decision": 0.249,
+          "score": 0.394,
+          "rank": 8
+        },
+        {
+          "claimId": "claim-purpose",
+          "text": "Progressive states a purpose of helping people move forward and live fully.",
+          "eligible": true,
+          "relevance": 0.218,
+          "intent": "account-risk",
+          "support": 0.547,
+          "decision": 0.076,
+          "score": 0.387,
+          "rank": 9
+        },
+        {
+          "claimId": "claim-yt",
+          "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+          "eligible": true,
+          "relevance": 0.276,
+          "intent": "accountability",
+          "support": 0.418,
+          "decision": 0.117,
+          "score": 0.374,
+          "rank": 10
+        },
+        {
+          "claimId": "claim-total-loss",
+          "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+          "eligible": true,
+          "relevance": 0.155,
+          "intent": "platform-strategy",
+          "support": 0.7,
+          "decision": 0.066,
+          "score": 0.355,
+          "rank": 11
+        },
+        {
+          "claimId": "claim-photo",
+          "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+          "eligible": true,
+          "relevance": 0.154,
+          "intent": "engagement-progress",
+          "support": 0.725,
+          "decision": 0.099,
+          "score": 0.354,
+          "rank": 12
+        },
+        {
+          "claimId": "claim-pct",
+          "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+          "eligible": true,
+          "relevance": 0.108,
+          "intent": "market-position",
+          "support": 0.527,
+          "decision": 0.018,
+          "score": 0.264,
+          "rank": 13
+        }
+      ],
+      "leakage": []
+    },
+    "external": {
+      "audience": "external",
+      "label": "External: customer and partner executives",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "stage-1-report: weakly grounded sentence (0.386): \"Meet DEMO-A17, a fictional auto claim.\"",
+        "stage-1-report: weakly grounded sentence (0.126): \"Maya reports it.\"",
+        "stage-1-report: weakly grounded sentence (0.382): \"Our demonstration starts there.\"",
+        "stage-1-report: weakly grounded sentence (0.238): \"The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions.\"",
+        "stage-1-report: weakly grounded sentence (0.32): \"This workspace is original, synthetic and not Progressive product UI.\"",
+        "stage-2-assign: weakly grounded sentence (0.171): \"Next, the case needs a named owner.\"",
+        "stage-2-assign: weakly grounded sentence (0.232): \"Jordan, a fictional claims representative, is assigned and accepts.\"",
+        "stage-2-assign: weakly grounded sentence (0.314): \"Here that is a proposed pattern, not a Progressive deployment.\"",
+        "stage-3-evidence: weakly grounded sentence (0.333): \"Maya shares photos.\"",
+        "stage-3-evidence: weakly grounded sentence (0.208): \"The assistant lists what arrived and what is missing, then asks Maya for it.\"",
+        "stage-3-evidence: weakly grounded sentence (0.154): \"It does not judge damage.\"",
+        "stage-4-routes: weakly grounded sentence (0.103): \"Jordan inspects and talks through routes.\"",
+        "stage-4-routes: weakly grounded sentence (0.245): \"In this story, Maya follows the repair path.\"",
+        "stage-5-authorize: weakly grounded sentence (0.397): \"Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars.\"",
+        "stage-5-authorize: weakly grounded sentence (0.403): \"The approval names that version.\"",
+        "stage-5-authorize: weakly grounded sentence (0.169): \"A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing.\"",
+        "stage-6-supplement: weakly grounded sentence (0.218): \"A nine hundred dollar supplement creates version two at fifty one hundred dollars.\"",
+        "stage-6-supplement: weakly grounded sentence (0.442): \"The version one approval does not carry over, so the work pauses.\"",
+        "stage-7-close: weakly grounded sentence (0.215): \"We close with receipts for every action.\"",
+        "stage-7-close: weakly grounded sentence (0.241): \"Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case.\"",
+        "stage-7-close: weakly grounded sentence (0.18): \"Baselines and targets are still to be agreed, and there is no savings forecast.\"",
+        "stage-7-close: weakly grounded sentence (0.26): \"Decision for owners: name engineering and administration owners and agree one validation gate.\""
+      ],
+      "eligibleEvidence": 14,
+      "totalEvidence": 14,
+      "leadClaim": "claim-multistage",
+      "recommendedOrder": [
+        "stage-7-close",
+        "stage-4-routes",
+        "stage-2-assign",
+        "stage-5-authorize",
+        "stage-6-supplement",
+        "stage-3-evidence",
+        "stage-1-report"
+      ],
+      "sections": [
+        {
+          "sectionId": "stage-7-close",
+          "title": "Stage 7 — Close with receipts and pilot measures",
+          "relevance": 0.47,
+          "intent": "progress",
+          "grounding": 0.317,
+          "decision": 0.519,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.657,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "We close with receipts for every action.",
+              "grounding": 0.215
+            },
+            {
+              "text": "Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case.",
+              "grounding": 0.241
+            },
+            {
+              "text": "Baselines and targets are still to be agreed, and there is no savings forecast.",
+              "grounding": 0.18
+            },
+            {
+              "text": "Decision for owners: name engineering and administration owners and agree one validation gate.",
+              "grounding": 0.26
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-4-routes",
+          "title": "Stage 4 — Inspect and discuss routes",
+          "relevance": 0.419,
+          "intent": "joint-actions",
+          "grounding": 0.523,
+          "decision": 0.239,
+          "eligibleClaims": 3,
+          "claims": 3,
+          "leakage": 0,
+          "score": 0.62,
+          "rank": 2,
+          "weakSentences": [
+            {
+              "text": "Jordan inspects and talks through routes.",
+              "grounding": 0.103
+            },
+            {
+              "text": "In this story, Maya follows the repair path.",
+              "grounding": 0.245
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-2-assign",
+          "title": "Stage 2 — Assign an accountable representative",
+          "relevance": 0.398,
+          "intent": "joint-actions",
+          "grounding": 0.395,
+          "decision": 0.282,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.536,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "Next, the case needs a named owner.",
+              "grounding": 0.171
+            },
+            {
+              "text": "Jordan, a fictional claims representative, is assigned and accepts.",
+              "grounding": 0.232
+            },
+            {
+              "text": "Here that is a proposed pattern, not a Progressive deployment.",
+              "grounding": 0.314
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-5-authorize",
+          "title": "Stage 5 — Authorize a specific packet version",
+          "relevance": 0.344,
+          "intent": "joint-actions",
+          "grounding": 0.48,
+          "decision": 0.244,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.533,
+          "rank": 4,
+          "weakSentences": [
+            {
+              "text": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars.",
+              "grounding": 0.397
+            },
+            {
+              "text": "The approval names that version.",
+              "grounding": 0.403
+            },
+            {
+              "text": "A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing.",
+              "grounding": 0.169
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-6-supplement",
+          "title": "Stage 6 — Pause and review the supplement",
+          "relevance": 0.266,
+          "intent": "progress",
+          "grounding": 0.57,
+          "decision": 0.175,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.499,
+          "rank": 5,
+          "weakSentences": [
+            {
+              "text": "A nine hundred dollar supplement creates version two at fifty one hundred dollars.",
+              "grounding": 0.218
+            },
+            {
+              "text": "The version one approval does not carry over, so the work pauses.",
+              "grounding": 0.442
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-3-evidence",
+          "title": "Stage 3 — Gather evidence",
+          "relevance": 0.24,
+          "intent": "joint-actions",
+          "grounding": 0.475,
+          "decision": 0.171,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.41,
+          "rank": 6,
+          "weakSentences": [
+            {
+              "text": "Maya shares photos.",
+              "grounding": 0.333
+            },
+            {
+              "text": "The assistant lists what arrived and what is missing, then asks Maya for it.",
+              "grounding": 0.208
+            },
+            {
+              "text": "It does not judge damage.",
+              "grounding": 0.154
+            }
+          ]
+        },
+        {
+          "sectionId": "stage-1-report",
+          "title": "Stage 1 — Report the claim",
+          "relevance": 0.21,
+          "intent": "joint-actions",
+          "grounding": 0.367,
+          "decision": 0.241,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.345,
+          "rank": 7,
+          "weakSentences": [
+            {
+              "text": "Meet DEMO-A17, a fictional auto claim.",
+              "grounding": 0.386
+            },
+            {
+              "text": "Maya reports it.",
+              "grounding": 0.126
+            },
+            {
+              "text": "Our demonstration starts there.",
+              "grounding": 0.382
+            },
+            {
+              "text": "The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions.",
+              "grounding": 0.238
+            },
+            {
+              "text": "This workspace is original, synthetic and not Progressive product UI.",
+              "grounding": 0.32
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "claim-multistage",
+          "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+          "eligible": true,
+          "relevance": 0.312,
+          "intent": "joint-actions",
+          "support": 0.766,
+          "decision": 0.327,
+          "score": 0.603,
+          "rank": 1
+        },
+        {
+          "claimId": "claim-route",
+          "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+          "eligible": true,
+          "relevance": 0.342,
+          "intent": "joint-actions",
+          "support": 0.619,
+          "decision": 0.212,
+          "score": 0.587,
+          "rank": 2
+        },
+        {
+          "claimId": "claim-schedule",
+          "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+          "eligible": true,
+          "relevance": 0.336,
+          "intent": "joint-actions",
+          "support": 0.576,
+          "decision": 0.222,
+          "score": 0.57,
+          "rank": 3
+        },
+        {
+          "claimId": "claim-report",
+          "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+          "eligible": true,
+          "relevance": 0.251,
+          "intent": "progress",
+          "support": 0.668,
+          "decision": 0.139,
+          "score": 0.467,
+          "rank": 4
+        },
+        {
+          "claimId": "claim-supplement",
+          "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+          "eligible": true,
+          "relevance": 0.241,
+          "intent": "risk-mitigation",
+          "support": 0.555,
+          "decision": 0.155,
+          "score": 0.436,
+          "rank": 5
+        },
+        {
+          "claimId": "claim-brand",
+          "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+          "eligible": true,
+          "relevance": 0.325,
+          "intent": "progress",
+          "support": 0.392,
+          "decision": 0.181,
+          "score": 0.433,
+          "rank": 6
+        },
+        {
+          "claimId": "claim-photo",
+          "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+          "eligible": true,
+          "relevance": 0.202,
+          "intent": "progress",
+          "support": 0.725,
+          "decision": 0.099,
+          "score": 0.402,
+          "rank": 7
+        },
+        {
+          "claimId": "claim-purpose",
+          "text": "Progressive states a purpose of helping people move forward and live fully.",
+          "eligible": true,
+          "relevance": 0.224,
+          "intent": "progress",
+          "support": 0.547,
+          "decision": 0.076,
+          "score": 0.392,
+          "rank": 8
+        },
+        {
+          "claimId": "claim-total-loss",
+          "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+          "eligible": true,
+          "relevance": 0.192,
+          "intent": "risk-mitigation",
+          "support": 0.7,
+          "decision": 0.066,
+          "score": 0.392,
+          "rank": 9
+        },
+        {
+          "claimId": "claim-approvals",
+          "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+          "eligible": true,
+          "relevance": 0.191,
+          "intent": "joint-actions",
+          "support": 0.521,
+          "decision": 0.213,
+          "score": 0.389,
+          "rank": 10
+        },
+        {
+          "claimId": "claim-rfi",
+          "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+          "eligible": true,
+          "relevance": 0.187,
+          "intent": "joint-actions",
+          "support": 0.491,
+          "decision": 0.249,
+          "score": 0.381,
+          "rank": 11
+        },
+        {
+          "claimId": "claim-yt",
+          "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+          "eligible": true,
+          "relevance": 0.189,
+          "intent": "joint-actions",
+          "support": 0.418,
+          "decision": 0.117,
+          "score": 0.286,
+          "rank": 12
+        },
+        {
+          "claimId": "claim-pct",
+          "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+          "eligible": true,
+          "relevance": 0.125,
+          "intent": "outcomes",
+          "support": 0.527,
+          "decision": 0.018,
+          "score": 0.281,
+          "rank": 13
+        }
+      ],
+      "leakage": []
+    }
+  },
+  "audiovisual": {
+    "status": "measured",
+    "meanSimilarity": 0.528,
+    "scenes": [
+      {
+        "sceneId": "title",
+        "kind": "title",
+        "visual": null,
+        "similarity": 0.511,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-1-report",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.563,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-2-assign",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.552,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-3-evidence",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.482,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-4-routes",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.468,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-5-authorize",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.5,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-6-supplement",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.567,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.581,
+        "status": "aligned"
+      }
+    ]
+  }
+}

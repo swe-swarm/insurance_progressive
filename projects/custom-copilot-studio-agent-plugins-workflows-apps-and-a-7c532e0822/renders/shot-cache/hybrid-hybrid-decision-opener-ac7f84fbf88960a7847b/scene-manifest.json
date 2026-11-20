@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "ac7f84fbf88960a7847bbe0140481cc2911c2f6502f5d77bb5c3b1f94ae268f5",
+  "sceneId": "hybrid-hybrid-decision-opener",
+  "startFrame": 0,
+  "durationFrames": 538,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-apps-preview",
+    "ev-autonomous",
+    "ev-connectors",
+    "ev-flows",
+    "ev-hitl",
+    "ev-prog-claims",
+    "ev-prog-products",
+    "ev-publish",
+    "ev-what"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "1fcbfc65030184147e0d841ac91cb2f2c89454d38285f71bdff48e00a6aa6fd7"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "feef77d8fe4a316ef0f3355ab2e387271cc0d0cb55ae0862ec4bbb4f4da14fd2"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "7724d49a259fcf76e2e9ea1c1bf5af0af6a6bddcf2198f815e6162e6b7d5db41"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "0e4057279a7c335fbdd481bd36e7d12789ddd1c9ae355b16db408082a114d356"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "1b5680e6821a24638af1851475a28fe833d242ccd760b899e5adf7e54fa4f967"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "633cf5f6a5dec63f57790c1cb63b57adca92d391ef92c4580d6c100ac02b7d1b"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "322c84eae3ee92cac56775f4d9f95e06fa66aac541f347220986ab73e2f90884"
+    }
+  ]
+}

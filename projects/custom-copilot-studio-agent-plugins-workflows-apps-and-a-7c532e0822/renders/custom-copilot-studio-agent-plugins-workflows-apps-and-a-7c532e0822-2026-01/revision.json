@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "title": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01",
+  "year": 2026,
+  "number": 1,
+  "createdAt": "2026-11-20T03:22:48.912Z",
+  "pipeline": "core-release",
+  "status": "current",
+  "source": "release",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "outputs": [
+    {
+      "path": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01.mp4",
+      "role": "video",
+      "digest": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+      "byteSize": 14604974,
+      "mediaType": "video/mp4",
+      "durationSeconds": 118.379,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael (stock, US)"
+      },
+      "captions": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01.vtt",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 14.6
+        },
+        {
+          "id": "decision",
+          "startSeconds": 14.6,
+          "endSeconds": 43.367
+        },
+        {
+          "id": "building-blocks",
+          "startSeconds": 43.367,
+          "endSeconds": 71.6
+        },
+        {
+          "id": "risks-evidence",
+          "startSeconds": 71.6,
+          "endSeconds": 97.733
+        },
+        {
+          "id": "next-action",
+          "startSeconds": 97.733,
+          "endSeconds": 118.333
+        }
+      ],
+      "releaseDigest": "e20e4cdd13c35e3e218d5981dfa717cd5e88564fcbc502fac56ca27f081762a2",
+      "package": "release"
+    },
+    {
+      "path": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01.vtt",
+      "role": "captions",
+      "digest": "43710134a4a01416283ef89075dbcf087c5bbfc7f141771da3eae3dc0c78ea75",
+      "byteSize": 2081,
+      "mediaType": "text/vtt"
+    }
+  ],
+  "notes": [
+    "Imported from release.",
+    "Run review: precision 4 (standard), passed at round 3; lenses 1:draft, 2:source-grounding+, 3:audience-narrative+; bonus +14 (review 10, quality 2, grades 2).",
+    "Run grade: audio A (99), tone B (89); details projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/review/grades-round-3.json.",
+    "Run budget: timeout 1h, quality full, module finalize 2m24s left of 2m24s · session 16m27s left · extra 14m03s · points 87/120 (+14 bonus) · review round 3/4."
+  ]
+}

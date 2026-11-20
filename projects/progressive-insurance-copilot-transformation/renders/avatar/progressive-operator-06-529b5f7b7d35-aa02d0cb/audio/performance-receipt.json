@@ -1,0 +1,440 @@
+{
+  "fps": 30,
+  "totalFrames": 3748,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "operator06-opening-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Can the assistant just finish my claim?",
+      "startFrame": 4,
+      "durationFrames": 64,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.38,
+        "trimEndSeconds": 0.6599999999999997,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-opening-rae.json",
+        "sha256": "f7fed40b398e781ba550d55f43c1f437b222a4a844d32e046d1c013da0d13d6f",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-opening-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "No. In this fictional demonstration, I’m the claims representative. The assistant organizes the work. I own the human decisions. Let’s follow one case, together.",
+      "startFrame": 76,
+      "durationFrames": 249,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.20999999999999996,
+        "trimEndSeconds": 0.48499999999999943,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-opening-quinn.json",
+        "sha256": "2dd40f8a277cadf71243c00748c4a108596143d748156144d5e43d02b27b0a27",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-report-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I’ve reported the damage. What happens next?",
+      "startFrame": 336,
+      "durationFrames": 77,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.38,
+        "trimEndSeconds": 0.645,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-report-rae.json",
+        "sha256": "6fa0c4a1b5a14f35bed162d59d7970a32c86387059c570d0fff9f09fe6ebe438",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-report-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Keep DEMO A seventeen on every packet. Here’s the report receipt, and here’s your next step. These names and vehicle illustrations are synthetic.",
+      "startFrame": 421,
+      "durationFrames": 239,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.2,
+        "trimEndSeconds": 0.4649999999999981,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-report-quinn.json",
+        "sha256": "177a9a2d0c69253e8c0866717c4b52a8ddc23f39cb04644b3f878336e086498f",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-assign-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "That button looks easy. Who’s responsible if it goes wrong?",
+      "startFrame": 696,
+      "durationFrames": 102,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.42,
+        "trimEndSeconds": 0.6650000000000014,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-assign-rae.json",
+        "sha256": "5e4c17a3157dfef61856a91ae8aae846501cb46ab3fe63941a9dedc0e7c4a927",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-assign-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "I am. The assistant prepares information; it doesn’t decide coverage or send money. Microsoft warns that event triggers use the maker’s credentials. We must check the actual connection identity.",
+      "startFrame": 806,
+      "durationFrames": 318,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.20999999999999996,
+        "trimEndSeconds": 0.46500000000000163,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-assign-quinn.json",
+        "sha256": "0a7d64919a822c12610f02d76e2c50244d69548f8cc912f5499d3be694a62c27",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-evidence-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Does a photo prove everything that needs repairing?",
+      "startFrame": 1135,
+      "durationFrames": 81,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.39,
+        "trimEndSeconds": 0.6700000000000017,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-evidence-rae.json",
+        "sha256": "e8b7014292b30ab995fc0443d7621060fa2fd13e8a5984df4d3d1642c0b14291",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-evidence-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "No. Our original demonstration labels what’s present and what’s missing. A qualified person reviews the evidence. We don’t invent unseen damage or pretend this is Progressive’s private software.",
+      "startFrame": 1224,
+      "durationFrames": 316,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.20999999999999996,
+        "trimEndSeconds": 0.4550000000000036,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-evidence-quinn.json",
+        "sha256": "98567ac2470d5c22234d5816194bb9354a02a6a61ba7b71e4c7ab489a76f7ca9",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-route-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Are repair, payment and total loss all happening here?",
+      "startFrame": 1551,
+      "durationFrames": 91,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.39999999999999997,
+        "trimEndSeconds": 0.6650000000000027,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-route-rae.json",
+        "sha256": "35cb834db8325946fbc5824554eb41a30a7ce22834d30bb620e925047f995343",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-route-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "They’re alternative discussions. This fictional case follows repair. The other routes need their own qualified review. We’re not calculating a real settlement or using a universal total-loss percentage.",
+      "startFrame": 1650,
+      "durationFrames": 316,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.21999999999999997,
+        "trimEndSeconds": 0.45000000000000284,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-route-quinn.json",
+        "sha256": "af8fb310963dd4aef94f1af9b9e93e2f8b22e9ea03bf303f13c22b18c7c83bc6",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-authorize-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I clicked twice. Did I create two requests?",
+      "startFrame": 1977,
+      "durationFrames": 76,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.39,
+        "trimEndSeconds": 0.6050000000000022,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-authorize-rae.json",
+        "sha256": "80b419aa8833a5354db07d46344762c0ac16bd89e913d6683b54656d7820ef58",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-authorize-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Watch the receipt. Jordan reviews the synthetic version-one packet for forty-two hundred dollars. Replaying that same command returns R A seventeen zero zero five. It doesn’t issue another action.",
+      "startFrame": 2061,
+      "durationFrames": 332,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.2,
+        "trimEndSeconds": 0.4900000000000002,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-authorize-quinn.json",
+        "sha256": "ebd911525980f64173c4e9758e51c0efc5654ea97489d6cef73635d8f9f46d93",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-exception-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "The shop found more damage. Can the old approval cover it?",
+      "startFrame": 2404,
+      "durationFrames": 101,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.39,
+        "trimEndSeconds": 0.645,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-exception-rae.json",
+        "sha256": "237fe335e82943a33f50266b0dc32e845ee00620304719bb4b942192fc66d37d",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-exception-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "No. The synthetic supplement is nine hundred dollars. Version two is fifty-one hundred. The prototype blocks closure until I review the new version. That’s a proposed control, not a product guarantee.",
+      "startFrame": 2513,
+      "durationFrames": 311,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.20999999999999996,
+        "trimEndSeconds": 0.4650000000000052,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-exception-quinn.json",
+        "sha256": "285ea8420263623ae351f25ca19f5a9ff3d5389dfe29809907482126582ad983",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-receipt-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "How do I know we didn’t lose the earlier decisions?",
+      "startFrame": 2835,
+      "durationFrames": 83,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.39999999999999997,
+        "trimEndSeconds": 0.6650000000000027,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-receipt-rae.json",
+        "sha256": "cc47458c14bd5361f3d81917eff5d830475df9f4b32575de74a24bef8e0a6763",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-receipt-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "All seven receipts still belong to DEMO A seventeen. We can trace the report, owner, evidence, route and both packet versions. Proposed pilot measures include rework, recovery and full cost. No savings are promised.",
+      "startFrame": 2926,
+      "durationFrames": 368,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.2,
+        "trimEndSeconds": 0.4250000000000007,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-receipt-quinn.json",
+        "sha256": "91d69b2d8d8121bfe257c166fd61ce1405995709939ce123f8ebedaa692ca7f5",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-closing-rae",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "So the useful answer includes an owner and a receipt.",
+      "startFrame": 3305,
+      "durationFrames": 87,
+      "sourceSha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "metadata": "speech/d9daf6f32cf5f917459e1c9079d114eed7718699eb3c6ef9a12c3f477ed1abad/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.37,
+        "trimEndSeconds": 0.6599999999999984,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-closing-rae.json",
+        "sha256": "ba7ff1ea9b1a85a61ca0b598aba079f7fcd4c68d19dd4055b53426d2de5c3efe",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "operator06-closing-quinn",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Exactly. Copilot Studio supports Teams and other documented channels. Our proposed workflow still needs a tested handoff. Approve a limited pilot only after another operator can reproduce the safe state.",
+      "startFrame": 3399,
+      "durationFrames": 342,
+      "sourceSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+      "metadata": "speech/e38eee5df0b48c9991c09f371cf18cd8fed380a2eb21c728ba34970f0c2ef66a/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.2,
+        "trimEndSeconds": 0.5050000000000026,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 0,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/operator06-closing-quinn.json",
+        "sha256": "a94dd958c9cf1dd58ad5c78686eccb19529cfb9ef8ca4e7bcbfda1eb33ec06f1",
+        "method": "decoded_audio_energy_envelope"
+      }
+    }
+  ],
+  "sha256": "24986620ca4c18fae4f0622a700c39b7650b3b3e157ca76b5d3da33324f67542"
+}

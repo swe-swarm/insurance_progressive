@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "be7d82e7c0eb9aacb6544a0405e6162a1ede19801979a4ea655cf5597745a7bf",
+  "sceneId": "character-story-06-stage-6-supplement",
+  "startFrame": 0,
+  "durationFrames": 608,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-multi",
+    "ev-supp"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Driver"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Claims adjuster"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes 64699a324ca7ca0bcbbec69b150ef2109436519f1d2e40f106e1cbd63e2b3e1b; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "1eff7644e1cdeff0a029e7f481bd4bff16f0b780303b22f5c98ab4d912b59f05"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "a06e30725aa6369dc4518764c24dc13756e0bbe8267f31511a7249172ed99a01"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "173320c8e44c058ce5a1eef54a81e145a701784e9c9946bcba58813c9e85b30f"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "e276fcbac6670766c75966b275366f3ca8f896b1374690d94bd83025f27a6dd6"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "3ccdf5d06e17b94ed41ca3f55a7f6d326b2934063587ac26e3b3184a7218d2ee"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "6d98590847b07dd3ae0d15d9a82ba6f2fb0b983966e3f75e8f7f86b61fa84cf0"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "e914812d4a693fc6d09d0bc9cd209ac9baac93069b379e1e6c5c7341fa64fbd0"
+    }
+  ]
+}

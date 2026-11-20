@@ -1,0 +1,182 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "setup",
+    "pages": [
+      [
+        "setup"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "pages": [
+      [
+        "Original illustrated setup; the decision is proposed, not an achieved result."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-report",
+        "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "evidenceIds": [
+          "ev-report"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      },
+      {
+        "claimId": "claim-route",
+        "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "evidenceIds": [
+          "ev-route"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      },
+      {
+        "claimId": "claim-schedule",
+        "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+        "evidenceIds": [
+          "ev-schedule"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      },
+      {
+        "claimId": "claim-photo",
+        "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+        "evidenceIds": [
+          "ev-photo"
+        ],
+        "sourceTitle": "Guided Photo"
+      },
+      {
+        "claimId": "claim-supplement",
+        "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+        "evidenceIds": [
+          "ev-supp"
+        ],
+        "sourceTitle": "Car Repair Estimates FAQ"
+      },
+      {
+        "claimId": "claim-total-loss",
+        "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "evidenceIds": [
+          "ev-total"
+        ],
+        "sourceTitle": "Total Loss Claims"
+      },
+      {
+        "claimId": "claim-pct",
+        "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+        "evidenceIds": [
+          "ev-pct"
+        ],
+        "sourceTitle": "Total Loss Claims"
+      },
+      {
+        "claimId": "claim-yt",
+        "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+        "evidenceIds": [
+          "ev-yt"
+        ],
+        "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)"
+      },
+      {
+        "claimId": "claim-rfi",
+        "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+        "evidenceIds": [
+          "ev-rfi"
+        ],
+        "sourceTitle": "Request information from human review in agent flows"
+      },
+      {
+        "claimId": "claim-approvals",
+        "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "evidenceIds": [
+          "ev-appr"
+        ],
+        "sourceTitle": "Create and test an approval workflow with Power Automate"
+      },
+      {
+        "claimId": "claim-multistage",
+        "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+        "evidenceIds": [
+          "ev-multi"
+        ],
+        "sourceTitle": "Multistage and AI approvals in agent flows (preview)"
+      },
+      {
+        "claimId": "claim-brand",
+        "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+        "evidenceIds": [
+          "ev-color",
+          "ev-voice"
+        ],
+        "sourceTitle": "Brand.Progressive | Color"
+      },
+      {
+        "claimId": "claim-purpose",
+        "text": "Progressive states a purpose of helping people move forward and live fully.",
+        "evidenceIds": [
+          "ev-purpose"
+        ],
+        "sourceTitle": "Our Purpose"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-report · Auto Insurance Claims Process",
+          "claim-route · Auto Insurance Claims Process",
+          "claim-schedule · Auto Insurance Claims Process",
+          "claim-photo · Guided Photo",
+          "claim-supplement · Car Repair Estimates FAQ",
+          "claim-total-loss · Total Loss Claims",
+          "claim-pct · Total Loss Claims",
+          "claim-yt · What to do after your Guided Photo car repair estimate (metadata only)",
+          "claim-rfi · Request information from human review in agent flows",
+          "claim-approvals · Create and test an approval workflow with Power Automate",
+          "claim-multistage · Multistage and AI approvals in agent flows (preview)",
+          "claim-brand · Brand.Progressive | Color",
+          "claim-purpose · Our Purpose"
+        ],
+        "claimIds": [
+          "claim-report",
+          "claim-route",
+          "claim-schedule",
+          "claim-photo",
+          "claim-supplement",
+          "claim-total-loss",
+          "claim-pct",
+          "claim-yt",
+          "claim-rfi",
+          "claim-approvals",
+          "claim-multistage",
+          "claim-brand",
+          "claim-purpose"
+        ],
+        "text": "claim-report · Auto Insurance Claims Process\nclaim-route · Auto Insurance Claims Process\nclaim-schedule · Auto Insurance Claims Process\nclaim-photo · Guided Photo\nclaim-supplement · Car Repair Estimates FAQ\nclaim-total-loss · Total Loss Claims\nclaim-pct · Total Loss Claims\nclaim-yt · What to do after your Guided Photo car repair estimate (metadata only)\nclaim-rfi · Request information from human review in agent flows\nclaim-approvals · Create and test an approval workflow with Power Automate\nclaim-multistage · Multistage and AI approvals in agent flows (preview)\nclaim-brand · Brand.Progressive | Color\nclaim-purpose · Our Purpose",
+        "startFrame": 0,
+        "endFrame": 418
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

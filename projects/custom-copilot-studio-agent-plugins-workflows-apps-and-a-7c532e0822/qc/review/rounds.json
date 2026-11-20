@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "precision": 4,
+  "precisionPreset": "standard",
+  "minReviewRounds": 3,
+  "quality": "full",
+  "timeout": "1h",
+  "bonus": {
+    "review": 10,
+    "quality": 2,
+    "grade": 2,
+    "total": 14,
+    "pendingQuality": 2
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "lens": "draft",
+      "lensTitle": "Draft (discarded)",
+      "startedAt": "2026-11-20T03:04:30.394Z",
+      "endedAt": "2026-11-20T03:47:00.423Z",
+      "draft": true,
+      "gatesPassed": true,
+      "gateMessage": "release-verify passed",
+      "reviewRecord": null,
+      "reviewValid": false,
+      "formatsReviewed": [],
+      "findings": [],
+      "resolved": 0,
+      "openHighMedium": 0,
+      "passed": false,
+      "bonus": {
+        "review": 0,
+        "quality": 0,
+        "grade": 0
+      }
+    },
+    {
+      "round": 2,
+      "lens": "source-grounding",
+      "lensTitle": "Source accuracy and grounding",
+      "startedAt": "2026-11-20T03:47:00.423Z",
+      "endedAt": "2026-11-20T03:47:36.037Z",
+      "draft": false,
+      "gatesPassed": true,
+      "gateMessage": "release-verify passed",
+      "reviewRecord": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/review/round-2.json",
+      "reviewValid": true,
+      "formatsReviewed": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "findings": [
+        {
+          "id": "sg-1",
+          "severity": "low",
+          "status": "resolved",
+          "message": "Claims c1-c5 in canonical/content-ir.json each cite evidence ids in domain-pack.json (Microsoft Learn Copilot Studio overview; investors.progressive.com). Release content-ir.json and remotion src/content.json are the same size as canonical (11142 bytes), and the HTML carries the sourced facts (30+ products, preview status of app creation, connectors, human review) and both source URLs. parity-manifest and variant-parity record cross-format agreement; release-verify and runbook-project passed on ",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf",
+            "png",
+            "jpeg",
+            "remotion"
+          ]
+        },
+        {
+          "id": "sg-2",
+          "severity": "low",
+          "status": "open",
+          "message": "7 weakly grounded sentences remain; all are recommendation/next-action framing from the audience overlay, not factual claims. Known gap: no Progressive deployment, cost, volume or return figures exist in sources and none are asserted.",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf"
+          ]
+        }
+      ],
+      "resolved": 1,
+      "openHighMedium": 0,
+      "passed": true,
+      "bonus": {
+        "review": 0,
+        "quality": 1,
+        "grade": 2
+      },
+      "grades": {
+        "audio": {
+          "score": 99,
+          "grade": "A"
+        },
+        "tone": {
+          "score": 89,
+          "grade": "B"
+        },
+        "path": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/review/grades-round-2.json"
+      }
+    },
+    {
+      "round": 3,
+      "lens": "audience-narrative",
+      "lensTitle": "Audience and executive narrative",
+      "startedAt": "2026-11-20T03:47:36.037Z",
+      "endedAt": "2026-11-20T03:48:03.800Z",
+      "draft": false,
+      "gatesPassed": true,
+      "gateMessage": "release-verify passed",
+      "reviewRecord": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/review/round-3.json",
+      "reviewValid": true,
+      "formatsReviewed": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "findings": [
+        {
+          "id": "an-1",
+          "severity": "low",
+          "status": "resolved",
+          "message": "Bottom line and decision lead every view: title 'approve a bounded Copilot Studio agent pilot', summary opens 'Bottom line', and narration starts with it. Sequence is decision, building blocks, risks and evidence, next executive action (sponsor, process, ceiling, review), which fits executives and avoids a feature walkthrough; sponsor, investment boundary and evidence gates are explicit.",
+          "formats": [
+            "html",
+            "adaptiveDeck",
+            "pptx",
+            "docx",
+            "pdf",
+            "png",
+            "jpeg",
+            "remotion"
+          ]
+        },
+        {
+          "id": "an-2",
+          "severity": "low",
+          "status": "open",
+          "message": "Recommendation sentences (single process, sponsor, ceiling) are labelled as recommendations, not source facts; 7 remain weakly grounded by design. No Progressive deployment, cost, volume or return figures exist in sources and none are asserted. The generic audience question lists repeat across sections in the wiki and agent card.",
+          "formats": [
+            "html",
+            "pptx",
+            "docx",
+            "pdf"
+          ]
+        }
+      ],
+      "resolved": 1,
+      "openHighMedium": 0,
+      "passed": true,
+      "bonus": {
+        "review": 10,
+        "quality": 1,
+        "grade": 2
+      },
+      "toneFit": {
+        "score": 88,
+        "rubric": "Narration is calm, decisive and plain: states the bottom line first, separates documented capability from recommendation, admits evidence gaps, and has no hype or superlatives. Minor deduction for repeated generic audience questions and some dense sentences in the building-blocks section."
+      },
+      "grades": {
+        "audio": {
+          "score": 99,
+          "grade": "A"
+        },
+        "tone": {
+          "score": 89,
+          "grade": "B"
+        },
+        "path": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/review/grades-round-3.json"
+      }
+    }
+  ]
+}

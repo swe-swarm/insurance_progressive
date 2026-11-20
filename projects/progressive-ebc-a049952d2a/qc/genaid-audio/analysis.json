@@ -1,0 +1,210 @@
+{
+  "producer": "genaid_audio.audio_quality",
+  "wavSha256": "084429b64b5105f65cdd0b09b8c05822e678e738aa241886a054fb69404abca5",
+  "analysis": {
+    "duration_seconds": 111.8,
+    "sample_rate": 48000,
+    "channels": 2,
+    "samples_per_channel": 5366400,
+    "rms_dbfs": -19.57059582315463,
+    "peak_dbfs": -1.505936103723144,
+    "quiet_frame_noise_floor_dbfs": -73.2029817252884,
+    "high_frequency_energy_ratio": 0.028360957431906385,
+    "spectrogram": {
+      "frame_count": 4212,
+      "frequency_bins": 1201,
+      "window_seconds": 0.05,
+      "hop_seconds": 0.025,
+      "mean_centroid_hz": 1247.4922584904684,
+      "mean_bandwidth_hz": 1044.7999240149452,
+      "mean_flatness": 0.0019739441127246925,
+      "high_frequency_frame_ratio": 0.3273979107312441
+    },
+    "pause_count": 35,
+    "pauses": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 0.65,
+        "duration_seconds": 0.65
+      },
+      {
+        "start_seconds": 5.4,
+        "end_seconds": 6.15,
+        "duration_seconds": 0.75
+      },
+      {
+        "start_seconds": 7.775,
+        "end_seconds": 8.0,
+        "duration_seconds": 0.225
+      },
+      {
+        "start_seconds": 10.075,
+        "end_seconds": 10.475,
+        "duration_seconds": 0.4
+      },
+      {
+        "start_seconds": 13.8,
+        "end_seconds": 14.0,
+        "duration_seconds": 0.2
+      },
+      {
+        "start_seconds": 15.725,
+        "end_seconds": 16.3,
+        "duration_seconds": 0.575
+      },
+      {
+        "start_seconds": 17.05,
+        "end_seconds": 17.25,
+        "duration_seconds": 0.2
+      },
+      {
+        "start_seconds": 18.675,
+        "end_seconds": 20.275,
+        "duration_seconds": 1.6
+      },
+      {
+        "start_seconds": 21.775,
+        "end_seconds": 22.15,
+        "duration_seconds": 0.375
+      },
+      {
+        "start_seconds": 25.35,
+        "end_seconds": 26.9,
+        "duration_seconds": 1.55
+      },
+      {
+        "start_seconds": 29.825,
+        "end_seconds": 30.1,
+        "duration_seconds": 0.275
+      },
+      {
+        "start_seconds": 31.475,
+        "end_seconds": 32.225,
+        "duration_seconds": 0.75
+      },
+      {
+        "start_seconds": 34.15,
+        "end_seconds": 34.575,
+        "duration_seconds": 0.425
+      },
+      {
+        "start_seconds": 36.65,
+        "end_seconds": 37.05,
+        "duration_seconds": 0.4
+      },
+      {
+        "start_seconds": 40.525,
+        "end_seconds": 42.05,
+        "duration_seconds": 1.525
+      },
+      {
+        "start_seconds": 45.725,
+        "end_seconds": 46.2,
+        "duration_seconds": 0.475
+      },
+      {
+        "start_seconds": 49.425,
+        "end_seconds": 50.0,
+        "duration_seconds": 0.575
+      },
+      {
+        "start_seconds": 52.325,
+        "end_seconds": 52.85,
+        "duration_seconds": 0.525
+      },
+      {
+        "start_seconds": 54.75,
+        "end_seconds": 56.35,
+        "duration_seconds": 1.6
+      },
+      {
+        "start_seconds": 58.275,
+        "end_seconds": 58.925,
+        "duration_seconds": 0.65
+      },
+      {
+        "start_seconds": 63.325,
+        "end_seconds": 63.625,
+        "duration_seconds": 0.3
+      },
+      {
+        "start_seconds": 67.85,
+        "end_seconds": 68.25,
+        "duration_seconds": 0.4
+      },
+      {
+        "start_seconds": 71.125,
+        "end_seconds": 71.9,
+        "duration_seconds": 0.775
+      },
+      {
+        "start_seconds": 77.275,
+        "end_seconds": 78.9,
+        "duration_seconds": 1.625
+      },
+      {
+        "start_seconds": 79.9,
+        "end_seconds": 80.4,
+        "duration_seconds": 0.5
+      },
+      {
+        "start_seconds": 81.575,
+        "end_seconds": 81.825,
+        "duration_seconds": 0.25
+      },
+      {
+        "start_seconds": 84.8,
+        "end_seconds": 85.5,
+        "duration_seconds": 0.7
+      },
+      {
+        "start_seconds": 87.575,
+        "end_seconds": 87.95,
+        "duration_seconds": 0.375
+      },
+      {
+        "start_seconds": 92.275,
+        "end_seconds": 93.85,
+        "duration_seconds": 1.575
+      },
+      {
+        "start_seconds": 97.175,
+        "end_seconds": 97.6,
+        "duration_seconds": 0.425
+      },
+      {
+        "start_seconds": 100.875,
+        "end_seconds": 101.55,
+        "duration_seconds": 0.675
+      },
+      {
+        "start_seconds": 102.5,
+        "end_seconds": 102.875,
+        "duration_seconds": 0.375
+      },
+      {
+        "start_seconds": 106.825,
+        "end_seconds": 107.4,
+        "duration_seconds": 0.575
+      },
+      {
+        "start_seconds": 109.175,
+        "end_seconds": 109.525,
+        "duration_seconds": 0.35
+      },
+      {
+        "start_seconds": 110.65,
+        "end_seconds": 111.8,
+        "duration_seconds": 1.15
+      }
+    ],
+    "total_pause_seconds": 23.775,
+    "pause_ratio": 0.21265652951699462,
+    "clipping_count": 0,
+    "dc_offset": 6.870890772620048e-07,
+    "dc_offset_per_channel": [
+      6.870890772620337e-07,
+      6.870890772620337e-07
+    ]
+  }
+}

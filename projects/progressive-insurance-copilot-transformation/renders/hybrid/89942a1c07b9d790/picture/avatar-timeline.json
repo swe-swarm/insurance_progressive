@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "mode": "hybrid",
+  "distribution": "external",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationFrames": 4230,
+  "audio": "Silent picture track; mux role takes before distribution.",
+  "scenes": [
+    {
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 413,
+      "posterPath": "scenes/hybrid-hybrid-decision-opener/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-decision-opener/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-decision-opener/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-decision-opener/contact-sheet.png",
+      "dependencyDigest": "7c696c25b1dd179468dc16133e779eec9c7667b9ddab71146a5f5fa9f0861b6e",
+      "cacheHit": false,
+      "sha256": "1df5bd99c3944b640986ab1fd48a0fad59f3b1434c73cb66d5f3a36654721898"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-01-claim-direction",
+      "startFrame": 413,
+      "durationFrames": 376,
+      "posterPath": "scenes/hybrid-hybrid-card-01-claim-direction/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-01-claim-direction/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-01-claim-direction/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-01-claim-direction/contact-sheet.png",
+      "dependencyDigest": "89a2c392640e7e08801e0c4861fe2d0a3719b941a9a54e2c2cbeed62abbefac7",
+      "cacheHit": false,
+      "sha256": "68e4c58cd719cb9206a45026cae9759f7ab3c23d19aa210fff309dc53551ff64"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-02-claim-controls",
+      "startFrame": 789,
+      "durationFrames": 546,
+      "posterPath": "scenes/hybrid-hybrid-card-02-claim-controls/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-02-claim-controls/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-02-claim-controls/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-02-claim-controls/contact-sheet.png",
+      "dependencyDigest": "b50a6f34f6968305a97680d5ff7584ddb17b77f88230188c54d1b33540bfca59",
+      "cacheHit": false,
+      "sha256": "e7f193bfc5ac7dca40fbcdda7269732ec4f612835ea1a52dfbae1081c849cb09"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-03-claim-event",
+      "startFrame": 1335,
+      "durationFrames": 359,
+      "posterPath": "scenes/hybrid-hybrid-card-03-claim-event/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-03-claim-event/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-03-claim-event/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-03-claim-event/contact-sheet.png",
+      "dependencyDigest": "5491b7d15e39c072253ccf40608c63528c5277a28528fb2432a6f14dda4c2e46",
+      "cacheHit": false,
+      "sha256": "38e8cf672cb8d0195517aefd1a00b7d8a6009a5be3fa92ab88520c7f46bc17db"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-04-claim-identity",
+      "startFrame": 1694,
+      "durationFrames": 305,
+      "posterPath": "scenes/hybrid-hybrid-card-04-claim-identity/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-04-claim-identity/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-04-claim-identity/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-04-claim-identity/contact-sheet.png",
+      "dependencyDigest": "5c89e0ebdc44b124409eb96373f34f8c2d7d119772eb4c12d22c4807cb5f2371",
+      "cacheHit": false,
+      "sha256": "eeb5c81786e9a836ab50da45c1e0905d20c668eb864b2221e1e200e718849da2"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-05-claim-channels",
+      "startFrame": 1999,
+      "durationFrames": 383,
+      "posterPath": "scenes/hybrid-hybrid-card-05-claim-channels/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-05-claim-channels/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-05-claim-channels/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-05-claim-channels/contact-sheet.png",
+      "dependencyDigest": "1c3fe27ec5dab938d4fce8f7d3601325f6a15ccdd1cfd32d389f80b7effddc32",
+      "cacheHit": false,
+      "sha256": "e8aa702cf3dff76bb252b979d54487a1869409db4e8cb33ab9487f54fd03a1e0"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-06-claim-handoff",
+      "startFrame": 2382,
+      "durationFrames": 421,
+      "posterPath": "scenes/hybrid-hybrid-card-06-claim-handoff/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-06-claim-handoff/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-06-claim-handoff/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-06-claim-handoff/contact-sheet.png",
+      "dependencyDigest": "04aada4a91eab3f4951340b9befbb7338217ad043c0bd8bbbe4b83e4613d325a",
+      "cacheHit": false,
+      "sha256": "6358f72f563861cbf7b9985cf38fd7f40f57b986f65c7201cab689c08f39e083"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-07-claim-abn",
+      "startFrame": 2803,
+      "durationFrames": 520,
+      "posterPath": "scenes/hybrid-hybrid-card-07-claim-abn/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-07-claim-abn/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-07-claim-abn/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-07-claim-abn/contact-sheet.png",
+      "dependencyDigest": "49c6e75acbb22bfb4ce67423371ffcd8a5425767da5568858a66ab39de82adef",
+      "cacheHit": false,
+      "sha256": "3fc9ecc7d0c0168e813e3e2f87e8a1bdf976046a676fef59df6f97c7bd76dfc6"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-08-claim-support",
+      "startFrame": 3323,
+      "durationFrames": 567,
+      "posterPath": "scenes/hybrid-hybrid-card-08-claim-support/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-08-claim-support/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-08-claim-support/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-08-claim-support/contact-sheet.png",
+      "dependencyDigest": "12afa0a869d1cde3852057821213ffd95fc2f102c3957fe3b995c21ebeb8bb2a",
+      "cacheHit": false,
+      "sha256": "19c20b768f2d206c0db0729597aab0109e22bc94ae6f46e2ba1982f1ea539d6b"
+    },
+    {
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "startFrame": 3890,
+      "durationFrames": 340,
+      "posterPath": "scenes/hybrid-hybrid-cast-payoff/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-cast-payoff/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-cast-payoff/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-cast-payoff/contact-sheet.png",
+      "dependencyDigest": "b2f78ff9a26105312515723e0ac5333650ea7fc74607907cd084fedf0dd95917",
+      "cacheHit": false,
+      "sha256": "1bd3fb4dfbc225720604546b801bfa0362f613a7fd9c6c032bc587fbb3899944"
+    }
+  ],
+  "files": [
+    {
+      "path": "silent.mp4",
+      "sha256": "9ad3f51469c3265b56af60a479aec0b5acdcd1068b0bc72439c95e088d8460b2"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "f297fbf743f931fa2b3dd684972e7d970d8532ecee2e0c8c1962a9a95a5f41bb"
+    },
+    {
+      "path": "source-to-scene.json",
+      "sha256": "231dbaa1277a802895d7210798a01ef0c89e4725a528a6ea7ab4d9f0a66a1fc6"
+    }
+  ]
+}

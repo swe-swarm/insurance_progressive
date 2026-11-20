@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "1.0.0",
+  "contextId": "9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "title": "Claims Assistant for Progressive Insurance",
+  "createdAt": "2026-11-20T03:16:09.189Z",
+  "source": {
+    "kind": "public-video",
+    "path": "intake/video-context/bcdba0125d243e54624a50ba0529b1e3e94caaeb72ccafd9683733f4506c5e03/source.mp4",
+    "sha256": "0543091224720989d3cec482672de207114f45b762a7f9571a9f659c9d94171c",
+    "durationSeconds": 8.063333,
+    "fps": 23.976023976023978,
+    "width": 1920,
+    "height": 1080,
+    "url": "https://player.vimeo.com/progressive_redirect/playback/944878285/rendition/1080p/file.mp4?loc=external&signature=58991fa31eb8026bbf301990d18256c1a3a54786f521ec39c3d747670f7e47f2"
+  },
+  "rights": {
+    "basis": "public-reference",
+    "usage": "analysis-only",
+    "note": "Caller supplied this public file for bounded local research. Reuse rights and performer identity are unverified; source footage is not licensed for generated deliverables."
+  },
+  "coverage": {
+    "status": "analyzed",
+    "frameCount": 2,
+    "ocrFrameCount": 2,
+    "captionCueCount": 0,
+    "notes": [
+      "Sparse stills do not establish continuous motion, sound, identity, tone, factual truth or permission to reuse actors/voices.",
+      "Palette is quantized sampled pixels; motion fields are pixel differences, not recognized actions.",
+      "Downloaded from the supplied public HTTPS source for analysis only. No actor/voice identity, reuse license or authorization to redistribute commercial footage is inferred."
+    ]
+  },
+  "provenance": [
+    {
+      "engine": "FFmpeg/FFprobe",
+      "role": "Local source probe, decoded media PTS and sampled images",
+      "status": "completed"
+    },
+    {
+      "engine": "Yumlog.Native.Cli",
+      "role": "Authentic sampled image hashes/dimensions; native OCR explicitly disabled",
+      "sha256": "581d77568a73545dc68a4da3c41d8582d9e372260b15f01f9cd3b421a17a6591",
+      "status": "completed"
+    },
+    {
+      "engine": "Windows.Media.Ocr",
+      "role": "Classic local OS OCR downstream of frame receipts; no speech transcription",
+      "sha256": "0db8e48e4f27055f7b7e45412761839b492f5b120b6245edadae61f3fe357ea1",
+      "version": "10.0.26100.9278 (WinBuild.160101.0800)",
+      "status": "completed"
+    }
+  ],
+  "frames": [
+    {
+      "path": "intake/video-context/9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5/frames/frame-0001.png",
+      "timestampSeconds": 0,
+      "sourceFrameIndex": 0,
+      "sha256": "99889a6dec62e45e4f9869764fa826a87c28d597ad44db6c263fbd0dd93c5e3b",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#202020",
+          "fraction": 0.3077256944444444
+        },
+        {
+          "hex": "#000000",
+          "fraction": 0.12456597222222222
+        },
+        {
+          "hex": "#404040",
+          "fraction": 0.08289930555555555
+        },
+        {
+          "hex": "#606060",
+          "fraction": 0.05685763888888889
+        },
+        {
+          "hex": "#202040",
+          "fraction": 0.046875
+        }
+      ],
+      "yumlog": {
+        "verified": true,
+        "sha256": "99889a6dec62e45e4f9869764fa826a87c28d597ad44db6c263fbd0dd93c5e3b"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "KEYSTOPROGRES"
+      }
+    },
+    {
+      "path": "intake/video-context/9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5/frames/frame-0002.png",
+      "timestampSeconds": 7.966292,
+      "sourceFrameIndex": 191,
+      "sha256": "4b5045896398a413bd93742d3ca59c4e285b9d366177605ca53665e8fad66817",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#a0c0e0",
+          "fraction": 0.08897569444444445
+        },
+        {
+          "hex": "#808080",
+          "fraction": 0.07899305555555555
+        },
+        {
+          "hex": "#606060",
+          "fraction": 0.07335069444444445
+        },
+        {
+          "hex": "#606040",
+          "fraction": 0.05642361111111111
+        },
+        {
+          "hex": "#a0a0a0",
+          "fraction": 0.05555555555555555
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.3400043119099492,
+      "yumlog": {
+        "verified": true,
+        "sha256": "4b5045896398a413bd93742d3ca59c4e285b9d366177605ca53665e8fad66817"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": ""
+      }
+    }
+  ],
+  "captions": [],
+  "observedRoleMentions": [],
+  "interpretation": {
+    "brand": "review-required",
+    "tone": "review-required",
+    "actors": "review-required",
+    "motion": "sampled-pixel-differences-only",
+    "identityAndVoiceInference": false,
+    "guidance": "Palette and pixel differences are measured only from sampled frames. Tone, brand attribution and on-screen roles/actors require cited review; a text mention does not identify a person or authorize reuse."
+  },
+  "artifacts": {
+    "manifest": "intake/video-context/9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5/context.json",
+    "card": "intake/video-context/9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5/card.html"
+  }
+}

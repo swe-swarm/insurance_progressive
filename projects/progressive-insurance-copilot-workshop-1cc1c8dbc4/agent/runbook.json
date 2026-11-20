@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "runbookId": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+  "projectId": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+  "updatedAt": "2026-11-19T20:31:55.159Z",
+  "domainDigest": "c3bf54e353213107694257f6841360f92a377565259a07a5b66686219b11ea60",
+  "contentDigest": null,
+  "stage": "research",
+  "gates": [
+    {
+      "name": "domain",
+      "status": "pending",
+      "evidencePath": null,
+      "evidenceDigest": null
+    },
+    {
+      "name": "content",
+      "status": "pending",
+      "evidencePath": null,
+      "evidenceDigest": null
+    },
+    {
+      "name": "release",
+      "status": "pending",
+      "evidencePath": null,
+      "evidenceDigest": null
+    }
+  ],
+  "stages": [
+    {
+      "name": "scaffold",
+      "status": "complete",
+      "owner": null,
+      "dependencies": [],
+      "evidencePaths": [
+        "canonical/domain-pack.json"
+      ]
+    },
+    {
+      "name": "research",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "scaffold"
+      ],
+      "evidencePaths": []
+    },
+    {
+      "name": "content",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "research"
+      ],
+      "evidencePaths": []
+    },
+    {
+      "name": "render",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "content"
+      ],
+      "evidencePaths": []
+    },
+    {
+      "name": "qc",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "render"
+      ],
+      "evidencePaths": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "canonical/domain-pack.json",
+      "digest": "c6a40f3ee5a694d2e4e4335e7a45f5e33c2a7f3a7d320b320019145ee59213ef",
+      "mediaType": "application/vnd.a2swe.domain+json",
+      "stage": "scaffold"
+    }
+  ],
+  "blockers": [
+    "Domain evidence and release inputs are not complete."
+  ],
+  "nextAction": "Collect sources and evidence for the draft domain."
+}

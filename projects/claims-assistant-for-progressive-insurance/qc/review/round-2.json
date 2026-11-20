@@ -1,0 +1,42 @@
+{
+  "round": 2,
+  "lens": "source-grounding",
+  "formatsReviewed": ["html", "adaptiveDeck", "pptx", "docx", "pdf", "png", "jpeg"],
+  "findings": [
+    {
+      "id": "sg-1",
+      "severity": "low",
+      "status": "resolved",
+      "message": "Agent runbook agent/SWE_AGENT.md was missing; created and runbook-project rerun (19 artifacts verified).",
+      "formats": []
+    },
+    {
+      "id": "sg-2",
+      "severity": "low",
+      "status": "resolved",
+      "message": "Evidence IDs (ev-report, ev-pct etc.) and the persistent synthetic-data label appear in HTML and deck JSON; the label also appears in PPTX (7) and DOCX (23). Each stage's claims cite evidence in the HTML. No unsupported facts found in the HTML stage text read (stages 1-3).",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx"]
+    },
+    {
+      "id": "sg-3",
+      "severity": "medium",
+      "status": "open",
+      "message": "The synthetic versioned-approval amounts ($4,200 v1, $900 supplement, $5,100 v2) requested in the brief were not found in HTML, deck JSON, PPTX or DOCX text. This is an omission, not an unsupported claim; fixing it needs content-ir edits and a re-production, which did not fit the deadline.",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx"]
+    },
+    {
+      "id": "sg-4",
+      "severity": "medium",
+      "status": "open",
+      "message": "PDF, PNG, JPEG and Remotion content was not text-inspected against content-ir; the Remotion output directory was not opened. Their citation parity is unverified. Only stages 1-3 of the HTML were read.",
+      "formats": ["pdf", "png", "jpeg", "remotion"]
+    },
+    {
+      "id": "sg-5",
+      "severity": "high",
+      "status": "open",
+      "message": "Adversarial bakeoff challengers and Character/Hybrid narrative variants were not produced, so source grounding of those treatments is unassessed.",
+      "formats": []
+    }
+  ]
+}

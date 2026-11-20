@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-13",
+  "contentDigest": "8dbf1cc4e409d147b914c70ddd8123b000768148bf95b5c2f549dcb6694c6317",
+  "input": "dist/render.mp4",
+  "inputSha256": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+  "sourceAudioSha256": "54a41fa2de44225fc42195df24768b40b093db1783e204c59fa284cf03ed5ce8",
+  "sampleRate": 48000,
+  "durationSeconds": 44.096,
+  "producer": "scripts/synthesize-audio.py",
+  "engine": "kokoro_onnx",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "ðə lˈidəɹ dəsˈɪʒᵊn, ðə ɡˈʌvəɹnəns hˈændɔf, ænd ðə skˈɔɹkˌɑɹd ðæt klˈOzᵻz ðə lˈup."
+      ],
+      [
+        "wˈʌn lˈidəɹ dəsˈɪʒᵊn ˈOpᵊnz ðə pˈIlət: nˈAm ði əkˈWntəbəl spˈɑnsəɹ."
+      ],
+      [
+        "ðə spˈɑnsəɹ hˈændz ɡˈʌvəɹnəns tə ɐ nˈAmd ˈOnəɹ fɔɹ ˈiʧ jˈus kˈAs. mˈIkɹəsˌɑft sˈɛz pˈipᵊl ʃˌʊd bi əkˈWntəbəl fɔɹ ˈAˌI sˈɪstəmz. ði ˈOnəɹ kənfˈɜɹmz wˌʌt kˈOpˌIlət mˈɛməɹi ɹətˈAnz əkɹˈɔs kˌɑnvəɹsˈAʃənz."
+      ],
+      [
+        "ðə skˈɔɹkˌɑɹd tɹˈæks θɹˈi ˈWtkˌʌmz, ˈiʧ wɪð ɐn ˈOnəɹ ænd ɐ ɹˈul. mˈIkɹəsˌɑft sˈɛz ˈAˌI sˈɪstəmz ʃˌʊd pəɹfˈɔɹm ɹəlˈIəbli ænd sˈAfli. pɹəɡɹˈɛsɪv hæz ˈɑpəɹˌATᵻd sˈɪns nˌIntˈin θˈɜɹTi sˈɛvən; ðə pˈIlət kˈips ðˈæt pˈAs dəlˈɪbəɹət."
+      ]
+    ],
+    "phonemesSha256": "85124d8515143e2420993e82bdc893fb962ab744d0c62bbcdc6bc26d4ce28823",
+    "phonemizer": "misaki",
+    "profileId": "am_michael",
+    "speed": 1,
+    "spokenSegments": [
+      "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "One leader decision opens the pilot: name the accountable sponsor.",
+      "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate."
+    ],
+    "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+  },
+  "metrics": {
+    "overall": {
+      "label": "overall",
+      "durationSeconds": 44.096,
+      "rmsDbfs": -19.865038,
+      "peakDbfs": -1.506295,
+      "highFrequencyRatio8k": 0.002664,
+      "spectralFlatness": 0.000001
+    },
+    "speech": {
+      "label": "speech",
+      "durationSeconds": 41.625,
+      "rmsDbfs": -19.614588,
+      "peakDbfs": -1.506295,
+      "highFrequencyRatio8k": 0.003569,
+      "spectralFlatness": 0.000001
+    },
+    "silence": {
+      "label": "nonSpeechGaps",
+      "durationSeconds": 2.471,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "interiorSilence": {
+      "label": "nonSpeechGapInteriors",
+      "durationSeconds": 1.471,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "sourceBoundaries": {
+      "label": "sourceSpeechBoundaries",
+      "segmentsChecked": 4,
+      "edgeWindowSeconds": 0.01,
+      "maxOnsetRmsDbfs": -240,
+      "maxTailRmsDbfs": -240,
+      "maxJumpDbfs": -240
+    },
+    "snrSpeechVsSilenceDb": 220.385412,
+    "loudness": {
+      "integratedLufs": -16.1,
+      "loudnessRangeLu": 3.2,
+      "truePeakDbtp": -1.5
+    }
+  },
+  "mastering": {
+    "gainDb": 8.47,
+    "inputLufs": -24.13,
+    "limitedSampleRatio": 0.0274,
+    "maxLimiterReductionDb": 6.12,
+    "outputLufs": -16.04,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "thresholds": {
+    "gapBoundaryGuardSeconds": 0.1,
+    "maxSourceBoundaryJumpDbfs": -55,
+    "maxSourceEdgeRmsDbfs": -60,
+    "maxSilenceRmsDbfs": -55,
+    "maxSpeechHighFrequencyRatio8k": 0.03,
+    "minSpeechVsSilenceSnrDb": 45,
+    "targetLufs": -16,
+    "maxLoudnessDeviationLu": 1,
+    "maxTruePeakDbtp": -1
+  },
+  "findings": [],
+  "valid": true,
+  "spectrogram": "qc/audio-spectrogram.svg"
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-14",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "input": "dist/render.mp4",
+  "inputSha256": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+  "sourceAudioSha256": "5ae4e7d4e0e3473c22139308b144b155533492b861b2adfbc8856e2dc76265f2",
+  "sampleRate": 48000,
+  "durationSeconds": 118.378667,
+  "producer": "scripts/synthesize-audio.py",
+  "engine": "kokoro_onnx",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "bˈɑTəm lˈIn: fˈʌnd ɐ sˈɪŋɡᵊl, hjˌumənsˈupəɹvˌIzd ˈAʤᵊntændwˈɜɹkflˌO pˈIlət æt pɹəɡɹˈɛsɪv, wɪð ɐ nˈAmd spˈɑnsəɹ, ɐ spˈɛndɪŋ sˈilɪŋ ænd ˈɛvədᵊns ɡˈAts bəfˈɔɹ ˈɛni ˈɔTOpˌIlət ɔɹ ˈæp ɪkspˈænʃən."
+      ],
+      [
+        "dəsˈId wˈɛðəɹ tə spˈɑnsəɹ ɐ sˈɪŋɡᵊl pˈIlət, nˌɑt ɐ plˈætfˌɔɹm pɹˈOɡɹˌæm. mˈIkɹəsˌɑft dəskɹˈIbz kˈOpˌIlət stˈudiO æz ɐ lˌOkˈOd stˈudiO fɔɹ ˈAʤᵊnts ænd wˈɜɹkflˌOz ðæt kənˈɛkt tʊ ˌɔɹɡənəzˈAʃənᵊl dˈATə ænd pˈʌblɪʃ wˌɛɹ jˈuzəɹz ˌɔlɹˈɛdi wˈɜɹk. pɹəɡɹˈɛsɪvz pˈʌblɪk sˈIt ʃˈOz θˈɜɹTi plˈʌs pɹˈɑdˌʌkts ænd ɐ klˈAmz ˈɛɹiə, sˌO ðə vˈælju kˈAs sˈɪts ɪn wˈʌn kˈʌstəməɹ ɔɹ ˌɛmplˌYˈi pɹˈɑsˌɛs. ɹˌɛkəməndˈAʃən: nˈAm wˈʌn ɪɡzˈɛkjəTɪv spˈɑnsəɹ ænd wˈʌn pɹˈɑsˌɛs."
+      ],
+      [
+        "ˈAʤᵊnts, wˈɜɹkflˌOz ænd ˈAʤᵊnt flˈOz ɑɹ ðə dˈɑkjəmˌɛntᵻd bˈɪldɪŋ blˈɑks. kənˈɛktəɹz lˈɪŋk ˈʌðəɹ dˈATə sˈɔɹsᵻz, ænd ˈAʤᵊnt flˈOz kæn kˈɔl ˈAʤᵊnts ænd ɪnklˈud hjˈumən ɹəvjˈu stˈɛps. sˌʌm ˈAʤᵊnts kæn hæv ðɛɹ ˈOn əkˈWnt tə wˈɜɹk pɹOˈæktəvli, wˌɪʧ ɪz ðə dˈɑkjəmˌɛntᵻd bˈAsɪs fɔɹ ˈɔTOpˌIlətstˌIl ˈAʤᵊnts, wˌIl wˈɜɹkflˌOz ɪnklˈud tˈɛstɪŋ ænd hjˈumənɪnðəlˈup kəntɹˈOlz. ˈæp kɹiˈAʃən ɪz ɪn pɹˈivjˌu, sˌO ˈæps ɑɹ ɐ lˈATəɹ ˈɑpʃən."
+      ],
+      [
+        "sˈɔɹsᵻz ʃˈO kˌApəbˈɪləTi, nˌɑt pɹəɡɹˈɛsɪv ɹəzˈʌlts: nˈO dəplˈYmənt, kˈɔst, vˈɑljˌum ɔɹ ɹətˈɜɹn fˈɪɡjəɹz wɜɹ fˈWnd. ɹəkwˈIəɹ bˈAslˌIn pɹˈɑsˌɛs mˈɛtɹɪks, ɐ spˈɛndɪŋ sˈilɪŋ, hjˈumən ɹəvjˈu ˌɔn kˈʌstəməɹəfˌɛktɪŋ stˈɛps, ænd səkjˈʊɹəTi ænd kəmplˈIəns sˈInˌɔf bəfˈɔɹ kənˈɛktɪŋ klˈAmz ɔɹ pˈɑləsi dˈATə. kˈip ˈɔTOpˌIlət ˈAʤᵊnts ˈWt ʌv skˈOp ˌʌntˈɪl ðə pˈIlət ˈɛvədᵊns ɪz ɹəvjˈud."
+      ],
+      [
+        "wɪðˈɪn ðə nˈɛkst plˈænɪŋ sˈIkəl, nˈAm ði əkˈWntəbəl spˈɑnsəɹ, ʧˈuz ðə sˈɪŋɡᵊl pɹˈɑsˌɛs, sˈɛt ði ɪnvˈɛstmᵊnt sˈilɪŋ, ænd kəmˈɪʃən ɐ ʃˈɔɹt ˈɑɹkətˌɛkʧəɹ ænd ɹˈɪsk ɹəvjˈu. ɹətˈɜɹn fɔɹ ɐ stˈɑpɔɹɪkspˈænd dəsˈɪʒᵊn wɪð mˈɛʒəɹd ˈɛvədᵊns bəfˈɔɹ ˈɛni ˈɔTOpˌIlət ˈAʤᵊnts, plˈʌɡɪnz ɔɹ ˈæps ɑɹ fˈʌndᵻd."
+      ]
+    ],
+    "phonemesSha256": "79025b803d784b7fa1b6fea4400bf741e870e7b04219dc723910a65057c6f174",
+    "phonemizer": "misaki",
+    "profileId": "am_michael",
+    "recipe": [
+      {
+        "voiceId": "am_michael",
+        "weight": 1
+      }
+    ],
+    "speed": 1,
+    "spokenSegments": [
+      "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded."
+    ],
+    "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+  },
+  "metrics": {
+    "overall": {
+      "label": "overall",
+      "durationSeconds": 118.378667,
+      "rmsDbfs": -19.461207,
+      "peakDbfs": -1.485238,
+      "highFrequencyRatio8k": 0.00453,
+      "spectralFlatness": 0.000001
+    },
+    "speech": {
+      "label": "speech",
+      "durationSeconds": 115.375,
+      "rmsDbfs": -19.34959,
+      "peakDbfs": -1.485238,
+      "highFrequencyRatio8k": 0.004832,
+      "spectralFlatness": 0.000001
+    },
+    "silence": {
+      "label": "nonSpeechGaps",
+      "durationSeconds": 3.003667,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "interiorSilence": {
+      "label": "nonSpeechGapInteriors",
+      "durationSeconds": 1.803667,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "sourceBoundaries": {
+      "label": "sourceSpeechBoundaries",
+      "segmentsChecked": 5,
+      "edgeWindowSeconds": 0.01,
+      "maxOnsetRmsDbfs": -240,
+      "maxTailRmsDbfs": -240,
+      "maxJumpDbfs": -240
+    },
+    "snrSpeechVsSilenceDb": 220.65041,
+    "loudness": {
+      "integratedLufs": -16,
+      "loudnessRangeLu": 3,
+      "truePeakDbtp": -1.5
+    }
+  },
+  "mastering": {
+    "gainDb": 8.89,
+    "inputLufs": -24.58,
+    "limitedSampleRatio": 0.02805,
+    "maxLimiterReductionDb": 6.42,
+    "outputLufs": -16.03,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "thresholds": {
+    "gapBoundaryGuardSeconds": 0.1,
+    "maxSourceBoundaryJumpDbfs": -55,
+    "maxSourceEdgeRmsDbfs": -60,
+    "maxSilenceRmsDbfs": -55,
+    "maxSpeechHighFrequencyRatio8k": 0.03,
+    "minSpeechVsSilenceSnrDb": 45,
+    "targetLufs": -16,
+    "maxLoudnessDeviationLu": 1,
+    "maxTruePeakDbtp": -1
+  },
+  "findings": [],
+  "valid": true,
+  "spectrogram": "qc/audio-spectrogram.svg"
+}

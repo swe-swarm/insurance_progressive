@@ -1,0 +1,690 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 6282,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Claims Assistant for Progressive Insurance: one claim, seven stages",
+      "body": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.",
+      "narration": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.",
+      "claims": [
+        "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+        "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+        "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+        "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+        "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+        "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+        "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+        "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+        "Progressive states a purpose of helping people move forward and live fully."
+      ],
+      "claimSources": [
+        "Auto Insurance Claims Process",
+        "Auto Insurance Claims Process",
+        "Auto Insurance Claims Process",
+        "Guided Photo",
+        "Car Repair Estimates FAQ",
+        "Total Loss Claims",
+        "Total Loss Claims",
+        "What to do after your Guided Photo car repair estimate (metadata only)",
+        "Request information from human review in agent flows",
+        "Create and test an approval workflow with Power Automate",
+        "Multistage and AI approvals in agent flows (preview)",
+        "Brand.Progressive | Color",
+        "Our Purpose"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-report",
+          "sourceTitle": "Auto Insurance Claims Process",
+          "canonicalUrl": "https://www.progressive.com/claims/auto-process/"
+        },
+        {
+          "evidenceId": "ev-route",
+          "sourceTitle": "Auto Insurance Claims Process",
+          "canonicalUrl": "https://www.progressive.com/claims/auto-process/"
+        },
+        {
+          "evidenceId": "ev-schedule",
+          "sourceTitle": "Auto Insurance Claims Process",
+          "canonicalUrl": "https://www.progressive.com/claims/auto-process/"
+        },
+        {
+          "evidenceId": "ev-photo",
+          "sourceTitle": "Guided Photo",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/guided-photo/"
+        },
+        {
+          "evidenceId": "ev-supp",
+          "sourceTitle": "Car Repair Estimates FAQ",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/repair-estimates/"
+        },
+        {
+          "evidenceId": "ev-total",
+          "sourceTitle": "Total Loss Claims",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/total-loss/"
+        },
+        {
+          "evidenceId": "ev-pct",
+          "sourceTitle": "Total Loss Claims",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/total-loss/"
+        },
+        {
+          "evidenceId": "ev-yt",
+          "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)",
+          "canonicalUrl": "https://www.youtube.com/watch?v=7LjBSAD5gZE"
+        },
+        {
+          "evidenceId": "ev-rfi",
+          "sourceTitle": "Request information from human review in agent flows",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information"
+        },
+        {
+          "evidenceId": "ev-appr",
+          "sourceTitle": "Create and test an approval workflow with Power Automate",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/power-automate/modern-approvals"
+        },
+        {
+          "evidenceId": "ev-multi",
+          "sourceTitle": "Multistage and AI approvals in agent flows (preview)",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals"
+        },
+        {
+          "evidenceId": "ev-color",
+          "sourceTitle": "Brand.Progressive | Color",
+          "canonicalUrl": "https://design.progressive.com/color"
+        },
+        {
+          "evidenceId": "ev-voice",
+          "sourceTitle": "Brand.Progressive | Brand Voice",
+          "canonicalUrl": "https://design.progressive.com/brand-voice"
+        },
+        {
+          "evidenceId": "ev-purpose",
+          "sourceTitle": "Our Purpose",
+          "canonicalUrl": "https://www.progressive.com/about/purpose/"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 0,
+      "durationInFrames": 516,
+      "endFrame": 516,
+      "speechStartFrame": 8,
+      "speechEndFrame": 507
+    },
+    {
+      "id": "stage-1-report",
+      "kind": "section",
+      "title": "Stage 1 — Report the claim",
+      "body": "Meet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI.",
+      "narration": "Meet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI.",
+      "claims": [
+        "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "Progressive states a purpose of helping people move forward and live fully."
+      ],
+      "claimSources": [
+        "Auto Insurance Claims Process",
+        "Our Purpose"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-report",
+          "sourceTitle": "Auto Insurance Claims Process",
+          "canonicalUrl": "https://www.progressive.com/claims/auto-process/"
+        },
+        {
+          "evidenceId": "ev-purpose",
+          "sourceTitle": "Our Purpose",
+          "canonicalUrl": "https://www.progressive.com/about/purpose/"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n M[Maya reports DEMO-A17] --> C[Case record and checklist]\n C --> J[Jordan notified]",
+        "caption": "Stage 1 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "01-stage-1-report",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 516,
+      "durationInFrames": 852,
+      "endFrame": 1368,
+      "speechStartFrame": 524,
+      "speechEndFrame": 1360
+    },
+    {
+      "id": "stage-2-assign",
+      "kind": "section",
+      "title": "Stage 2 — Assign an accountable representative",
+      "body": "Next, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment.",
+      "narration": "Next, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment.",
+      "claims": [
+        "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment."
+      ],
+      "claimSources": [
+        "Request information from human review in agent flows"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-rfi",
+          "sourceTitle": "Request information from human review in agent flows",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n A[Assistant proposes owner] --> J[Jordan accepts]\n J --> R[Request-information step]",
+        "caption": "Stage 2 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "02-stage-2-assign",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 1368,
+      "durationInFrames": 759,
+      "endFrame": 2127,
+      "speechStartFrame": 1376,
+      "speechEndFrame": 2118
+    },
+    {
+      "id": "stage-3-evidence",
+      "kind": "section",
+      "title": "Stage 3 — Gather evidence",
+      "body": "Maya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.",
+      "narration": "Maya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.",
+      "claims": [
+        "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+        "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech."
+      ],
+      "claimSources": [
+        "Guided Photo",
+        "What to do after your Guided Photo car repair estimate (metadata only)"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-photo",
+          "sourceTitle": "Guided Photo",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/guided-photo/"
+        },
+        {
+          "evidenceId": "ev-yt",
+          "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)",
+          "canonicalUrl": "https://www.youtube.com/watch?v=7LjBSAD5gZE"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n P[Photos received] --> L[Missing-item list]\n L --> M[Request to Maya]\n M --> J[Jordan reviews]",
+        "caption": "Stage 3 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "03-stage-3-evidence",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 2127,
+      "durationInFrames": 788,
+      "endFrame": 2915,
+      "speechStartFrame": 2135,
+      "speechEndFrame": 2906
+    },
+    {
+      "id": "stage-4-routes",
+      "kind": "section",
+      "title": "Stage 4 — Inspect and discuss routes",
+      "body": "Jordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path.",
+      "narration": "Jordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path.",
+      "claims": [
+        "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage."
+      ],
+      "claimSources": [
+        "Auto Insurance Claims Process",
+        "Total Loss Claims",
+        "Total Loss Claims"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-route",
+          "sourceTitle": "Auto Insurance Claims Process",
+          "canonicalUrl": "https://www.progressive.com/claims/auto-process/"
+        },
+        {
+          "evidenceId": "ev-total",
+          "sourceTitle": "Total Loss Claims",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/total-loss/"
+        },
+        {
+          "evidenceId": "ev-pct",
+          "sourceTitle": "Total Loss Claims",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/total-loss/"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TD\n I[Inspection] --> R[Repair path: this case]\n I -.-> P[Payment: alternative discussion]\n I -.-> T[Total loss: alternative discussion]",
+        "caption": "Stage 4 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "04-stage-4-routes",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 2915,
+      "durationInFrames": 809,
+      "endFrame": 3724,
+      "speechStartFrame": 2923,
+      "speechEndFrame": 3716
+    },
+    {
+      "id": "stage-5-authorize",
+      "kind": "section",
+      "title": "Stage 5 — Authorize a specific packet version",
+      "body": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs.",
+      "narration": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs.",
+      "claims": [
+        "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+        "Progressive documents that its representative schedules repairs through a network shop or another shop."
+      ],
+      "claimSources": [
+        "Create and test an approval workflow with Power Automate",
+        "Auto Insurance Claims Process"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-appr",
+          "sourceTitle": "Create and test an approval workflow with Power Automate",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/power-automate/modern-approvals"
+        },
+        {
+          "evidenceId": "ev-schedule",
+          "sourceTitle": "Auto Insurance Claims Process",
+          "canonicalUrl": "https://www.progressive.com/claims/auto-process/"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n participant J as Jordan\n participant A as Assistant\n J->>A: Approve packet v1\n A-->>J: Receipt R1\n J->>A: Approve again\n A-->>J: Same receipt R1",
+        "caption": "Stage 5 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "05-stage-5-authorize",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 3724,
+      "durationInFrames": 891,
+      "endFrame": 4615,
+      "speechStartFrame": 3732,
+      "speechEndFrame": 4607
+    },
+    {
+      "id": "stage-6-supplement",
+      "kind": "section",
+      "title": "Stage 6 — Pause and review the supplement",
+      "body": "During repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.",
+      "narration": "During repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.",
+      "claims": [
+        "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+        "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned."
+      ],
+      "claimSources": [
+        "Car Repair Estimates FAQ",
+        "Multistage and AI approvals in agent flows (preview)"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-supp",
+          "sourceTitle": "Car Repair Estimates FAQ",
+          "canonicalUrl": "https://www.progressive.com/claims/faq/repair-estimates/"
+        },
+        {
+          "evidenceId": "ev-multi",
+          "sourceTitle": "Multistage and AI approvals in agent flows (preview)",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n V1[v1 $4,200 approved] --> S[Supplement $900]\n S --> V2[v2 $5,100 review]\n V2 --> H[Jordan decides]",
+        "caption": "Stage 6 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "06-stage-6-supplement",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 4615,
+      "durationInFrames": 782,
+      "endFrame": 5397,
+      "speechStartFrame": 4623,
+      "speechEndFrame": 5389
+    },
+    {
+      "id": "stage-7-close",
+      "kind": "section",
+      "title": "Stage 7 — Close with receipts and pilot measures",
+      "body": "We close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate.",
+      "narration": "We close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate.",
+      "claims": [
+        "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only."
+      ],
+      "claimSources": [
+        "Brand.Progressive | Color"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-color",
+          "sourceTitle": "Brand.Progressive | Color",
+          "canonicalUrl": "https://design.progressive.com/color"
+        },
+        {
+          "evidenceId": "ev-voice",
+          "sourceTitle": "Brand.Progressive | Brand Voice",
+          "canonicalUrl": "https://design.progressive.com/brand-voice"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n R[Receipts] --> M[Five pilot measures]\n M --> O[Owners and validation gate]",
+        "caption": "Stage 7 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+      },
+      "visualId": "07-stage-7-close",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 5397,
+      "durationInFrames": 885,
+      "endFrame": 6282,
+      "speechStartFrame": 5405,
+      "speechEndFrame": 6266
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step.",
+      "startFrame": 8,
+      "endFrame": 227,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.",
+      "startFrame": 227,
+      "endFrame": 507,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "Meet DEMO-A17, a fictional auto claim.",
+      "startFrame": 524,
+      "endFrame": 605,
+      "sourceSegmentIndex": 1,
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "Maya reports it.",
+      "startFrame": 605,
+      "endFrame": 639,
+      "sourceSegmentIndex": 1,
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "Progressive documents that customers can file online, in the mobile app or by phone.",
+      "startFrame": 639,
+      "endFrame": 819,
+      "sourceSegmentIndex": 1,
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "Our demonstration starts there.",
+      "startFrame": 819,
+      "endFrame": 885,
+      "sourceSegmentIndex": 1,
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions.",
+      "startFrame": 885,
+      "endFrame": 1212,
+      "sourceSegmentIndex": 1,
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "This workspace is original, synthetic and not Progressive product UI.",
+      "startFrame": 1212,
+      "endFrame": 1360,
+      "sourceSegmentIndex": 1,
+      "sceneId": "stage-1-report"
+    },
+    {
+      "text": "Next, the case needs a named owner.",
+      "startFrame": 1376,
+      "endFrame": 1449,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stage-2-assign"
+    },
+    {
+      "text": "Jordan, a fictional claims representative, is assigned and accepts.",
+      "startFrame": 1449,
+      "endFrame": 1589,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stage-2-assign"
+    },
+    {
+      "text": "The assistant can ask humans for missing information by pausing a flow.",
+      "startFrame": 1589,
+      "endFrame": 1737,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stage-2-assign"
+    },
+    {
+      "text": "Microsoft documents a request-information action that collects input from designated reviewers before the flow continues.",
+      "startFrame": 1737,
+      "endFrame": 1989,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stage-2-assign"
+    },
+    {
+      "text": "Here that is a proposed pattern, not a Progressive deployment.",
+      "startFrame": 1989,
+      "endFrame": 2118,
+      "sourceSegmentIndex": 2,
+      "sceneId": "stage-2-assign"
+    },
+    {
+      "text": "Maya shares photos.",
+      "startFrame": 2135,
+      "endFrame": 2174,
+      "sourceSegmentIndex": 3,
+      "sceneId": "stage-3-evidence"
+    },
+    {
+      "text": "Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative.",
+      "startFrame": 2174,
+      "endFrame": 2426,
+      "sourceSegmentIndex": 3,
+      "sceneId": "stage-3-evidence"
+    },
+    {
+      "text": "The assistant lists what arrived and what is missing, then asks Maya for it.",
+      "startFrame": 2426,
+      "endFrame": 2583,
+      "sourceSegmentIndex": 3,
+      "sceneId": "stage-3-evidence"
+    },
+    {
+      "text": "It does not judge damage.",
+      "startFrame": 2583,
+      "endFrame": 2635,
+      "sourceSegmentIndex": 3,
+      "sceneId": "stage-3-evidence"
+    },
+    {
+      "text": "Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.",
+      "startFrame": 2635,
+      "endFrame": 2906,
+      "sourceSegmentIndex": 3,
+      "sceneId": "stage-3-evidence"
+    },
+    {
+      "text": "Jordan inspects and talks through routes.",
+      "startFrame": 2923,
+      "endFrame": 3007,
+      "sourceSegmentIndex": 4,
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment.",
+      "startFrame": 3007,
+      "endFrame": 3223,
+      "sourceSegmentIndex": 4,
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "Total loss is handled separately, generally when repair cost exceeds the vehicle value.",
+      "startFrame": 3223,
+      "endFrame": 3402,
+      "sourceSegmentIndex": 4,
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "Some states use a percentage threshold, so we apply none.",
+      "startFrame": 3402,
+      "endFrame": 3519,
+      "sourceSegmentIndex": 4,
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "Payment and total loss are alternative discussions.",
+      "startFrame": 3519,
+      "endFrame": 3624,
+      "sourceSegmentIndex": 4,
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "In this story, Maya follows the repair path.",
+      "startFrame": 3624,
+      "endFrame": 3716,
+      "sourceSegmentIndex": 4,
+      "sceneId": "stage-4-routes"
+    },
+    {
+      "text": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars.",
+      "startFrame": 3732,
+      "endFrame": 3944,
+      "sourceSegmentIndex": 5,
+      "sceneId": "stage-5-authorize"
+    },
+    {
+      "text": "The approval names that version.",
+      "startFrame": 3944,
+      "endFrame": 4010,
+      "sourceSegmentIndex": 5,
+      "sceneId": "stage-5-authorize"
+    },
+    {
+      "text": "A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing.",
+      "startFrame": 4010,
+      "endFrame": 4250,
+      "sourceSegmentIndex": 5,
+      "sceneId": "stage-5-authorize"
+    },
+    {
+      "text": "Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern.",
+      "startFrame": 4250,
+      "endFrame": 4488,
+      "sourceSegmentIndex": 5,
+      "sceneId": "stage-5-authorize"
+    },
+    {
+      "text": "Progressive says its representative schedules the repairs.",
+      "startFrame": 4488,
+      "endFrame": 4607,
+      "sourceSegmentIndex": 5,
+      "sceneId": "stage-5-authorize"
+    },
+    {
+      "text": "During repair, extra damage appears.",
+      "startFrame": 4623,
+      "endFrame": 4700,
+      "sourceSegmentIndex": 6,
+      "sceneId": "stage-6-supplement"
+    },
+    {
+      "text": "Progressive says this is sometimes found and the estimate is updated.",
+      "startFrame": 4700,
+      "endFrame": 4848,
+      "sourceSegmentIndex": 6,
+      "sceneId": "stage-6-supplement"
+    },
+    {
+      "text": "A nine hundred dollar supplement creates version two at fifty one hundred dollars.",
+      "startFrame": 4848,
+      "endFrame": 5023,
+      "sourceSegmentIndex": 6,
+      "sceneId": "stage-6-supplement"
+    },
+    {
+      "text": "The version one approval does not carry over, so the work pauses.",
+      "startFrame": 5023,
+      "endFrame": 5162,
+      "sourceSegmentIndex": 6,
+      "sceneId": "stage-6-supplement"
+    },
+    {
+      "text": "Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.",
+      "startFrame": 5162,
+      "endFrame": 5389,
+      "sourceSegmentIndex": 6,
+      "sceneId": "stage-6-supplement"
+    },
+    {
+      "text": "We close with receipts for every action.",
+      "startFrame": 5405,
+      "endFrame": 5490,
+      "sourceSegmentIndex": 7,
+      "sceneId": "stage-7-close"
+    },
+    {
+      "text": "Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case.",
+      "startFrame": 5490,
+      "endFrame": 5799,
+      "sourceSegmentIndex": 7,
+      "sceneId": "stage-7-close"
+    },
+    {
+      "text": "Baselines and targets are still to be agreed, and there is no savings forecast.",
+      "startFrame": 5799,
+      "endFrame": 5966,
+      "sourceSegmentIndex": 7,
+      "sceneId": "stage-7-close"
+    },
+    {
+      "text": "Style follows Progressive public brand guidance.",
+      "startFrame": 5966,
+      "endFrame": 6068,
+      "sourceSegmentIndex": 7,
+      "sceneId": "stage-7-close"
+    },
+    {
+      "text": "Decision for owners: name engineering and administration owners and agree one validation gate.",
+      "startFrame": 6068,
+      "endFrame": 6266,
+      "sourceSegmentIndex": 7,
+      "sceneId": "stage-7-close"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 8,
+    "cueCount": 39
+  }
+}

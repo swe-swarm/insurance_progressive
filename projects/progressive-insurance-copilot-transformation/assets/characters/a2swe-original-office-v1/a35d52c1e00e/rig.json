@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "rigVersion": "a2swe-avatar-1.0.0",
+  "normalizedCanvas": [
+    360,
+    640
+  ],
+  "anchors": {
+    "head": [
+      181,
+      123
+    ],
+    "neck": [
+      181,
+      208
+    ],
+    "shoulderLeft": [
+      112,
+      236
+    ],
+    "shoulderRight": [
+      250,
+      235
+    ],
+    "hipLeft": [
+      143,
+      405
+    ],
+    "hipRight": [
+      217,
+      405
+    ],
+    "feet": [
+      181,
+      590
+    ]
+  },
+  "constraints": {
+    "preserveCharacterGeometry": true,
+    "shoulderRotationDegrees": [
+      -75,
+      75
+    ],
+    "elbowBendDegrees": [
+      0,
+      145
+    ],
+    "armMaximumReach": 175,
+    "noLimbStretch": true,
+    "noFaceWarp": true
+  },
+  "poses": [
+    "neutral",
+    "present",
+    "think",
+    "point",
+    "listen"
+  ],
+  "expressions": [
+    "neutral",
+    "curious",
+    "concerned",
+    "pleased"
+  ],
+  "mouthShapes": [
+    "closed",
+    "a",
+    "e",
+    "o",
+    "wide",
+    "rest"
+  ],
+  "mouthTiming": "Procedural utterance envelope unless an explicit timed mouth cue file is supplied; never represented as forced phoneme alignment."
+}

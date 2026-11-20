@@ -1,0 +1,747 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFrameOrigin": 0,
+  "scenes": [
+    {
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 538,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "setup",
+          "pages": [
+            [
+              "setup"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original illustrated setup; the decision is proposed, not an achieved result.",
+          "pages": [
+            [
+              "Original illustrated setup; the decision is proposed, not an achieved result."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "c1",
+              "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+              "evidenceIds": [
+                "ev-what",
+                "ev-publish"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c2",
+              "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+              "evidenceIds": [
+                "ev-connectors",
+                "ev-flows"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c3",
+              "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+              "evidenceIds": [
+                "ev-autonomous",
+                "ev-hitl"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c4",
+              "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+              "evidenceIds": [
+                "ev-apps-preview"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c5",
+              "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+              "evidenceIds": [
+                "ev-prog-products",
+                "ev-prog-claims"
+              ],
+              "sourceTitle": "Investor Relations | Progressive"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "c1 · Copilot Studio overview",
+                "c2 · Copilot Studio overview",
+                "c3 · Copilot Studio overview",
+                "c4 · Copilot Studio overview",
+                "c5 · Investor Relations | Progressive"
+              ],
+              "claimIds": [
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "c5"
+              ],
+              "text": "c1 · Copilot Studio overview\nc2 · Copilot Studio overview\nc3 · Copilot Studio overview\nc4 · Copilot Studio overview\nc5 · Investor Relations | Progressive",
+              "startFrame": 0,
+              "endFrame": 538
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-01-c1",
+      "startFrame": 538,
+      "durationFrames": 513,
+      "evidenceRefs": [
+        "ev-what",
+        "ev-publish"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "1. The decision: one bounded pilot",
+          "pages": [
+            [
+              "1. The decision: one bounded pilot"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "c1",
+              "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+              "evidenceIds": [
+                "ev-what",
+                "ev-publish"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "c1",
+              "claimLines": [
+                "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows,",
+                "which can be connected to organizational data and systems and published to the channels where users already work."
+              ],
+              "sourceLines": [
+                "c1 · Copilot Studio overview"
+              ],
+              "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+              "sourceTitle": "Copilot Studio overview",
+              "evidenceIds": [
+                "ev-what",
+                "ev-publish"
+              ],
+              "startFrame": 0,
+              "endFrame": 513
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 6.8
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-02-c2",
+      "startFrame": 1051,
+      "durationFrames": 355,
+      "evidenceRefs": [
+        "ev-connectors",
+        "ev-flows"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "2. What Copilot Studio can supply",
+          "pages": [
+            [
+              "2. What Copilot Studio can supply"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "c2",
+              "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+              "evidenceIds": [
+                "ev-connectors",
+                "ev-flows"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "c2",
+              "claimLines": [
+                "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents",
+                "and include human review steps."
+              ],
+              "sourceLines": [
+                "c2 · Copilot Studio overview"
+              ],
+              "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+              "sourceTitle": "Copilot Studio overview",
+              "evidenceIds": [
+                "ev-connectors",
+                "ev-flows"
+              ],
+              "startFrame": 0,
+              "endFrame": 355
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4.6
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-03-c3",
+      "startFrame": 1406,
+      "durationFrames": 428,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "2. What Copilot Studio can supply",
+          "pages": [
+            [
+              "2. What Copilot Studio can supply"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "c3",
+              "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+              "evidenceIds": [
+                "ev-autonomous",
+                "ev-hitl"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "c3",
+              "claimLines": [
+                "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business",
+                "processes, and workflows include built-in testing and human-in-the-loop controls."
+              ],
+              "sourceLines": [
+                "c3 · Copilot Studio overview"
+              ],
+              "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+              "sourceTitle": "Copilot Studio overview",
+              "evidenceIds": [
+                "ev-autonomous",
+                "ev-hitl"
+              ],
+              "startFrame": 0,
+              "endFrame": 428
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5.6
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-04-c4",
+      "startFrame": 1834,
+      "durationFrames": 224,
+      "evidenceRefs": [
+        "ev-apps-preview"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "2. What Copilot Studio can supply",
+          "pages": [
+            [
+              "2. What Copilot Studio can supply"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "c4",
+              "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+              "evidenceIds": [
+                "ev-apps-preview"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "c4",
+              "claimLines": [
+                "The app creation experience in Copilot Studio is documented as being in preview."
+              ],
+              "sourceLines": [
+                "c4 · Copilot Studio overview"
+              ],
+              "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+              "sourceTitle": "Copilot Studio overview",
+              "evidenceIds": [
+                "ev-apps-preview"
+              ],
+              "startFrame": 0,
+              "endFrame": 224
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 2.6
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-05-c5",
+      "startFrame": 2058,
+      "durationFrames": 423,
+      "evidenceRefs": [
+        "ev-prog-products",
+        "ev-prog-claims"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "1. The decision: one bounded pilot",
+          "pages": [
+            [
+              "1. The decision: one bounded pilot"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "c5",
+              "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+              "evidenceIds": [
+                "ev-prog-products",
+                "ev-prog-claims"
+              ],
+              "sourceTitle": "Investor Relations | Progressive"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "c5",
+              "claimLines": [
+                "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which",
+                "defines the customer-facing surface where any agent would operate."
+              ],
+              "sourceLines": [
+                "c5 · Investor Relations | Progressive"
+              ],
+              "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+              "sourceTitle": "Investor Relations | Progressive",
+              "evidenceIds": [
+                "ev-prog-products",
+                "ev-prog-claims"
+              ],
+              "startFrame": 0,
+              "endFrame": 423
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5.4
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "startFrame": 2481,
+      "durationFrames": 328,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original fictional payoff and audience questions; no additional factual claims.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "outcome",
+          "pages": [
+            [
+              "outcome"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional payoff and audience questions; no additional factual claims.",
+          "pages": [
+            [
+              "Original fictional payoff and audience questions; no additional factual claims."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "c1",
+              "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+              "evidenceIds": [
+                "ev-what",
+                "ev-publish"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c2",
+              "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+              "evidenceIds": [
+                "ev-connectors",
+                "ev-flows"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c3",
+              "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+              "evidenceIds": [
+                "ev-autonomous",
+                "ev-hitl"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c4",
+              "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+              "evidenceIds": [
+                "ev-apps-preview"
+              ],
+              "sourceTitle": "Copilot Studio overview"
+            },
+            {
+              "claimId": "c5",
+              "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+              "evidenceIds": [
+                "ev-prog-products",
+                "ev-prog-claims"
+              ],
+              "sourceTitle": "Investor Relations | Progressive"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "c1 · Copilot Studio overview",
+                "c2 · Copilot Studio overview",
+                "c3 · Copilot Studio overview",
+                "c4 · Copilot Studio overview",
+                "c5 · Investor Relations | Progressive"
+              ],
+              "claimIds": [
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "c5"
+              ],
+              "text": "c1 · Copilot Studio overview\nc2 · Copilot Studio overview\nc3 · Copilot Studio overview\nc4 · Copilot Studio overview\nc5 · Investor Relations | Progressive",
+              "startFrame": 0,
+              "endFrame": 328
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    }
+  ],
+  "performances": [
+    {
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 5,
+      "durationFrames": 528,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-01-c1-utterance",
+      "sceneId": "hybrid-hybrid-card-01-c1",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 543,
+      "durationFrames": 503,
+      "evidenceRefs": [
+        "ev-what",
+        "ev-publish"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-02-c2-utterance",
+      "sceneId": "hybrid-hybrid-card-02-c2",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 1056,
+      "durationFrames": 345,
+      "evidenceRefs": [
+        "ev-connectors",
+        "ev-flows"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-03-c3-utterance",
+      "sceneId": "hybrid-hybrid-card-03-c3",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 1411,
+      "durationFrames": 418,
+      "evidenceRefs": [
+        "ev-autonomous",
+        "ev-hitl"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-04-c4-utterance",
+      "sceneId": "hybrid-hybrid-card-04-c4",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 1839,
+      "durationFrames": 214,
+      "evidenceRefs": [
+        "ev-apps-preview"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-05-c5-utterance",
+      "sceneId": "hybrid-hybrid-card-05-c5",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 2063,
+      "durationFrames": 413,
+      "evidenceRefs": [
+        "ev-prog-products",
+        "ev-prog-claims"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 2486,
+      "durationFrames": 318,
+      "evidenceRefs": [
+        "ev-apps-preview",
+        "ev-autonomous",
+        "ev-connectors",
+        "ev-flows",
+        "ev-hitl",
+        "ev-prog-claims",
+        "ev-prog-products",
+        "ev-publish",
+        "ev-what"
+      ]
+    }
+  ]
+}

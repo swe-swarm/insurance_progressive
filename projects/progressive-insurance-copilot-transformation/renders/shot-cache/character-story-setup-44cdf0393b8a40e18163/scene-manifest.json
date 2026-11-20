@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "44cdf0393b8a40e181635dc95be8c1d446ca39310bf6a99232b7186105cb7456",
+  "sceneId": "character-story-setup",
+  "startFrame": 0,
+  "durationFrames": 193,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original illustrated scenario; not a claim of observed customer behavior.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "76faa23766d730a44fda3f4dd64526cc68153bc833b70e2596dfe9fd0dfd90cf"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "d53dfa8f710c5d781355703dca3eb331be2b85b71988c3950e2672c77cb12780"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "5210840b9d757f010a895d4efb10a2fce625ee909ba53bf26ec5b30a9eaba3b6"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "ff40357843d151dd00e59bd7c91fd57cb29d20aad94896acece4ffd112ad629b"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "575a00ca3fb7f071a8d7a1428a5f821f3753512b1bb8561909056054c3f372e7"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "214daf0e9f759131b24f139368a4fcb2007488a3fabf224b9c35cd1bed2d57ad"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "c0b9ee2145f7313653696fd542d1ca306a3cf72e52882c11a94d05d4a07a1fbb"
+    }
+  ]
+}

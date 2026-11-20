@@ -1,0 +1,211 @@
+{
+  "audioCleanup": {
+    "actions": [],
+    "after": {
+      "dcOffset": 0.000007515688139392296,
+      "highFrequencyRatio8k": 0.05149863946957524,
+      "rmsDbfs": -25.841875868428296,
+      "spectralFlatness": 7.062868052749223e-7
+    },
+    "before": {
+      "dcOffset": 0.000007515688139392296,
+      "highFrequencyRatio8k": 0.05149863946957524,
+      "rmsDbfs": -25.841875868428296,
+      "spectralFlatness": 7.062868052749223e-7
+    },
+    "mode": "off",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "off"
+    }
+  },
+  "audioFile": "kokoro_onnx.wav",
+  "audioSha256": "722ae5693d508494ce3ff35e6651012c1a402c37eeaff26dc0bc63316e888291",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "off"
+  },
+  "contentDigest": "9749927eda8594120a333ff2bf1c5a2e70820aa4b6f175e3d937df5f6a79d212",
+  "durationSeconds": 117.725,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 6.39,
+    "inputLufs": -22.39,
+    "limitedSampleRatio": 0.00741,
+    "maxLimiterReductionDb": 2.41,
+    "outputLufs": -16.03,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "9749927eda8594120a333ff2bf1c5a2e70820aa4b6f175e3d937df5f6a79d212",
+  "producer": "../../../../../../../../../../packages/core/src/media-remotion.ts",
+  "producerSha256": "34a5fccdc0ca8afb2714326ee11bd3cf12ab5c364c4dc1e03514ab9fc5851887",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 0.000007515682184361755,
+    "peak": 0.5295578837394714,
+    "rms": 0.05106811243857928
+  },
+  "requestedDurationSeconds": 77.2,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 12.45,
+      "index": 0,
+      "startSeconds": 0.25,
+      "text": "Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence."
+    },
+    {
+      "endSeconds": 30.85,
+      "index": 1,
+      "startSeconds": 13,
+      "text": "Evidence 2. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026."
+    },
+    {
+      "endSeconds": 43.025,
+      "index": 2,
+      "startSeconds": 31.4,
+      "text": "Evidence 3. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence."
+    },
+    {
+      "endSeconds": 53.4,
+      "index": 3,
+      "startSeconds": 43.575,
+      "text": "Evidence 4. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits."
+    },
+    {
+      "endSeconds": 66.375,
+      "index": 4,
+      "startSeconds": 53.95,
+      "text": "Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line."
+    },
+    {
+      "endSeconds": 80.6,
+      "index": 5,
+      "startSeconds": 66.925,
+      "text": "Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration."
+    },
+    {
+      "endSeconds": 98.125,
+      "index": 6,
+      "startSeconds": 81.15,
+      "text": "Evidence 7. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery."
+    },
+    {
+      "endSeconds": 117.225,
+      "index": 7,
+      "startSeconds": 98.675,
+      "text": "Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "ˈɛvədᵊns wˈʌn. ɪn hɪz nOvˈɛmbəɹ sˌɛvəntˈin, twˈɛnti twˈɛnti sˈɪks ɪɡnˈIt kˈinˌOt, sˈæTiə nAdˈɛlə ˈɑɹɡjud ðæt əθˈɔɹəTi ˈOvəɹ ˈAˌI ʃˌʊd bi sˈɛpəɹˌATᵻd fɹʌm ðə səplˈI ʌv ɪntˈɛləʤᵊns."
+      ],
+      [
+        "ˈɛvədᵊns tˈu. mˈIkɹəsˌɑft ənˈWnst dInˈæmɪk ˈAʤᵊnt ɹˈɪsk ɪn pɹˈivjˌu, ɪkspˈændᵻd kənˌɛktᵻdplˈætfˌɔɹm IdˈɛntəTi səpˈɔɹt wɪð plˌætfɔɹmdəpˈɛndᵊnt kˌApəbˈɪləTiz, ænd ˈAʤᵊnt θɹˈi hˈʌndɹəd sˈɪksti fˈIv bˈɪznəs ˌænəlˈɪTɪks ɪn fɹˌʌntˈɪɹ pɹˈivjˌu æt ɪɡnˈIt twˈɛnti twˈɛnti sˈɪks."
+      ],
+      [
+        "ˈɛvədᵊns θɹˈi. mˈIkɹəsˌɑft dˈɑkjəmənts əvˈɛnt tɹˈɪɡəɹz fɔɹ stˈændəɹdhˌɑɹnəs ˈAʤᵊnts wɪð ʤˈɛnəɹəTɪv ˌɔɹkəstɹˈAʃən, ɪnklˈudɪŋ ʃˌɛɹpˈYnt ˈITəm kɹiˈAʃən ænd skˈɛʤˌuld ɹəkˈɜɹəns."
+      ],
+      [
+        "ˈɛvədᵊns fˈɔɹ. mˈIkɹəsˌɑft wˈɔɹnz ðæt əvˈɛnt tɹˈɪɡəɹz jˈuz ði ˈAʤᵊnt mˈAkəɹz kɹədˈɛnʧᵊlz ænd ðˈæt tɹˈɪɡəɹ æktˈɪvəTi kənsˈumz kˈOpˌIlət kɹˈɛdəts."
+      ],
+      [
+        "ˈɛvədᵊns fˈIv. mˈIkɹəsˌɑft dˈɑkjəmˌɛnts nˈATɪv kˈOpˌIlət stˈudiO ʧˈænᵊlz ɪnklˈudɪŋ tˈimz, mˈIkɹəsˌɑft kˈOpˌIlət, ʃˌɛɹpˈYnt ænd pˈWəɹ pˈAʤᵻz, ænd kˈʌstəm klˈIənts θɹu dəɹˈɛkt lˈIn."
+      ],
+      [
+        "ˈɛvədᵊns sˈɪks. mˈIkɹəsˌɑft dˈɑkjəmˌɛnts lˌIvˈAʤᵊnt hˈændɔf θɹu dInˈæmɪks θɹˈi hˈʌndɹəd sˈɪksti fˈIv ˈɑmnəʧˌænᵊl ɔɹ ənˈʌðəɹ ɪnɡˈAʤmᵊnt hˈʌb, wɪð kˌɑnvəɹsˈAʃən kˈɑntɛkst ɹilˈAd θɹu ði ˌɪntəɡɹˈAʃən."
+      ],
+      [
+        "ˈɛvədᵊns sˈɛvən. mˈIkɹəsˌɑft ɹəpˈɔɹts ðæt ˌAbˌiˈɛn ˌAˌɛmˌɑɹˈO ɹədˈust ˌɑpəɹˈAʃənᵊl ænd mˈAntᵊnəns kˈɔsts ˈæftəɹ mˈIɡɹATɪŋ tə kˈOpˌIlət stˈudiO; ɪts ˌɪmpləməntˈAʃən jˈuzᵻz ˈæʒəɹ mˈɑnɪTəɹɪŋ, pˈWəɹ bˈI ænd kəntˈɪnjəwəs ˌɪntəɡɹˈAʃən ænd dəlˈɪvəɹi."
+      ],
+      [
+        "ˈɛvədᵊns ˈAt. mˈIkɹəsˌɑft ɹəpˈɔɹts ðæt ɪts dInˈæmɪk ɹˌɛzəlˈuʃən ˈAʤᵊnt ɪnkɹˈist ɔtˈɑnəməs kˈAs ɹˌɛzəlˈuʃən fɹʌm əbˈWt tˈɛn pəɹsˈɛnt tə nˈɪɹli θˈɜɹTi fˈIv pəɹsˈɛnt; ɪts ˈɑɹkətˌɛkʧəɹ kəmbˈInz ɹəvjˈud skˈɪlz, ˈɔTəmˌATᵻd pˈɪɹ ɹəvjˈu ænd ˌɛskəlˈAʃən tə səpˈɔɹt ˌɛnʤənˈɪɹz."
+      ]
+    ],
+    "phonemesSha256": "67ba39fa7308f21962c76884f367d1784a097b87cc9413cb330eae2041a794b2",
+    "phonemizer": "misaki",
+    "profileId": "af_heart",
+    "recipe": [
+      {
+        "voiceId": "af_heart",
+        "weight": 1
+      }
+    ],
+    "speed": 0.94,
+    "spokenSegments": [
+      "Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+      "Evidence 2. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+      "Evidence 3. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+      "Evidence 4. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+      "Evidence 7. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+      "Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers."
+    ],
+    "voiceTensorSha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "af_heart",
+    "kind": "stock",
+    "language": "a",
+    "name": "Heart (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 0.94
+  },
+  "generatedProducerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233"
+}

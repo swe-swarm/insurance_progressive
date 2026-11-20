@@ -1,0 +1,248 @@
+{
+  "fps": 30,
+  "totalFrames": 4740,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "character-story-setup-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "An illustrated conversation for Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.. Maya has a question.",
+      "startFrame": 4,
+      "durationFrames": 376,
+      "sourceSha256": "7eb22367ac217bca81dfbeb2b5ba2d0423deb68a9449740efce8bc303ec5c485",
+      "metadata": "speech/923ae7ab17d16c0e8283d022d350d66dbcf70ec611bcd5b04e15b86f411eb85e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.22999999999999998,
+        "trimEndSeconds": 0.3849999999999998,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-setup-utterance.json",
+        "sha256": "033595bc864cfd42c89fdca0f16a3aee9cffb9236a6f64669e4e76bdb4c3066c",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-friction-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+      "startFrame": 391,
+      "durationFrames": 208,
+      "sourceSha256": "512e46d7d7632f3f3855a51d13ef994215647e4a767f0d832b75baff917c4911",
+      "metadata": "speech/b04b5e3505a6351d465f6c1dc74851e6e7448742c93b1a3fb711379b910335c1/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.39999999999999997,
+        "trimEndSeconds": 0.665,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-friction-utterance.json",
+        "sha256": "e6043effcaff4fbdff95c1ab11971d45188fe98ce305d5e4973a1034bf13a1ea",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-01-stage-1-report-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps. Progressive states a purpose of helping people move forward and live fully. What should we check next?",
+      "startFrame": 611,
+      "durationFrames": 491,
+      "sourceSha256": "512e46d7d7632f3f3855a51d13ef994215647e4a767f0d832b75baff917c4911",
+      "metadata": "speech/b04b5e3505a6351d465f6c1dc74851e6e7448742c93b1a3fb711379b910335c1/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.41,
+        "trimEndSeconds": 0.5799999999999983,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-01-stage-1-report-utterance.json",
+        "sha256": "7d9d84882d6c99290bc68db59eb8554b4f82bfb4de2e114980da86eb024adcb9",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-02-stage-2-assign-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment. Let us connect that to our decision.",
+      "startFrame": 1114,
+      "durationFrames": 417,
+      "sourceSha256": "fe72bb0b608a0342a4bc958c6754737dea55303b157331daeec0e46fb0e560fb",
+      "metadata": "speech/30b740bc845c82dcebd4145264a6f50b9286c62033192a2b7d2bb8e72492e54f/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.19,
+        "trimEndSeconds": 0.4450000000000003,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-02-stage-2-assign-utterance.json",
+        "sha256": "e17f81b76eccbcb80e7df8e01344574e4e9877fe00443b75a8fdbcc2091213d8",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-03-stage-3-evidence-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech. What should we check next?",
+      "startFrame": 1542,
+      "durationFrames": 661,
+      "sourceSha256": "512e46d7d7632f3f3855a51d13ef994215647e4a767f0d832b75baff917c4911",
+      "metadata": "speech/b04b5e3505a6351d465f6c1dc74851e6e7448742c93b1a3fb711379b910335c1/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.41,
+        "trimEndSeconds": 0.6050000000000004,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-03-stage-3-evidence-utterance.json",
+        "sha256": "1a07f47a1a1758faa432d81ace26cabe726303493f04cf5fe9ea132d66b006d9",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-04-stage-4-routes-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage. Let us connect that to our decision.",
+      "startFrame": 2215,
+      "durationFrames": 664,
+      "sourceSha256": "fe72bb0b608a0342a4bc958c6754737dea55303b157331daeec0e46fb0e560fb",
+      "metadata": "speech/30b740bc845c82dcebd4145264a6f50b9286c62033192a2b7d2bb8e72492e54f/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.20999999999999996,
+        "trimEndSeconds": 0.5450000000000017,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-04-stage-4-routes-utterance.json",
+        "sha256": "42890110f9d777de2f9a6ff827133e4b851de80b591d5e6bdaf22a34f86ac5b0",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-05-stage-5-authorize-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive documents that its representative schedules repairs through a network shop or another shop. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment. What should we check next?",
+      "startFrame": 2890,
+      "durationFrames": 555,
+      "sourceSha256": "512e46d7d7632f3f3855a51d13ef994215647e4a767f0d832b75baff917c4911",
+      "metadata": "speech/b04b5e3505a6351d465f6c1dc74851e6e7448742c93b1a3fb711379b910335c1/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.41,
+        "trimEndSeconds": 0.5999999999999979,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-05-stage-5-authorize-utterance.json",
+        "sha256": "e24ea475006b72ff3c2bfcd4f387a1605d532a056f18c46900574d2fb6469d1c",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-06-stage-6-supplement-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned. Let us connect that to our decision.",
+      "startFrame": 3457,
+      "durationFrames": 597,
+      "sourceSha256": "fe72bb0b608a0342a4bc958c6754737dea55303b157331daeec0e46fb0e560fb",
+      "metadata": "speech/30b740bc845c82dcebd4145264a6f50b9286c62033192a2b7d2bb8e72492e54f/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.2,
+        "trimEndSeconds": 0.5,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-06-stage-6-supplement-utterance.json",
+        "sha256": "64699a324ca7ca0bcbbec69b150ef2109436519f1d2e40f106e1cbd63e2b3e1b",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-07-stage-7-close-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only. What should we check next?",
+      "startFrame": 4065,
+      "durationFrames": 360,
+      "sourceSha256": "512e46d7d7632f3f3855a51d13ef994215647e4a767f0d832b75baff917c4911",
+      "metadata": "speech/b04b5e3505a6351d465f6c1dc74851e6e7448742c93b1a3fb711379b910335c1/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.41,
+        "trimEndSeconds": 0.5999999999999996,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 8
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-07-stage-7-close-utterance.json",
+        "sha256": "bcc4a46d2411c4b33ef65fbe7457852fa5846731bff545a0ad46f68d380d7ef3",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "character-story-outcome-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 4437,
+      "durationFrames": 296,
+      "sourceSha256": "fe72bb0b608a0342a4bc958c6754737dea55303b157331daeec0e46fb0e560fb",
+      "metadata": "speech/30b740bc845c82dcebd4145264a6f50b9286c62033192a2b7d2bb8e72492e54f/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.2,
+        "trimEndSeconds": 0.48499999999999943,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/character-story-outcome-utterance.json",
+        "sha256": "c384b4820e2ece0032874e36984e55ed7eb05988e51115bfed9276c970ad39eb",
+        "method": "decoded_audio_energy_envelope"
+      }
+    }
+  ],
+  "sha256": "48fd94a69eb9debc289c3d0f981f49b6c305eb02b7a587fe301a15d4bd537033"
+}

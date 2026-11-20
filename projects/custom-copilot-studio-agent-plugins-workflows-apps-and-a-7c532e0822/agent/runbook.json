@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "1.0.0",
+  "runbookId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "updatedAt": "2026-11-20T03:45:50.435Z",
+  "domainDigest": "7a0638887c2cc85a5e6cfae4af516dbf894d36cde27f3fd7aaf4d2a3c83dd270",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "stage": "delivery",
+  "gates": [
+    {
+      "name": "domain",
+      "status": "passed",
+      "evidencePath": "release/domain-pack.json",
+      "evidenceDigest": "2400e385ce976a0fe21df0d8a79774f2aa40b8e82e3c1f9b0208bb1695db0d67"
+    },
+    {
+      "name": "content",
+      "status": "passed",
+      "evidencePath": "release/content-ir.json",
+      "evidenceDigest": "9c10b4e2af2edc44b0b2d5ab729b338bcc572f1d57772107384cbce426509e10"
+    },
+    {
+      "name": "audio",
+      "status": "passed",
+      "evidencePath": "release/outputs/remotion/qc/audio-qa.json",
+      "evidenceDigest": "4e6418058888b562fcfbbaca4dd276a37383876b19e9a3094773c99a56623e4d"
+    },
+    {
+      "name": "native-office",
+      "status": "passed",
+      "evidencePath": "qc/native-office/native-render.json",
+      "evidenceDigest": "5c5a3361a7b1b4eca912bbba9c1bfa9ee16ac15033756791138ab8bd66aab934"
+    },
+    {
+      "name": "media-analysis",
+      "status": "passed",
+      "evidencePath": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/analysis.json",
+      "evidenceDigest": "1691c1ea79f66cc8103bb977d8fb46ab4e146388f0355f66e2c5f91baae27e1a"
+    },
+    {
+      "name": "audience-alignment",
+      "status": "passed",
+      "evidencePath": "qc/alignment/alignment.json",
+      "evidenceDigest": "d5cb03139e1863ff70634111b116465af91645277d9f57f047ee32f009fa84ca"
+    },
+    {
+      "name": "release",
+      "status": "passed",
+      "evidencePath": "release/parity-manifest.json",
+      "evidenceDigest": "492e71a2d78551219156da5757510b7aecaa1a7e666f0c26f0261b276027f846"
+    }
+  ],
+  "stages": [
+    {
+      "name": "scaffold",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [],
+      "evidencePaths": [
+        "agent/SWE_AGENT.md"
+      ]
+    },
+    {
+      "name": "research",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "scaffold"
+      ],
+      "evidencePaths": [
+        "canonical/domain-pack.json",
+        "release/domain-pack.json"
+      ]
+    },
+    {
+      "name": "content",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "research"
+      ],
+      "evidencePaths": [
+        "canonical/content-ir.json",
+        "release/content-ir.json",
+        "release/render-spec.json"
+      ]
+    },
+    {
+      "name": "render",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "content"
+      ],
+      "evidencePaths": [
+        "release/outputs/index.html",
+        "release/outputs/deck.deck.json",
+        "release/outputs/deck.pptx",
+        "release/outputs/document.docx",
+        "release/outputs/document.pdf",
+        "release/outputs/raster.png",
+        "release/outputs/raster.jpg",
+        "release/outputs/remotion/dist/render.mp4"
+      ]
+    },
+    {
+      "name": "qc",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "render"
+      ],
+      "evidencePaths": [
+        "release/outputs/remotion/qc/audio-qa.json",
+        "release/outputs/remotion/qc/audio-spectrogram.svg",
+        "release/parity-manifest.json",
+        "qc/native-office/native-render.json",
+        "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/analysis.json",
+        "qc/alignment/alignment.json"
+      ]
+    },
+    {
+      "name": "delivery",
+      "status": "complete",
+      "owner": "a2swe",
+      "dependencies": [
+        "qc"
+      ],
+      "evidencePaths": [
+        "release/asset-inventory.json",
+        "release/release-plan.json"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "agent/SWE_AGENT.md",
+      "digest": "9e894b6ac39ea010b751ed54892c891a45910fbd9d09cc2a1187992f95523703",
+      "mediaType": "text/markdown",
+      "stage": "scaffold"
+    },
+    {
+      "path": "canonical/domain-pack.json",
+      "digest": "1dd013664f4867ff48d5c63bc0cd4eb9b4d2dff08f1e46e83a0c8f9d7f03c954",
+      "mediaType": "application/json",
+      "stage": "research"
+    },
+    {
+      "path": "release/domain-pack.json",
+      "digest": "2400e385ce976a0fe21df0d8a79774f2aa40b8e82e3c1f9b0208bb1695db0d67",
+      "mediaType": "application/json",
+      "stage": "research"
+    },
+    {
+      "path": "canonical/content-ir.json",
+      "digest": "9c10b4e2af2edc44b0b2d5ab729b338bcc572f1d57772107384cbce426509e10",
+      "mediaType": "application/json",
+      "stage": "content"
+    },
+    {
+      "path": "release/content-ir.json",
+      "digest": "9c10b4e2af2edc44b0b2d5ab729b338bcc572f1d57772107384cbce426509e10",
+      "mediaType": "application/json",
+      "stage": "content"
+    },
+    {
+      "path": "release/render-spec.json",
+      "digest": "45298c7d1716a6007ab1b45eefbb79fd9fcc95540709828b3128b96945c13156",
+      "mediaType": "application/json",
+      "stage": "content"
+    },
+    {
+      "path": "release/outputs/index.html",
+      "digest": "71af6329a63eab92fcaaa47683900f01f2bf5e92205c39b58891e3509e3343e7",
+      "mediaType": "text/html",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/deck.deck.json",
+      "digest": "f8ad7e786f84d4b1b55a4b310a23b856a9b13e93bfa1a5e61fef802831e1f88b",
+      "mediaType": "application/json",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/deck.pptx",
+      "digest": "63f5db32600ffba2dcb7f37d0edcf9e286b56042b133a3275f24176d51881887",
+      "mediaType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/document.docx",
+      "digest": "c7e33e4b0ead6cd0120d6d4c386135f9466b569efe092b5f2cac8becf2838928",
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/document.pdf",
+      "digest": "12086f779ebb969155aa35c2887082b8c293519bc7c8e77db443f72ae67366e7",
+      "mediaType": "application/pdf",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/raster.png",
+      "digest": "8e43d1cc59d04c5b36f7eddec636cf78a9331fb2dbcae5b014aac0d833d87417",
+      "mediaType": "image/png",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/raster.jpg",
+      "digest": "fb80b467b52a264a0c591add511e5ba18104e91ab9f70c5c44f8c4e26dbe2f56",
+      "mediaType": "image/jpeg",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/remotion/dist/render.mp4",
+      "digest": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+      "mediaType": "video/mp4",
+      "stage": "render"
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-qa.json",
+      "digest": "4e6418058888b562fcfbbaca4dd276a37383876b19e9a3094773c99a56623e4d",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+      "digest": "957c4dc7ca4b1f62b6a69dc1f59c76a8404e4152afe7744b8939bd3a5b81d840",
+      "mediaType": "image/svg+xml",
+      "stage": "qc"
+    },
+    {
+      "path": "release/parity-manifest.json",
+      "digest": "492e71a2d78551219156da5757510b7aecaa1a7e666f0c26f0261b276027f846",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "qc/native-office/native-render.json",
+      "digest": "5c5a3361a7b1b4eca912bbba9c1bfa9ee16ac15033756791138ab8bd66aab934",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/analysis.json",
+      "digest": "1691c1ea79f66cc8103bb977d8fb46ab4e146388f0355f66e2c5f91baae27e1a",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "qc/alignment/alignment.json",
+      "digest": "d5cb03139e1863ff70634111b116465af91645277d9f57f047ee32f009fa84ca",
+      "mediaType": "application/json",
+      "stage": "qc"
+    },
+    {
+      "path": "release/asset-inventory.json",
+      "digest": "ed5e909d45822cb4bb0cf8d94bcdc6e822c966d8c224d9767b88591f8c8fe9fb",
+      "mediaType": "application/json",
+      "stage": "delivery"
+    },
+    {
+      "path": "release/release-plan.json",
+      "digest": "69f1f81b5a8f2d38a753668756681dee3a334f6768f2b3326391b50bbdbd7756",
+      "mediaType": "application/json",
+      "stage": "delivery"
+    }
+  ],
+  "blockers": [],
+  "nextAction": "Use the verified release and revision renders for the executive decision; publication and distribution remain outside a2swe."
+}

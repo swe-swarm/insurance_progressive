@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "authorship": "Original authored rehearsal evidence packet, with cited public Microsoft documentation. No private tenant assertions. The DEMO-A17 workflow, cast, amounts, permissions and receipts are synthetic and proposed.",
+  "claims": [
+    {
+      "claimId": "claim-identity",
+      "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+      "evidenceIds": [
+        "ev-identity"
+      ]
+    },
+    {
+      "claimId": "claim-channels",
+      "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "evidenceIds": [
+        "ev-channels"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-triggers",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "publisher": "Microsoft Learn",
+      "title": "Event trigger overview",
+      "publicationDate": null,
+      "modifiedDate": "2026-11-04",
+      "retrievedAt": "2026-11-19T22:43:24.914Z",
+      "dateEvidence": "Last updated November 4, 2026; guidance applies to standard harness agents.",
+      "contentHash": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb",
+      "distribution": "public"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-channels",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "publisher": "Microsoft Learn",
+      "title": "Publish agents to channels and clients",
+      "publicationDate": null,
+      "modifiedDate": "2026-02-16",
+      "retrievedAt": "2026-11-19T22:43:24.914Z",
+      "dateEvidence": "Last updated February 16, 2026; longstanding architecture guidance, not a new Ignite feature.",
+      "contentHash": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27",
+      "distribution": "public"
+    }
+  ]
+}

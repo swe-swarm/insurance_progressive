@@ -1,0 +1,1612 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFrameOrigin": 0,
+  "scenes": [
+    {
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 418,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "setup",
+          "pages": [
+            [
+              "setup"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original illustrated setup; the decision is proposed, not an achieved result.",
+          "pages": [
+            [
+              "Original illustrated setup; the decision is proposed, not an achieved result."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-report",
+              "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+              "evidenceIds": [
+                "ev-report"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            },
+            {
+              "claimId": "claim-route",
+              "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+              "evidenceIds": [
+                "ev-route"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            },
+            {
+              "claimId": "claim-schedule",
+              "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+              "evidenceIds": [
+                "ev-schedule"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            },
+            {
+              "claimId": "claim-photo",
+              "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+              "evidenceIds": [
+                "ev-photo"
+              ],
+              "sourceTitle": "Guided Photo"
+            },
+            {
+              "claimId": "claim-supplement",
+              "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+              "evidenceIds": [
+                "ev-supp"
+              ],
+              "sourceTitle": "Car Repair Estimates FAQ"
+            },
+            {
+              "claimId": "claim-total-loss",
+              "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+              "evidenceIds": [
+                "ev-total"
+              ],
+              "sourceTitle": "Total Loss Claims"
+            },
+            {
+              "claimId": "claim-pct",
+              "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+              "evidenceIds": [
+                "ev-pct"
+              ],
+              "sourceTitle": "Total Loss Claims"
+            },
+            {
+              "claimId": "claim-yt",
+              "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+              "evidenceIds": [
+                "ev-yt"
+              ],
+              "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)"
+            },
+            {
+              "claimId": "claim-rfi",
+              "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+              "evidenceIds": [
+                "ev-rfi"
+              ],
+              "sourceTitle": "Request information from human review in agent flows"
+            },
+            {
+              "claimId": "claim-approvals",
+              "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+              "evidenceIds": [
+                "ev-appr"
+              ],
+              "sourceTitle": "Create and test an approval workflow with Power Automate"
+            },
+            {
+              "claimId": "claim-multistage",
+              "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+              "evidenceIds": [
+                "ev-multi"
+              ],
+              "sourceTitle": "Multistage and AI approvals in agent flows (preview)"
+            },
+            {
+              "claimId": "claim-brand",
+              "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+              "evidenceIds": [
+                "ev-color",
+                "ev-voice"
+              ],
+              "sourceTitle": "Brand.Progressive | Color"
+            },
+            {
+              "claimId": "claim-purpose",
+              "text": "Progressive states a purpose of helping people move forward and live fully.",
+              "evidenceIds": [
+                "ev-purpose"
+              ],
+              "sourceTitle": "Our Purpose"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "claim-report · Auto Insurance Claims Process",
+                "claim-route · Auto Insurance Claims Process",
+                "claim-schedule · Auto Insurance Claims Process",
+                "claim-photo · Guided Photo",
+                "claim-supplement · Car Repair Estimates FAQ",
+                "claim-total-loss · Total Loss Claims",
+                "claim-pct · Total Loss Claims",
+                "claim-yt · What to do after your Guided Photo car repair estimate (metadata only)",
+                "claim-rfi · Request information from human review in agent flows",
+                "claim-approvals · Create and test an approval workflow with Power Automate",
+                "claim-multistage · Multistage and AI approvals in agent flows (preview)",
+                "claim-brand · Brand.Progressive | Color",
+                "claim-purpose · Our Purpose"
+              ],
+              "claimIds": [
+                "claim-report",
+                "claim-route",
+                "claim-schedule",
+                "claim-photo",
+                "claim-supplement",
+                "claim-total-loss",
+                "claim-pct",
+                "claim-yt",
+                "claim-rfi",
+                "claim-approvals",
+                "claim-multistage",
+                "claim-brand",
+                "claim-purpose"
+              ],
+              "text": "claim-report · Auto Insurance Claims Process\nclaim-route · Auto Insurance Claims Process\nclaim-schedule · Auto Insurance Claims Process\nclaim-photo · Guided Photo\nclaim-supplement · Car Repair Estimates FAQ\nclaim-total-loss · Total Loss Claims\nclaim-pct · Total Loss Claims\nclaim-yt · What to do after your Guided Photo car repair estimate (metadata only)\nclaim-rfi · Request information from human review in agent flows\nclaim-approvals · Create and test an approval workflow with Power Automate\nclaim-multistage · Multistage and AI approvals in agent flows (preview)\nclaim-brand · Brand.Progressive | Color\nclaim-purpose · Our Purpose",
+              "startFrame": 0,
+              "endFrame": 418
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-01-claim-report",
+      "startFrame": 418,
+      "durationFrames": 324,
+      "evidenceRefs": [
+        "ev-report"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 1 — Report the claim",
+          "pages": [
+            [
+              "Stage 1 — Report the claim"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-report",
+              "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+              "evidenceIds": [
+                "ev-report"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-report",
+              "claimLines": [
+                "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of",
+                "its published claim steps."
+              ],
+              "sourceLines": [
+                "claim-report · Auto Insurance Claims Process"
+              ],
+              "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+              "sourceTitle": "Auto Insurance Claims Process",
+              "evidenceIds": [
+                "ev-report"
+              ],
+              "startFrame": 0,
+              "endFrame": 324
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5.4
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-02-claim-route",
+      "startFrame": 742,
+      "durationFrames": 317,
+      "evidenceRefs": [
+        "ev-route"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 4 — Inspect and discuss routes",
+          "pages": [
+            [
+              "Stage 4 — Inspect and discuss routes"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-route",
+              "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+              "evidenceIds": [
+                "ev-route"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-route",
+              "claimLines": [
+                "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so",
+                "repair and payment are distinct choices."
+              ],
+              "sourceLines": [
+                "claim-route · Auto Insurance Claims Process"
+              ],
+              "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+              "sourceTitle": "Auto Insurance Claims Process",
+              "evidenceIds": [
+                "ev-route"
+              ],
+              "startFrame": 0,
+              "endFrame": 317
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4.2
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-03-claim-schedule",
+      "startFrame": 1059,
+      "durationFrames": 230,
+      "evidenceRefs": [
+        "ev-schedule"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 5 — Authorize a specific packet version",
+          "pages": [
+            [
+              "Stage 5 — Authorize a specific packet version"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-schedule",
+              "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+              "evidenceIds": [
+                "ev-schedule"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-schedule",
+              "claimLines": [
+                "Progressive documents that its representative schedules repairs through a network shop or another shop."
+              ],
+              "sourceLines": [
+                "claim-schedule · Auto Insurance Claims Process"
+              ],
+              "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+              "sourceTitle": "Auto Insurance Claims Process",
+              "evidenceIds": [
+                "ev-schedule"
+              ],
+              "startFrame": 0,
+              "endFrame": 230
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 2.8
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-04-claim-photo",
+      "startFrame": 1289,
+      "durationFrames": 317,
+      "evidenceRefs": [
+        "ev-photo"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 3 — Gather evidence",
+          "pages": [
+            [
+              "Stage 3 — Gather evidence"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-photo",
+              "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+              "evidenceIds": [
+                "ev-photo"
+              ],
+              "sourceTitle": "Guided Photo"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-photo",
+              "claimLines": [
+                "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app",
+                "to share with the representative."
+              ],
+              "sourceLines": [
+                "claim-photo · Guided Photo"
+              ],
+              "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+              "sourceTitle": "Guided Photo",
+              "evidenceIds": [
+                "ev-photo"
+              ],
+              "startFrame": 0,
+              "endFrame": 317
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4.8
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-05-claim-supplement",
+      "startFrame": 1606,
+      "durationFrames": 390,
+      "evidenceRefs": [
+        "ev-supp"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 6 — Pause and review the supplement",
+          "pages": [
+            [
+              "Stage 6 — Pause and review the supplement"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-supplement",
+              "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+              "evidenceIds": [
+                "ev-supp"
+              ],
+              "sourceTitle": "Car Repair Estimates FAQ"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-supplement",
+              "claimLines": [
+                "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be",
+                "updated; the demonstration uses this to explain versioned approval."
+              ],
+              "sourceLines": [
+                "claim-supplement · Car Repair Estimates FAQ"
+              ],
+              "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+              "sourceTitle": "Car Repair Estimates FAQ",
+              "evidenceIds": [
+                "ev-supp"
+              ],
+              "startFrame": 0,
+              "endFrame": 390
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5.2
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-06-claim-total-loss",
+      "startFrame": 1996,
+      "durationFrames": 307,
+      "evidenceRefs": [
+        "ev-total"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 4 — Inspect and discuss routes",
+          "pages": [
+            [
+              "Stage 4 — Inspect and discuss routes"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-total-loss",
+              "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+              "evidenceIds": [
+                "ev-total"
+              ],
+              "sourceTitle": "Total Loss Claims"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-total-loss",
+              "claimLines": [
+                "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition",
+                "exceeds its value."
+              ],
+              "sourceLines": [
+                "claim-total-loss · Total Loss Claims"
+              ],
+              "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+              "sourceTitle": "Total Loss Claims",
+              "evidenceIds": [
+                "ev-total"
+              ],
+              "startFrame": 0,
+              "endFrame": 307
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4.4
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-07-claim-pct",
+      "startFrame": 2303,
+      "durationFrames": 318,
+      "evidenceRefs": [
+        "ev-pct"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 4 — Inspect and discuss routes",
+          "pages": [
+            [
+              "Stage 4 — Inspect and discuss routes"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-pct",
+              "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+              "evidenceIds": [
+                "ev-pct"
+              ],
+              "sourceTitle": "Total Loss Claims"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-pct",
+              "claimLines": [
+                "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no",
+                "universal percentage."
+              ],
+              "sourceLines": [
+                "claim-pct · Total Loss Claims"
+              ],
+              "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+              "sourceTitle": "Total Loss Claims",
+              "evidenceIds": [
+                "ev-pct"
+              ],
+              "startFrame": 0,
+              "endFrame": 318
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-08-claim-yt",
+      "startFrame": 2621,
+      "durationFrames": 358,
+      "evidenceRefs": [
+        "ev-yt"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 3 — Gather evidence",
+          "pages": [
+            [
+              "Stage 3 — Gather evidence"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-yt",
+              "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+              "evidenceIds": [
+                "ev-yt"
+              ],
+              "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-yt",
+              "claimLines": [
+                "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was",
+                "reviewed, not its footage or speech."
+              ],
+              "sourceLines": [
+                "claim-yt · What to do after your Guided Photo car repair estimate (metadata only)"
+              ],
+              "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+              "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)",
+              "evidenceIds": [
+                "ev-yt"
+              ],
+              "startFrame": 0,
+              "endFrame": 358
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-09-claim-rfi",
+      "startFrame": 2979,
+      "durationFrames": 444,
+      "evidenceRefs": [
+        "ev-rfi"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 2 — Assign an accountable representative",
+          "pages": [
+            [
+              "Stage 2 — Assign an accountable representative"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-rfi",
+              "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+              "evidenceIds": [
+                "ev-rfi"
+              ],
+              "sourceTitle": "Request information from human review in agent flows"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-rfi",
+              "claimLines": [
+                "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers",
+                "before a flow proceeds; here it is a proposed pattern, not a Progressive deployment."
+              ],
+              "sourceLines": [
+                "claim-rfi · Request information from human review in agent flows"
+              ],
+              "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+              "sourceTitle": "Request information from human review in agent flows",
+              "evidenceIds": [
+                "ev-rfi"
+              ],
+              "startFrame": 0,
+              "endFrame": 444
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5.6
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-10-claim-approvals",
+      "startFrame": 3423,
+      "durationFrames": 342,
+      "evidenceRefs": [
+        "ev-appr"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 5 — Authorize a specific packet version",
+          "pages": [
+            [
+              "Stage 5 — Authorize a specific packet version"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-approvals",
+              "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+              "evidenceIds": [
+                "ev-appr"
+              ],
+              "sourceTitle": "Create and test an approval workflow with Power Automate"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-approvals",
+              "claimLines": [
+                "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a",
+                "proposed pattern, not a Progressive deployment."
+              ],
+              "sourceLines": [
+                "claim-approvals · Create and test an approval workflow with Power Automate"
+              ],
+              "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+              "sourceTitle": "Create and test an approval workflow with Power Automate",
+              "evidenceIds": [
+                "ev-appr"
+              ],
+              "startFrame": 0,
+              "endFrame": 342
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-11-claim-multistage",
+      "startFrame": 3765,
+      "durationFrames": 397,
+      "evidenceRefs": [
+        "ev-multi"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 6 — Pause and review the supplement",
+          "pages": [
+            [
+              "Stage 6 — Pause and review the supplement"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-multistage",
+              "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+              "evidenceIds": [
+                "ev-multi"
+              ],
+              "sourceTitle": "Multistage and AI approvals in agent flows (preview)"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-multistage",
+              "claimLines": [
+                "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI",
+                "review, so important decisions stay human-owned."
+              ],
+              "sourceLines": [
+                "claim-multistage · Multistage and AI approvals in agent flows (preview)"
+              ],
+              "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+              "sourceTitle": "Multistage and AI approvals in agent flows (preview)",
+              "evidenceIds": [
+                "ev-multi"
+              ],
+              "startFrame": 0,
+              "endFrame": 397
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4.4
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-12-claim-brand",
+      "startFrame": 4162,
+      "durationFrames": 326,
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 7 — Close with receipts and pilot measures",
+          "pages": [
+            [
+              "Stage 7 — Close with receipts and pilot measures"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-brand",
+              "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+              "evidenceIds": [
+                "ev-color",
+                "ev-voice"
+              ],
+              "sourceTitle": "Brand.Progressive | Color"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-brand",
+              "claimLines": [
+                "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment",
+                "voice, used here for style only."
+              ],
+              "sourceLines": [
+                "claim-brand · Brand.Progressive | Color"
+              ],
+              "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+              "sourceTitle": "Brand.Progressive | Color",
+              "evidenceIds": [
+                "ev-color",
+                "ev-voice"
+              ],
+              "startFrame": 0,
+              "endFrame": 326
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4.2
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-13-claim-purpose",
+      "startFrame": 4488,
+      "durationFrames": 184,
+      "evidenceRefs": [
+        "ev-purpose"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Illustrated scenario — not product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Stage 1 — Report the claim",
+          "pages": [
+            [
+              "Stage 1 — Report the claim"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Illustrated scenario — not product UI",
+          "pages": [
+            [
+              "Illustrated scenario — not product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1660,
+          "fullWidth": true,
+          "cards": [
+            {
+              "claimId": "claim-purpose",
+              "text": "Progressive states a purpose of helping people move forward and live fully.",
+              "evidenceIds": [
+                "ev-purpose"
+              ],
+              "sourceTitle": "Our Purpose"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-purpose",
+              "claimLines": [
+                "Progressive states a purpose of helping people move forward and live fully."
+              ],
+              "sourceLines": [
+                "claim-purpose · Our Purpose"
+              ],
+              "text": "Progressive states a purpose of helping people move forward and live fully.",
+              "sourceTitle": "Our Purpose",
+              "evidenceIds": [
+                "ev-purpose"
+              ],
+              "startFrame": 0,
+              "endFrame": 184
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 2.4
+        }
+      }
+    },
+    {
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "startFrame": 4672,
+      "durationFrames": 323,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original fictional payoff and audience questions; no additional factual claims.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "outcome",
+          "pages": [
+            [
+              "outcome"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional payoff and audience questions; no additional factual claims.",
+          "pages": [
+            [
+              "Original fictional payoff and audience questions; no additional factual claims."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-report",
+              "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+              "evidenceIds": [
+                "ev-report"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            },
+            {
+              "claimId": "claim-route",
+              "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+              "evidenceIds": [
+                "ev-route"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            },
+            {
+              "claimId": "claim-schedule",
+              "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+              "evidenceIds": [
+                "ev-schedule"
+              ],
+              "sourceTitle": "Auto Insurance Claims Process"
+            },
+            {
+              "claimId": "claim-photo",
+              "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+              "evidenceIds": [
+                "ev-photo"
+              ],
+              "sourceTitle": "Guided Photo"
+            },
+            {
+              "claimId": "claim-supplement",
+              "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+              "evidenceIds": [
+                "ev-supp"
+              ],
+              "sourceTitle": "Car Repair Estimates FAQ"
+            },
+            {
+              "claimId": "claim-total-loss",
+              "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+              "evidenceIds": [
+                "ev-total"
+              ],
+              "sourceTitle": "Total Loss Claims"
+            },
+            {
+              "claimId": "claim-pct",
+              "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+              "evidenceIds": [
+                "ev-pct"
+              ],
+              "sourceTitle": "Total Loss Claims"
+            },
+            {
+              "claimId": "claim-yt",
+              "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+              "evidenceIds": [
+                "ev-yt"
+              ],
+              "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)"
+            },
+            {
+              "claimId": "claim-rfi",
+              "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+              "evidenceIds": [
+                "ev-rfi"
+              ],
+              "sourceTitle": "Request information from human review in agent flows"
+            },
+            {
+              "claimId": "claim-approvals",
+              "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+              "evidenceIds": [
+                "ev-appr"
+              ],
+              "sourceTitle": "Create and test an approval workflow with Power Automate"
+            },
+            {
+              "claimId": "claim-multistage",
+              "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+              "evidenceIds": [
+                "ev-multi"
+              ],
+              "sourceTitle": "Multistage and AI approvals in agent flows (preview)"
+            },
+            {
+              "claimId": "claim-brand",
+              "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+              "evidenceIds": [
+                "ev-color",
+                "ev-voice"
+              ],
+              "sourceTitle": "Brand.Progressive | Color"
+            },
+            {
+              "claimId": "claim-purpose",
+              "text": "Progressive states a purpose of helping people move forward and live fully.",
+              "evidenceIds": [
+                "ev-purpose"
+              ],
+              "sourceTitle": "Our Purpose"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "claim-report · Auto Insurance Claims Process",
+                "claim-route · Auto Insurance Claims Process",
+                "claim-schedule · Auto Insurance Claims Process",
+                "claim-photo · Guided Photo",
+                "claim-supplement · Car Repair Estimates FAQ",
+                "claim-total-loss · Total Loss Claims",
+                "claim-pct · Total Loss Claims",
+                "claim-yt · What to do after your Guided Photo car repair estimate (metadata only)",
+                "claim-rfi · Request information from human review in agent flows",
+                "claim-approvals · Create and test an approval workflow with Power Automate",
+                "claim-multistage · Multistage and AI approvals in agent flows (preview)",
+                "claim-brand · Brand.Progressive | Color",
+                "claim-purpose · Our Purpose"
+              ],
+              "claimIds": [
+                "claim-report",
+                "claim-route",
+                "claim-schedule",
+                "claim-photo",
+                "claim-supplement",
+                "claim-total-loss",
+                "claim-pct",
+                "claim-yt",
+                "claim-rfi",
+                "claim-approvals",
+                "claim-multistage",
+                "claim-brand",
+                "claim-purpose"
+              ],
+              "text": "claim-report · Auto Insurance Claims Process\nclaim-route · Auto Insurance Claims Process\nclaim-schedule · Auto Insurance Claims Process\nclaim-photo · Guided Photo\nclaim-supplement · Car Repair Estimates FAQ\nclaim-total-loss · Total Loss Claims\nclaim-pct · Total Loss Claims\nclaim-yt · What to do after your Guided Photo car repair estimate (metadata only)\nclaim-rfi · Request information from human review in agent flows\nclaim-approvals · Create and test an approval workflow with Power Automate\nclaim-multistage · Multistage and AI approvals in agent flows (preview)\nclaim-brand · Brand.Progressive | Color\nclaim-purpose · Our Purpose",
+              "startFrame": 0,
+              "endFrame": 323
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    }
+  ],
+  "performances": [
+    {
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 4,
+      "durationFrames": 407,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-01-claim-report-utterance",
+      "sceneId": "hybrid-hybrid-card-01-claim-report",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 422,
+      "durationFrames": 313,
+      "evidenceRefs": [
+        "ev-report"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-02-claim-route-utterance",
+      "sceneId": "hybrid-hybrid-card-02-claim-route",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 746,
+      "durationFrames": 306,
+      "evidenceRefs": [
+        "ev-route"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-03-claim-schedule-utterance",
+      "sceneId": "hybrid-hybrid-card-03-claim-schedule",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 1063,
+      "durationFrames": 219,
+      "evidenceRefs": [
+        "ev-schedule"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-04-claim-photo-utterance",
+      "sceneId": "hybrid-hybrid-card-04-claim-photo",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 1293,
+      "durationFrames": 306,
+      "evidenceRefs": [
+        "ev-photo"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-05-claim-supplement-utterance",
+      "sceneId": "hybrid-hybrid-card-05-claim-supplement",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 1610,
+      "durationFrames": 379,
+      "evidenceRefs": [
+        "ev-supp"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-06-claim-total-loss-utterance",
+      "sceneId": "hybrid-hybrid-card-06-claim-total-loss",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 2000,
+      "durationFrames": 296,
+      "evidenceRefs": [
+        "ev-total"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-07-claim-pct-utterance",
+      "sceneId": "hybrid-hybrid-card-07-claim-pct",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 2307,
+      "durationFrames": 307,
+      "evidenceRefs": [
+        "ev-pct"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-08-claim-yt-utterance",
+      "sceneId": "hybrid-hybrid-card-08-claim-yt",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 2625,
+      "durationFrames": 347,
+      "evidenceRefs": [
+        "ev-yt"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-09-claim-rfi-utterance",
+      "sceneId": "hybrid-hybrid-card-09-claim-rfi",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 2983,
+      "durationFrames": 433,
+      "evidenceRefs": [
+        "ev-rfi"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-10-claim-approvals-utterance",
+      "sceneId": "hybrid-hybrid-card-10-claim-approvals",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 3427,
+      "durationFrames": 331,
+      "evidenceRefs": [
+        "ev-appr"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-11-claim-multistage-utterance",
+      "sceneId": "hybrid-hybrid-card-11-claim-multistage",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 3769,
+      "durationFrames": 386,
+      "evidenceRefs": [
+        "ev-multi"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-12-claim-brand-utterance",
+      "sceneId": "hybrid-hybrid-card-12-claim-brand",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 4166,
+      "durationFrames": 315,
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-13-claim-purpose-utterance",
+      "sceneId": "hybrid-hybrid-card-13-claim-purpose",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 4492,
+      "durationFrames": 173,
+      "evidenceRefs": [
+        "ev-purpose"
+      ]
+    },
+    {
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 4676,
+      "durationFrames": 312,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    }
+  ]
+}

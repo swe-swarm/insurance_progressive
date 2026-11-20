@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-permission-rehearsal-04",
+  "contentDigest": "7ffbb578213d46deb4a0c6b06007467060a222ac0d8353d076533e4db42ca613",
+  "text": "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.\n\nThe demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker’s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.\n\nNow inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.\n\nA person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.\n\nRestore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.\n\nBring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.",
+  "segments": [
+    {
+      "text": "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+      "sceneId": "title"
+    },
+    {
+      "text": "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker’s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.",
+      "sceneId": "deny"
+    },
+    {
+      "text": "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "sceneId": "packet"
+    },
+    {
+      "text": "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "sceneId": "supervise"
+    },
+    {
+      "text": "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "sceneId": "retry"
+    },
+    {
+      "text": "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.",
+      "sceneId": "decision"
+    }
+  ],
+  "narrationSha256": "cb8587e4b047715755b446c46eed7849d8555420ca0c6ffeb40401cddb9c68d6",
+  "language": "en",
+  "externalTransfer": false,
+  "voiceProfile": {
+    "id": "am_eric",
+    "name": "Eric (stock, US)",
+    "language": "a",
+    "speed": 1.32,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "outputWav": "public/assets/progressive-permission-rehearsal-04/audio.wav",
+  "metadataPath": "audio/narration-metadata.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "expectedDurationSeconds": 220,
+  "maxDurationDriftSeconds": 0.06666666666666667,
+  "allowedEngines": [
+    "kokoro",
+    "kokoro_onnx"
+  ],
+  "modelPathContract": {
+    "kokoro": [
+      "A2SWE_KOKORO_CONFIG",
+      "A2SWE_KOKORO_WEIGHTS",
+      "KOKORO_ONNX_VOICES"
+    ],
+    "kokoro_onnx": [
+      "KOKORO_ONNX_MODEL",
+      "KOKORO_ONNX_VOICES"
+    ]
+  }
+}

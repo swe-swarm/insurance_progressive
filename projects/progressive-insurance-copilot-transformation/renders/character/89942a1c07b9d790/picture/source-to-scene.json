@@ -1,0 +1,941 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFrameOrigin": 0,
+  "scenes": [
+    {
+      "sceneId": "character-story-setup",
+      "startFrame": 0,
+      "durationFrames": 193,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "setup",
+          "pages": [
+            [
+              "setup"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original illustrated scenario; not a claim of observed customer behavior.",
+          "pages": [
+            [
+              "Original illustrated scenario; not a claim of observed customer behavior."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-direction",
+              "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+              "evidenceIds": [
+                "ev-direction"
+              ],
+              "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript"
+            },
+            {
+              "claimId": "claim-controls",
+              "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+              "evidenceIds": [
+                "ev-controls"
+              ],
+              "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026"
+            },
+            {
+              "claimId": "claim-event",
+              "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+              "evidenceIds": [
+                "ev-event"
+              ],
+              "sourceTitle": "Event trigger overview"
+            },
+            {
+              "claimId": "claim-identity",
+              "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+              "evidenceIds": [
+                "ev-identity"
+              ],
+              "sourceTitle": "Event trigger overview"
+            },
+            {
+              "claimId": "claim-channels",
+              "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+              "evidenceIds": [
+                "ev-channels"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            },
+            {
+              "claimId": "claim-handoff",
+              "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+              "evidenceIds": [
+                "ev-handoff"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            },
+            {
+              "claimId": "claim-abn",
+              "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+              "evidenceIds": [
+                "ev-abn"
+              ],
+              "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+            },
+            {
+              "claimId": "claim-support",
+              "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+              "evidenceIds": [
+                "ev-support"
+              ],
+              "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript",
+                "claim-controls · What is new in Microsoft Agent 365: Ignite 2026",
+                "claim-event · Event trigger overview",
+                "claim-identity · Event trigger overview",
+                "claim-channels · Publish agents to channels and clients",
+                "claim-handoff · Publish agents to channels and clients",
+                "claim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+                "claim-support · Microsoft accelerates customer support with an agent built on Copilot Studio"
+              ],
+              "claimIds": [
+                "claim-direction",
+                "claim-controls",
+                "claim-event",
+                "claim-identity",
+                "claim-channels",
+                "claim-handoff",
+                "claim-abn",
+                "claim-support"
+              ],
+              "text": "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript\nclaim-controls · What is new in Microsoft Agent 365: Ignite 2026\nclaim-event · Event trigger overview\nclaim-identity · Event trigger overview\nclaim-channels · Publish agents to channels and clients\nclaim-handoff · Publish agents to channels and clients\nclaim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services\nclaim-support · Microsoft accelerates customer support with an agent built on Copilot Studio",
+              "startFrame": 0,
+              "endFrame": 193
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-friction",
+      "startFrame": 193,
+      "durationFrames": 250,
+      "evidenceRefs": [],
+      "demoClipRef": null,
+      "disclosure": "Fictional dialogue used to frame the decision.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "friction",
+          "pages": [
+            [
+              "friction"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Fictional dialogue used to frame the decision.",
+          "pages": [
+            [
+              "Fictional dialogue used to frame the decision."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-01-arrival",
+      "startFrame": 443,
+      "durationFrames": 421,
+      "evidenceRefs": [
+        "ev-event"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "08:30 — the event arrives",
+          "pages": [
+            [
+              "08:30 — the event arrives"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+          "pages": [
+            [
+              "Original role dialogue; factual sentences retain the exact supported claim wording."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-event",
+              "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+              "evidenceIds": [
+                "ev-event"
+              ],
+              "sourceTitle": "Event trigger overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-event",
+              "claimLines": [
+                "Microsoft documents event triggers for standard-harness agents with",
+                "generative orchestration, including SharePoint item creation and",
+                "scheduled recurrence."
+              ],
+              "sourceLines": [
+                "claim-event · Event trigger overview"
+              ],
+              "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+              "sourceTitle": "Event trigger overview",
+              "evidenceIds": [
+                "ev-event"
+              ],
+              "startFrame": 0,
+              "endFrame": 421
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 3.4
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-02-identity-check",
+      "startFrame": 864,
+      "durationFrames": 331,
+      "evidenceRefs": [
+        "ev-identity"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "08:31 — show the identity",
+          "pages": [
+            [
+              "08:31 — show the identity"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+          "pages": [
+            [
+              "Original role dialogue; factual sentences retain the exact supported claim wording."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-identity",
+              "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+              "evidenceIds": [
+                "ev-identity"
+              ],
+              "sourceTitle": "Event trigger overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-identity",
+              "claimLines": [
+                "Microsoft warns that event triggers use the agent maker's credentials and",
+                "that trigger activity consumes Copilot Credits."
+              ],
+              "sourceLines": [
+                "claim-identity · Event trigger overview"
+              ],
+              "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+              "sourceTitle": "Event trigger overview",
+              "evidenceIds": [
+                "ev-identity"
+              ],
+              "startFrame": 0,
+              "endFrame": 331
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 3.4
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-03-review",
+      "startFrame": 1195,
+      "durationFrames": 448,
+      "evidenceRefs": [
+        "ev-channels"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "08:33 — hand off to a person",
+          "pages": [
+            [
+              "08:33 — hand off to a person"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+          "pages": [
+            [
+              "Original role dialogue; factual sentences retain the exact supported claim wording."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-channels",
+              "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+              "evidenceIds": [
+                "ev-channels"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-channels",
+              "claimLines": [
+                "Microsoft documents native Copilot Studio channels including Teams,",
+                "Microsoft Copilot, SharePoint and Power Pages, and custom clients",
+                "through Direct Line."
+              ],
+              "sourceLines": [
+                "claim-channels · Publish agents to channels and clients"
+              ],
+              "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+              "sourceTitle": "Publish agents to channels and clients",
+              "evidenceIds": [
+                "ev-channels"
+              ],
+              "startFrame": 0,
+              "endFrame": 448
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-04-exception",
+      "startFrame": 1643,
+      "durationFrames": 722,
+      "evidenceRefs": [
+        "ev-handoff",
+        "ev-support"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "08:35 — the exception matters",
+          "pages": [
+            [
+              "08:35 — the exception matters"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+          "pages": [
+            [
+              "Original role dialogue; factual sentences retain the exact supported claim wording."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-handoff",
+              "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+              "evidenceIds": [
+                "ev-handoff"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            },
+            {
+              "claimId": "claim-support",
+              "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+              "evidenceIds": [
+                "ev-support"
+              ],
+              "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "claim-handoff · Publish agents to channels and clients",
+                "claim-support · Microsoft accelerates customer support with an agent built on Copilot Studio"
+              ],
+              "claimIds": [
+                "claim-handoff",
+                "claim-support"
+              ],
+              "text": "claim-handoff · Publish agents to channels and clients\nclaim-support · Microsoft accelerates customer support with an agent built on Copilot Studio",
+              "startFrame": 0,
+              "endFrame": 722
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-05-watch",
+      "startFrame": 2365,
+      "durationFrames": 597,
+      "evidenceRefs": [
+        "ev-controls"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "09:00 — watch the estate",
+          "pages": [
+            [
+              "09:00 — watch the estate"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+          "pages": [
+            [
+              "Original role dialogue; factual sentences retain the exact supported claim wording."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-controls",
+              "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+              "evidenceIds": [
+                "ev-controls"
+              ],
+              "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-controls",
+              "claimLines": [
+                "Microsoft announced dynamic agent risk in preview, expanded",
+                "connected-platform identity support with platform-dependent",
+                "capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite",
+                "2026."
+              ],
+              "sourceLines": [
+                "claim-controls · What is new in Microsoft Agent 365: Ignite 2026"
+              ],
+              "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+              "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+              "evidenceIds": [
+                "ev-controls"
+              ],
+              "startFrame": 0,
+              "endFrame": 597
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 5
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-06-rehearsal",
+      "startFrame": 2962,
+      "durationFrames": 666,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-direction"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Before tomorrow — rehearse recovery",
+          "pages": [
+            [
+              "Before tomorrow — rehearse recovery"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+          "pages": [
+            [
+              "Original role dialogue; factual sentences retain the exact supported claim wording."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-direction",
+              "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+              "evidenceIds": [
+                "ev-direction"
+              ],
+              "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript"
+            },
+            {
+              "claimId": "claim-abn",
+              "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+              "evidenceIds": [
+                "ev-abn"
+              ],
+              "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript",
+                "claim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+              ],
+              "claimIds": [
+                "claim-direction",
+                "claim-abn"
+              ],
+              "text": "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript\nclaim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+              "startFrame": 0,
+              "endFrame": 666
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "character-story-outcome",
+      "startFrame": 3628,
+      "durationFrames": 305,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Proposed decision, not a claim of achieved results.",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "outcome",
+          "pages": [
+            [
+              "outcome"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Proposed decision, not a claim of achieved results.",
+          "pages": [
+            [
+              "Proposed decision, not a claim of achieved results."
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "source-index",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-direction",
+              "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+              "evidenceIds": [
+                "ev-direction"
+              ],
+              "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript"
+            },
+            {
+              "claimId": "claim-controls",
+              "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+              "evidenceIds": [
+                "ev-controls"
+              ],
+              "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026"
+            },
+            {
+              "claimId": "claim-event",
+              "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+              "evidenceIds": [
+                "ev-event"
+              ],
+              "sourceTitle": "Event trigger overview"
+            },
+            {
+              "claimId": "claim-identity",
+              "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+              "evidenceIds": [
+                "ev-identity"
+              ],
+              "sourceTitle": "Event trigger overview"
+            },
+            {
+              "claimId": "claim-channels",
+              "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+              "evidenceIds": [
+                "ev-channels"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            },
+            {
+              "claimId": "claim-handoff",
+              "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+              "evidenceIds": [
+                "ev-handoff"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            },
+            {
+              "claimId": "claim-abn",
+              "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+              "evidenceIds": [
+                "ev-abn"
+              ],
+              "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+            },
+            {
+              "claimId": "claim-support",
+              "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+              "evidenceIds": [
+                "ev-support"
+              ],
+              "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio"
+            }
+          ],
+          "pages": [
+            {
+              "lines": [
+                "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript",
+                "claim-controls · What is new in Microsoft Agent 365: Ignite 2026",
+                "claim-event · Event trigger overview",
+                "claim-identity · Event trigger overview",
+                "claim-channels · Publish agents to channels and clients",
+                "claim-handoff · Publish agents to channels and clients",
+                "claim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+                "claim-support · Microsoft accelerates customer support with an agent built on Copilot Studio"
+              ],
+              "claimIds": [
+                "claim-direction",
+                "claim-controls",
+                "claim-event",
+                "claim-identity",
+                "claim-channels",
+                "claim-handoff",
+                "claim-abn",
+                "claim-support"
+              ],
+              "text": "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript\nclaim-controls · What is new in Microsoft Agent 365: Ignite 2026\nclaim-event · Event trigger overview\nclaim-identity · Event trigger overview\nclaim-channels · Publish agents to channels and clients\nclaim-handoff · Publish agents to channels and clients\nclaim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services\nclaim-support · Microsoft accelerates customer support with an agent built on Copilot Studio",
+              "startFrame": 0,
+              "endFrame": 305
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    }
+  ],
+  "performances": [
+    {
+      "utteranceId": "character-story-setup-utterance",
+      "sceneId": "character-story-setup",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "startFrame": 5,
+      "durationFrames": 183,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ]
+    },
+    {
+      "utteranceId": "character-story-friction-utterance",
+      "sceneId": "character-story-friction",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 198,
+      "durationFrames": 240,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "character-story-01-arrival-utterance",
+      "sceneId": "character-story-01-arrival",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 448,
+      "durationFrames": 411,
+      "evidenceRefs": [
+        "ev-event"
+      ]
+    },
+    {
+      "utteranceId": "character-story-02-identity-check-utterance",
+      "sceneId": "character-story-02-identity-check",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 869,
+      "durationFrames": 321,
+      "evidenceRefs": [
+        "ev-identity"
+      ]
+    },
+    {
+      "utteranceId": "character-story-03-review-utterance",
+      "sceneId": "character-story-03-review",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 1200,
+      "durationFrames": 438,
+      "evidenceRefs": [
+        "ev-channels"
+      ]
+    },
+    {
+      "utteranceId": "character-story-04-exception-utterance",
+      "sceneId": "character-story-04-exception",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 1648,
+      "durationFrames": 712,
+      "evidenceRefs": [
+        "ev-handoff",
+        "ev-support"
+      ]
+    },
+    {
+      "utteranceId": "character-story-05-watch-utterance",
+      "sceneId": "character-story-05-watch",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 2370,
+      "durationFrames": 587,
+      "evidenceRefs": [
+        "ev-controls"
+      ]
+    },
+    {
+      "utteranceId": "character-story-06-rehearsal-utterance",
+      "sceneId": "character-story-06-rehearsal",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 2967,
+      "durationFrames": 656,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-direction"
+      ]
+    },
+    {
+      "utteranceId": "character-story-outcome-utterance",
+      "sceneId": "character-story-outcome",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 3633,
+      "durationFrames": 295,
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ]
+    }
+  ]
+}

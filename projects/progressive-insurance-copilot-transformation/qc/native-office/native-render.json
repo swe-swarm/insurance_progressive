@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "checkedAt": "2026-11-20T00:28:20.960Z",
+  "pptx": {
+    "renderer": "Microsoft PowerPoint",
+    "version": "16.0",
+    "slides": 8,
+    "overflow": [],
+    "sha256": "a7f0cc231f29d3f1e8868bf5cd7d96c38434a74dac28cad933a517ceaec35a43",
+    "preview": "qc/native-office/slides-contact.jpg"
+  },
+  "docx": {
+    "renderer": "Microsoft Word",
+    "version": "16.0",
+    "pages": 8,
+    "sha256": "21bf3a01bd859cc28abb29dd47eff6df5304718eb6b56e47f6906ecb5614b134",
+    "pdf": "qc/native-office/document-native.pdf",
+    "preview": "qc/native-office/word-contact.jpg"
+  },
+  "corePdf": {
+    "pages": 9,
+    "preview": "qc/native-office/core-contact.jpg"
+  }
+}

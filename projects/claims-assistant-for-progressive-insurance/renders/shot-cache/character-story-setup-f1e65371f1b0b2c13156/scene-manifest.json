@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "f1e65371f1b0b2c131566eeec76aeedbbb43095914e9d2224accde4107a2d6a6",
+  "sceneId": "character-story-setup",
+  "startFrame": 0,
+  "durationFrames": 387,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-appr",
+    "ev-color",
+    "ev-multi",
+    "ev-pct",
+    "ev-photo",
+    "ev-purpose",
+    "ev-report",
+    "ev-rfi",
+    "ev-route",
+    "ev-schedule",
+    "ev-supp",
+    "ev-total",
+    "ev-voice",
+    "ev-yt"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Driver"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes 033595bc864cfd42c89fdca0f16a3aee9cffb9236a6f64669e4e76bdb4c3066c; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original illustrated scenario; not a claim of observed customer behavior.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "fb9090d5b4ae8848055928e6b152a9879b4f2a351ebf99b98a5ccdf273a4eb66"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "20c6a9229d163c3d290bf216fea8d064b87bdfa62545e16b368ac638e7fb9bc5"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "c6ba9b30bbc3f36c13040468b689ff91670b52fcb7ce3d19b99fe557bbf21863"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "80651a552c4be1ee0a8c7ea94392568dd581617cc9931de766e3086245f680e2"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "445de8d4e0397e94b39d638039aa728bd9b25f12b1f9228eb5f006c4e7e75381"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "fb6a4285f880df06ab358ca4250433dd8a45bbda2412eea710589617ab1cca17"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "93d8d6d00b307e3fa7e12c9e7fa10a1b81d0ef40a423c2cd9f863c4ad7775715"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "variant": "classic",
+  "runId": "89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408",
+  "elapsedMs": 65588,
+  "nodeCpuMicroseconds": {
+    "user": 4766000,
+    "system": 1390000
+  },
+  "childProcessCpuMeasured": false,
+  "nodeVersion": "v24.8.0",
+  "totalPrimaryBytes": 28139523
+}

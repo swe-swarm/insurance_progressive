@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "98a6e2dbddcfda57253bc3b9b538d4f6219b918bd8a52445a50925c18e98ccb3",
+  "sceneId": "character-story-friction",
+  "startFrame": 0,
+  "durationFrames": 208,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "think",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "think",
+      "expression": "neutral",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Fictional dialogue used to frame the decision.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "e09d9827c0bf2ce2a7a7a6b520d75eb208893c822b4dd8548c64efe9d224249f"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "8faaa467f22873656a1f7b73ff51f07e7c9ea33c5cda4beee146cdcffbe1910a"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "971d7405d1049c5f92faac7dd583f407d9f528ac9d267603cec82c5159c8c265"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "4d1c9fa414cda5038d0c4564d9bc44c16d3b8eba4c5e95660e486690b2a42d30"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "92477b654053c90dcb473e5ae2b6a96475f27aa8c2a3155d229c784081538391"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "008d63590bad31d2ee480adb9795b1edd81f32db645fe5f3ed8cd9fe567281d0"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "a01f57fd8e66e025e390f0548d66c8b494eaff84a0ec8ecf3ee631f080fc577c"
+    }
+  ]
+}

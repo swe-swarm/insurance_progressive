@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "id": "af_sarah",
+    "name": "Sarah (stock, US)",
+    "language": "a",
+    "speed": 1,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work",
+      "Maya": "MY-uh",
+      "DEMO A seventeen": "Demo A seventeen"
+    }
+  },
+  "narrationSha256": "41ffd459083ff6635ada73fc54ae15a9dd3f2101b467a59a6a377e85ec4f6df2",
+  "voiceTensorSha256": "4409fbc125afabacc615d94db5398d847006a737b0247d6892b7a9a0007a2f0a",
+  "phonemesSha256": "63a1c71249c5bc873a4a80fbe4899fb8740e09a037bed28547bb9930f45039c0",
+  "cleanup": "off",
+  "waveformParity": "not_expected_independent_stochastic_excitation",
+  "outputs": [
+    {
+      "engine": "kokoro_onnx",
+      "audio": "kokoro_onnx.wav",
+      "metadata": "kokoro_onnx.json",
+      "sha256": "b0493036da88e0ccad9bb0c9698791c874ef81607522e293a299a9dfa54e90ec",
+      "durationSeconds": 39.8,
+      "rawAudio": {
+        "dc": 0.000009364264631286303,
+        "peak": 0.7100512385368347,
+        "rms": 0.05288059280150502
+      }
+    }
+  ]
+}

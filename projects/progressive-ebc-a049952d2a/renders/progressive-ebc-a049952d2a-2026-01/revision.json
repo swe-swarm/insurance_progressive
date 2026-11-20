@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "title": "progressive-ebc-a049952d2a-2026-01",
+  "year": 2026,
+  "number": 1,
+  "createdAt": "2026-11-19T21:31:26.167Z",
+  "pipeline": "core-release",
+  "status": "superseded",
+  "source": "qc/revisions/progressive-ebc-a049952d2a-2026-01",
+  "contentDigest": "12cdd442f157106f98d9d0998c890e4af10104de66d5710ffe188875ecb5cbf3",
+  "outputs": [
+    {
+      "path": "progressive-ebc-a049952d2a-2026-01.mp4",
+      "role": "video",
+      "digest": "62d5963cae3003f55aab028bd436b2daa9dd5ba75941f4c54d9fdfb6f9156645",
+      "byteSize": 14490882,
+      "mediaType": "video/mp4",
+      "durationSeconds": 111.851,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael"
+      },
+      "captions": "progressive-ebc-a049952d2a-2026-01.vtt",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 19.667
+        },
+        {
+          "id": "decision",
+          "startSeconds": 19.667,
+          "endSeconds": 31.067
+        },
+        {
+          "id": "why-now",
+          "startSeconds": 31.067,
+          "endSeconds": 41.4
+        },
+        {
+          "id": "guardrails",
+          "startSeconds": 41.4,
+          "endSeconds": 55.7
+        },
+        {
+          "id": "risk",
+          "startSeconds": 55.7,
+          "endSeconds": 78.3
+        },
+        {
+          "id": "pilot",
+          "startSeconds": 78.3,
+          "endSeconds": 93.2
+        },
+        {
+          "id": "outcomes",
+          "startSeconds": 93.2,
+          "endSeconds": 111.8
+        }
+      ],
+      "releaseDigest": "c6c4ef18fc57af3aa419ab7bf85d12dde28c93e26ef6dadf8fbe02adf56fe798",
+      "package": "qc/revisions/progressive-ebc-a049952d2a-2026-01"
+    },
+    {
+      "path": "progressive-ebc-a049952d2a-2026-01.vtt",
+      "role": "captions",
+      "digest": "5b0dcb72801f99c261f5f57a2083836a5995529f5b5f54093e767ace3db767ac",
+      "byteSize": 2000,
+      "mediaType": "text/vtt"
+    }
+  ],
+  "notes": [
+    "Imported from release."
+  ]
+}

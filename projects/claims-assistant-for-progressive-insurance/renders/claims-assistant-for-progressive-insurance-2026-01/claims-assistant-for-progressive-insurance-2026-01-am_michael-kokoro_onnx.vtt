@@ -1,0 +1,118 @@
+WEBVTT
+
+00:00:00.267 --> 00:00:07.567
+A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step.
+
+00:00:07.567 --> 00:00:16.900
+Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.
+
+00:00:17.467 --> 00:00:20.167
+Meet DEMO-A17, a fictional auto claim.
+
+00:00:20.167 --> 00:00:21.300
+Maya reports it.
+
+00:00:21.300 --> 00:00:27.300
+Progressive documents that customers can file online, in the mobile app or by phone.
+
+00:00:27.300 --> 00:00:29.500
+Our demonstration starts there.
+
+00:00:29.500 --> 00:00:40.400
+The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions.
+
+00:00:40.400 --> 00:00:45.333
+This workspace is original, synthetic and not Progressive product UI.
+
+00:00:45.867 --> 00:00:48.300
+Next, the case needs a named owner.
+
+00:00:48.300 --> 00:00:52.967
+Jordan, a fictional claims representative, is assigned and accepts.
+
+00:00:52.967 --> 00:00:57.900
+The assistant can ask humans for missing information by pausing a flow.
+
+00:00:57.900 --> 00:01:06.300
+Microsoft documents a request-information action that collects input from designated reviewers before the flow continues.
+
+00:01:06.300 --> 00:01:10.600
+Here that is a proposed pattern, not a Progressive deployment.
+
+00:01:11.167 --> 00:01:12.467
+Maya shares photos.
+
+00:01:12.467 --> 00:01:20.867
+Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative.
+
+00:01:20.867 --> 00:01:26.100
+The assistant lists what arrived and what is missing, then asks Maya for it.
+
+00:01:26.100 --> 00:01:27.833
+It does not judge damage.
+
+00:01:27.833 --> 00:01:36.867
+Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.
+
+00:01:37.433 --> 00:01:40.233
+Jordan inspects and talks through routes.
+
+00:01:40.233 --> 00:01:47.433
+Progressive documents that a representative asks whether the customer wants repairs completed or payment.
+
+00:01:47.433 --> 00:01:53.400
+Total loss is handled separately, generally when repair cost exceeds the vehicle value.
+
+00:01:53.400 --> 00:01:57.300
+Some states use a percentage threshold, so we apply none.
+
+00:01:57.300 --> 00:02:00.800
+Payment and total loss are alternative discussions.
+
+00:02:00.800 --> 00:02:03.867
+In this story, Maya follows the repair path.
+
+00:02:04.400 --> 00:02:11.467
+Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars.
+
+00:02:11.467 --> 00:02:13.667
+The approval names that version.
+
+00:02:13.667 --> 00:02:21.667
+A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing.
+
+00:02:21.667 --> 00:02:29.600
+Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern.
+
+00:02:29.600 --> 00:02:33.567
+Progressive says its representative schedules the repairs.
+
+00:02:34.100 --> 00:02:36.667
+During repair, extra damage appears.
+
+00:02:36.667 --> 00:02:41.600
+Progressive says this is sometimes found and the estimate is updated.
+
+00:02:41.600 --> 00:02:47.433
+A nine hundred dollar supplement creates version two at fifty one hundred dollars.
+
+00:02:47.433 --> 00:02:52.067
+The version one approval does not carry over, so the work pauses.
+
+00:02:52.067 --> 00:02:59.633
+Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.
+
+00:03:00.167 --> 00:03:03.000
+We close with receipts for every action.
+
+00:03:03.000 --> 00:03:13.300
+Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case.
+
+00:03:13.300 --> 00:03:18.867
+Baselines and targets are still to be agreed, and there is no savings forecast.
+
+00:03:18.867 --> 00:03:22.267
+Style follows Progressive public brand guidance.
+
+00:03:22.267 --> 00:03:28.867
+Decision for owners: name engineering and administration owners and agree one validation gate.

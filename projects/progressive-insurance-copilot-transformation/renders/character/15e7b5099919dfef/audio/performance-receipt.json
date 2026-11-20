@@ -1,0 +1,98 @@
+{
+  "fps": 30,
+  "totalFrames": 3933,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "character-story-setup-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "An illustrated conversation for Technical leaders and tenant owners. Rae has a question.",
+      "startFrame": 5,
+      "durationFrames": 183,
+      "sourceSha256": "5bdddc72637838498e4ac3739002fb056d47375aae371a99d7079b5b7ce308dd",
+      "metadata": "speech/1934ad2f959bdd674f7baa003b3cab1f11399b76a224051bc4b167ed120f2c4f/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-friction-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+      "startFrame": 198,
+      "durationFrames": 240,
+      "sourceSha256": "801fb587dd37512c371817d3f04e7a24bd8f99e5fd14a6b46da36b4a00b7e7f9",
+      "metadata": "speech/e39b48241991d5dee038eacc864cd98d517de8cb5f37d8a0b789a3b0d3530874/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-01-arrival-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence. What should we check next?",
+      "startFrame": 448,
+      "durationFrames": 411,
+      "sourceSha256": "801fb587dd37512c371817d3f04e7a24bd8f99e5fd14a6b46da36b4a00b7e7f9",
+      "metadata": "speech/e39b48241991d5dee038eacc864cd98d517de8cb5f37d8a0b789a3b0d3530874/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-02-identity-check-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits. Let us connect that to our decision.",
+      "startFrame": 869,
+      "durationFrames": 321,
+      "sourceSha256": "060cc79922493b0b80a6df22093ed37527e62ec001ca5e767bdacc674861e048",
+      "metadata": "speech/c26c99339d3caf6cfd2205ae2289bef1881d9bb6a430c0275b4fd195d0c93c02/qc/audio/am_eric/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-03-review-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line. What should we check next?",
+      "startFrame": 1200,
+      "durationFrames": 438,
+      "sourceSha256": "801fb587dd37512c371817d3f04e7a24bd8f99e5fd14a6b46da36b4a00b7e7f9",
+      "metadata": "speech/e39b48241991d5dee038eacc864cd98d517de8cb5f37d8a0b789a3b0d3530874/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-04-exception-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers. Let us connect that to our decision.",
+      "startFrame": 1648,
+      "durationFrames": 712,
+      "sourceSha256": "060cc79922493b0b80a6df22093ed37527e62ec001ca5e767bdacc674861e048",
+      "metadata": "speech/c26c99339d3caf6cfd2205ae2289bef1881d9bb6a430c0275b4fd195d0c93c02/qc/audio/am_eric/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-05-watch-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026. What should we check next?",
+      "startFrame": 2370,
+      "durationFrames": 587,
+      "sourceSha256": "801fb587dd37512c371817d3f04e7a24bd8f99e5fd14a6b46da36b4a00b7e7f9",
+      "metadata": "speech/e39b48241991d5dee038eacc864cd98d517de8cb5f37d8a0b789a3b0d3530874/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-06-rehearsal-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery. Let us connect that to our decision.",
+      "startFrame": 2967,
+      "durationFrames": 656,
+      "sourceSha256": "060cc79922493b0b80a6df22093ed37527e62ec001ca5e767bdacc674861e048",
+      "metadata": "speech/c26c99339d3caf6cfd2205ae2289bef1881d9bb6a430c0275b4fd195d0c93c02/qc/audio/am_eric/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-outcome-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Then here is the proposal to evaluate: Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated.",
+      "startFrame": 3633,
+      "durationFrames": 295,
+      "sourceSha256": "060cc79922493b0b80a6df22093ed37527e62ec001ca5e767bdacc674861e048",
+      "metadata": "speech/c26c99339d3caf6cfd2205ae2289bef1881d9bb6a430c0275b4fd195d0c93c02/qc/audio/am_eric/kokoro_onnx.json"
+    }
+  ],
+  "sha256": "a06f3bc9872fbba578a1b045d92a041f7666ff612ce855e163e877e56a1185fc"
+}

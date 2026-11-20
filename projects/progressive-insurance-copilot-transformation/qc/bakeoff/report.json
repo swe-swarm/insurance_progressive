@@ -1,0 +1,2233 @@
+{
+  "schemaVersion": "1.0.0",
+  "rubric": {
+    "version": "a2swe-domain-bakeoff-1",
+    "categories": {
+      "context": 20,
+      "story": 20,
+      "agent": 20,
+      "output": 20,
+      "media": 20
+    },
+    "minimumTranscriptWords": 60,
+    "minimumUniqueWords": 24,
+    "maximumTranscriptTrigramJaccard": 0.65,
+    "maximumPerspectiveWordJaccard": 0.75,
+    "maximumStoryTrigramJaccard": 0.85,
+    "minimumPaceRelativeDifference": 0.08,
+    "energyAlternatives": {
+      "speechRmsDb": 0.75,
+      "loudnessRangeLu": 0.5,
+      "speechRatio": 0.04,
+      "centroidHz": 120
+    },
+    "policy": "The first original by archived revision sequence is always rejected and retained. Every selected pair, including the original, must differ in all four dimensions. Intent labels do not substitute for measured differences. Missing evidence fails closed. Scores are evidence checks, not human editorial approval."
+  },
+  "project": "progressive-insurance-copilot-transformation",
+  "manifest": {
+    "file": "qc/bakeoff-treatments.json",
+    "sha256": "624fce49ee310221df2f1ad39337758bd535f739a2bdb53a4efa63ad79d5fe26"
+  },
+  "producer": {
+    "module": "packages/core/src/bakeoff.ts",
+    "sha256": "7d9f3d704a11a86bf1992cc2900157fa8b97e4e70bae993be8f763b2a46dc09e"
+  },
+  "evidenceDigest": "7dd6a9db61efa694add9948469b6e79b328d96f703c3277f45fe28b37ca8e17f",
+  "originalRevision": "progressive-insurance-copilot-transformation-2026-01",
+  "generatedAt": "2026-11-20T00:36:25.097Z",
+  "pairs": [
+    {
+      "a": "progressive-insurance-copilot-transformation-2026-01",
+      "b": "progressive-insurance-copilot-transformation-2026-02",
+      "pass": true,
+      "dimensions": {
+        "transcript": true,
+        "perspective": true,
+        "energy": true,
+        "visuals": true
+      },
+      "transcriptSimilarity": 0.0012,
+      "perspectiveSimilarity": 0.1053,
+      "storySimilarity": 0.0041,
+      "paceRelativeDifference": 0.1542,
+      "energyDifferences": {
+        "speechRmsDb": 0.07000000000000028,
+        "loudnessRangeLu": 0,
+        "speechRatio": 0.0021999999999999797,
+        "centroidHz": 124.19999999999993
+      },
+      "sharedVisualSources": [],
+      "sharedVisualFiles": [],
+      "reasons": []
+    },
+    {
+      "a": "progressive-insurance-copilot-transformation-2026-01",
+      "b": "progressive-insurance-copilot-transformation-2026-03",
+      "pass": true,
+      "dimensions": {
+        "transcript": true,
+        "perspective": true,
+        "energy": true,
+        "visuals": true
+      },
+      "transcriptSimilarity": 0.0012,
+      "perspectiveSimilarity": 0.0476,
+      "storySimilarity": 0.004,
+      "paceRelativeDifference": 0.1525,
+      "energyDifferences": {
+        "speechRmsDb": 0.21000000000000085,
+        "loudnessRangeLu": 0.6000000000000001,
+        "speechRatio": 0.012700000000000045,
+        "centroidHz": 41.10000000000002
+      },
+      "sharedVisualSources": [],
+      "sharedVisualFiles": [],
+      "reasons": []
+    },
+    {
+      "a": "progressive-insurance-copilot-transformation-2026-02",
+      "b": "progressive-insurance-copilot-transformation-2026-03",
+      "pass": true,
+      "dimensions": {
+        "transcript": true,
+        "perspective": true,
+        "energy": true,
+        "visuals": true
+      },
+      "transcriptSimilarity": 0.0053,
+      "perspectiveSimilarity": 0.0625,
+      "storySimilarity": 0.0167,
+      "paceRelativeDifference": 0.2832,
+      "energyDifferences": {
+        "speechRmsDb": 0.28000000000000114,
+        "loudnessRangeLu": 0.6000000000000001,
+        "speechRatio": 0.014900000000000024,
+        "centroidHz": 165.29999999999995
+      },
+      "sharedVisualSources": [],
+      "sharedVisualFiles": [],
+      "reasons": []
+    }
+  ],
+  "candidates": [
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-01",
+      "original": true,
+      "perspective": "Microsoft solution architect overview: a feature-to-validation journey for shared engineering and tenant readiness.",
+      "paceIntent": "Calm measured Microsoft presenter, Michael at speed1.0; native original reference.",
+      "contextNotes": "Genuine app-generated original retained unchanged as first archived original by revision sequence; baseline is automatically rejected under bakeoff policy.",
+      "agentNotes": "Eight-section architect overview; actual baseline narration381words over189.12seconds.",
+      "transcript": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.\n\nProgressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.\n\nMicrosoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.\n\nIn preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.\n\nAlso in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.\n\nProposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.\n\nThe keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.\n\nABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.\n\nProposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+      "story": "Progressive Insurance Copilot Transformation: an architect overview\nBottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.\nProgressive Insurance technical leaders and Microsoft 365 tenant owners\nAgree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.\n1. Why now\nProgressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.\n2. The control plane\nMicrosoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.\n3. Event-triggered workflows\nIn preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.\n4. Human approval and boundaries\nAlso in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.\n5. A scaled Agent Factory model\nProposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.\n6. Microsoft AI direction\nThe keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.\n7. Grounded public examples\nABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.\n8. Shared validation gate\nProposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+      "checks": [
+        {
+          "category": "story",
+          "code": "treatment_declared",
+          "pass": true,
+          "reason": "A substantive perspective annotation is required; labels alone cannot establish story differences."
+        },
+        {
+          "category": "output",
+          "code": "archived_video_digest",
+          "pass": true,
+          "reason": "Archived original MP4 bytes must match revision digest and byte size."
+        },
+        {
+          "category": "context",
+          "code": "domain_grounding",
+          "pass": true,
+          "reason": "Packaged ready domain, actual evidence IDs and source receipts must bind to this content."
+        },
+        {
+          "category": "context",
+          "code": "source_dates_and_citations",
+          "pass": true,
+          "reason": "Source retrievals cannot postdate domain as-of; citations must identify packaged evidence. Undated pages remain explicitly undated."
+        },
+        {
+          "category": "context",
+          "code": "source_receipt_integrity",
+          "pass": true,
+          "reason": "No separate source capture files supplied; packaged DomainPack evidence/quotes and source content hashes are retained. Live URL truth is not independently re-fetched."
+        },
+        {
+          "category": "story",
+          "code": "substantive_transcript",
+          "pass": true,
+          "reason": "382 words; 212 unique words. Minimum 60/24."
+        },
+        {
+          "category": "story",
+          "code": "decision_and_structure",
+          "pass": true,
+          "reason": "Require a specific decision and at least three supported sections with narration notes."
+        },
+        {
+          "category": "agent",
+          "code": "digest_chain",
+          "pass": true,
+          "reason": "Archived content/domain/render/approval/inventory/plan/parity and selected video release receipts must agree."
+        },
+        {
+          "category": "output",
+          "code": "package_output_receipts",
+          "pass": true,
+          "reason": "Every archived output is hashed against parity; packaged and archived MP4 must be identical."
+        },
+        {
+          "category": "output",
+          "code": "requested_formats",
+          "pass": true,
+          "reason": "Requested formats html, adaptiveDeck, pptx, docx, pdf, png, jpeg, remotion must exist in the archived parity receipts."
+        },
+        {
+          "category": "agent",
+          "code": "authored_visual_receipts",
+          "pass": true,
+          "reason": "Non-logo authored visual source bytes and actual rendered assets must exist and bind to the packaged story; IDs are ignored for diversity."
+        },
+        {
+          "category": "agent",
+          "code": "speech_receipts",
+          "pass": true,
+          "reason": "Actual narration WAV, transcript/profile and local model/fork provenance must bind to this treatment."
+        },
+        {
+          "category": "media",
+          "code": "media_streams",
+          "pass": true,
+          "reason": "Decoded media must contain 1080p video and 48kHz stereo audio."
+        },
+        {
+          "category": "media",
+          "code": "media_quality",
+          "pass": true,
+          "reason": "No media error findings or clipping; true peak <= -1 dBTP and loudness -16 +/-4 LUFS. Warnings retained for review."
+        },
+        {
+          "category": "media",
+          "code": "measured_energy_and_pace",
+          "pass": true,
+          "reason": "Pace is words per decoded minute; speech pace/dynamics/activity/spectrum are measured, not inferred from voice IDs or intent labels."
+        }
+      ],
+      "visualSourceHashes": [
+        "3b8bcb5cdb84ad0fe146894724a8d12eaefd73f1c9dd13c4e6e2f3580573c43c",
+        "3f14b5695e5d32e59e5e1cf13dad3f1830aa13abc9146d6eb927989065071b5a",
+        "8717ff5dab6d2bcc4279e5f341b3d9bc37da84513d9067a422712c0b3d12f464",
+        "cc3337ea552cde30a4508c4f5a21031e765e8ed3632677610513e55eac649914",
+        "d6948af7a20069c3b86252263375398fe2d56f841512907d11aa8736af1a9276",
+        "dc260dad74b1c2a817318a45f0fc7d09adc005068449f1dba5d8af1848ebd02d",
+        "ea20cda4e764ec3fa3562e64276424dadc3fc87a16d6d55d62b01eb7fbcb7bf7",
+        "f8d70f4b5881e44bea51a7d4ccff3dcf5129289d0ab49136c4bd29fcd10870e4"
+      ],
+      "visualFileHashes": [
+        "0585e4c68ce7daa8b1ff4ee63f748cc61c5ce0252f8bd240ef0dfdb5ca459eda",
+        "0ffead6e051b5b50e7dff8e64e6351f397da95cf8313611c9b0251e6e69d41d4",
+        "4c1b523cddc6ea5c9e7a03abb0374fe5add9df1fcb570311e9249051a992ba8d",
+        "4f5ed7decf71c8c5efa21e156bf7447f49ab76251fe8da6cce49e9c88ddc499c",
+        "618acea0a729bef0c9d4342e28a59a2292582bcae00cb3b456a8e103dba98a2d",
+        "808ee6ef5cbd1a1331dd8c07e8d6245b426947ed389ab2fc0f2bf9d421f4fd9e",
+        "ae482ec1fe29e54d6e36ef4251aa966cbfe314351f1780fdf5ab55ee77e19bdf",
+        "b4b2e3a78f64d53812caac37129342cb85e5d4ff569ba231f83366c3fba143b0"
+      ],
+      "audio": {
+        "wordsPerMinute": 121.19289340101523,
+        "speechWordsPerMinute": 151.20760249658795,
+        "speechRmsDbfs": -18.48,
+        "loudnessRangeLu": 3,
+        "speechRatio": 0.8015,
+        "centroidHz": 777.4
+      },
+      "receipts": [
+        {
+          "path": "renders/progressive-insurance-copilot-transformation-2026-01/revision.json",
+          "sha256": "4bd31e7f3224af7310c287157049b6ea3baca8d7e8b23c3c38966549098df215",
+          "byteSize": 3362
+        },
+        {
+          "path": "renders/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx.mp4",
+          "sha256": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+          "byteSize": 24042658
+        },
+        {
+          "path": "release/content-ir.json",
+          "sha256": "087d6150c09071985fdddc8e1b435e73d85f335bc56a3e84f1149351df2dee7d",
+          "byteSize": 18570
+        },
+        {
+          "path": "release/domain-pack.json",
+          "sha256": "3defc4f76524d024b3bf2aebff15ca9f2827ce8b0550b48a34ffaf56b82493e1",
+          "byteSize": 16387
+        },
+        {
+          "path": "release/render-spec.json",
+          "sha256": "bc0c85681f257859dea3d71de041941054fe06955ccde5c49094284e44a187bc",
+          "byteSize": 1477
+        },
+        {
+          "path": "release/parity-manifest.json",
+          "sha256": "40e85c14c4272120c75b3a558350bdbeb99a89032fc604ba6966b5d345b8641c",
+          "byteSize": 19533
+        },
+        {
+          "path": "release/asset-inventory.json",
+          "sha256": "b6fc662742f9959ad7e9fcc702fc983e2ec7131034ba644b308acf666c97a755",
+          "byteSize": 3152
+        },
+        {
+          "path": "release/release-plan.json",
+          "sha256": "2772902ed6643bd66ee65cbd2cadba26a9c99aa9513223796339b87b24857e83",
+          "byteSize": 764
+        },
+        {
+          "path": "release/approval-manifest.json",
+          "sha256": "30cb4acab9f4dd000afc8985d820fc18cfe687d923b5c39ccae260110881d5be",
+          "byteSize": 343
+        },
+        {
+          "path": "release/outputs/index.html",
+          "sha256": "b3679c3379f450f7ecdb2f19864d1975a9fd6c732ad370d7d70159eca0960166",
+          "byteSize": 529402
+        },
+        {
+          "path": "release/outputs/deck.deck.json",
+          "sha256": "ad11bb28d8b44101aa2ca1b6ce81fea57c23f54a354fc0af0a7711d5fd2a690d",
+          "byteSize": 549617
+        },
+        {
+          "path": "release/outputs/deck.pptx",
+          "sha256": "20de9dd95b036817498ead03b6f4d3877d8186d3c99a1e10e57aa2a251110c99",
+          "byteSize": 515293
+        },
+        {
+          "path": "release/outputs/document.docx",
+          "sha256": "0d946dea1eeff816547abe707250199911cd48b89f09b490e4cf6b38ebf366b4",
+          "byteSize": 415204
+        },
+        {
+          "path": "release/outputs/document.pdf",
+          "sha256": "d27a7eaaa19f1c1c118e088a092cd31ef0dda4b8dd7da8e1e468576fd8f3cea1",
+          "byteSize": 373516
+        },
+        {
+          "path": "release/outputs/raster.png",
+          "sha256": "718f9d0899ac3043a6a3e7c4f68c9648c6186d16ff5b1cae896fe9011b6462bd",
+          "byteSize": 235262
+        },
+        {
+          "path": "release/outputs/raster.jpg",
+          "sha256": "f232c2d4d874afc1cc05304407485683c52be4fc2cc92b747007f711af75579e",
+          "byteSize": 250434
+        },
+        {
+          "path": "release/outputs/remotion/render-plan.json",
+          "sha256": "df5b9a327bc1ec9fb1dd8b17749cd1e21f36e1bee87e8bb41313282e116dac89",
+          "byteSize": 2106
+        },
+        {
+          "path": "release/outputs/remotion/package.json",
+          "sha256": "fa177078210111a8d491c2fcd8a243495e1a99421392c14a7c436150299a28ce",
+          "byteSize": 677
+        },
+        {
+          "path": "release/outputs/remotion/requirements.lock.txt",
+          "sha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+          "byteSize": 1733
+        },
+        {
+          "path": "release/outputs/remotion/timeline.json",
+          "sha256": "74bd2d37c64f76776770a4b31f07b6ad8ed23da53dd39f97fdd5ad3b29eadffa",
+          "byteSize": 35598
+        },
+        {
+          "path": "release/outputs/remotion/asset-manifest.json",
+          "sha256": "49d7255efe2b39bbf763269817cd27ceda21fcbbf92480cc26623be742e2a500",
+          "byteSize": 1284
+        },
+        {
+          "path": "release/outputs/remotion/speech/narration-manifest.json",
+          "sha256": "7ad418921164816176c9fabd8b6d599ee7518d1a86ed51b68321d4f9824aea61",
+          "byteSize": 6838
+        },
+        {
+          "path": "release/outputs/remotion/tsconfig.json",
+          "sha256": "173b7308d4da5541c033e42746ff638d1da41d98f64ca976893255a05bdf0c0e",
+          "byteSize": 397
+        },
+        {
+          "path": "release/outputs/remotion/remotion.config.ts",
+          "sha256": "6390bc29cd9b1db2a6a1470e4760f20b22d99e11d166a92d66dee067768f6383",
+          "byteSize": 351
+        },
+        {
+          "path": "release/outputs/remotion/scripts/synthesize-audio.mjs",
+          "sha256": "119936d47836d5bd2fff7dc87b34be2988768fbc19d8b00debdf095783915873",
+          "byteSize": 1699
+        },
+        {
+          "path": "release/outputs/remotion/scripts/synthesize-audio.py",
+          "sha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+          "byteSize": 28715
+        },
+        {
+          "path": "release/outputs/remotion/scripts/speech_runtime.py",
+          "sha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+          "byteSize": 6092
+        },
+        {
+          "path": "release/outputs/remotion/speech-sources.json",
+          "sha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+          "byteSize": 301
+        },
+        {
+          "path": "release/outputs/remotion/scripts/audio-qa.mjs",
+          "sha256": "9cbda5872a423c5f030848caee439e2e33b9a8f2004336c190551377ba665cda",
+          "byteSize": 18604
+        },
+        {
+          "path": "release/outputs/remotion/scripts/render-mp4.mjs",
+          "sha256": "46e11abd190692b34e4877eb0933cc4f49a6e3d0424fe8a4730a2140ae674e39",
+          "byteSize": 15454
+        },
+        {
+          "path": "release/outputs/remotion/scripts/verify-mp4.mjs",
+          "sha256": "cb5da19d06b520b2c7df9d298beea49764818623c6817e6a3e8e14983624d82b",
+          "byteSize": 5728
+        },
+        {
+          "path": "release/outputs/remotion/src/content.json",
+          "sha256": "087d6150c09071985fdddc8e1b435e73d85f335bc56a3e84f1149351df2dee7d",
+          "byteSize": 18570
+        },
+        {
+          "path": "release/outputs/remotion/src/index.tsx",
+          "sha256": "98b03b1da7aa397e0fc89cb4600c418d3572b389cb1831b1e72e9b4400a5a34e",
+          "byteSize": 93
+        },
+        {
+          "path": "release/outputs/remotion/src/Root.tsx",
+          "sha256": "c000d6265cd12f6781a4e2e9db12760c031e258ebef054fcb01427ec3e3c9f1d",
+          "byteSize": 14757
+        },
+        {
+          "path": "release/outputs/remotion/src/palette.ts",
+          "sha256": "4646d1079bb3d52ff22c9225121b30360be66acb1e3d6509fa7eeb095b12e94b",
+          "byteSize": 3822
+        },
+        {
+          "path": "release/outputs/remotion/src/Visuals.tsx",
+          "sha256": "4a65117c290e571c27c17785f7d0b61046e7e8b78d535b39211082305750dd6a",
+          "byteSize": 15237
+        },
+        {
+          "path": "release/outputs/remotion/visuals/01-why-now.mmd",
+          "sha256": "e1f290cc8e1ed2806bae36f7b049becc780462ac44f2cec5032bd119546b093d",
+          "byteSize": 101
+        },
+        {
+          "path": "release/outputs/remotion/visuals/02-control-plane.mmd",
+          "sha256": "18f6670139786e81ef7ce20ab32df09b4fe8c1535dc175f0bf98380b82771cd4",
+          "byteSize": 114
+        },
+        {
+          "path": "release/outputs/remotion/visuals/03-event-workflows.mmd",
+          "sha256": "138f1240239d29e32d142f2b3e1489589f22ae0e9a7b52c49caa78cfb5fdfbd3",
+          "byteSize": 130
+        },
+        {
+          "path": "release/outputs/remotion/visuals/04-human-approval.mmd",
+          "sha256": "532e438b8ac89a9313a843b80a7ae476a2eb7d03e562a6b1df730183d5d71ee7",
+          "byteSize": 107
+        },
+        {
+          "path": "release/outputs/remotion/visuals/05-agent-factory.mmd",
+          "sha256": "ccbf7e74d877d721a649186223fede5d4b858d94aa3848e160928547d15f3197",
+          "byteSize": 137
+        },
+        {
+          "path": "release/outputs/remotion/visuals/06-direction.mmd",
+          "sha256": "3d9982fd76092bf22b0c7a02e1e70922b1cddf33ef2800747025c44ae52556cf",
+          "byteSize": 124
+        },
+        {
+          "path": "release/outputs/remotion/visuals/07-public-examples.mmd",
+          "sha256": "1b6d5ea666cfda30cf0c741a4e0de8bb2a201d7a1a925d1c864f42d9c54a27de",
+          "byteSize": 100
+        },
+        {
+          "path": "release/outputs/remotion/visuals/08-validation-gate.mmd",
+          "sha256": "946e35eb476196792731b894844d85456184a394591e8942f455cdfc2b9a85f2",
+          "byteSize": 161
+        },
+        {
+          "path": "release/outputs/remotion/visuals/01-why-now.png",
+          "sha256": "cfa94fa4210ec7019fa410e9809981b08063f1b662b4836ae2d6f7d964c02246",
+          "byteSize": 40490
+        },
+        {
+          "path": "release/outputs/remotion/visuals/02-control-plane.png",
+          "sha256": "5a1cc289318e395e7e22e3454c8fc5b239e96d2b6334e0c8639d81c50d9b7315",
+          "byteSize": 60831
+        },
+        {
+          "path": "release/outputs/remotion/visuals/03-event-workflows.png",
+          "sha256": "5fe1a7b55a8f5b3bfb6b751dbb649da026749fc3befb842238bdc3aa2954042c",
+          "byteSize": 42375
+        },
+        {
+          "path": "release/outputs/remotion/visuals/04-human-approval.png",
+          "sha256": "6a550ed470c8fbf5e4abc77c2c0612e8af2f143f9119a0660deee791dcfa148d",
+          "byteSize": 49345
+        },
+        {
+          "path": "release/outputs/remotion/visuals/05-agent-factory.png",
+          "sha256": "18529a81db166058ca87c915f24c61ad2a9bbb7fae18ec123dcec15d1f22d006",
+          "byteSize": 45100
+        },
+        {
+          "path": "release/outputs/remotion/visuals/06-direction.png",
+          "sha256": "d442efe64051aa1f2e74f7003f37dd91924db7d15346708dbc0b9f0d5d881b39",
+          "byteSize": 44064
+        },
+        {
+          "path": "release/outputs/remotion/visuals/07-public-examples.png",
+          "sha256": "f21106aa4c3590dc42be1744a50fc62508888e220082943219567683bac37c6e",
+          "byteSize": 50001
+        },
+        {
+          "path": "release/outputs/remotion/visuals/08-validation-gate.png",
+          "sha256": "2b78069083d06186ffe471d8178efb6895d3c10aaf009400a0cc34a97728e4d6",
+          "byteSize": 46371
+        },
+        {
+          "path": "release/outputs/remotion/public/assets/progressive-insurance-copilot-transformation/audio.wav",
+          "sha256": "3dee8bc145acde8ea1e7240ad86ab7f0b34a339ead7d75f8d8b9a0499124d100",
+          "byteSize": 36297644
+        },
+        {
+          "path": "release/outputs/remotion/audio/narration-metadata.json",
+          "sha256": "572607f34ba0df7efb026312b2d1a6aab16c3b29f99c4d90426ac727dc6fec9d",
+          "byteSize": 19669
+        },
+        {
+          "path": "release/outputs/remotion/dist/render.mp4",
+          "sha256": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+          "byteSize": 24042658
+        },
+        {
+          "path": "release/outputs/remotion/qc/render-receipt.json",
+          "sha256": "98088372974274cc2d8904a404b378cb8cb06314dbe8516157235d1952598c8d",
+          "byteSize": 368
+        },
+        {
+          "path": "release/outputs/remotion/qc/audio-qa.json",
+          "sha256": "4f7be9ee2e77d427149175181ed5fb9c25cc035619e6ba53114f8e6a9c8a2307",
+          "byteSize": 9505
+        },
+        {
+          "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+          "sha256": "2c628101f8da39a6c0990df7a7c524a642d9bfcfd051d39cb4585733c1300b0f",
+          "byteSize": 446577
+        },
+        {
+          "path": "release/outputs/remotion/qc/mp4-qc.json",
+          "sha256": "a99179a83dcfac71a86a5cdfe5a1d1ac472319fa6b2dcb3fd8c1d3f2de7368f1",
+          "byteSize": 3571
+        },
+        {
+          "path": "release/outputs/remotion/dist/render.mp4",
+          "sha256": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+          "byteSize": 24042658
+        },
+        {
+          "path": "release/outputs/remotion/visuals/01-why-now.png",
+          "sha256": "cfa94fa4210ec7019fa410e9809981b08063f1b662b4836ae2d6f7d964c02246",
+          "byteSize": 40490
+        },
+        {
+          "path": "release/outputs/remotion/visuals/01-why-now.mmd",
+          "sha256": "e1f290cc8e1ed2806bae36f7b049becc780462ac44f2cec5032bd119546b093d",
+          "byteSize": 101
+        },
+        {
+          "path": "release/outputs/remotion/visuals/02-control-plane.png",
+          "sha256": "5a1cc289318e395e7e22e3454c8fc5b239e96d2b6334e0c8639d81c50d9b7315",
+          "byteSize": 60831
+        },
+        {
+          "path": "release/outputs/remotion/visuals/02-control-plane.mmd",
+          "sha256": "18f6670139786e81ef7ce20ab32df09b4fe8c1535dc175f0bf98380b82771cd4",
+          "byteSize": 114
+        },
+        {
+          "path": "release/outputs/remotion/visuals/03-event-workflows.png",
+          "sha256": "5fe1a7b55a8f5b3bfb6b751dbb649da026749fc3befb842238bdc3aa2954042c",
+          "byteSize": 42375
+        },
+        {
+          "path": "release/outputs/remotion/visuals/03-event-workflows.mmd",
+          "sha256": "138f1240239d29e32d142f2b3e1489589f22ae0e9a7b52c49caa78cfb5fdfbd3",
+          "byteSize": 130
+        },
+        {
+          "path": "release/outputs/remotion/visuals/04-human-approval.png",
+          "sha256": "6a550ed470c8fbf5e4abc77c2c0612e8af2f143f9119a0660deee791dcfa148d",
+          "byteSize": 49345
+        },
+        {
+          "path": "release/outputs/remotion/visuals/04-human-approval.mmd",
+          "sha256": "532e438b8ac89a9313a843b80a7ae476a2eb7d03e562a6b1df730183d5d71ee7",
+          "byteSize": 107
+        },
+        {
+          "path": "release/outputs/remotion/visuals/05-agent-factory.png",
+          "sha256": "18529a81db166058ca87c915f24c61ad2a9bbb7fae18ec123dcec15d1f22d006",
+          "byteSize": 45100
+        },
+        {
+          "path": "release/outputs/remotion/visuals/05-agent-factory.mmd",
+          "sha256": "ccbf7e74d877d721a649186223fede5d4b858d94aa3848e160928547d15f3197",
+          "byteSize": 137
+        },
+        {
+          "path": "release/outputs/remotion/visuals/06-direction.png",
+          "sha256": "d442efe64051aa1f2e74f7003f37dd91924db7d15346708dbc0b9f0d5d881b39",
+          "byteSize": 44064
+        },
+        {
+          "path": "release/outputs/remotion/visuals/06-direction.mmd",
+          "sha256": "3d9982fd76092bf22b0c7a02e1e70922b1cddf33ef2800747025c44ae52556cf",
+          "byteSize": 124
+        },
+        {
+          "path": "release/outputs/remotion/visuals/07-public-examples.png",
+          "sha256": "f21106aa4c3590dc42be1744a50fc62508888e220082943219567683bac37c6e",
+          "byteSize": 50001
+        },
+        {
+          "path": "release/outputs/remotion/visuals/07-public-examples.mmd",
+          "sha256": "1b6d5ea666cfda30cf0c741a4e0de8bb2a201d7a1a925d1c864f42d9c54a27de",
+          "byteSize": 100
+        },
+        {
+          "path": "release/outputs/remotion/visuals/08-validation-gate.png",
+          "sha256": "2b78069083d06186ffe471d8178efb6895d3c10aaf009400a0cc34a97728e4d6",
+          "byteSize": 46371
+        },
+        {
+          "path": "release/outputs/remotion/visuals/08-validation-gate.mmd",
+          "sha256": "946e35eb476196792731b894844d85456184a394591e8942f455cdfc2b9a85f2",
+          "byteSize": 161
+        },
+        {
+          "path": "release/outputs/remotion/speech/narration-manifest.json",
+          "sha256": "7ad418921164816176c9fabd8b6d599ee7518d1a86ed51b68321d4f9824aea61",
+          "byteSize": 6838
+        },
+        {
+          "path": "release/outputs/remotion/audio/narration-metadata.json",
+          "sha256": "572607f34ba0df7efb026312b2d1a6aab16c3b29f99c4d90426ac727dc6fec9d",
+          "byteSize": 19669
+        },
+        {
+          "path": "release/outputs/remotion/public/assets/progressive-insurance-copilot-transformation/audio.wav",
+          "sha256": "3dee8bc145acde8ea1e7240ad86ab7f0b34a339ead7d75f8d8b9a0499124d100",
+          "byteSize": 36297644
+        },
+        {
+          "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+          "sha256": "87537360a86f13e71744381635632f39f5c1754e31e0303e02edb7d6dcdce2a8",
+          "byteSize": 21489
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "src-progressive-home",
+          "url": "https://www.progressive.com/",
+          "contentHash": "5674c0aa9005b590a7a2040f34e91d8650e545fc4499c13732458e9aa842317a",
+          "retrievedAt": "2026-11-19T22:50:31.508Z",
+          "publicationDate": null,
+          "distribution": "unspecified"
+        },
+        {
+          "sourceId": "src-book",
+          "url": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+          "contentHash": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+          "retrievedAt": "2026-11-19T22:50:31.980Z",
+          "publicationDate": null,
+          "distribution": "unspecified"
+        },
+        {
+          "sourceId": "src-keynote",
+          "url": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+          "contentHash": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+          "retrievedAt": "2026-11-19T22:50:37.043Z",
+          "publicationDate": null,
+          "distribution": "unspecified"
+        },
+        {
+          "sourceId": "src-abn",
+          "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+          "contentHash": "8071ee7e09e849e5146762e1ff116b9cb70b7383b8009008d513b82147136d01",
+          "retrievedAt": "2026-11-19T22:50:37.404Z",
+          "publicationDate": null,
+          "distribution": "unspecified"
+        },
+        {
+          "sourceId": "src-support",
+          "url": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+          "contentHash": "824ad24d4d97fdae6646314e35295cd9977fea5366fc095131f33f233f6f3fe8",
+          "retrievedAt": "2026-11-19T22:50:41.306Z",
+          "publicationDate": null,
+          "distribution": "unspecified"
+        }
+      ],
+      "media": {
+        "analysis": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+        "reusedDigestBoundAnalysis": true,
+        "input": {
+          "file": "progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx.mp4",
+          "sha256": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+          "byteSize": 24042658
+        },
+        "probe": {
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "durationSeconds": 189.12,
+          "bitRate": 1017032,
+          "video": {
+            "codec": "h264",
+            "profile": "High",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "pixelFormat": "yuv420p",
+            "bitRate": 691030,
+            "frames": 5672
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": 2,
+            "bitRate": 317375
+          }
+        },
+        "findings": [
+          {
+            "severity": "info",
+            "code": "dual-mono",
+            "message": "Left and right channels carry identical mono narration."
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 11.033 s from 1.167 s.",
+            "value": 11.033,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 8.933 s from 38.6 s.",
+            "value": 8.933,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 11.467 s from 47.533 s.",
+            "value": 11.467,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.7 s from 68.667 s.",
+            "value": 10.7,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 8.6 s from 83 s.",
+            "value": 8.6,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 11.2 s from 91.6 s.",
+            "value": 11.2,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 11.733 s from 104.967 s.",
+            "value": 11.733,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.4 s from 124.467 s.",
+            "value": 10.4,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 11.3 s from 144.4 s.",
+            "value": 11.3,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 8.633 s from 170.967 s.",
+            "value": 8.633,
+            "threshold": 8
+          }
+        ],
+        "method": {
+          "spectrogram": "FFmpeg showspectrumpic, Hann window, logarithmic magnitude with 120 dB range, legend axes in Hz/seconds/dBFS; speech view uses 60 Hz-12 kHz log frequency.",
+          "spectrum": "Welch average, 4096-point Hann FFT, 2048-sample hop at 48000 Hz, split by narration activity.",
+          "activity": "50 ms RMS windows every 25 ms; active above max(-55 dBFS, p95 - 28 dB); dips under 150 ms bridged.",
+          "loudness": "FFmpeg ebur128 integrated loudness, loudness range and true peak (ITU-R BS.1770).",
+          "layers": "384x216 luma at 5 fps; per-zone mean absolute frame difference (motion) and gradient magnitude (detail).",
+          "videoSpectrogram": "96x54 luma at the native frame rate; per-pixel 64-frame Hann STFT, 16-frame hop, power averaged per layout zone; flicker = a peak at 3 Hz or above standing 12 dB over its band and carrying 15% of the window's motion, sustained.",
+          "spatialSpectrogram": "1024x576 luma at 2 fps; 1024-point Hann FFT of every second row per content band; fine-detail share above 0.18 cycles/px.",
+          "video": "FFmpeg scdet scene changes, blackdetect and freezedetect on a 640 px proxy."
+        }
+      },
+      "eligible": false,
+      "scores": {
+        "context": 20,
+        "story": 20,
+        "agent": 20,
+        "output": 20,
+        "media": 20
+      },
+      "totalScore": 100,
+      "reasons": [
+        "original_rejected: first original retained for comparison; never eligible"
+      ]
+    },
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-02",
+      "original": false,
+      "perspective": "Tenant owner and incident commander: event-to-action operating shift",
+      "paceIntent": "Brisk narration at 1.08 with hard scene turns",
+      "contextNotes": "A Tenant Owner’s Production Shift: Microsoft presenter to Progressive technical leaders and tenant owners in an executive briefing. Proposed workflows labelled; reported customer outcomes scoped.",
+      "agentNotes": "Crisp, urgent, concrete and reassuring; short sentences and decisive beats",
+      "transcript": "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.\n\nEight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.\n\nEight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.\n\nEight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.\n\nEight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.\n\nNine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.\n\nBefore tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+      "story": "Progressive Insurance: A Tenant Owner’s Production Shift\nA request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.\nProgressive Insurance technical leaders and tenant owners; Microsoft presenter in an executive briefing context\nAuthorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated.\n08:30 — the event arrives\nEight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.\n08:31 — show the identity\nEight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.\n08:33 — hand off to a person\nEight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.\n08:35 — the exception matters\nEight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.\n09:00 — watch the estate\nNine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.\nBefore tomorrow — rehearse recovery\nBefore tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+      "checks": [
+        {
+          "category": "story",
+          "code": "treatment_declared",
+          "pass": true,
+          "reason": "A substantive perspective annotation is required; labels alone cannot establish story differences."
+        },
+        {
+          "category": "output",
+          "code": "archived_video_digest",
+          "pass": true,
+          "reason": "Archived original MP4 bytes must match revision digest and byte size."
+        },
+        {
+          "category": "context",
+          "code": "domain_grounding",
+          "pass": true,
+          "reason": "Packaged ready domain, actual evidence IDs and source receipts must bind to this content."
+        },
+        {
+          "category": "context",
+          "code": "source_dates_and_citations",
+          "pass": true,
+          "reason": "Source retrievals cannot postdate domain as-of; citations must identify packaged evidence. Undated pages remain explicitly undated."
+        },
+        {
+          "category": "context",
+          "code": "source_receipt_integrity",
+          "pass": true,
+          "reason": "6 local source captures hashed against DomainPack contentHash."
+        },
+        {
+          "category": "story",
+          "code": "substantive_transcript",
+          "pass": true,
+          "reason": "472 words; 290 unique words. Minimum 60/24."
+        },
+        {
+          "category": "story",
+          "code": "decision_and_structure",
+          "pass": true,
+          "reason": "Require a specific decision and at least three supported sections with narration notes."
+        },
+        {
+          "category": "agent",
+          "code": "digest_chain",
+          "pass": true,
+          "reason": "Archived content/domain/render/approval/inventory/plan/parity and selected video release receipts must agree."
+        },
+        {
+          "category": "output",
+          "code": "package_output_receipts",
+          "pass": true,
+          "reason": "Every archived output is hashed against parity; packaged and archived MP4 must be identical."
+        },
+        {
+          "category": "output",
+          "code": "requested_formats",
+          "pass": true,
+          "reason": "Requested formats html, adaptiveDeck, pptx, docx, pdf, png, jpeg, remotion must exist in the archived parity receipts."
+        },
+        {
+          "category": "agent",
+          "code": "authored_visual_receipts",
+          "pass": true,
+          "reason": "Non-logo authored visual source bytes and actual rendered assets must exist and bind to the packaged story; IDs are ignored for diversity."
+        },
+        {
+          "category": "agent",
+          "code": "speech_receipts",
+          "pass": true,
+          "reason": "Actual narration WAV, transcript/profile and local model/fork provenance must bind to this treatment."
+        },
+        {
+          "category": "media",
+          "code": "media_streams",
+          "pass": true,
+          "reason": "Decoded media must contain 1080p video and 48kHz stereo audio."
+        },
+        {
+          "category": "media",
+          "code": "media_quality",
+          "pass": true,
+          "reason": "No media error findings or clipping; true peak <= -1 dBTP and loudness -16 +/-4 LUFS. Warnings retained for review."
+        },
+        {
+          "category": "media",
+          "code": "measured_energy_and_pace",
+          "pass": true,
+          "reason": "Pace is words per decoded minute; speech pace/dynamics/activity/spectrum are measured, not inferred from voice IDs or intent labels."
+        }
+      ],
+      "visualSourceHashes": [
+        "052e295588fe309b0772f33c299c3153992ff0a98836cb18f58488515178cb86",
+        "affdd9f9aaf1f7037c771bb6d8c51654012d15e89485041484293c6c0e33b34b",
+        "bed73cf5b3d3255ea3ac5f3c5524bad53d73061f78f691e7fc289ff8e4307e21",
+        "c4a9845d5c605f3ded40768607788742047ce628efbbddb48fc80ac5393ea601",
+        "f1bf7a269b591d525d2372c3a8cd9e5a4381d285e7818f3ea810923441351da2",
+        "fb5092f5d0f25a452a9627042a9d867415788201d0cdaf6f1c73ace7e7aa7505"
+      ],
+      "visualFileHashes": [
+        "0c59ec6acfeeafa09e3520510c5ab78c4616b67772f49d1f51142f9daf0cff70",
+        "2cc7321d86c9e4cd69c5b925914504bcd49278065865e33ba7f0daf63163fa79",
+        "56479630bfb967009c141b6ca3c33e9d133c198216ae124c0a74b896ff520c25",
+        "589fd8cb04ccb8564055cc5e86084581311a704a6932402bef53fe7cb3991b76",
+        "9c536228152b84f733df63dee207969efef587f2315c6f64d71c61336f8b1ebf",
+        "eddd3e99c384cb3e1694bea66fe7b1bf2d1821de8519e699aaf33b177b9a3d4b"
+      ],
+      "audio": {
+        "wordsPerMinute": 143.28140731483964,
+        "speechWordsPerMinute": 178.27722696881878,
+        "speechRmsDbfs": -18.41,
+        "loudnessRangeLu": 3,
+        "speechRatio": 0.8037,
+        "centroidHz": 653.2
+      },
+      "receipts": [
+        {
+          "path": "renders/progressive-insurance-copilot-transformation-2026-02/revision.json",
+          "sha256": "536ddcb5dfe1eb408860fbd26d2cf2c551a8afdf6d5c6824b83289da9963c113",
+          "byteSize": 2929
+        },
+        {
+          "path": "renders/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx.mp4",
+          "sha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+          "byteSize": 24981854
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/content-ir.json",
+          "sha256": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91",
+          "byteSize": 16626
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/domain-pack.json",
+          "sha256": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+          "byteSize": 20577
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/render-spec.json",
+          "sha256": "624edd5c4c80f59a0a8aa705e8a5608bf42ada8e69845b29bb3aedb9cf50e9da",
+          "byteSize": 1424
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/parity-manifest.json",
+          "sha256": "bdb6f2a12008502dfd5d1128b875ff3c96b4d958bebe447ce5b835d030995984",
+          "byteSize": 17960
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/asset-inventory.json",
+          "sha256": "96d1e8d108c2b505bd74576e4dd572e06a86a8d3e35b82d250b748eabfb17bed",
+          "byteSize": 2321
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/release-plan.json",
+          "sha256": "9059b98efec52734ebc7c78af32bb35beeb67ea0389e416452ccea1ee877d6cd",
+          "byteSize": 764
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/approval-manifest.json",
+          "sha256": "8b16b261c9c3bd1b4ae0dc2e1176d4e6933ea4cfa9c49e84ca7e2af9a945da9e",
+          "byteSize": 329
+        },
+        {
+          "path": "agent/research/02-control-room/sources/keynote.pdf",
+          "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+          "byteSize": 140740
+        },
+        {
+          "path": "agent/research/02-control-room/sources/agent365.html",
+          "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba",
+          "byteSize": 717233
+        },
+        {
+          "path": "agent/research/02-control-room/sources/triggers.html",
+          "sha256": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb",
+          "byteSize": 67979
+        },
+        {
+          "path": "agent/research/02-control-room/sources/channels.html",
+          "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27",
+          "byteSize": 54087
+        },
+        {
+          "path": "agent/research/02-control-room/sources/abn.html",
+          "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba",
+          "byteSize": 61818
+        },
+        {
+          "path": "agent/research/02-control-room/sources/support.html",
+          "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad",
+          "byteSize": 216617
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/index.html",
+          "sha256": "b80d8d794516fcf3b1e00b4d26de9b95707fea20587e59c86e3f2d6d48e40b2b",
+          "byteSize": 606912
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/deck.deck.json",
+          "sha256": "e2ac36f02c417aa3d90c6f8c08e11fabba628690263fe2d18c2bef70f3c1098b",
+          "byteSize": 620336
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/deck.pptx",
+          "sha256": "a7f0cc231f29d3f1e8868bf5cd7d96c38434a74dac28cad933a517ceaec35a43",
+          "byteSize": 548956
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/document.docx",
+          "sha256": "21bf3a01bd859cc28abb29dd47eff6df5304718eb6b56e47f6906ecb5614b134",
+          "byteSize": 473181
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/document.pdf",
+          "sha256": "5a6acb24afb8be9eebddba5d3f37e420a5c34b7a093a9196d3e657e0a6767e85",
+          "byteSize": 374630
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/raster.png",
+          "sha256": "a417c9402570e7ccbf36189f9dded54f3f71ce696d140fa6b1c845acb26a069c",
+          "byteSize": 248829
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/raster.jpg",
+          "sha256": "61d2ee73d01520ee54e0f24643e17ca526252f89b4ef373f3abea73c4fd213f9",
+          "byteSize": 284825
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/render-plan.json",
+          "sha256": "0700ccdb11d85e81d354cec5fb7b30e416f5c78658709d1420862fb1519bc980",
+          "byteSize": 2092
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/package.json",
+          "sha256": "fa177078210111a8d491c2fcd8a243495e1a99421392c14a7c436150299a28ce",
+          "byteSize": 677
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/requirements.lock.txt",
+          "sha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+          "byteSize": 1733
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/timeline.json",
+          "sha256": "fc061500cc12065ddebfbf2ad028b759a0b5c4bcc8f10a4ab7b88f200acb7a63",
+          "byteSize": 31295
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/asset-manifest.json",
+          "sha256": "6874e4366e433c1dd4d519080c4b5c17b1948b739a366cf5c237a9b202aca957",
+          "byteSize": 1594
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/speech/narration-manifest.json",
+          "sha256": "eb5f0bfba1b0e4eb68e245bbdfedb8d8fde21e926858d2d48f05c272e3fd5d77",
+          "byteSize": 8501
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/tsconfig.json",
+          "sha256": "173b7308d4da5541c033e42746ff638d1da41d98f64ca976893255a05bdf0c0e",
+          "byteSize": 397
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/remotion.config.ts",
+          "sha256": "6390bc29cd9b1db2a6a1470e4760f20b22d99e11d166a92d66dee067768f6383",
+          "byteSize": 351
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/scripts/synthesize-audio.mjs",
+          "sha256": "119936d47836d5bd2fff7dc87b34be2988768fbc19d8b00debdf095783915873",
+          "byteSize": 1699
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/scripts/synthesize-audio.py",
+          "sha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+          "byteSize": 28715
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/scripts/speech_runtime.py",
+          "sha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+          "byteSize": 6092
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/speech-sources.json",
+          "sha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+          "byteSize": 301
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/scripts/audio-qa.mjs",
+          "sha256": "9cbda5872a423c5f030848caee439e2e33b9a8f2004336c190551377ba665cda",
+          "byteSize": 18604
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/scripts/render-mp4.mjs",
+          "sha256": "46e11abd190692b34e4877eb0933cc4f49a6e3d0424fe8a4730a2140ae674e39",
+          "byteSize": 15454
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/scripts/verify-mp4.mjs",
+          "sha256": "cb5da19d06b520b2c7df9d298beea49764818623c6817e6a3e8e14983624d82b",
+          "byteSize": 5728
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/src/content.json",
+          "sha256": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91",
+          "byteSize": 16626
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/src/index.tsx",
+          "sha256": "98b03b1da7aa397e0fc89cb4600c418d3572b389cb1831b1e72e9b4400a5a34e",
+          "byteSize": 93
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/src/Root.tsx",
+          "sha256": "f0b170e4420d40dd58976de7193b850227698f7536763ed43d7288e3b39720ec",
+          "byteSize": 14743
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/src/palette.ts",
+          "sha256": "9c29a3ebd9959390d36a95f335d07cac966ef904862e82992885bf2d8f12240a",
+          "byteSize": 3746
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/src/Visuals.tsx",
+          "sha256": "4a65117c290e571c27c17785f7d0b61046e7e8b78d535b39211082305750dd6a",
+          "byteSize": 15237
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/01-arrival.mmd",
+          "sha256": "62509babd691bd361a5a4e983b9b3e82156e12227e9087ed66a7ed425ffe9152",
+          "byteSize": 235
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/02-identity-check.marp.md",
+          "sha256": "e4376a968ce29ffa997c6b16848f465612e123a06874e3cb9db567742778d37f",
+          "byteSize": 218
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/03-review.mmd",
+          "sha256": "9d58d2537c207a0d45ad08edc9087f7e374f52e6d9603751b16acdc24efcf1b7",
+          "byteSize": 251
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/04-exception.marp.md",
+          "sha256": "7f25ecf304e47f96db07b24dd2e96dbdc885ccea528ba6e571850edba8f99b5d",
+          "byteSize": 291
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/05-watch.mmd",
+          "sha256": "fc479877a761dfd457fe2d68d7a53fe1a1fa6a55486f8d9f8373ae9fb9ae1f9f",
+          "byteSize": 193
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/06-rehearsal.marp.md",
+          "sha256": "4895dad16fd52ad63b8cd0ea920a0780499e88e6aedb85ec6824c302a84604b3",
+          "byteSize": 275
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/01-arrival.png",
+          "sha256": "1b5b773050467f368afbc9d65701f197791e75e9f201d2d3b2685b3b3652840c",
+          "byteSize": 64731
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/02-identity-check.png",
+          "sha256": "7b40075a1f5f07ac2ebe18c4ca703f389cc00b2f7e9be9991f17651df5de73c0",
+          "byteSize": 72150
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/03-review.png",
+          "sha256": "9af56ab5a04cac9465f1cd347ab0742f9637bf1c334da621df91010bb200c072",
+          "byteSize": 65386
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/04-exception.png",
+          "sha256": "798158e0be67c40da7b0f25649282f37dda161f38b1e6754bedc8d41569459ea",
+          "byteSize": 89635
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/05-watch.png",
+          "sha256": "97bcf2f7d383e3622f35ae212ba23f6e09bc48c55f42a3e0673ac0bc52c99b16",
+          "byteSize": 75221
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/06-rehearsal.png",
+          "sha256": "7f787f8a5a8c6678bcc3aabed772e21cbd1832581a4567bd2abd121f5646fe88",
+          "byteSize": 74138
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/public/assets/progressive-transform-02-control-room/audio.wav",
+          "sha256": "a24a1672c66ca9ca43a9448050d76a615d77a42f2d92fe5c4aa4b54080235585",
+          "byteSize": 37934444
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/audio/narration-metadata.json",
+          "sha256": "051cc4df11a89b8cc53fd3fa29132676db1dd7043c9ecdcb864f15f8a9133e11",
+          "byteSize": 23473
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/dist/render.mp4",
+          "sha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+          "byteSize": 24981854
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/qc/render-receipt.json",
+          "sha256": "f5e8cf74351d362ba52f4558d8de221661d158a576404c501fc90c4f0f949035",
+          "byteSize": 368
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/qc/audio-qa.json",
+          "sha256": "009d715708542c7b47e277a60fedec1ff8b2f4dfa194a343b2acfcc431fe1b52",
+          "byteSize": 11353
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/qc/audio-spectrogram.svg",
+          "sha256": "ab64ad9fcd9d7f9e0fcea3adec553fc6a1ea78c67ca9a65ebd8b2885f3b898d7",
+          "byteSize": 446878
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/qc/mp4-qc.json",
+          "sha256": "03c9c9f38484244fcb4bff145928d4a31a4117e8a1b6252134e576fca9ef66a8",
+          "byteSize": 3571
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/dist/render.mp4",
+          "sha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+          "byteSize": 24981854
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/01-arrival.png",
+          "sha256": "1b5b773050467f368afbc9d65701f197791e75e9f201d2d3b2685b3b3652840c",
+          "byteSize": 64731
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/01-arrival.mmd",
+          "sha256": "62509babd691bd361a5a4e983b9b3e82156e12227e9087ed66a7ed425ffe9152",
+          "byteSize": 235
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/02-identity-check.png",
+          "sha256": "7b40075a1f5f07ac2ebe18c4ca703f389cc00b2f7e9be9991f17651df5de73c0",
+          "byteSize": 72150
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/02-identity-check.marp.md",
+          "sha256": "e4376a968ce29ffa997c6b16848f465612e123a06874e3cb9db567742778d37f",
+          "byteSize": 218
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/03-review.png",
+          "sha256": "9af56ab5a04cac9465f1cd347ab0742f9637bf1c334da621df91010bb200c072",
+          "byteSize": 65386
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/03-review.mmd",
+          "sha256": "9d58d2537c207a0d45ad08edc9087f7e374f52e6d9603751b16acdc24efcf1b7",
+          "byteSize": 251
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/04-exception.png",
+          "sha256": "798158e0be67c40da7b0f25649282f37dda161f38b1e6754bedc8d41569459ea",
+          "byteSize": 89635
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/04-exception.marp.md",
+          "sha256": "7f25ecf304e47f96db07b24dd2e96dbdc885ccea528ba6e571850edba8f99b5d",
+          "byteSize": 291
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/05-watch.png",
+          "sha256": "97bcf2f7d383e3622f35ae212ba23f6e09bc48c55f42a3e0673ac0bc52c99b16",
+          "byteSize": 75221
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/05-watch.mmd",
+          "sha256": "fc479877a761dfd457fe2d68d7a53fe1a1fa6a55486f8d9f8373ae9fb9ae1f9f",
+          "byteSize": 193
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/06-rehearsal.png",
+          "sha256": "7f787f8a5a8c6678bcc3aabed772e21cbd1832581a4567bd2abd121f5646fe88",
+          "byteSize": 74138
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/visuals/06-rehearsal.marp.md",
+          "sha256": "4895dad16fd52ad63b8cd0ea920a0780499e88e6aedb85ec6824c302a84604b3",
+          "byteSize": 275
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/speech/narration-manifest.json",
+          "sha256": "eb5f0bfba1b0e4eb68e245bbdfedb8d8fde21e926858d2d48f05c272e3fd5d77",
+          "byteSize": 8501
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/audio/narration-metadata.json",
+          "sha256": "051cc4df11a89b8cc53fd3fa29132676db1dd7043c9ecdcb864f15f8a9133e11",
+          "byteSize": 23473
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-02/flo_voice-kokoro_onnx/outputs/remotion/public/assets/progressive-transform-02-control-room/audio.wav",
+          "sha256": "a24a1672c66ca9ca43a9448050d76a615d77a42f2d92fe5c4aa4b54080235585",
+          "byteSize": 37934444
+        },
+        {
+          "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/analysis.json",
+          "sha256": "4a5d4d450cd1efddc84730963efcbe8fb9a5fbb1586835bed4489f4affcee397",
+          "byteSize": 20299
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "src-keynote",
+          "url": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+          "contentHash": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-17",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-agent365",
+          "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+          "contentHash": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-17",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-triggers",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+          "contentHash": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-channels",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+          "contentHash": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-abn",
+          "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+          "contentHash": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-support",
+          "url": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+          "contentHash": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-18",
+          "distribution": "public"
+        }
+      ],
+      "media": {
+        "analysis": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/analysis.json",
+        "reusedDigestBoundAnalysis": true,
+        "input": {
+          "file": "progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx.mp4",
+          "sha256": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+          "byteSize": 24981854
+        },
+        "probe": {
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "durationSeconds": 197.653,
+          "bitRate": 1011138,
+          "video": {
+            "codec": "h264",
+            "profile": "High",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "pixelFormat": "yuv420p",
+            "bitRate": 685104,
+            "frames": 5928
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": 2,
+            "bitRate": 317374
+          }
+        },
+        "findings": [
+          {
+            "severity": "info",
+            "code": "dual-mono",
+            "message": "Left and right channels carry identical mono narration."
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 8.167 s from 8.967 s.",
+            "value": 8.167,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.9 s from 117.5 s.",
+            "value": 10.9,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.1 s from 136.733 s.",
+            "value": 10.1,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 8.467 s from 177.6 s.",
+            "value": 8.467,
+            "threshold": 8
+          }
+        ],
+        "method": {
+          "spectrogram": "FFmpeg showspectrumpic, Hann window, logarithmic magnitude with 120 dB range, legend axes in Hz/seconds/dBFS; speech view uses 60 Hz-12 kHz log frequency.",
+          "spectrum": "Welch average, 4096-point Hann FFT, 2048-sample hop at 48000 Hz, split by narration activity.",
+          "activity": "50 ms RMS windows every 25 ms; active above max(-55 dBFS, p95 - 28 dB); dips under 150 ms bridged.",
+          "loudness": "FFmpeg ebur128 integrated loudness, loudness range and true peak (ITU-R BS.1770).",
+          "layers": "384x216 luma at 5 fps; per-zone mean absolute frame difference (motion) and gradient magnitude (detail).",
+          "videoSpectrogram": "96x54 luma at the native frame rate; per-pixel 64-frame Hann STFT, 16-frame hop, power averaged per layout zone; flicker = a peak at 3 Hz or above standing 12 dB over its band and carrying 15% of the window's motion, sustained.",
+          "spatialSpectrogram": "1024x576 luma at 2 fps; 1024-point Hann FFT of every second row per content band; fine-detail share above 0.18 cycles/px.",
+          "video": "FFmpeg scdet scene changes, blackdetect and freezedetect on a 640 px proxy."
+        }
+      },
+      "eligible": true,
+      "scores": {
+        "context": 20,
+        "story": 20,
+        "agent": 20,
+        "output": 20,
+        "media": 20
+      },
+      "totalScore": 100,
+      "reasons": []
+    },
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-03",
+      "original": false,
+      "perspective": "Business and platform investment committee: reusable capabilities and economic accountability",
+      "paceIntent": "Deliberate, reflective investment-chair delivery at 0.80; longer connected arguments",
+      "contextNotes": "The Agent Factory Investment Committee: Microsoft presenter to Progressive technical leaders and tenant owners in an executive briefing. Proposed workflows labelled; reported customer outcomes scoped.",
+      "agentNotes": "Confident and consultative; questions followed by reasoned answers",
+      "transcript": "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?\n\nStart with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.\n\nThe number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.\n\nConsider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.\n\nAt Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.\n\nThe investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.\n\nFund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people.",
+      "story": "Progressive Insurance: The Agent Factory Investment Committee\nProgressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?\nProgressive Insurance technical leaders and tenant owners; Microsoft presenter in an executive briefing context\nFund one reusable workflow capability and its evaluation system, with a business outcome owner and a joint technical/tenant release gate.\nFund the capability, then the portfolio\nStart with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.\nChoose the smallest useful agent system\nThe number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.\nMake a cross-system handoff tangible\nConsider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.\nTreat evaluation as an owned asset\nAt Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.\nMeasure completed work and its burden\nThe investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.\nThe investment committee decision\nFund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people.",
+      "checks": [
+        {
+          "category": "story",
+          "code": "treatment_declared",
+          "pass": true,
+          "reason": "A substantive perspective annotation is required; labels alone cannot establish story differences."
+        },
+        {
+          "category": "output",
+          "code": "archived_video_digest",
+          "pass": true,
+          "reason": "Archived original MP4 bytes must match revision digest and byte size."
+        },
+        {
+          "category": "context",
+          "code": "domain_grounding",
+          "pass": true,
+          "reason": "Packaged ready domain, actual evidence IDs and source receipts must bind to this content."
+        },
+        {
+          "category": "context",
+          "code": "source_dates_and_citations",
+          "pass": true,
+          "reason": "Source retrievals cannot postdate domain as-of; citations must identify packaged evidence. Undated pages remain explicitly undated."
+        },
+        {
+          "category": "context",
+          "code": "source_receipt_integrity",
+          "pass": true,
+          "reason": "10 local source captures hashed against DomainPack contentHash."
+        },
+        {
+          "category": "story",
+          "code": "substantive_transcript",
+          "pass": true,
+          "reason": "490 words; 297 unique words. Minimum 60/24."
+        },
+        {
+          "category": "story",
+          "code": "decision_and_structure",
+          "pass": true,
+          "reason": "Require a specific decision and at least three supported sections with narration notes."
+        },
+        {
+          "category": "agent",
+          "code": "digest_chain",
+          "pass": true,
+          "reason": "Archived content/domain/render/approval/inventory/plan/parity and selected video release receipts must agree."
+        },
+        {
+          "category": "output",
+          "code": "package_output_receipts",
+          "pass": true,
+          "reason": "Every archived output is hashed against parity; packaged and archived MP4 must be identical."
+        },
+        {
+          "category": "output",
+          "code": "requested_formats",
+          "pass": true,
+          "reason": "Requested formats html, adaptiveDeck, pptx, docx, pdf, png, jpeg, remotion must exist in the archived parity receipts."
+        },
+        {
+          "category": "agent",
+          "code": "authored_visual_receipts",
+          "pass": true,
+          "reason": "Non-logo authored visual source bytes and actual rendered assets must exist and bind to the packaged story; IDs are ignored for diversity."
+        },
+        {
+          "category": "agent",
+          "code": "speech_receipts",
+          "pass": true,
+          "reason": "Actual narration WAV, transcript/profile and local model/fork provenance must bind to this treatment."
+        },
+        {
+          "category": "media",
+          "code": "media_streams",
+          "pass": true,
+          "reason": "Decoded media must contain 1080p video and 48kHz stereo audio."
+        },
+        {
+          "category": "media",
+          "code": "media_quality",
+          "pass": true,
+          "reason": "No media error findings or clipping; true peak <= -1 dBTP and loudness -16 +/-4 LUFS. Warnings retained for review."
+        },
+        {
+          "category": "media",
+          "code": "measured_energy_and_pace",
+          "pass": true,
+          "reason": "Pace is words per decoded minute; speech pace/dynamics/activity/spectrum are measured, not inferred from voice IDs or intent labels."
+        }
+      ],
+      "visualSourceHashes": [
+        "3fe13514213823955c1bfe5358c54d881b1a9036f11b4fcf0ee98fd4683ddadb",
+        "80380b1600ad557469da193cfca9c5d51ab02178ef76b51738ed82e7b083c5f2",
+        "ceb85a429013ec8cddc28b4a87b9af06e62ba40b13bc6c61fa6062d974219d88",
+        "d10bcf661522c8310e83ced54dc5a836229428b92ed8c5fea98a488ae75fa3c2",
+        "d24c6bc68be33ba058fadb86f712cd4cef383f74e6437ec348f7965d45d8c781",
+        "d27f35e1d0af5688d185f41ed7cc69807ff25587ba375590a7e1014c30fd7012"
+      ],
+      "visualFileHashes": [
+        "296e3b4c3faae4842afe259931a0459e5313cf9ab172ab8d838f93546a20ad06",
+        "32e0a540f565d8253880fa8aad570fedd31ff32838952c94214b4627826b5f1c",
+        "4225a9a675d289c8cb35f9e9f83baa5d5d5f690c7fd1bc2553e6c5ec82195d0f",
+        "8dc1dc6d33cf007ef50937dd0114ffbf754ddfe8be4738d46bc4fff204d59e95",
+        "9125910995934aa41fb0b34339bbe113e1dac2f709c01ee76764fadb31a7d546",
+        "f5acade9ecd460430be289c0d8cad69eba9374bc990d22809efa0c8be4c8da51"
+      ],
+      "audio": {
+        "wordsPerMinute": 102.70706477881302,
+        "speechWordsPerMinute": 130.20672512527005,
+        "speechRmsDbfs": -18.69,
+        "loudnessRangeLu": 2.4,
+        "speechRatio": 0.7888,
+        "centroidHz": 818.5
+      },
+      "receipts": [
+        {
+          "path": "renders/progressive-insurance-copilot-transformation-2026-03/revision.json",
+          "sha256": "2807589c33b129e6c0ddf93a03d3642ddd5a9ae852baf7fcd71152ff08791058",
+          "byteSize": 2927
+        },
+        {
+          "path": "renders/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx.mp4",
+          "sha256": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+          "byteSize": 35723784
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/content-ir.json",
+          "sha256": "72fe9eca137fcf5126a682b927ca846b2833562d2c0426d0e56cba6aa9010578",
+          "byteSize": 20187
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/domain-pack.json",
+          "sha256": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+          "byteSize": 20577
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/render-spec.json",
+          "sha256": "667aabc35cbdbf7dd6f48107a65a52deba27528016459abd83d13016e182f4ea",
+          "byteSize": 1431
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/parity-manifest.json",
+          "sha256": "669852458774b33e5c2fe1a6cd20c9a3586b8b56da836bdfc7fd7cd9eaea4b2c",
+          "byteSize": 17998
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/asset-inventory.json",
+          "sha256": "a3930c94d564e9e3b8fbfd67366ec3931cc44135d56277074862a41f5a152fb7",
+          "byteSize": 2366
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/release-plan.json",
+          "sha256": "84f865e24f33026cc8c1f92d2c78193a016efae491fb3ff280a691bf05871bfb",
+          "byteSize": 764
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/approval-manifest.json",
+          "sha256": "f66d067bf72c27dcc03998a1a9a72e20b84e059e8b4a7d39cc3c0f32491210c1",
+          "byteSize": 337
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/progressive.html",
+          "sha256": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219",
+          "byteSize": 372770
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/keynote.pdf",
+          "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+          "byteSize": 140740
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/ignite.html",
+          "sha256": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed",
+          "byteSize": 696594
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/copilot.html",
+          "sha256": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51",
+          "byteSize": 281748
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/agent365.html",
+          "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba",
+          "byteSize": 717233
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/channels.html",
+          "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27",
+          "byteSize": 54087
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/abn.html",
+          "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba",
+          "byteSize": 61818
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/ask.html",
+          "sha256": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d",
+          "byteSize": 229824
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/support.html",
+          "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad",
+          "byteSize": 216617
+        },
+        {
+          "path": "agent/research/03-investment-committee/sources/factory.pdf",
+          "sha256": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5",
+          "byteSize": 255596
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/index.html",
+          "sha256": "0db612088ac5014d8d55eeae7ab3926d76268602d3c0cbc39285bf9ac03092d4",
+          "byteSize": 484344
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/deck.deck.json",
+          "sha256": "56f249ab84d65341e3c589c396793e09e73679cc836793d2edcf2402bdce43a5",
+          "byteSize": 499729
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/deck.pptx",
+          "sha256": "cb5589c116958dce61066c3290519eca73f43ba6071443566dfe88dc320212e8",
+          "byteSize": 476322
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/document.docx",
+          "sha256": "c47d7869ca24264aba08ee79a2972c34844a56eb17e8e08529ec0b4c68271ac6",
+          "byteSize": 383079
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/document.pdf",
+          "sha256": "81c946dd2fb38bf76a3c77f31677c4c591b32748c7dee9599be082caebfd5165",
+          "byteSize": 359401
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/raster.png",
+          "sha256": "ce8a8f34a7b9d5f3fbd69dded304f387be173f8fdcfa6783c1beef62939b4f3b",
+          "byteSize": 244300
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/raster.jpg",
+          "sha256": "750286694c468fd84e7cb29c53d6c3843e2a8e417ba899431c8b13a47fc3669f",
+          "byteSize": 279731
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/render-plan.json",
+          "sha256": "4d474996fc0f033cc9f1c47e6d405da176fa326f4e55694acda1974d5789d206",
+          "byteSize": 2108
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/package.json",
+          "sha256": "fa177078210111a8d491c2fcd8a243495e1a99421392c14a7c436150299a28ce",
+          "byteSize": 677
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/requirements.lock.txt",
+          "sha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+          "byteSize": 1733
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/timeline.json",
+          "sha256": "20127c2a146500edbad4c1d7e7b1ee61a063569064d1b8791fe1a76e4b2c1cbf",
+          "byteSize": 36520
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/asset-manifest.json",
+          "sha256": "b4e06cb152ed4390e00ff1d6e40223e3a3b5f6f60d3fbae3fc5130d568c8289e",
+          "byteSize": 1074
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/speech/narration-manifest.json",
+          "sha256": "1191efbeeb8f605740702556e7a663784020984963baac841f9917ff4792c56d",
+          "byteSize": 8694
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/tsconfig.json",
+          "sha256": "173b7308d4da5541c033e42746ff638d1da41d98f64ca976893255a05bdf0c0e",
+          "byteSize": 397
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/remotion.config.ts",
+          "sha256": "6390bc29cd9b1db2a6a1470e4760f20b22d99e11d166a92d66dee067768f6383",
+          "byteSize": 351
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/scripts/synthesize-audio.mjs",
+          "sha256": "119936d47836d5bd2fff7dc87b34be2988768fbc19d8b00debdf095783915873",
+          "byteSize": 1699
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/scripts/synthesize-audio.py",
+          "sha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+          "byteSize": 28715
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/scripts/speech_runtime.py",
+          "sha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+          "byteSize": 6092
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/speech-sources.json",
+          "sha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+          "byteSize": 301
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/scripts/audio-qa.mjs",
+          "sha256": "9cbda5872a423c5f030848caee439e2e33b9a8f2004336c190551377ba665cda",
+          "byteSize": 18604
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/scripts/render-mp4.mjs",
+          "sha256": "46e11abd190692b34e4877eb0933cc4f49a6e3d0424fe8a4730a2140ae674e39",
+          "byteSize": 15454
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/scripts/verify-mp4.mjs",
+          "sha256": "cb5da19d06b520b2c7df9d298beea49764818623c6817e6a3e8e14983624d82b",
+          "byteSize": 5728
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/src/content.json",
+          "sha256": "72fe9eca137fcf5126a682b927ca846b2833562d2c0426d0e56cba6aa9010578",
+          "byteSize": 20187
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/src/index.tsx",
+          "sha256": "98b03b1da7aa397e0fc89cb4600c418d3572b389cb1831b1e72e9b4400a5a34e",
+          "byteSize": 93
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/src/Root.tsx",
+          "sha256": "3d423bdd713dd28f6b231818bc4c1b0bfd33dbc796195703c48a42e41af4568e",
+          "byteSize": 14759
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/src/palette.ts",
+          "sha256": "72aa4e6b04763c89d717a60106fe3ec7b351b0d8adc2101e45eeaa69cf540989",
+          "byteSize": 3763
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/src/Visuals.tsx",
+          "sha256": "4a65117c290e571c27c17785f7d0b61046e7e8b78d535b39211082305750dd6a",
+          "byteSize": 15237
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/01-portfolio.mmd",
+          "sha256": "73c86555eb708a63333eab638974588095f6ded7708f9a0866068d83b62160ac",
+          "byteSize": 218
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/02-architecture.marp.md",
+          "sha256": "2b9808ada7918c4cce1aca1a74c01efd3d5c3c4c8c715e92cb31c1a65743e36e",
+          "byteSize": 305
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/03-cross-system.mmd",
+          "sha256": "05a609b22f348befdf03a22c7241f391c047ba781f37345e4f5ddad515a748cb",
+          "byteSize": 342
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/04-learning.mmd",
+          "sha256": "f5e53f1802579752749772d73620d7dc17f490d56dfbcfb0fb18da88f2baf421",
+          "byteSize": 222
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/05-economics.marp.md",
+          "sha256": "4225766ca89a09d469cd6e79156eca4b430140c2d1b5fdfa000856609d28b692",
+          "byteSize": 235
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/06-investment-gate.marp.md",
+          "sha256": "c16408943ac2a710e658b39a222e67b15680bc47aaa4263c99d3e243c31be262",
+          "byteSize": 255
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/01-portfolio.png",
+          "sha256": "3f99dc597824c02b14cecbc3fe664f3effdd649c2f89f9e5c0e5d9f8f8054af8",
+          "byteSize": 51875
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/02-architecture.png",
+          "sha256": "5b2bd5646ce5e21c3e2df35f65f38ea1041ac9dee6a408d5f8787185e6f494a1",
+          "byteSize": 77389
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/03-cross-system.png",
+          "sha256": "80d1359d25c6d0d3ba35bf9cacd9474f2a6464f62d86d2979896a29720955166",
+          "byteSize": 59108
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/04-learning.png",
+          "sha256": "7e66d6b3091428cafdfa8cfeef1408c25dc3c2be541dde6f591ee270fca60a7f",
+          "byteSize": 37403
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/05-economics.png",
+          "sha256": "aabd42e27b4586c7e14becc0a27558ff3978f786807ecbd8982d663f905ec30a",
+          "byteSize": 61688
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/06-investment-gate.png",
+          "sha256": "6176beff5660b36ea9b9c375d27af2123e4b87210a201203fcabfc4915ca5d7e",
+          "byteSize": 59258
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/public/assets/progressive-transform-03-investment-committee/audio.wav",
+          "sha256": "6f54faaaaffee77748c33ddbaa7f87789a59c3b3105f430f70dc9fd304ea8046",
+          "byteSize": 54950444
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/audio/narration-metadata.json",
+          "sha256": "5528fbcb57fd690f22a1cfb5a0e9aaaa389af51cbe7dca3a1decb38ab6b46a28",
+          "byteSize": 24499
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/dist/render.mp4",
+          "sha256": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+          "byteSize": 35723784
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/qc/render-receipt.json",
+          "sha256": "366c0129eda6087e66c422389f04261e8e8ae33998f0ab38bcf8793bfcd77c7d",
+          "byteSize": 368
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/qc/audio-qa.json",
+          "sha256": "a5a52257a21f41a329d1eb9690ccfa3f80cd5c61931a9471cc64c07347b5e970",
+          "byteSize": 12072
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/qc/audio-spectrogram.svg",
+          "sha256": "e2fe8481a60813468dd078a63d88f37098b204e8e8d8ec0ba7c90660b507d709",
+          "byteSize": 447360
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/qc/mp4-qc.json",
+          "sha256": "635040d924e670735e2870ca72bd4129c5f4f2af76519fc5be50c2d0742150bd",
+          "byteSize": 3573
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/dist/render.mp4",
+          "sha256": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+          "byteSize": 35723784
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/01-portfolio.png",
+          "sha256": "3f99dc597824c02b14cecbc3fe664f3effdd649c2f89f9e5c0e5d9f8f8054af8",
+          "byteSize": 51875
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/01-portfolio.mmd",
+          "sha256": "73c86555eb708a63333eab638974588095f6ded7708f9a0866068d83b62160ac",
+          "byteSize": 218
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/02-architecture.png",
+          "sha256": "5b2bd5646ce5e21c3e2df35f65f38ea1041ac9dee6a408d5f8787185e6f494a1",
+          "byteSize": 77389
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/02-architecture.marp.md",
+          "sha256": "2b9808ada7918c4cce1aca1a74c01efd3d5c3c4c8c715e92cb31c1a65743e36e",
+          "byteSize": 305
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/03-cross-system.png",
+          "sha256": "80d1359d25c6d0d3ba35bf9cacd9474f2a6464f62d86d2979896a29720955166",
+          "byteSize": 59108
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/03-cross-system.mmd",
+          "sha256": "05a609b22f348befdf03a22c7241f391c047ba781f37345e4f5ddad515a748cb",
+          "byteSize": 342
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/04-learning.png",
+          "sha256": "7e66d6b3091428cafdfa8cfeef1408c25dc3c2be541dde6f591ee270fca60a7f",
+          "byteSize": 37403
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/04-learning.mmd",
+          "sha256": "f5e53f1802579752749772d73620d7dc17f490d56dfbcfb0fb18da88f2baf421",
+          "byteSize": 222
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/05-economics.png",
+          "sha256": "aabd42e27b4586c7e14becc0a27558ff3978f786807ecbd8982d663f905ec30a",
+          "byteSize": 61688
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/05-economics.marp.md",
+          "sha256": "4225766ca89a09d469cd6e79156eca4b430140c2d1b5fdfa000856609d28b692",
+          "byteSize": 235
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/06-investment-gate.png",
+          "sha256": "6176beff5660b36ea9b9c375d27af2123e4b87210a201203fcabfc4915ca5d7e",
+          "byteSize": 59258
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/visuals/06-investment-gate.marp.md",
+          "sha256": "c16408943ac2a710e658b39a222e67b15680bc47aaa4263c99d3e243c31be262",
+          "byteSize": 255
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/speech/narration-manifest.json",
+          "sha256": "1191efbeeb8f605740702556e7a663784020984963baac841f9917ff4792c56d",
+          "byteSize": 8694
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/audio/narration-metadata.json",
+          "sha256": "5528fbcb57fd690f22a1cfb5a0e9aaaa389af51cbe7dca3a1decb38ab6b46a28",
+          "byteSize": 24499
+        },
+        {
+          "path": "qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/public/assets/progressive-transform-03-investment-committee/audio.wav",
+          "sha256": "6f54faaaaffee77748c33ddbaa7f87789a59c3b3105f430f70dc9fd304ea8046",
+          "byteSize": 54950444
+        },
+        {
+          "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/analysis.json",
+          "sha256": "a4cef5da917084f834631b060f92161b12eddb8a3da246709086a8f4486a0a9f",
+          "byteSize": 22296
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "src-progressive",
+          "url": "https://www.progressive.com/about/",
+          "contentHash": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-keynote",
+          "url": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+          "contentHash": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-17",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-ignite",
+          "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+          "contentHash": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-17",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-copilot",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "contentHash": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-17",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-agent365",
+          "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+          "contentHash": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-17",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-channels",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+          "contentHash": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-abn",
+          "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+          "contentHash": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-ask",
+          "url": "https://www.microsoft.com/en/customers/story/26166-microsoft-microsoft-copilot-studio",
+          "contentHash": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-02-27",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-support",
+          "url": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+          "contentHash": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": "2026-11-18",
+          "distribution": "public"
+        },
+        {
+          "sourceId": "src-factory",
+          "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf",
+          "contentHash": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5",
+          "retrievedAt": "2026-11-19T22:43:24.914Z",
+          "publicationDate": null,
+          "distribution": "public"
+        }
+      ],
+      "media": {
+        "analysis": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/analysis.json",
+        "reusedDigestBoundAnalysis": false,
+        "input": {
+          "file": "progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx.mp4",
+          "sha256": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+          "byteSize": 35723784
+        },
+        "probe": {
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "durationSeconds": 286.251,
+          "bitRate": 998391,
+          "video": {
+            "codec": "h264",
+            "profile": "High",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30,
+            "pixelFormat": "yuv420p",
+            "bitRate": 672303,
+            "frames": 8586
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": 2,
+            "bitRate": 317374
+          }
+        },
+        "findings": [
+          {
+            "severity": "warning",
+            "code": "hum",
+            "message": "Tonal component at 120 Hz is 12.88 dB above neighbors.",
+            "value": 12.88,
+            "threshold": 12
+          },
+          {
+            "severity": "info",
+            "code": "dual-mono",
+            "message": "Left and right channels carry identical mono narration."
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 15.567 s from 7.167 s.",
+            "value": 15.567,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 8.7 s from 25.833 s.",
+            "value": 8.7,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 14.667 s from 34.533 s.",
+            "value": 14.667,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 9.333 s from 69.267 s.",
+            "value": 9.333,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 11.467 s from 97.8 s.",
+            "value": 11.467,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.2 s from 115.5 s.",
+            "value": 10.2,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 9.933 s from 125.7 s.",
+            "value": 9.933,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.167 s from 135.633 s.",
+            "value": 10.167,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 10.267 s from 145.8 s.",
+            "value": 10.267,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 9.967 s from 203.933 s.",
+            "value": 9.967,
+            "threshold": 8
+          },
+          {
+            "severity": "info",
+            "code": "static-hold",
+            "message": "No visible motion for 13.033 s from 224.733 s.",
+            "value": 13.033,
+            "threshold": 8
+          }
+        ],
+        "method": {
+          "spectrogram": "FFmpeg showspectrumpic, Hann window, logarithmic magnitude with 120 dB range, legend axes in Hz/seconds/dBFS; speech view uses 60 Hz-12 kHz log frequency.",
+          "spectrum": "Welch average, 4096-point Hann FFT, 2048-sample hop at 48000 Hz, split by narration activity.",
+          "activity": "50 ms RMS windows every 25 ms; active above max(-55 dBFS, p95 - 28 dB); dips under 150 ms bridged.",
+          "loudness": "FFmpeg ebur128 integrated loudness, loudness range and true peak (ITU-R BS.1770).",
+          "layers": "384x216 luma at 5 fps; per-zone mean absolute frame difference (motion) and gradient magnitude (detail).",
+          "videoSpectrogram": "96x54 luma at the native frame rate; per-pixel 64-frame Hann STFT, 16-frame hop, power averaged per layout zone; flicker = a peak at 3 Hz or above standing 12 dB over its band and carrying 15% of the window's motion, sustained.",
+          "spatialSpectrogram": "1024x576 luma at 2 fps; 1024-point Hann FFT of every second row per content band; fine-detail share above 0.18 cycles/px.",
+          "video": "FFmpeg scdet scene changes, blackdetect and freezedetect on a 640 px proxy."
+        }
+      },
+      "eligible": true,
+      "scores": {
+        "context": 20,
+        "story": 20,
+        "agent": 20,
+        "output": 20,
+        "media": 20
+      },
+      "totalScore": 100,
+      "reasons": []
+    }
+  ],
+  "recommendedRevision": "progressive-insurance-copilot-transformation-2026-02",
+  "decision": "eligible_candidates_available"
+}

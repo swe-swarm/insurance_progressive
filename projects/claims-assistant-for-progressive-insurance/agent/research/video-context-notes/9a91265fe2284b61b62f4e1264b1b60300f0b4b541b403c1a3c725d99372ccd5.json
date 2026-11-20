@@ -1,0 +1,11 @@
+{
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "contextId": "9a91265fe2284b61b62f4e1264b1b60300f0b4b541b403c1a3c725d99372ccd5",
+  "manifestSha256": "2bd34887fe134d62494c2f568684b7678be6eec11055ac7cc0a6d6a77bd05f18",
+  "frameSha256": "99889a6dec62e45e4f9869764fa826a87c28d597ad44db6c263fbd0dd93c5e3b",
+  "reviewer": "Codex visual source reviewer",
+  "appearance": "Rebound after exact source SHA256 and every available live frame hash/PTS matched the prior inspected film. These live samples are at 0s, 7.966292s. At 0s, a white dog and a person appear beside a dark truck carrying Keys to Progress / Progressive Commercial lettering. At 7.966292s, damaged housing, debris and palm trees are visible. Only these two available project samples are cited here. Official source page: https://www.progressive.com/about/purpose/.",
+  "tone": "Reviewer visual inference: everyday people, practical help and community recovery, using natural settings and recognizable brand lettering. No audio, voice timbre, spoken performance, humor or continuous movement was assessed. Sampled RGB palette values are measured pixels, not official brand-color specifications.",
+  "roles": "Observed roles: a person accompanying a dog near a truck, and a damaged-property setting. No personal identity, employment status or claims-processing action is inferred from these stills. Keep production art and roles original; this reference does not grant permission to reuse commercial footage, likenesses or voices.",
+  "reviewedAt": "2026-11-20T03:18:32.604Z"
+}

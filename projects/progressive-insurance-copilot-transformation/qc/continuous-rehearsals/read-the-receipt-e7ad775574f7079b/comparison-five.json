@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.0.0",
+  "treatments": [
+    {
+      "contextNotes": "Genuine app-generated original retained unchanged as first archived original by revision sequence; baseline is automatically rejected under bakeoff policy.",
+      "paceIntent": "Calm measured Microsoft presenter, Michael at speed1.0; native original reference.",
+      "perspective": "Microsoft solution architect overview: a feature-to-validation journey for shared engineering and tenant readiness.",
+      "agentNotes": "Eight-section architect overview; actual baseline narration381words over189.12seconds.",
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-01"
+    },
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-02",
+      "perspective": "Tenant owner and incident commander: event-to-action operating shift",
+      "paceIntent": "Brisk narration at 1.08 with hard scene turns",
+      "contextNotes": "A Tenant Owner’s Production Shift: Microsoft presenter to Progressive technical leaders and tenant owners in an executive briefing. Proposed workflows labelled; reported customer outcomes scoped.",
+      "agentNotes": "Crisp, urgent, concrete and reassuring; short sentences and decisive beats",
+      "sourceReceipts": [
+        {
+          "sourceId": "src-progressive",
+          "path": "agent/research/02-control-room/sources/progressive.html",
+          "sha256": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219"
+        },
+        {
+          "sourceId": "src-keynote",
+          "path": "agent/research/02-control-room/sources/keynote.pdf",
+          "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b"
+        },
+        {
+          "sourceId": "src-ignite",
+          "path": "agent/research/02-control-room/sources/ignite.html",
+          "sha256": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed"
+        },
+        {
+          "sourceId": "src-copilot",
+          "path": "agent/research/02-control-room/sources/copilot.html",
+          "sha256": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51"
+        },
+        {
+          "sourceId": "src-agent365",
+          "path": "agent/research/02-control-room/sources/agent365.html",
+          "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba"
+        },
+        {
+          "sourceId": "src-triggers",
+          "path": "agent/research/02-control-room/sources/triggers.html",
+          "sha256": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb"
+        },
+        {
+          "sourceId": "src-channels",
+          "path": "agent/research/02-control-room/sources/channels.html",
+          "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27"
+        },
+        {
+          "sourceId": "src-abn",
+          "path": "agent/research/02-control-room/sources/abn.html",
+          "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba"
+        },
+        {
+          "sourceId": "src-ask",
+          "path": "agent/research/02-control-room/sources/ask.html",
+          "sha256": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d"
+        },
+        {
+          "sourceId": "src-support",
+          "path": "agent/research/02-control-room/sources/support.html",
+          "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad"
+        },
+        {
+          "sourceId": "src-factory",
+          "path": "agent/research/02-control-room/sources/factory.pdf",
+          "sha256": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5"
+        }
+      ]
+    },
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-03",
+      "perspective": "Business and platform investment committee: reusable capabilities and economic accountability",
+      "paceIntent": "Deliberate, reflective investment-chair delivery at 0.80; longer connected arguments",
+      "contextNotes": "The Agent Factory Investment Committee: Microsoft presenter to Progressive technical leaders and tenant owners in an executive briefing. Proposed workflows labelled; reported customer outcomes scoped.",
+      "agentNotes": "Confident and consultative; questions followed by reasoned answers",
+      "sourceReceipts": [
+        {
+          "sourceId": "src-progressive",
+          "path": "agent/research/03-investment-committee/sources/progressive.html",
+          "sha256": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219"
+        },
+        {
+          "sourceId": "src-keynote",
+          "path": "agent/research/03-investment-committee/sources/keynote.pdf",
+          "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b"
+        },
+        {
+          "sourceId": "src-ignite",
+          "path": "agent/research/03-investment-committee/sources/ignite.html",
+          "sha256": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed"
+        },
+        {
+          "sourceId": "src-copilot",
+          "path": "agent/research/03-investment-committee/sources/copilot.html",
+          "sha256": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51"
+        },
+        {
+          "sourceId": "src-agent365",
+          "path": "agent/research/03-investment-committee/sources/agent365.html",
+          "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba"
+        },
+        {
+          "sourceId": "src-triggers",
+          "path": "agent/research/03-investment-committee/sources/triggers.html",
+          "sha256": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb"
+        },
+        {
+          "sourceId": "src-channels",
+          "path": "agent/research/03-investment-committee/sources/channels.html",
+          "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27"
+        },
+        {
+          "sourceId": "src-abn",
+          "path": "agent/research/03-investment-committee/sources/abn.html",
+          "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba"
+        },
+        {
+          "sourceId": "src-ask",
+          "path": "agent/research/03-investment-committee/sources/ask.html",
+          "sha256": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d"
+        },
+        {
+          "sourceId": "src-support",
+          "path": "agent/research/03-investment-committee/sources/support.html",
+          "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad"
+        },
+        {
+          "sourceId": "src-factory",
+          "path": "agent/research/03-investment-committee/sources/factory.pdf",
+          "sha256": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5"
+        }
+      ]
+    },
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-04",
+      "perspective": "Incident commander and assurance reviewer: prove safe refusal, accountable exception ownership and nonduplicating recovery before a pilot.",
+      "paceIntent": "Deliberately brisk tactical Eric delivery at1.32, compared through decoded media rather than inferred from the profile.",
+      "contextNotes": "Permission-failure rehearsal proposed for Progressive technical leaders and tenant owners. Source cutoff2026-11-19; no new private-tenant or production-result assertions.",
+      "agentNotes": "Brisk, precise incident briefing. Short decisions and clear pauses; calm authority.",
+      "sourceReceipts": [
+        {
+          "sourceId": "src-progressive",
+          "path": "agent/research/02-control-room/sources/progressive.html",
+          "sha256": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219"
+        },
+        {
+          "sourceId": "src-keynote",
+          "path": "agent/research/02-control-room/sources/keynote.pdf",
+          "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b"
+        },
+        {
+          "sourceId": "src-ignite",
+          "path": "agent/research/02-control-room/sources/ignite.html",
+          "sha256": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed"
+        },
+        {
+          "sourceId": "src-copilot",
+          "path": "agent/research/02-control-room/sources/copilot.html",
+          "sha256": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51"
+        },
+        {
+          "sourceId": "src-agent365",
+          "path": "agent/research/02-control-room/sources/agent365.html",
+          "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba"
+        },
+        {
+          "sourceId": "src-triggers",
+          "path": "agent/research/02-control-room/sources/triggers.html",
+          "sha256": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb"
+        },
+        {
+          "sourceId": "src-channels",
+          "path": "agent/research/02-control-room/sources/channels.html",
+          "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27"
+        },
+        {
+          "sourceId": "src-abn",
+          "path": "agent/research/02-control-room/sources/abn.html",
+          "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba"
+        },
+        {
+          "sourceId": "src-ask",
+          "path": "agent/research/02-control-room/sources/ask.html",
+          "sha256": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d"
+        },
+        {
+          "sourceId": "src-support",
+          "path": "agent/research/02-control-room/sources/support.html",
+          "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad"
+        },
+        {
+          "sourceId": "src-factory",
+          "path": "agent/research/02-control-room/sources/factory.pdf",
+          "sha256": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5"
+        }
+      ]
+    },
+    {
+      "revisionTitle": "progressive-insurance-copilot-transformation-2026-05",
+      "perspective": "Workshop facilitator and independent operator readback: follow fictional SR-17 and explain the safe state, accountable owner, versioned approval and zero/one/one receipt outcomes.",
+      "paceIntent": "Measured target150–165 words per minute after full narration preflight; actual decoded media governs acceptance.",
+      "contextNotes": "Facilitator-led receipt readback proposed for Progressive technical leaders and tenant owners. Source cutoff2026-11-19; no new private-tenant or production-result assertions.",
+      "agentNotes": "Patient workshop facilitator. Natural connected phrasing with space to inspect each receipt; clear questions and calm readbacks.",
+      "sourceReceipts": [
+        {
+          "sourceId": "src-progressive",
+          "path": "agent/research/02-control-room/sources/progressive.html",
+          "sha256": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219"
+        },
+        {
+          "sourceId": "src-keynote",
+          "path": "agent/research/02-control-room/sources/keynote.pdf",
+          "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b"
+        },
+        {
+          "sourceId": "src-ignite",
+          "path": "agent/research/02-control-room/sources/ignite.html",
+          "sha256": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed"
+        },
+        {
+          "sourceId": "src-copilot",
+          "path": "agent/research/02-control-room/sources/copilot.html",
+          "sha256": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51"
+        },
+        {
+          "sourceId": "src-agent365",
+          "path": "agent/research/02-control-room/sources/agent365.html",
+          "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba"
+        },
+        {
+          "sourceId": "src-triggers",
+          "path": "agent/research/02-control-room/sources/triggers.html",
+          "sha256": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb"
+        },
+        {
+          "sourceId": "src-channels",
+          "path": "agent/research/02-control-room/sources/channels.html",
+          "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27"
+        },
+        {
+          "sourceId": "src-abn",
+          "path": "agent/research/02-control-room/sources/abn.html",
+          "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba"
+        },
+        {
+          "sourceId": "src-ask",
+          "path": "agent/research/02-control-room/sources/ask.html",
+          "sha256": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d"
+        },
+        {
+          "sourceId": "src-support",
+          "path": "agent/research/02-control-room/sources/support.html",
+          "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad"
+        },
+        {
+          "sourceId": "src-factory",
+          "path": "agent/research/02-control-room/sources/factory.pdf",
+          "sha256": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5"
+        }
+      ]
+    }
+  ]
+}

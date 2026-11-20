@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-14",
+  "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+  "input": "dist/render.mp4",
+  "inputSha256": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+  "sourceAudioSha256": "6f54faaaaffee77748c33ddbaa7f87789a59c3b3105f430f70dc9fd304ea8046",
+  "sampleRate": 48000,
+  "durationSeconds": 286.250667,
+  "producer": "scripts/synthesize-audio.py",
+  "engine": "kokoro_onnx",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "pɹəɡɹˈɛsɪvz nˈɛkst kˈOpˌIlət ɪnvˈɛstmᵊnt ʃˌʊd bˈI ɐ ɹəpˈiTəbᵊl əbˈɪləTi tə fˈɪnəʃ wˈɜɹk. ˌæz jʊɹ mˈIkɹəsˌɑft bɹˈifɪŋ tˈim, wi pɹəpˈOz ɐn ˈAʤᵊnt fˈæktəɹi dəsˈɪʒᵊn: wˌɪʧ kˌApəbˈɪləTi dəzˈɜɹvz fˈʌndɪŋ, wˌɪʧ tˈim wɪl ˈOn ɪts ˈWtkˌʌmz, ænd wˌʌt ˈɛvədᵊns wʊd ʤˈʌstəfˌI ɐ sˈɛkənd dəplˈYmənt?"
+      ],
+      [
+        "stˈɑɹt wɪð ði ˈɑpəɹˌATɪŋ mˈɑdᵊl. mˈIkɹəsˌɑfts ˈAʤᵊnt fˈæktəɹi wˈIt pˈApəɹ bɹˈɪŋz təɡˈɛðəɹ bˈɪldəɹ plˈætfˌɔɹmz, kˈɑntɛkst, ɡˈʌvəɹnəns ænd ɪnˈAbᵊlmənt. ˌWəɹ pɹəpˈOzd pɹəɡɹˈɛsɪv mˈɑdᵊl ɪz fˈɛdəɹˌATᵻd: ðə plˈætfˌɔɹm tˈim səplˈIz tɹˈʌstᵻd kənˈɛkʃənz, ɹijˈuzəbᵊl əvˌæljʊˈAʃən ænd ɐ ɹəlˈis pˈæθ; dOmˈAn tˈimz ˈOn ðə wˈɜɹkflˌO ænd ɪts jˈusfəlnəs. bəɡˈɪn wɪð ˌɛmplˌYˈi sˈɜɹvəs, ðˈɛn kənsˈɪdəɹ ɐ dˈɑkjəməntɹəvjˌu ɔɹ ˌɑpəɹˈAʃənzəsˌɪstᵊns ʤˈɜɹni.",
+        "ɹijˈuz ɐ pɹˈuvən bˈWndəɹi ˈOnli ˈæftəɹ ðə nˈɛkst tˈim hæz tˈɛstᵻd ɪts ˈOn dˈATə ænd ɪksˈɛpʃən kˈAsᵻz."
+      ],
+      [
+        "ðə nˈʌmbəɹ ʌv ˈAʤᵊnts ɪz ɐn ˌɑɹkətˈɛkʧəɹəl kˈɑnsəkwəns. ˈæsk mˈIkɹəsˌɑft spˈɛʃəlˌIzd ɪts ˈAʤᵊnts bI pɹˈɑdˌʌkt ænd tˈæsk, kənˈɛktᵻd tə fˈWndɹi ænd ˌɪntɹədˈust fˈɔlbˌæk kəntɹˈOlz. ˌɪts mˈIkɹəsˌɑft θɹˈi sˈɪkstifˌIv sˈIt tˈɛsts ɹəpˈɔɹTᵻd sˈɪkstiwˌʌn pəɹsˈɛnt lˈOəɹ lˈAtᵊnsi. mˈIkɹəsˌɑft səpˈɔɹt fˈAst ɐ dˈɪfəɹənt pɹˈɑbləm: tˈu mˈɛni tˌɑpɪkspəsˈɪfɪk ˈAʤᵊnts tə mAntˈAn. ˌɪt kənsˈɑlədˌATᵻd ɹˈizənɪŋ wˌIl ɹᵻtɹˈivɪŋ ɹəvjˈud skˈɪlz.",
+        "ðˌiz ɪɡzˈæmpəlz pˈYnt tə ɐ pɹˈæktəkᵊl ɹˈul: kəmpˈɛɹ tˈæsk kəmplˈiʃən ænd ʧˈAnʤ kˈɔst bəfˈɔɹ ɹəwˈɔɹdɪŋ ˈiðəɹ spˌɛʃələzˈAʃən ɔɹ kənsˌɑlədˈAʃən."
+      ],
+      [
+        "kənsˈɪdəɹ ɐ pɹəpˈOzd sˈɜɹvəsɹəvjˌu wˈɜɹkflˌO. mˈIkɹəsˌɑft θɹˈi sˈɪkstifˌIv pɹəvˈIdz ðə kəlˌæbəɹˈAʃən sˈɜɹfəs: tˈimz fɔɹ ðə dəskˈʌʃən, ɐ dˈɑkjəmənt fɔɹ ˈɛvədᵊns ænd ɐ dəsˈɪʒᵊn ɹˈɛkəɹd fɔɹ ði ˈOnəɹ. kˈOpˌIlət stˈudiO kOˈɔɹdənˌAts ɐn əpɹˈuvd flˈO ænd ˌæpləkˈAʃən ˈækʃən; fˈWndɹi ˌɛnʤənˈɪɹɪŋ kæn ɪkstˈɛnd ɹətɹˈivᵊl wˌɛn nˈidᵻd. ɪɡnˈIt ˈɔlsO ˌɪntɹədˈust sˈAlzfˌɔɹs ɪn kˈOpˌIlət ɪn pɹˈivjˌu, jˈuzɪŋ ɪɡzˈɪstɪŋ sˈAlzfˌɔɹs pəɹmˈɪʃənz θɹu ɔθˈɛntəkˌATᵻd ˈæksˌɛs.",
+        "ðˈæt ɪɡzˈæmpəl dˈɛmənstɹˌAts kɹˌɔsplˈætfˌɔɹm dəɹˈɛkʃən; ɪt dˈʌz nˌɑt əstˈæblɪʃ wˌɪʧ sˌiˌɑɹˈɛm, lˈIsᵊnsᵻz ɔɹ kənˈɛkʃənz pɹəɡɹˈɛsɪv jˈusᵻz."
+      ],
+      [
+        "ˌæt ɪɡnˈIt, fˈWndɹiz mˈʌltitˌɜɹn əvˌæljʊˈAʃən, pɹədˈʌkʃən ˈɪnsˌIts ænd ˈAʤᵊnt ˈɑptɪmˌIzəɹ wɜɹ ʤˈɛnəɹəli əvˈAləbᵊl; hjˈumən ˌænətˈAʃən ænd tɹˈAnɪŋ ədˈɪʃənz wɜɹ pɹˈivjˌuz. ˌWəɹ ɹˌɛkəməndˈAʃən ɪz tʊ ɪnvˈɛst ɪn ði əvˌæljʊˈAʃən sˈɛt əlˌɔŋsˈId ðə wˈɜɹkflˌO. kˈæpʧəɹ ɪɡzˈæmpəlz ðæt dOmˈAn ˈOnəɹz ʤˈʌʤ kəɹˈɛkt, ˌɪnkəmplˈit ænd ˌʌnəksˈɛptəbᵊl. ɪnklˈud mˈʌltistˌɛp fˈAljəɹz ænd pəɹmˈɪʃən bˈWndəɹiz. kˈændədˌAt ʧˈAnʤᵻz ʃˌʊd bˈit ðə kˈɜɹənt bˈAslˌIn ˌɔn ðə sˈAm tˈæsks bəfˈɔɹ dəplˈYmənt.",
+        "ðˈæt kɹiˈAts ɹijˈuzəbᵊl nˈɑləʤ əbˈWt ðə wˈɜɹk, ɹˈæðəɹ ðən ɐ kəlˈɛkʃən ʌv əmpɹˈɛsɪv dˌɛmənstɹˈAʃənz."
+      ],
+      [
+        "ði ɪnvˈɛstmᵊnt kˈAs nˈidz ɐ dənˈɑmənˌATəɹ. wˌi pɹəpˈOz kˈɔst pɜɹ səksˈɛsfəli kəmplˈiTᵻd ɹəkwˈɛst, əlˌɔŋsˈId kəɹˈɛkʃən ɹˈAt, əlˈæpst hˈændᵊlɪŋ tˈIm ænd ˌɛskəlˈAʃən kwˈɑləTi. ɪnklˈud mˈAntᵊnəns wˈɜɹk ænd ðə kˈɔst ʌv ɪksˈɛpʃənz. ˌAbˌiˈɛn ˌAˌɛmˌɑɹˈOz ɹəpˈɔɹTᵻd kˈɔst ɪmpɹˈuvmənts kˈAm wɪð mˈɑnɪTəɹɪŋ ænd dəlˈɪvəɹi dˈɪsəplən. ɪɡnˈIts ˈAʤᵊnt θɹˈi sˈɪkstifˌIv bˈɪznəs ˌænəlˈɪTɪks ɪz ɪn fɹˌʌntˈɪɹ pɹˈivjˌu; tɹˈit ɪts ˈɛstəməts æz dəsˈɪʒᵊn səpˈɔɹt ænd kəmpˈɛɹ ðˌɛm wɪð ˌɑpəɹˈAʃənᵊl mˈɛʒəɹmᵊnts.",
+        "nˈO kˈʌstəməɹ ɹəzˈʌlt ɪn ðɪs bɹˈifɪŋ ɪz ɐ fˈɔɹkˌæst ʌv pɹəɡɹˈɛsɪvz sˈAvɪŋz."
+      ],
+      [
+        "fˈʌnd wˈʌn wˈɜɹkflˌO ænd ðə kˌApəbˈɪləTiz nˈidᵻd tʊ ˈɑpəɹˌAt ɪt. nˈAm ɐ bˈɪznəs ˈOnəɹ, ɐn ˌɛnʤənˈɪɹɪŋ ˈOnəɹ ænd ɐ tˈɛnənt ˈOnəɹ. ɹəkwˈIəɹ ɐ dˈɛmənstɹˌATᵻd IdˈɛntəTi bˈWndəɹi, ˌæpləkˈAʃən ɹəsˈit ænd tˈɛstᵻd ɹˈOlbˌæk. sˈɛpəɹət ʤˈɛnəɹəli əvˈAləbᵊl pɹədˈʌkʃən kˌApəbˈɪləTiz fɹʌm pɹˈivjˌuz. ˌæt ðə nˈɛkst ɹəvjˈu, bɹˈɪŋ ðə bˈAslˌIn, kəmplˈiTᵻdwˌɜɹk ˈɛvədᵊns, ˈɪnsədᵊnt ɹˈɛkəɹd ænd fˈʊl kˈɔst. kəntˈɪnju wˌɛn ðə wˈɜɹkflˌO ɪz jˈusfᵊl ænd ɹəpˈiTəbᵊl; ɹˌidəzˈIn ɔɹ stˈɑp wˌɛn ðOz kəndˈɪʃənz ɑɹ nˌɑt mˈɛt.",
+        "ðˈæt ɪz ɐn ˈAʤᵊnt fˈæktəɹi dəsˈɪʒᵊn ɡɹˈWndᵻd ɪn pɹˈɑɡɹəs fɔɹ pˈipᵊl."
+      ]
+    ],
+    "phonemesSha256": "945776a4219c65ff3873044b166247c3748179e1da4cf21b3f36e8031738f3e8",
+    "phonemizer": "misaki",
+    "profileId": "af_sarah",
+    "recipe": [
+      {
+        "voiceId": "af_sarah",
+        "weight": 1
+      }
+    ],
+    "speed": 0.8,
+    "spokenSegments": [
+      "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?",
+      "Start with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.",
+      "The number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.",
+      "Consider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.",
+      "At Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.",
+      "The investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.",
+      "Fund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people."
+    ],
+    "voiceTensorSha256": "4409fbc125afabacc615d94db5398d847006a737b0247d6892b7a9a0007a2f0a"
+  },
+  "metrics": {
+    "overall": {
+      "label": "overall",
+      "durationSeconds": 286.250667,
+      "rmsDbfs": -19.716085,
+      "peakDbfs": -1.484844,
+      "highFrequencyRatio8k": 0.010109,
+      "spectralFlatness": 0.000001
+    },
+    "speech": {
+      "label": "speech",
+      "durationSeconds": 282.15,
+      "rmsDbfs": -19.653421,
+      "peakDbfs": -1.484844,
+      "highFrequencyRatio8k": 0.015636,
+      "spectralFlatness": 0.000001
+    },
+    "silence": {
+      "label": "nonSpeechGaps",
+      "durationSeconds": 4.100667,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "interiorSilence": {
+      "label": "nonSpeechGapInteriors",
+      "durationSeconds": 2.500667,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "sourceBoundaries": {
+      "label": "sourceSpeechBoundaries",
+      "segmentsChecked": 7,
+      "edgeWindowSeconds": 0.01,
+      "maxOnsetRmsDbfs": -240,
+      "maxTailRmsDbfs": -240,
+      "maxJumpDbfs": -240
+    },
+    "snrSpeechVsSilenceDb": 220.346579,
+    "loudness": {
+      "integratedLufs": -16.1,
+      "loudnessRangeLu": 2.4,
+      "truePeakDbtp": -1.5
+    }
+  },
+  "mastering": {
+    "gainDb": 4.95,
+    "inputLufs": -20.95,
+    "limitedSampleRatio": 0.01805,
+    "maxLimiterReductionDb": 4.87,
+    "outputLufs": -16.07,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "thresholds": {
+    "gapBoundaryGuardSeconds": 0.1,
+    "maxSourceBoundaryJumpDbfs": -55,
+    "maxSourceEdgeRmsDbfs": -60,
+    "maxSilenceRmsDbfs": -55,
+    "maxSpeechHighFrequencyRatio8k": 0.03,
+    "minSpeechVsSilenceSnrDb": 45,
+    "targetLufs": -16,
+    "maxLoudnessDeviationLu": 1,
+    "maxTruePeakDbtp": -1
+  },
+  "findings": [],
+  "valid": true,
+  "spectrogram": "qc/audio-spectrogram.svg"
+}

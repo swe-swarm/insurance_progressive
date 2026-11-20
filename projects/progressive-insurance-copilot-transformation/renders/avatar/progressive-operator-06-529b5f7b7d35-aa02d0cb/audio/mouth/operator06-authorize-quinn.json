@@ -1,0 +1,589 @@
+{
+  "schemaVersion": "1.0.0",
+  "timing": "utterance-relative",
+  "method": "decoded_audio_energy_envelope",
+  "forcedPhonemeAlignment": false,
+  "fps": 30,
+  "durationFrames": 332,
+  "sourceOffsetSeconds": 0.20000000000000284,
+  "thresholdDbfs": -48,
+  "cues": [
+    {
+      "startFrame": 0,
+      "endFrame": 2,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 2,
+      "endFrame": 3,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 3,
+      "endFrame": 4,
+      "shape": "a"
+    },
+    {
+      "startFrame": 4,
+      "endFrame": 7,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 7,
+      "endFrame": 8,
+      "shape": "a"
+    },
+    {
+      "startFrame": 8,
+      "endFrame": 9,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 9,
+      "endFrame": 10,
+      "shape": "a"
+    },
+    {
+      "startFrame": 10,
+      "endFrame": 12,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 12,
+      "endFrame": 15,
+      "shape": "a"
+    },
+    {
+      "startFrame": 15,
+      "endFrame": 16,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 16,
+      "endFrame": 21,
+      "shape": "a"
+    },
+    {
+      "startFrame": 21,
+      "endFrame": 23,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 23,
+      "endFrame": 25,
+      "shape": "a"
+    },
+    {
+      "startFrame": 25,
+      "endFrame": 26,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 26,
+      "endFrame": 31,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 31,
+      "endFrame": 33,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 33,
+      "endFrame": 34,
+      "shape": "a"
+    },
+    {
+      "startFrame": 34,
+      "endFrame": 38,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 38,
+      "endFrame": 39,
+      "shape": "a"
+    },
+    {
+      "startFrame": 39,
+      "endFrame": 40,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 40,
+      "endFrame": 44,
+      "shape": "a"
+    },
+    {
+      "startFrame": 44,
+      "endFrame": 46,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 46,
+      "endFrame": 49,
+      "shape": "a"
+    },
+    {
+      "startFrame": 49,
+      "endFrame": 52,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 52,
+      "endFrame": 55,
+      "shape": "a"
+    },
+    {
+      "startFrame": 55,
+      "endFrame": 57,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 57,
+      "endFrame": 60,
+      "shape": "a"
+    },
+    {
+      "startFrame": 60,
+      "endFrame": 61,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 61,
+      "endFrame": 62,
+      "shape": "a"
+    },
+    {
+      "startFrame": 62,
+      "endFrame": 64,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 64,
+      "endFrame": 65,
+      "shape": "a"
+    },
+    {
+      "startFrame": 65,
+      "endFrame": 68,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 68,
+      "endFrame": 69,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 69,
+      "endFrame": 73,
+      "shape": "a"
+    },
+    {
+      "startFrame": 73,
+      "endFrame": 77,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 77,
+      "endFrame": 78,
+      "shape": "a"
+    },
+    {
+      "startFrame": 78,
+      "endFrame": 81,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 81,
+      "endFrame": 83,
+      "shape": "a"
+    },
+    {
+      "startFrame": 83,
+      "endFrame": 87,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 87,
+      "endFrame": 92,
+      "shape": "a"
+    },
+    {
+      "startFrame": 92,
+      "endFrame": 94,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 94,
+      "endFrame": 99,
+      "shape": "a"
+    },
+    {
+      "startFrame": 99,
+      "endFrame": 100,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 100,
+      "endFrame": 102,
+      "shape": "a"
+    },
+    {
+      "startFrame": 102,
+      "endFrame": 106,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 106,
+      "endFrame": 108,
+      "shape": "a"
+    },
+    {
+      "startFrame": 108,
+      "endFrame": 111,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 111,
+      "endFrame": 112,
+      "shape": "a"
+    },
+    {
+      "startFrame": 112,
+      "endFrame": 113,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 113,
+      "endFrame": 117,
+      "shape": "a"
+    },
+    {
+      "startFrame": 117,
+      "endFrame": 120,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 120,
+      "endFrame": 125,
+      "shape": "a"
+    },
+    {
+      "startFrame": 125,
+      "endFrame": 126,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 126,
+      "endFrame": 133,
+      "shape": "a"
+    },
+    {
+      "startFrame": 133,
+      "endFrame": 134,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 134,
+      "endFrame": 135,
+      "shape": "a"
+    },
+    {
+      "startFrame": 135,
+      "endFrame": 136,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 136,
+      "endFrame": 141,
+      "shape": "a"
+    },
+    {
+      "startFrame": 141,
+      "endFrame": 148,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 148,
+      "endFrame": 150,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 150,
+      "endFrame": 158,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 158,
+      "endFrame": 161,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 161,
+      "endFrame": 162,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 162,
+      "endFrame": 164,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 164,
+      "endFrame": 165,
+      "shape": "a"
+    },
+    {
+      "startFrame": 165,
+      "endFrame": 167,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 167,
+      "endFrame": 172,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 172,
+      "endFrame": 173,
+      "shape": "a"
+    },
+    {
+      "startFrame": 173,
+      "endFrame": 176,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 176,
+      "endFrame": 178,
+      "shape": "a"
+    },
+    {
+      "startFrame": 178,
+      "endFrame": 183,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 183,
+      "endFrame": 190,
+      "shape": "a"
+    },
+    {
+      "startFrame": 190,
+      "endFrame": 191,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 191,
+      "endFrame": 192,
+      "shape": "a"
+    },
+    {
+      "startFrame": 192,
+      "endFrame": 193,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 193,
+      "endFrame": 194,
+      "shape": "a"
+    },
+    {
+      "startFrame": 194,
+      "endFrame": 197,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 197,
+      "endFrame": 204,
+      "shape": "a"
+    },
+    {
+      "startFrame": 204,
+      "endFrame": 205,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 205,
+      "endFrame": 206,
+      "shape": "a"
+    },
+    {
+      "startFrame": 206,
+      "endFrame": 207,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 207,
+      "endFrame": 211,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 211,
+      "endFrame": 213,
+      "shape": "a"
+    },
+    {
+      "startFrame": 213,
+      "endFrame": 216,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 216,
+      "endFrame": 222,
+      "shape": "a"
+    },
+    {
+      "startFrame": 222,
+      "endFrame": 225,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 225,
+      "endFrame": 230,
+      "shape": "a"
+    },
+    {
+      "startFrame": 230,
+      "endFrame": 231,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 231,
+      "endFrame": 233,
+      "shape": "a"
+    },
+    {
+      "startFrame": 233,
+      "endFrame": 235,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 235,
+      "endFrame": 236,
+      "shape": "a"
+    },
+    {
+      "startFrame": 236,
+      "endFrame": 239,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 239,
+      "endFrame": 261,
+      "shape": "a"
+    },
+    {
+      "startFrame": 261,
+      "endFrame": 264,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 264,
+      "endFrame": 270,
+      "shape": "a"
+    },
+    {
+      "startFrame": 270,
+      "endFrame": 275,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 275,
+      "endFrame": 287,
+      "shape": "rest"
+    },
+    {
+      "startFrame": 287,
+      "endFrame": 288,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 288,
+      "endFrame": 290,
+      "shape": "a"
+    },
+    {
+      "startFrame": 290,
+      "endFrame": 292,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 292,
+      "endFrame": 294,
+      "shape": "a"
+    },
+    {
+      "startFrame": 294,
+      "endFrame": 295,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 295,
+      "endFrame": 296,
+      "shape": "a"
+    },
+    {
+      "startFrame": 296,
+      "endFrame": 298,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 298,
+      "endFrame": 299,
+      "shape": "a"
+    },
+    {
+      "startFrame": 299,
+      "endFrame": 300,
+      "shape": "wide"
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 303,
+      "shape": "a"
+    },
+    {
+      "startFrame": 303,
+      "endFrame": 304,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 304,
+      "endFrame": 321,
+      "shape": "a"
+    },
+    {
+      "startFrame": 321,
+      "endFrame": 323,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 323,
+      "endFrame": 325,
+      "shape": "a"
+    },
+    {
+      "startFrame": 325,
+      "endFrame": 326,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 326,
+      "endFrame": 327,
+      "shape": "a"
+    },
+    {
+      "startFrame": 327,
+      "endFrame": 329,
+      "shape": "closed"
+    },
+    {
+      "startFrame": 329,
+      "endFrame": 332,
+      "shape": "rest"
+    }
+  ],
+  "sourceWavSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+  "utteranceId": "operator06-authorize-quinn"
+}

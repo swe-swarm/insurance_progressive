@@ -1,0 +1,215 @@
+{
+  "url": "https://www.progressive.com/",
+  "finalUrl": "https://www.progressive.com/",
+  "retrievedAt": "2026-11-20T03:15:51.039Z",
+  "siteName": "An Insurance Company You Can Rely On",
+  "themeColor": null,
+  "documents": [
+    {
+      "url": "https://www.progressive.com/",
+      "mediaType": "text/html",
+      "digest": "888ea1d329bcae74d221377971c214f7822e0c457c51278b7d1c5c4e7ce9f1e4",
+      "bytes": 351340
+    },
+    {
+      "url": "https://www.progressive.com/Content/css/domainprogressive/wh3/compiled/modules/tool-tip.min.css",
+      "mediaType": "text/css",
+      "digest": "604c11e8f46e7abeab8c94fb5c1b1067bf707e4e818795e74d4e58f1250a154a",
+      "bytes": 2921
+    },
+    {
+      "url": "https://www.progressive.com/Content/css/domainprogressive/wh3/compiled/modules/qs-overlay.min.css",
+      "mediaType": "text/css",
+      "digest": "0c00efc9579e406f2d19a245f9246676ed91921456f6efbeda9ccc7ff777a650",
+      "bytes": 31704
+    },
+    {
+      "url": "https://www.progressive.com/content/css/domainprogressive/wh3/compiled/modules/footer/footer.min.css",
+      "mediaType": "text/css",
+      "digest": "d3bf748419b3ea082050c80f96073c6325018d05c1b8c282a25c77fe93bc6c09",
+      "bytes": 9756
+    }
+  ],
+  "colors": [
+    {
+      "hex": "#FFFFFF",
+      "weight": 302,
+      "saturation": 0,
+      "luminance": 1
+    },
+    {
+      "hex": "#FFCFDE",
+      "weight": 240,
+      "saturation": 0.188,
+      "luminance": 0.7116
+    },
+    {
+      "hex": "#8FD8F2",
+      "weight": 219,
+      "saturation": 0.409,
+      "luminance": 0.6136
+    },
+    {
+      "hex": "#E4B9E4",
+      "weight": 183,
+      "saturation": 0.189,
+      "luminance": 0.5679
+    },
+    {
+      "hex": "#0077B3",
+      "weight": 141,
+      "saturation": 1,
+      "luminance": 0.1645
+    },
+    {
+      "hex": "#2D2D2D",
+      "weight": 122,
+      "saturation": 0,
+      "luminance": 0.0262
+    },
+    {
+      "hex": "#BDEFE6",
+      "weight": 93,
+      "saturation": 0.209,
+      "luminance": 0.7826
+    },
+    {
+      "hex": "#FFCC8F",
+      "weight": 93,
+      "saturation": 0.439,
+      "luminance": 0.6643
+    },
+    {
+      "hex": "#D1E2E5",
+      "weight": 57,
+      "saturation": 0.087,
+      "luminance": 0.7361
+    },
+    {
+      "hex": "#707070",
+      "weight": 54,
+      "saturation": 0,
+      "luminance": 0.162
+    },
+    {
+      "hex": "#80BBD9",
+      "weight": 48,
+      "saturation": 0.41,
+      "luminance": 0.4514
+    },
+    {
+      "hex": "#000000",
+      "weight": 16,
+      "saturation": 0,
+      "luminance": 0
+    },
+    {
+      "hex": "#0A3360",
+      "weight": 14,
+      "saturation": 0.896,
+      "luminance": 0.0328
+    },
+    {
+      "hex": "#2862A4",
+      "weight": 13,
+      "saturation": 0.756,
+      "luminance": 0.1187
+    },
+    {
+      "hex": "#91B0BF",
+      "weight": 13,
+      "saturation": 0.241,
+      "luminance": 0.4083
+    },
+    {
+      "hex": "#CCCCCC",
+      "weight": 12,
+      "saturation": 0,
+      "luminance": 0.6038
+    },
+    {
+      "hex": "#D41659",
+      "weight": 12,
+      "saturation": 0.896,
+      "luminance": 0.1529
+    },
+    {
+      "hex": "#FCEFF2",
+      "weight": 12,
+      "saturation": 0.052,
+      "luminance": 0.8884
+    },
+    {
+      "hex": "#FFE694",
+      "weight": 12,
+      "saturation": 0.42,
+      "luminance": 0.7999
+    },
+    {
+      "hex": "#08CAA9",
+      "weight": 4,
+      "saturation": 0.96,
+      "luminance": 0.4516
+    },
+    {
+      "hex": "#4EBEE5",
+      "weight": 4,
+      "saturation": 0.659,
+      "luminance": 0.441
+    },
+    {
+      "hex": "#C973C9",
+      "weight": 4,
+      "saturation": 0.428,
+      "luminance": 0.289
+    },
+    {
+      "hex": "#00009F",
+      "weight": 3,
+      "saturation": 1,
+      "luminance": 0.025
+    },
+    {
+      "hex": "#7EE0CA",
+      "weight": 3,
+      "saturation": 0.438,
+      "luminance": 0.6201
+    }
+  ],
+  "fonts": [
+    {
+      "family": "96 Sans",
+      "weight": 23,
+      "role": "other"
+    },
+    {
+      "family": "96 Sans",
+      "weight": 18,
+      "role": "heading"
+    },
+    {
+      "family": "96 Sans Condensed",
+      "weight": 12,
+      "role": "heading"
+    },
+    {
+      "family": "96 Sans",
+      "weight": 6,
+      "role": "body"
+    },
+    {
+      "family": "96 Sans Condensed",
+      "weight": 2,
+      "role": "other"
+    }
+  ],
+  "palette": {
+    "primary": "#8FD8F2",
+    "secondary": "#0077B3",
+    "accent": "#8FD8F2",
+    "dark": "#2D2D2D",
+    "light": "#FCEFF2"
+  },
+  "fontFamily": "'96 Sans', 'Segoe UI', Arial, sans-serif",
+  "headingFont": "'96 Sans Condensed', 'Segoe UI', Arial, sans-serif"
+}

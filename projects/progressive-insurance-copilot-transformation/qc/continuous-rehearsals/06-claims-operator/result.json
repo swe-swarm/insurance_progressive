@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0.0",
+  "workflow": "a2swe-avatar",
+  "jobId": "progressive-operator-06",
+  "jobDigest": "529b5f7b7d35a954b517791686e943c1452aec11290bc0ab507cb52acf7a223b",
+  "mode": "hybrid",
+  "sceneCount": 9,
+  "sourceReceipts": [
+    {
+      "sourceId": "original-workspace",
+      "path": "qc/continuous-rehearsals/06-claims-operator/source/original-workspace.mp4",
+      "sha256": "e920a199f464b67cac50e3b8a5cc1c46b038bb3e366b83f88f4820274bc974a7",
+      "authorization": "original",
+      "distribution": "internal",
+      "sourceUri": "urn:a2swe:original:claims-demo-a17:browser-recording"
+    },
+    {
+      "sourceId": "authored-evidence-packet",
+      "path": "qc/continuous-rehearsals/06-claims-operator/source/evidence-packet.json",
+      "sha256": "a125a248a7c203484d2a1632851189742b8bdaa4318e9b04ddaeca41e73edca7",
+      "authorization": "original",
+      "distribution": "internal"
+    }
+  ],
+  "synthesizesSpeech": true,
+  "baselineDependency": false,
+  "runtimeCode": [
+    {
+      "module": "packages/core/src/avatar-workflow.ts",
+      "sha256": "39a1d96ac4304d465a233158dd1cac11bcfb847d8688b650f98c001c94d8e0d2"
+    },
+    {
+      "module": "packages/core/src/avatar-production.ts",
+      "sha256": "330ee0add5bf0c94d734fb46a2f6fb4acdfe8eaff338e32362c167122d7d9eb2"
+    },
+    {
+      "module": "packages/core/src/narrative-speech.ts",
+      "sha256": "5084328334662971b758c595fdf95216f12686b3b62b38255e30526e43a33bfc"
+    },
+    {
+      "module": "packages/core/src/narrative-audio-mix.ts",
+      "sha256": "caeef3f507e458a9a880ab6625bee4f054b5d8912768bd7360fbf9019e04268f"
+    },
+    {
+      "module": "packages/core/src/narrative-paths.ts",
+      "sha256": "0c6ec5cb7d19d1c720417b093a872c57a2c7a2dbc138df85032efa446b0e9872"
+    },
+    {
+      "module": "packages/core/src/narrative-video-qc.ts",
+      "sha256": "dd19db1437bab7ea10066607d2312a0f83da2d971c59f2a2276863e2a15edd5d"
+    },
+    {
+      "module": "packages/core/src/narrative-caption-font.ts",
+      "sha256": "a24a33478697d150aee1c2ff09011ca3027182edbe07754edc24c66946e11156"
+    },
+    {
+      "module": "packages/core/src/avatar-claims-art.ts",
+      "sha256": "e09afc03cb3b333c4d1cf528125cc8d6d48f3871e87f3c71508172ccc3dbecf1"
+    },
+    {
+      "module": "packages/core/src/narrative-performance.ts",
+      "sha256": "68f371a442340df4695af7de4d77430b346b790cc2825e5f358e298433bd4a72"
+    },
+    {
+      "module": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    }
+  ],
+  "runtimeDigest": "c8d0762aa368281a78d9240cd357e1154fa723ce6d5d7310f29ca840266499df",
+  "state": "review",
+  "runId": "progressive-operator-06-529b5f7b7d35-aa02d0cb",
+  "outputDirectory": "G:\\a2swe\\projects\\progressive-insurance-copilot-transformation\\renders\\avatar\\progressive-operator-06-529b5f7b7d35-aa02d0cb",
+  "audio": "audio/narration.wav",
+  "video": "avatar.mp4",
+  "videoSha256": "c5fb8f78f64727cf9516b92da51bc16896b93496dae88d5ea1cdec2b1f79d3b7",
+  "captionPath": "picture/captions.vtt",
+  "evidencePath": "picture/source-to-scene.json",
+  "pictureManifest": "picture/avatar-timeline.json",
+  "cacheHits": 0,
+  "videoAcceptance": {
+    "path": "video-acceptance.json",
+    "passed": true,
+    "sha256": "6683762895ac7f98a96c9a3ff6569f675c58af87ae99f165d2cd65d1bdf137ea"
+  },
+  "captionFont": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md",
+    "deliveredPath": "assets/fonts/NotoSansSC.ttf",
+    "deliveredLicensePath": "assets/fonts/LICENSE.md"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "e71ba7b0dad1916a67fe3677e751696ee0eca20969103d42973668bbd28f8a15",
+  "sceneId": "character-story-outcome",
+  "startFrame": 0,
+  "durationFrames": 307,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-appr",
+    "ev-color",
+    "ev-multi",
+    "ev-pct",
+    "ev-photo",
+    "ev-purpose",
+    "ev-report",
+    "ev-rfi",
+    "ev-route",
+    "ev-schedule",
+    "ev-supp",
+    "ev-total",
+    "ev-voice",
+    "ev-yt"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Driver"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Claims adjuster"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes c384b4820e2ece0032874e36984e55ed7eb05988e51115bfed9276c970ad39eb; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Proposed decision, not a claim of achieved results.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "78904466b7e120f2a665268d18519b82c9873b8153b9557cc9a34319724d400e"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "851ffabfddc704ff6af5c2e2a374358a50ccc84b3b8be7c42f39b0ff2315d479"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "ecb827c4fd1e125ae5e7081ebce426aaae9a1c2e4190b0d2788ddf28b6f38ad7"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "7e1416a591b30af0e5ad20ca0114e2458359040c4bab27f29010ee48ebf15c6d"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "2c0491eef4b88b4ad3df35ef75784b7b7611d91aca76ea4ce7508960edeae771"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "2ca2647f4f52def1e344f77c04c39a20c0d3870c7b83f514e027b5d8ab55f502"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "030340d01799b95af7c99e26a7c235fb2fad33da006424c7af6714e0a08e34ff"
+    }
+  ]
+}

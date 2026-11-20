@@ -1,0 +1,167 @@
+{
+  "id": "character",
+  "status": "ready",
+  "formats": {
+    "html": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/html/index.html",
+      "sha256": "f66f9af5b0f7b89b1ba81f798914eab923a57c661b3810213a001d4b1ce39eb3",
+      "bytes": 1518177
+    },
+    "adaptiveDeck": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/adaptiveDeck/deck.deck.json",
+      "sha256": "7e657a1e39cc8ba7c4b44b0175e4a91b1acb40570f3f02aba9adcbe14564e6a6",
+      "bytes": 1542970
+    },
+    "pptx": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/pptx/deck.pptx",
+      "sha256": "398e75c673a8702db26f345a90ddfbf6f4b6b1e28b126c95ae79775475754887",
+      "bytes": 1271259
+    },
+    "docx": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/docx/document.docx",
+      "sha256": "495b70fe417416f717b867a9250727c060070817d0fc02ebd6d39de8b3cb8462",
+      "bytes": 1166178
+    },
+    "pdf": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/pdf/document.pdf",
+      "sha256": "342b9c2eb6d79742da45a9fd03f9cb1b1c72ffaa5fcaaff0a2f7bdc3b9cb8f4d",
+      "bytes": 767479
+    },
+    "png": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/png/raster.png",
+      "sha256": "9dfa2b7a677e11e3dd83b170e279b38f4b2df8398c487c720e146bf30a2971b4",
+      "bytes": 234244
+    },
+    "jpeg": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/jpeg/raster.jpg",
+      "sha256": "9521d3edaa441a936bd7a5eca0baeda31c503deaa5141c4b57ba515979e13671",
+      "bytes": 272231
+    },
+    "mp4": {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/mp4/character.mp4",
+      "sha256": "5ac163220fc5c81ff4b784deccfa7beb5a3d7a33253346e77c5011688814c863",
+      "bytes": 7158287
+    }
+  },
+  "claimIds": [
+    "claim-abn",
+    "claim-channels",
+    "claim-controls",
+    "claim-direction",
+    "claim-event",
+    "claim-handoff",
+    "claim-identity",
+    "claim-support"
+  ],
+  "sourceIds": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "evidenceDigest": "c240715b63820dded5db1fd1889c91fb30754d6dc88ea92fa1f667fd303eab3e",
+  "scenes": [
+    {
+      "sceneId": "character-story-setup",
+      "startSeconds": 0,
+      "endSeconds": 6.433333333333334
+    },
+    {
+      "sceneId": "character-story-friction",
+      "startSeconds": 6.433333333333334,
+      "endSeconds": 14.766666666666667
+    },
+    {
+      "sceneId": "character-story-01-arrival",
+      "startSeconds": 14.766666666666667,
+      "endSeconds": 28.8
+    },
+    {
+      "sceneId": "character-story-02-identity-check",
+      "startSeconds": 28.8,
+      "endSeconds": 39.833333333333336
+    },
+    {
+      "sceneId": "character-story-03-review",
+      "startSeconds": 39.833333333333336,
+      "endSeconds": 54.766666666666666
+    },
+    {
+      "sceneId": "character-story-04-exception",
+      "startSeconds": 54.766666666666666,
+      "endSeconds": 78.83333333333333
+    },
+    {
+      "sceneId": "character-story-05-watch",
+      "startSeconds": 78.83333333333333,
+      "endSeconds": 98.73333333333333
+    },
+    {
+      "sceneId": "character-story-06-rehearsal",
+      "startSeconds": 98.73333333333333,
+      "endSeconds": 120.93333333333334
+    },
+    {
+      "sceneId": "character-story-outcome",
+      "startSeconds": 120.93333333333334,
+      "endSeconds": 131.1
+    }
+  ],
+  "disclosures": [
+    "Fictional dialogue used to frame the decision.",
+    "No authentic demo supplied. Illustrated scenario — not product UI.",
+    "Original fictional payoff and audience questions; no additional factual claims.",
+    "Original illustrated scenario; not a claim of observed customer behavior.",
+    "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "Proposed decision, not a claim of achieved results."
+  ],
+  "captions": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/captions.vtt",
+  "contactSheet": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/contact-sheet.png",
+  "attachments": [
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/captions.vtt",
+      "sha256": "6aef13c01be0ec3aad81cd0fb6b177460b78de04a2783235b9378d71e7c483c4",
+      "bytes": 3040
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/contact-sheet.png",
+      "sha256": "ff40357843d151dd00e59bd7c91fd57cb29d20aad94896acece4ffd112ad629b",
+      "bytes": 55847
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/qc.json",
+      "sha256": "a3b03de33eceef17fad2f611bd14037c5749774780bf4e4fb411d2ab66790487",
+      "bytes": 741
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/source-to-scene.json",
+      "sha256": "c057c46bfeff7518fa1fbb25bb4b4ec1d87f124ef90d72c0076213b34382c363",
+      "bytes": 35092
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/avatar-timeline.json",
+      "sha256": "395ca679309cf06f6dc0e1b14cdba7304944e668c960a5ea9b3de5d5962c0f25",
+      "bytes": 6165
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/performance-receipt.json",
+      "sha256": "8f4e891ad260835c7b3d8d1f0cb376e0ce099c3bffd4f82769e2a4b36aa66b27",
+      "bytes": 6094
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/review/content-ir.json",
+      "sha256": "cf01cc8d04628eba81206f9b6cc1cad87a7b8ac6090dfb661b2c3388fdd0bc90",
+      "bytes": 17748
+    },
+    {
+      "path": "release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/video-qc.json",
+      "sha256": "c845211a4414966424aba63bd01fcf2559019b57be16c71b8663d05cd04bd7ba",
+      "bytes": 13995
+    }
+  ]
+}

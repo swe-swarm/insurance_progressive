@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "08:33 — hand off to a person",
+    "pages": [
+      [
+        "08:33 — hand off to a person"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-channels",
+        "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+        "evidenceIds": [
+          "ev-channels"
+        ],
+        "sourceTitle": "Publish agents to channels and clients"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-channels",
+        "claimLines": [
+          "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages,",
+          "and custom clients through Direct Line."
+        ],
+        "sourceLines": [
+          "claim-channels · Publish agents to channels and clients"
+        ],
+        "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+        "sourceTitle": "Publish agents to channels and clients",
+        "evidenceIds": [
+          "ev-channels"
+        ],
+        "startFrame": 0,
+        "endFrame": 383
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 4
+  }
+}

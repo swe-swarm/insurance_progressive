@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "generatedAt": "2026-11-20T03:23:24.893Z",
+  "source": "release",
+  "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+  "domainDigest": "7a0638887c2cc85a5e6cfae4af516dbf894d36cde27f3fd7aaf4d2a3c83dd270",
+  "declaredDistribution": "external",
+  "derivedDistribution": "external",
+  "effectiveDistribution": "external",
+  "model": {
+    "id": "a2swe-sentence-embedding",
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384
+  },
+  "profiles": {
+    "path": "library/assets/alignment/audience-profiles.json",
+    "digest": "cb096e2fb4d0569fce00b636ad65ff5a443f1213c60793605f6fa171d354933b"
+  },
+  "thresholds": {
+    "weakGrounding": 0.45,
+    "leakSimilarity": 0.6,
+    "leakMargin": 0.08,
+    "visualAligned": 0.45,
+    "visualWeak": 0.3,
+    "lowRelevance": 0.18
+  },
+  "sources": [
+    {
+      "sourceId": "src-copilot-studio",
+      "title": "Copilot Studio overview",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "inferred-from-host"
+    },
+    {
+      "sourceId": "src-progressive-ir",
+      "title": "Investor Relations | Progressive",
+      "host": "investors.progressive.com",
+      "distribution": "public",
+      "basis": "inferred-from-host"
+    }
+  ],
+  "audiences": {
+    "internal": {
+      "audience": "internal",
+      "label": "Internal: account team and leadership",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "decision: weakly grounded sentence (0.209): \"Decide whether to sponsor a single pilot, not a platform program.\"",
+        "decision: weakly grounded sentence (0.249): \"Recommendation: name one executive sponsor and one process.\"",
+        "risks-evidence: weakly grounded sentence (0.326): \"Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found.\"",
+        "risks-evidence: weakly grounded sentence (0.324): \"Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or\"",
+        "risks-evidence: weakly grounded sentence (0.397): \"Keep autopilot agents out of scope until the pilot evidence is reviewed.\"",
+        "next-action: weakly grounded sentence (0.304): \"Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and ris\"",
+        "next-action: weakly grounded sentence (0.333): \"Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.\""
+      ],
+      "eligibleEvidence": 9,
+      "totalEvidence": 9,
+      "leadClaim": "c3",
+      "recommendedOrder": [
+        "decision",
+        "building-blocks",
+        "next-action",
+        "risks-evidence"
+      ],
+      "sections": [
+        {
+          "sectionId": "decision",
+          "title": "1. The decision: one bounded pilot",
+          "relevance": 0.38,
+          "intent": "platform-strategy",
+          "grounding": 0.526,
+          "decision": 0.741,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.772,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "Decide whether to sponsor a single pilot, not a platform program.",
+              "grounding": 0.209
+            },
+            {
+              "text": "Recommendation: name one executive sponsor and one process.",
+              "grounding": 0.249
+            }
+          ]
+        },
+        {
+          "sectionId": "building-blocks",
+          "title": "2. What Copilot Studio can supply",
+          "relevance": 0.245,
+          "intent": "governance",
+          "grounding": 0.733,
+          "decision": 0.485,
+          "eligibleClaims": 3,
+          "claims": 3,
+          "leakage": 0,
+          "score": 0.659,
+          "rank": 2,
+          "weakSentences": []
+        },
+        {
+          "sectionId": "next-action",
+          "title": "4. Next executive action",
+          "relevance": 0.455,
+          "intent": "decision",
+          "grounding": 0.319,
+          "decision": 0.505,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.64,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review.",
+              "grounding": 0.304
+            },
+            {
+              "text": "Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+              "grounding": 0.333
+            }
+          ]
+        },
+        {
+          "sectionId": "risks-evidence",
+          "title": "3. Risks and the evidence to require",
+          "relevance": 0.366,
+          "intent": "decision",
+          "grounding": 0.349,
+          "decision": 0.404,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.539,
+          "rank": 4,
+          "weakSentences": [
+            {
+              "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found.",
+              "grounding": 0.326
+            },
+            {
+              "text": "Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data.",
+              "grounding": 0.324
+            },
+            {
+              "text": "Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+              "grounding": 0.397
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "c3",
+          "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "eligible": true,
+          "relevance": 0.354,
+          "intent": "blockers",
+          "support": 0.698,
+          "decision": 0.546,
+          "score": 0.733,
+          "rank": 1
+        },
+        {
+          "claimId": "c1",
+          "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "eligible": true,
+          "relevance": 0.191,
+          "intent": "governance",
+          "support": 0.667,
+          "decision": 0.443,
+          "score": 0.528,
+          "rank": 2
+        },
+        {
+          "claimId": "c2",
+          "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "eligible": true,
+          "relevance": 0.196,
+          "intent": "customer-signals",
+          "support": 0.572,
+          "decision": 0.461,
+          "score": 0.523,
+          "rank": 3
+        },
+        {
+          "claimId": "c5",
+          "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "eligible": true,
+          "relevance": 0.277,
+          "intent": "customer-signals",
+          "support": 0.442,
+          "decision": 0.338,
+          "score": 0.477,
+          "rank": 4
+        },
+        {
+          "claimId": "c4",
+          "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+          "eligible": true,
+          "relevance": 0.143,
+          "intent": "customer-signals",
+          "support": 0.965,
+          "decision": 0.366,
+          "score": 0.449,
+          "rank": 5
+        }
+      ],
+      "leakage": []
+    },
+    "external": {
+      "audience": "external",
+      "label": "External: customer and partner executives",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "decision: weakly grounded sentence (0.209): \"Decide whether to sponsor a single pilot, not a platform program.\"",
+        "decision: weakly grounded sentence (0.249): \"Recommendation: name one executive sponsor and one process.\"",
+        "risks-evidence: weakly grounded sentence (0.326): \"Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found.\"",
+        "risks-evidence: weakly grounded sentence (0.324): \"Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or\"",
+        "risks-evidence: weakly grounded sentence (0.397): \"Keep autopilot agents out of scope until the pilot evidence is reviewed.\"",
+        "next-action: weakly grounded sentence (0.304): \"Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and ris\"",
+        "next-action: weakly grounded sentence (0.333): \"Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.\""
+      ],
+      "eligibleEvidence": 9,
+      "totalEvidence": 9,
+      "leadClaim": "c3",
+      "recommendedOrder": [
+        "decision",
+        "building-blocks",
+        "next-action",
+        "risks-evidence"
+      ],
+      "sections": [
+        {
+          "sectionId": "decision",
+          "title": "1. The decision: one bounded pilot",
+          "relevance": 0.368,
+          "intent": "architecture-choices",
+          "grounding": 0.526,
+          "decision": 0.741,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.763,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "Decide whether to sponsor a single pilot, not a platform program.",
+              "grounding": 0.209
+            },
+            {
+              "text": "Recommendation: name one executive sponsor and one process.",
+              "grounding": 0.249
+            }
+          ]
+        },
+        {
+          "sectionId": "building-blocks",
+          "title": "2. What Copilot Studio can supply",
+          "relevance": 0.351,
+          "intent": "architecture-choices",
+          "grounding": 0.733,
+          "decision": 0.485,
+          "eligibleClaims": 3,
+          "claims": 3,
+          "leakage": 0,
+          "score": 0.743,
+          "rank": 2,
+          "weakSentences": []
+        },
+        {
+          "sectionId": "next-action",
+          "title": "4. Next executive action",
+          "relevance": 0.489,
+          "intent": "joint-actions",
+          "grounding": 0.319,
+          "decision": 0.505,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.667,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review.",
+              "grounding": 0.304
+            },
+            {
+              "text": "Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+              "grounding": 0.333
+            }
+          ]
+        },
+        {
+          "sectionId": "risks-evidence",
+          "title": "3. Risks and the evidence to require",
+          "relevance": 0.436,
+          "intent": "assurance",
+          "grounding": 0.349,
+          "decision": 0.404,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.595,
+          "rank": 4,
+          "weakSentences": [
+            {
+              "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found.",
+              "grounding": 0.326
+            },
+            {
+              "text": "Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data.",
+              "grounding": 0.324
+            },
+            {
+              "text": "Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+              "grounding": 0.397
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "c3",
+          "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+          "eligible": true,
+          "relevance": 0.32,
+          "intent": "architecture-choices",
+          "support": 0.698,
+          "decision": 0.546,
+          "score": 0.698,
+          "rank": 1
+        },
+        {
+          "claimId": "c2",
+          "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+          "eligible": true,
+          "relevance": 0.314,
+          "intent": "architecture-choices",
+          "support": 0.572,
+          "decision": 0.461,
+          "score": 0.642,
+          "rank": 2
+        },
+        {
+          "claimId": "c1",
+          "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+          "eligible": true,
+          "relevance": 0.291,
+          "intent": "architecture-choices",
+          "support": 0.667,
+          "decision": 0.443,
+          "score": 0.628,
+          "rank": 3
+        },
+        {
+          "claimId": "c5",
+          "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+          "eligible": true,
+          "relevance": 0.277,
+          "intent": "progress",
+          "support": 0.442,
+          "decision": 0.338,
+          "score": 0.478,
+          "rank": 4
+        },
+        {
+          "claimId": "c4",
+          "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+          "eligible": true,
+          "relevance": 0.147,
+          "intent": "architecture-choices",
+          "support": 0.965,
+          "decision": 0.366,
+          "score": 0.453,
+          "rank": 5
+        }
+      ],
+      "leakage": []
+    }
+  },
+  "audiovisual": {
+    "status": "measured",
+    "meanSimilarity": 0.602,
+    "scenes": [
+      {
+        "sceneId": "title",
+        "kind": "title",
+        "visual": null,
+        "similarity": 0.73,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "decision",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.477,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "building-blocks",
+        "kind": "section",
+        "visual": "mermaid",
+        "similarity": 0.729,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "risks-evidence",
+        "kind": "section",
+        "visual": "marp",
+        "similarity": 0.473,
+        "status": "aligned"
+      },
+      {
+        "sceneId": "next-action",
+        "kind": "section",
+        "visual": "marp",
+        "similarity": 0.603,
+        "status": "aligned"
+      }
+    ]
+  }
+}

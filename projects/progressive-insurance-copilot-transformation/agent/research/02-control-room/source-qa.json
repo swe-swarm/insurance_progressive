@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "allPassed": true,
+  "checks": [
+    {
+      "sourceId": "progressive",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 23729,
+      "sha256": "54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219"
+    },
+    {
+      "sourceId": "keynote",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 27973,
+      "sha256": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b"
+    },
+    {
+      "sourceId": "ignite",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 164436,
+      "sha256": "950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed"
+    },
+    {
+      "sourceId": "copilot",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 27300,
+      "sha256": "f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51"
+    },
+    {
+      "sourceId": "agent365",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 30108,
+      "sha256": "dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba"
+    },
+    {
+      "sourceId": "triggers",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 19909,
+      "sha256": "79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb"
+    },
+    {
+      "sourceId": "channels",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 10753,
+      "sha256": "bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27"
+    },
+    {
+      "sourceId": "abn",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 16862,
+      "sha256": "22d71ccc5dfc8958169ee4f08d9912d92d8e822aaddf9d2f80f2fed7522cd7ba"
+    },
+    {
+      "sourceId": "ask",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 23717,
+      "sha256": "e9655c9983a7ed2fb43d0c46d27068b347acd1b2779305aa96b8851e2c03e59d"
+    },
+    {
+      "sourceId": "support",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 19600,
+      "sha256": "431b74d40c21ac7e573bb2a58c78747f942301989428f3e3249ec21c46b031ad"
+    },
+    {
+      "sourceId": "factory",
+      "snapshotDigestMatches": true,
+      "extractedCharacters": 23716,
+      "sha256": "2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5"
+    },
+    {
+      "evidenceId": "ev-purpose",
+      "sourceId": "progressive",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-direction",
+      "sourceId": "keynote",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-availability",
+      "sourceId": "copilot",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-flowcontext",
+      "sourceId": "copilot",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-crossplatform",
+      "sourceId": "ignite",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-improvement",
+      "sourceId": "ignite",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-controls",
+      "sourceId": "agent365",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-event",
+      "sourceId": "triggers",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-identity",
+      "sourceId": "triggers",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceId": "channels",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceId": "channels",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-abn",
+      "sourceId": "abn",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-ask",
+      "sourceId": "ask",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-askarchitecture",
+      "sourceId": "ask",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-support",
+      "sourceId": "support",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    },
+    {
+      "evidenceId": "ev-factory",
+      "sourceId": "factory",
+      "verbatimExcerptFound": true,
+      "quoteDigestMatches": true
+    }
+  ]
+}

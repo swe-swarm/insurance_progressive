@@ -1,0 +1,5 @@
+flowchart LR
+ E[Prepared request] --> I[Connection identity]
+ I --> D{Required permission removed}
+ D --> B[Write blocked]
+ B --> P[Request preserved]

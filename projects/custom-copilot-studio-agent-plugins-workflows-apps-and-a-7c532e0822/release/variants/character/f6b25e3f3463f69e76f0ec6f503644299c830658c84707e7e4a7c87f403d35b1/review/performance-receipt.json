@@ -1,0 +1,78 @@
+{
+  "fps": 30,
+  "totalFrames": 3676,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "character-story-setup-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "An illustrated conversation for Executive decision-makers. Rae has a question.",
+      "startFrame": 5,
+      "durationFrames": 174,
+      "sourceSha256": "bbd008acb0ce1063c241fcb08ff39c10537208a3bc350cd406f76e6a0bd9e142",
+      "metadata": "speech/6c6a60b18138444e65288f4c83ed4157b1007894ca306f19310dc8c5e8fc4ee4/qc/audio/af_heart/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-friction-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Before we decide, let me ask: Which measurable business outcome justifies a decision now?",
+      "startFrame": 189,
+      "durationFrames": 198,
+      "sourceSha256": "14cce178e00f6133d983068a1d8837e890c87d9a2967a6f7eab712a28a25a145",
+      "metadata": "speech/e5178596c84fc81b8de66c0bbe446282a7f2415ff522fa139f1ce1b0e16c8a1f/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-01-decision-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate. What should we check next?",
+      "startFrame": 397,
+      "durationFrames": 843,
+      "sourceSha256": "14cce178e00f6133d983068a1d8837e890c87d9a2967a6f7eab712a28a25a145",
+      "metadata": "speech/e5178596c84fc81b8de66c0bbe446282a7f2415ff522fa139f1ce1b0e16c8a1f/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-02-building-blocks-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. Let us connect that to our decision.",
+      "startFrame": 1250,
+      "durationFrames": 681,
+      "sourceSha256": "7a0bb91b0efddb7e2cfee806842f2ae2138eacaf075f207598c1e3ad0a38d5fc",
+      "metadata": "speech/ec4879d606978d247a551a7805e79df49fa1e8caca346b6abdbe442ddfdfacfb/qc/audio/am_eric/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-03-risks-evidence-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. The app creation experience in Copilot Studio is documented as being in preview. What should we check next?",
+      "startFrame": 1941,
+      "durationFrames": 633,
+      "sourceSha256": "14cce178e00f6133d983068a1d8837e890c87d9a2967a6f7eab712a28a25a145",
+      "metadata": "speech/e5178596c84fc81b8de66c0bbe446282a7f2415ff522fa139f1ce1b0e16c8a1f/qc/audio/af_sarah/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-04-next-action-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work. Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls. Let us connect that to our decision.",
+      "startFrame": 2584,
+      "durationFrames": 681,
+      "sourceSha256": "7a0bb91b0efddb7e2cfee806842f2ae2138eacaf075f207598c1e3ad0a38d5fc",
+      "metadata": "speech/ec4879d606978d247a551a7805e79df49fa1e8caca346b6abdbe442ddfdfacfb/qc/audio/am_eric/kokoro_onnx.json"
+    },
+    {
+      "utteranceId": "character-story-outcome-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio pilot for a single Progressive process only after a named executive sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+      "startFrame": 3275,
+      "durationFrames": 396,
+      "sourceSha256": "7a0bb91b0efddb7e2cfee806842f2ae2138eacaf075f207598c1e3ad0a38d5fc",
+      "metadata": "speech/ec4879d606978d247a551a7805e79df49fa1e8caca346b6abdbe442ddfdfacfb/qc/audio/am_eric/kokoro_onnx.json"
+    }
+  ],
+  "sha256": "c420c57a8e411aa79b3b57ff1e25fb1e2b4e458b9578d01284a1ed316757d567"
+}

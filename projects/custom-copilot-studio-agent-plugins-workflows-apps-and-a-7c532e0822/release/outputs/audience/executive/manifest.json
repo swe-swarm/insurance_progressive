@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "executive",
+    "label": "Executive decision-makers",
+    "context": "general"
+  },
+  "provenance": {
+    "contentId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+    "contentDigest": "49c548d22bf0e66d877155c50b86724a5424f13a1729d42e61bad9e4e32061c5",
+    "domainDigest": "7a0638887c2cc85a5e6cfae4af516dbf894d36cde27f3fd7aaf4d2a3c83dd270",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "files": [
+    {
+      "name": "present.html",
+      "digest": "11abbe7f636910c26995a2255ad99bb99a1f917a2d69420a86a9c57c1112da16"
+    },
+    {
+      "name": "wiki.html",
+      "digest": "d486d39ac2d318469e5287d6fc59b991fe9bc4f2572be3cb5a488c2839697ede"
+    },
+    {
+      "name": "wiki.md",
+      "digest": "ed28dbd83c21dc328932128079039b759e5c4555f67ce055603a8bf7cbc25d84"
+    },
+    {
+      "name": "agentcard.json",
+      "digest": "2cece922b37a7f7798beb494e248c877027ac13615f8fcb188174c6f15d75d7f"
+    },
+    {
+      "name": "generation-handoff.json",
+      "digest": "afb9934ea684a75ac69b10824a5d3943a2f892fb0334948a4de91d8ddd0356b7"
+    }
+  ]
+}

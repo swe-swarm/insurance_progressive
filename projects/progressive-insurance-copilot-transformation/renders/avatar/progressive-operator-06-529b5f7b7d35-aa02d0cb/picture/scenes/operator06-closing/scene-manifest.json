@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "171d656debb0d0485d0ceb2e72e77126daed206e205a6c9546a65ee598872f4a",
+  "sceneId": "operator06-closing",
+  "startFrame": 0,
+  "durationFrames": 447,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "hybrid",
+  "distribution": "internal",
+  "evidenceRefs": [
+    "ev-channels"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Customer"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Claims"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes ba7ff1ea9b1a85a61ca0b598aba079f7fcd4c68d19dd4055b53426d2de5c3efe, a94dd958c9cf1dd58ad5c78686eccb19529cfb9ef8ca4e7bcbfda1eb33ec06f1; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "b84f8e5dabe11be2e479dd6f2a354c7db1041f7cbc747ae3ef698b3304777f66"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "9ab9b4bcd2fee3261e20942b0877eb8b9f733eac84d8675f43d144d3e7cee02c"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "c1175e52770c26b4beedc84f070db59955d5579664047f93d7c821031d251110"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "da3326033ad8b1c3208f0d1352d35538e135f546789037e780cdc580771bc299"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "2951b0e1c72012250aabd648fe84ad1c4efea81aaa7fcb4fdf6aadfebe693abd"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "44ca9c3abab08758d9a6142a59fb531b2bdb84bc0d583fd1a123459710ddcf9c"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "da2029a4d2f3a57c192f82bd8fb73977a35bc41b21bdb291fa558b4a52935c6a"
+    }
+  ]
+}

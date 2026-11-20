@@ -1,0 +1,105 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "outcome",
+    "pages": [
+      [
+        "outcome"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Proposed decision, not a claim of achieved results.",
+    "pages": [
+      [
+        "Proposed decision, not a claim of achieved results."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "c1",
+        "text": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+        "evidenceIds": [
+          "ev-what",
+          "ev-publish"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      },
+      {
+        "claimId": "c2",
+        "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+        "evidenceIds": [
+          "ev-connectors",
+          "ev-flows"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      },
+      {
+        "claimId": "c3",
+        "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+        "evidenceIds": [
+          "ev-autonomous",
+          "ev-hitl"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      },
+      {
+        "claimId": "c4",
+        "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+        "evidenceIds": [
+          "ev-apps-preview"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      },
+      {
+        "claimId": "c5",
+        "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+        "evidenceIds": [
+          "ev-prog-products",
+          "ev-prog-claims"
+        ],
+        "sourceTitle": "Investor Relations | Progressive"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "c1 · Copilot Studio overview",
+          "c2 · Copilot Studio overview",
+          "c3 · Copilot Studio overview",
+          "c4 · Copilot Studio overview",
+          "c5 · Investor Relations | Progressive"
+        ],
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3",
+          "c4",
+          "c5"
+        ],
+        "text": "c1 · Copilot Studio overview\nc2 · Copilot Studio overview\nc3 · Copilot Studio overview\nc4 · Copilot Studio overview\nc5 · Investor Relations | Progressive",
+        "startFrame": 0,
+        "endFrame": 406
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

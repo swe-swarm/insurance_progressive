@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-transform-03-investment-committee",
+    "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "files": [
+    {
+      "name": "present.html",
+      "digest": "5a9589a68b948661d722141531702e062a1a5eff9dd76a3ce469242d8279c6ac"
+    },
+    {
+      "name": "wiki.html",
+      "digest": "ac71e2eaf2e5803f961d7e94f5c0792388c95064700a20c022c77e59fa53b2c5"
+    },
+    {
+      "name": "wiki.md",
+      "digest": "b329905b7dd409bbf72c9f6cb09795919175ac5ed561451f3d141bb6086f1f12"
+    },
+    {
+      "name": "agentcard.json",
+      "digest": "399e6eb60f1bd606c1fa02faa1757b12f6e90a559a3eb4e78653c5f887091c95"
+    },
+    {
+      "name": "generation-handoff.json",
+      "digest": "775e0da72b6183f696b7e970a9079348cf08a779f704ff37f5bd2fd397047aa2"
+    }
+  ]
+}

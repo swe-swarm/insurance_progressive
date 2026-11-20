@@ -1,0 +1,69 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "1. The decision: one bounded pilot",
+    "pages": [
+      [
+        "1. The decision: one bounded pilot"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "c5",
+        "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+        "evidenceIds": [
+          "ev-prog-products",
+          "ev-prog-claims"
+        ],
+        "sourceTitle": "Investor Relations | Progressive"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "c5",
+        "claimLines": [
+          "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which",
+          "defines the customer-facing surface where any agent would operate."
+        ],
+        "sourceLines": [
+          "c5 · Investor Relations | Progressive"
+        ],
+        "text": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+        "sourceTitle": "Investor Relations | Progressive",
+        "evidenceIds": [
+          "ev-prog-products",
+          "ev-prog-claims"
+        ],
+        "startFrame": 0,
+        "endFrame": 423
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 5.4
+  }
+}

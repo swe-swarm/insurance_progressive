@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "domainId": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+  "kind": "topic",
+  "canonicalName": "Progressive Insurance Copilot Workshop",
+  "asOf": "2026-11-19",
+  "windowStart": "2026-02-19",
+  "timezone": "UTC",
+  "state": "draft",
+  "sources": [],
+  "evidence": [],
+  "claims": [],
+  "knownGaps": [
+    "Public evidence not collected",
+    "Engineering context and source applicability not reviewed",
+    "Brand and visual assets not selected",
+    "Evidence evaluation pending"
+  ]
+}

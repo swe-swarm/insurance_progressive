@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Progressive EBC",
+  "kind": "topic",
+  "brief": "Progressive EBC\nCreate a complete Progressive Insurance executive briefing center project on responsible Microsoft Copilot adoption, with an executive decision, a practical pilot and measurable outcomes. Use public official sources and cite each factual claim. Build the project-specific SWE agent and all eight presentation outputs. For narration, require a verified Windows Python 3.15 runtime with local Kokoro ONNX and Misaki. If that runtime is unavailable, complete the research and canonical authoring and identify the exact production blocker. Do not use an older Python interpreter or a different voice engine.\nBefore creating any additional visual variations, retain and verify three separately authored original video iterations with substantive visual and narrative differences. Use revision-produce with defer-visual-variations=true, check each original’s media and distinct visual fingerprints, and only then use revisions-regenerate for the additional unique compositions.",
+  "audience": "Executive decision-makers",
+  "sources": [],
+  "libraryPaths": [],
+  "voiceProfile": "am_michael",
+  "speed": 1,
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "mode": "auto",
+  "id": "progressive-ebc-a049952d2a"
+}

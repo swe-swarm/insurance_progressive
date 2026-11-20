@@ -1,0 +1,259 @@
+{
+  "folders": [
+    {
+      "name": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.a2swe": true,
+      "**/*.tmp": true
+    },
+    "files.associations": {
+      "*.deck.json": "json",
+      "*.excalidraw": "json"
+    },
+    "search.exclude": {
+      "renders/**": true,
+      "qc/analysis/**": true,
+      "qc/revisions/**": true,
+      "release/outputs/remotion/public/**": true,
+      "**/*.mp4": true,
+      "**/*.wav": true
+    },
+    "files.watcherExclude": {
+      "**/renders/**": true,
+      "**/qc/analysis/**": true,
+      "**/qc/revisions/**": true,
+      "**/release/outputs/remotion/**": true
+    }
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "a2swe: brand-theme from site",
+        "detail": "Install the brand theme (colors, fonts) from an official brand site; weak evidence fails instead of misbranding.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "brand-theme",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}",
+          "--url",
+          "${input:brandUrl}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: align for audience",
+        "detail": "Align canonical content for internal or external readers and rebind; external refuses while internal-only material remains.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "alignment-apply",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}",
+          "--audience",
+          "${input:audience}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: canonical-bind",
+        "detail": "Rebind content, render spec and approvals after editing canonical files.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "canonical-bind",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: revision-produce",
+        "detail": "Render a new revision (all formats and narrated 1080p video) per voice variant and promote the first.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "revision-produce",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}",
+          "--variants",
+          "${input:variants}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: revisions-analyze",
+        "detail": "Audio and video spectrograms, loudness, flicker, detail and frame analysis for every revision video.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "revisions-analyze",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: office-render",
+        "detail": "Native Microsoft Office QA for the release PowerPoint and Word outputs (Windows).",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "office-render",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: alignment-rank",
+        "detail": "Semantic alignment ranking for internal and external audiences, with leakage and said-versus-shown scene checks.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "alignment-rank",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: runbook-project",
+        "detail": "Project agent/runbook.json from the verified release and review evidence.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "runbook-project",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: release-verify",
+        "detail": "Regenerate and digest-compare every release output.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "release-verify",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/release"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: runbook-verify",
+        "detail": "Verify the project runbook against its evidence.",
+        "type": "process",
+        "command": "node",
+        "args": [
+          "packages/core/bin/a2swe.mjs",
+          "runbook-verify",
+          "--root",
+          "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:progressive-insurance-copilot-workshop-1cc1c8dbc4}/../.."
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "a2swe: produce, review and verify",
+        "detail": "Full pipeline for this project in order.",
+        "dependsOrder": "sequence",
+        "dependsOn": [
+          "a2swe: canonical-bind",
+          "a2swe: revision-produce",
+          "a2swe: revisions-analyze",
+          "a2swe: office-render",
+          "a2swe: alignment-rank",
+          "a2swe: runbook-project",
+          "a2swe: release-verify",
+          "a2swe: runbook-verify"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": []
+      }
+    ],
+    "inputs": [
+      {
+        "id": "brandUrl",
+        "type": "promptString",
+        "description": "Official brand site URL (https://...)"
+      },
+      {
+        "id": "audience",
+        "type": "pickString",
+        "description": "Audience to align for",
+        "default": "internal",
+        "options": [
+          "internal",
+          "external"
+        ]
+      },
+      {
+        "id": "variants",
+        "type": "pickString",
+        "description": "Voice variants (PROFILE:ENGINE, comma separated)",
+        "default": "am_michael:kokoro_onnx,af_heart:kokoro_onnx,af_bella:kokoro_onnx,am_michael:kokoro",
+        "options": [
+          "am_michael:kokoro_onnx,af_heart:kokoro_onnx,af_bella:kokoro_onnx,am_michael:kokoro",
+          "am_michael:kokoro_onnx",
+          "af_heart:kokoro_onnx"
+        ]
+      }
+    ]
+  },
+  "extensions": {
+    "recommendations": [
+      "bierner.markdown-mermaid",
+      "marp-team.marp-vscode",
+      "pomdtr.excalidraw-editor",
+      "ms-vscode.live-server"
+    ]
+  }
+}

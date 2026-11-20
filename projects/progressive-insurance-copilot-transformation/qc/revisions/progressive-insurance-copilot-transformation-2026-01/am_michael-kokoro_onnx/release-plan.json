@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "renderSpecDigest": "c87fbb7f6ccfbbdbef27c520e60b87d1231d23eda9a72b3391a328207bcfcca3",
+  "approvalDigest": "3a33af5665d8c4abb97c56fabd20d3443798ccd0bd988444682ca21e31938b99",
+  "domainDigest": "55c13d8fb65137e374f791e791c1cb11347e6474f854f736ec52d6a6f07f18ea",
+  "styleDigest": "7b9fd8cc3887a3e58ad3442c0f8707619bfbc9a9827f2d50414d514954c2e570",
+  "voiceDigest": "5c12d59fc059bcfbdae5994eae3e574df509a73b468620c93a682f34fceb7875",
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "releaseDigest": "e343d653a29b68a97767c032700ecf0aba298698cf0e76b4311a16c987911353"
+}

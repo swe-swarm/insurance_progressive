@@ -1,0 +1,425 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "2b175146be75cc21132e26940990f7793e83d68179e31568fe19abe9f5d7101d",
+  "captionSha256": "6aef13c01be0ec3aad81cd0fb6b177460b78de04a2783235b9378d71e7c483c4",
+  "durationSeconds": 131.1,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 30,
+    "maximumLineWidthPixels": 1483.4399,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": "600 32px Arial",
+    "measuredDurationSeconds": 131.1,
+    "cues": [
+      {
+        "startSeconds": 0.167,
+        "endSeconds": 3.433,
+        "text": "An illustrated conversation for Technical leaders and",
+        "lines": [
+          "An illustrated conversation for Technical leaders and"
+        ],
+        "maximumWidthPixels": 804.95
+      },
+      {
+        "startSeconds": 3.433,
+        "endSeconds": 6.267,
+        "text": "tenant owners. Rae has a question.",
+        "lines": [
+          "tenant owners. Rae has a question."
+        ],
+        "maximumWidthPixels": 535.23
+      },
+      {
+        "startSeconds": 6.6,
+        "endSeconds": 10.6,
+        "text": "Before we decide, let me ask: How do integration",
+        "lines": [
+          "Before we decide, let me ask: How do integration"
+        ],
+        "maximumWidthPixels": 745.05
+      },
+      {
+        "startSeconds": 10.6,
+        "endSeconds": 14.6,
+        "text": "and security boundaries map to tenant permissions and policies?",
+        "lines": [
+          "and security boundaries map to tenant permissions and policies?"
+        ],
+        "maximumWidthPixels": 999.33
+      },
+      {
+        "startSeconds": 14.933,
+        "endSeconds": 19.8,
+        "text": "I want to understand this first. Microsoft documents event triggers",
+        "lines": [
+          "I want to understand this first. Microsoft documents event triggers"
+        ],
+        "maximumWidthPixels": 1009.89
+      },
+      {
+        "startSeconds": 19.8,
+        "endSeconds": 24.2,
+        "text": "for standard-harness agents with generative orchestration, including SharePoint item",
+        "lines": [
+          "for standard-harness agents with generative orchestration, including SharePoint item"
+        ],
+        "maximumWidthPixels": 1299.8101
+      },
+      {
+        "startSeconds": 24.2,
+        "endSeconds": 28.633,
+        "text": "creation and scheduled recurrence. What should we check next?",
+        "lines": [
+          "creation and scheduled recurrence. What should we check next?"
+        ],
+        "maximumWidthPixels": 986.94
+      },
+      {
+        "startSeconds": 28.967,
+        "endSeconds": 32.633,
+        "text": "Here is the documented point. Microsoft warns that event triggers",
+        "lines": [
+          "Here is the documented point. Microsoft warns that event triggers"
+        ],
+        "maximumWidthPixels": 1001.05
+      },
+      {
+        "startSeconds": 32.633,
+        "endSeconds": 36.333,
+        "text": "use the agent maker's credentials and that trigger activity consumes",
+        "lines": [
+          "use the agent maker's credentials and that trigger activity consumes"
+        ],
+        "maximumWidthPixels": 1042.63
+      },
+      {
+        "startSeconds": 36.333,
+        "endSeconds": 39.667,
+        "text": "Copilot Credits. Let us connect that to our decision.",
+        "lines": [
+          "Copilot Credits. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 787.59
+      },
+      {
+        "startSeconds": 40,
+        "endSeconds": 45.167,
+        "text": "I want to understand this first. Microsoft documents native Copilot Studio",
+        "lines": [
+          "I want to understand this first. Microsoft documents native Copilot Studio"
+        ],
+        "maximumWidthPixels": 1118.25
+      },
+      {
+        "startSeconds": 45.167,
+        "endSeconds": 49.867,
+        "text": "channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and",
+        "lines": [
+          "channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and"
+        ],
+        "maximumWidthPixels": 1213.83
+      },
+      {
+        "startSeconds": 49.867,
+        "endSeconds": 54.6,
+        "text": "custom clients through Direct Line. What should we check next?",
+        "lines": [
+          "custom clients through Direct Line. What should we check next?"
+        ],
+        "maximumWidthPixels": 983.25
+      },
+      {
+        "startSeconds": 54.933,
+        "endSeconds": 59.2,
+        "text": "Here is the documented point. Microsoft documents live-agent handoff through Dynamics",
+        "lines": [
+          "Here is the documented point. Microsoft documents live-agent handoff through Dynamics"
+        ],
+        "maximumWidthPixels": 1365.45
+      },
+      {
+        "startSeconds": 59.2,
+        "endSeconds": 63.1,
+        "text": "365 Omnichannel or another engagement hub, with conversation context relayed",
+        "lines": [
+          "365 Omnichannel or another engagement hub, with conversation context relayed"
+        ],
+        "maximumWidthPixels": 1230.5
+      },
+      {
+        "startSeconds": 63.1,
+        "endSeconds": 66.967,
+        "text": "through the integration. Microsoft reports that its Dynamic Resolution Agent",
+        "lines": [
+          "through the integration. Microsoft reports that its Dynamic Resolution Agent"
+        ],
+        "maximumWidthPixels": 1161.52
+      },
+      {
+        "startSeconds": 66.967,
+        "endSeconds": 70.867,
+        "text": "increased autonomous case resolution from about 10% to nearly 35%;",
+        "lines": [
+          "increased autonomous case resolution from about 10% to nearly 35%;"
+        ],
+        "maximumWidthPixels": 1068.72
+      },
+      {
+        "startSeconds": 70.867,
+        "endSeconds": 74.767,
+        "text": "its architecture combines reviewed skills, automated peer review and escalation",
+        "lines": [
+          "its architecture combines reviewed skills, automated peer review and escalation"
+        ],
+        "maximumWidthPixels": 1218.27
+      },
+      {
+        "startSeconds": 74.767,
+        "endSeconds": 78.667,
+        "text": "to support engineers. Let us connect that to our decision.",
+        "lines": [
+          "to support engineers. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 876.52
+      },
+      {
+        "startSeconds": 79,
+        "endSeconds": 85.5,
+        "text": "I want to understand this first. Microsoft announced dynamic agent risk in",
+        "lines": [
+          "I want to understand this first. Microsoft announced dynamic agent risk in"
+        ],
+        "maximumWidthPixels": 1125.47
+      },
+      {
+        "startSeconds": 85.5,
+        "endSeconds": 92.033,
+        "text": "preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business",
+        "lines": [
+          "preview, expanded connected-platform identity support with platform-dependent capabilities, and",
+          "Agent 365 Business"
+        ],
+        "maximumWidthPixels": 1483.4399
+      },
+      {
+        "startSeconds": 92.033,
+        "endSeconds": 98.567,
+        "text": "Analytics in Frontier preview at Ignite 2026. What should we check next?",
+        "lines": [
+          "Analytics in Frontier preview at Ignite 2026. What should we check next?"
+        ],
+        "maximumWidthPixels": 1104.28
+      },
+      {
+        "startSeconds": 98.9,
+        "endSeconds": 102.833,
+        "text": "Here is the documented point. In his November 17, 2026 Ignite",
+        "lines": [
+          "Here is the documented point. In his November 17, 2026 Ignite"
+        ],
+        "maximumWidthPixels": 944.23
+      },
+      {
+        "startSeconds": 102.833,
+        "endSeconds": 106.4,
+        "text": "keynote, Satya Nadella argued that authority over AI should be",
+        "lines": [
+          "keynote, Satya Nadella argued that authority over AI should be"
+        ],
+        "maximumWidthPixels": 951.92
+      },
+      {
+        "startSeconds": 106.4,
+        "endSeconds": 110,
+        "text": "separated from the supply of intelligence. Microsoft reports that ABN",
+        "lines": [
+          "separated from the supply of intelligence. Microsoft reports that ABN"
+        ],
+        "maximumWidthPixels": 1049.63
+      },
+      {
+        "startSeconds": 110,
+        "endSeconds": 113.567,
+        "text": "AMRO reduced operational and maintenance costs after migrating to Copilot",
+        "lines": [
+          "AMRO reduced operational and maintenance costs after migrating to Copilot"
+        ],
+        "maximumWidthPixels": 1166.38
+      },
+      {
+        "startSeconds": 113.567,
+        "endSeconds": 117.167,
+        "text": "Studio; its implementation uses Azure monitoring, Power BI and continuous",
+        "lines": [
+          "Studio; its implementation uses Azure monitoring, Power BI and continuous"
+        ],
+        "maximumWidthPixels": 1157.98
+      },
+      {
+        "startSeconds": 117.167,
+        "endSeconds": 120.767,
+        "text": "integration and delivery. Let us connect that to our decision.",
+        "lines": [
+          "integration and delivery. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 916.86
+      },
+      {
+        "startSeconds": 121.1,
+        "endSeconds": 126,
+        "text": "Then here is the proposal to evaluate: Authorize a limited employee-service",
+        "lines": [
+          "Then here is the proposal to evaluate: Authorize a limited employee-service"
+        ],
+        "maximumWidthPixels": 1147.58
+      },
+      {
+        "startSeconds": 126,
+        "endSeconds": 130.933,
+        "text": "rehearsal only after identity, write boundaries, escalation and rollback are demonstrated.",
+        "lines": [
+          "rehearsal only after identity, write boundaries, escalation and rollback are demonstrated."
+        ],
+        "maximumWidthPixels": 1347.38
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 0.2,
+        "endSeconds": 6.3,
+        "durationSeconds": 6.1
+      }
+    ],
+    "decodedFrames": 1311,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 0,
+        "endSeconds": 6.433333333333334,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "character-story-friction",
+        "startSeconds": 6.433333333333334,
+        "endSeconds": 14.766666666666667,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 6.6,
+            "endSeconds": 14.6
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-01-arrival",
+        "startSeconds": 14.766666666666667,
+        "endSeconds": 28.8,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 14.933333333333334,
+            "endSeconds": 28.633333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-02-identity-check",
+        "startSeconds": 28.8,
+        "endSeconds": 39.833333333333336,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 28.966666666666665,
+            "endSeconds": 39.666666666666664
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-03-review",
+        "startSeconds": 39.833333333333336,
+        "endSeconds": 54.766666666666666,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 40,
+            "endSeconds": 54.6
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-04-exception",
+        "startSeconds": 54.766666666666666,
+        "endSeconds": 78.83333333333333,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 54.93333333333333,
+            "endSeconds": 78.66666666666667
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-05-watch",
+        "startSeconds": 78.83333333333333,
+        "endSeconds": 98.73333333333333,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 79,
+            "endSeconds": 98.56666666666666
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-06-rehearsal",
+        "startSeconds": 98.73333333333333,
+        "endSeconds": 120.93333333333334,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 98.9,
+            "endSeconds": 120.76666666666667
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-outcome",
+        "startSeconds": 120.93333333333334,
+        "endSeconds": 131.1,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 121.1,
+            "endSeconds": 130.93333333333334
+          }
+        ]
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 0.2,
+        "endSeconds": 6.3,
+        "durationSeconds": 6.1,
+        "disposition": "intentional",
+        "reason": "Documented off-screen narration over authored illustration"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "status": "indexed_not_quality_approved",
+  "excludedRoots": [
+    "qc/revisions/"
+  ],
+  "entries": [
+    {
+      "path": "qc/alignment/alignment.json",
+      "digest": "b98659b5f5f3421a9b25350d6d75c54b0ee8b1ca877c8081f03164f4cb011fbd",
+      "byteSize": 35218
+    },
+    {
+      "path": "qc/alignment/report.md",
+      "digest": "ffc0e5332f14060e6c8d1f155164937a3398925621f982875cd16223c3aaff6e",
+      "byteSize": 14765
+    },
+    {
+      "path": "qc/brand/brand-source.json",
+      "digest": "57ba7844582060e29b99cfe627c2f4dc2f37863d7f0d3081bb2e565e3c1d7bd6",
+      "byteSize": 4554
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-qa.json",
+      "digest": "c191d57e118abcb069f5ad4964ff87abecd079b3b13dad3c3225d65f821e8e96",
+      "byteSize": 10516
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+      "digest": "02a625d67b68bdab71c457fcd750e1dea529c0b82b8f1572a8e872d6af1c023f",
+      "byteSize": 446864
+    },
+    {
+      "path": "release/outputs/remotion/qc/mp4-qc.json",
+      "digest": "ef8f178ba457ead0292f427bd3f39ff27394482d1a25632cd0d513c34e916466",
+      "byteSize": 3571
+    },
+    {
+      "path": "release/outputs/remotion/qc/render-receipt.json",
+      "digest": "379d7db9291673e49d2617b13cc2fd85d9e9a1ff637d0805e9bf13c40b7ae2ba",
+      "byteSize": 368
+    }
+  ]
+}

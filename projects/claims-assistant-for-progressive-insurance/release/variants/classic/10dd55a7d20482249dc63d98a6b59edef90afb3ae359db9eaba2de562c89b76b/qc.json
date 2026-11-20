@@ -1,0 +1,35 @@
+{
+  "adapter": "remotion",
+  "probe": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "durationSeconds": 209.451,
+    "bitRate": 961595,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "pixelFormat": "yuv420p",
+      "bitRate": 635553,
+      "frames": 6282
+    },
+    "audio": {
+      "codec": "aac",
+      "sampleRate": 48000,
+      "channels": 2,
+      "bitRate": 317374
+    }
+  },
+  "integratedLufs": -16.11,
+  "truePeakDbtp": -1.48,
+  "pictureAcceptance": {
+    "passed": true,
+    "report": "video-qc.json",
+    "captionCueCount": 39,
+    "decodedFrames": 2094
+  },
+  "sceneCount": 8,
+  "captionFile": "captions.vtt",
+  "formatCount": 8
+}

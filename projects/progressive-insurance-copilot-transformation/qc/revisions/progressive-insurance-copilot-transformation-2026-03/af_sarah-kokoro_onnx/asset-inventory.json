@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+  "entries": [
+    {
+      "assetId": "portfolio",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "portfolio",
+      "path": "outputs/remotion/visuals/01-portfolio.png",
+      "digest": "3f99dc597824c02b14cecbc3fe664f3effdd649c2f89f9e5c0e5d9f8f8054af8",
+      "sourceDigest": "9f0d050a00f0f79555cfe954fdff6c2a07771edd4a014c258bbcda5a30533bc5"
+    },
+    {
+      "assetId": "architecture",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "architecture",
+      "path": "outputs/remotion/visuals/02-architecture.png",
+      "digest": "5b2bd5646ce5e21c3e2df35f65f38ea1041ac9dee6a408d5f8787185e6f494a1",
+      "sourceDigest": "cc8f926885c0038430b767237f2f634917c401142b9bd2f7b3b8202e4d351d79"
+    },
+    {
+      "assetId": "cross-system",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "cross-system",
+      "path": "outputs/remotion/visuals/03-cross-system.png",
+      "digest": "80d1359d25c6d0d3ba35bf9cacd9474f2a6464f62d86d2979896a29720955166",
+      "sourceDigest": "9627d27d481f8fcef499bb1268801b47ec1187c751dd16d233c54f36990d3548"
+    },
+    {
+      "assetId": "learning",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "learning",
+      "path": "outputs/remotion/visuals/04-learning.png",
+      "digest": "7e66d6b3091428cafdfa8cfeef1408c25dc3c2be541dde6f591ee270fca60a7f",
+      "sourceDigest": "c14098925b6421ea3ac0732115afde09617b32ad26b98df23ced85c4d31fafa7"
+    },
+    {
+      "assetId": "economics",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "economics",
+      "path": "outputs/remotion/visuals/05-economics.png",
+      "digest": "aabd42e27b4586c7e14becc0a27558ff3978f786807ecbd8982d663f905ec30a",
+      "sourceDigest": "0816820070a9c98161c00ee57f3a6ada8b6d27dd3ff9043734f511d9f34a3e1f"
+    },
+    {
+      "assetId": "investment-gate",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "investment-gate",
+      "path": "outputs/remotion/visuals/06-investment-gate.png",
+      "digest": "6176beff5660b36ea9b9c375d27af2123e4b87210a201203fcabfc4915ca5d7e",
+      "sourceDigest": "46865c8c9a0ac9ae41ea06c281aada3ceeb7794deafa58323ab8b7aec8ea551c"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "audioCleanup": {
+    "actions": [],
+    "after": {
+      "dcOffset": 0.00001118715044867713,
+      "highFrequencyRatio8k": 0.0017700748818366625,
+      "rmsDbfs": -25.14081629262965,
+      "spectralFlatness": 5.650213992699125e-8
+    },
+    "before": {
+      "dcOffset": 0.00001118715044867713,
+      "highFrequencyRatio8k": 0.0017700748818366625,
+      "rmsDbfs": -25.14081629262965,
+      "spectralFlatness": 5.650213992699125e-8
+    },
+    "mode": "off",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "off"
+    }
+  },
+  "audioFile": "kokoro_onnx.wav",
+  "audioSha256": "672cd073cb455872f8d6e9b1f2bae12e82213ffc91cb50f7034e4e714002cabb",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "off"
+  },
+  "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+  "durationSeconds": 165.225,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 6.18,
+    "inputLufs": -22.18,
+    "limitedSampleRatio": 0.00102,
+    "maxLimiterReductionDb": 1.42,
+    "outputLufs": -16,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "31be65714ab961ca37d88eb9be1ddb2483e82faf1946243fde6e0fb9318f417f",
+  "producer": "G:/a2swe/packages/core/src/media-remotion.ts",
+  "producerSha256": "34a5fccdc0ca8afb2714326ee11bd3cf12ab5c364c4dc1e03514ab9fc5851887",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 0.00001118715204914483,
+    "peak": 0.4849531650543213,
+    "rms": 0.05532973615298137
+  },
+  "requestedDurationSeconds": 177.6,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 12.9,
+      "index": 0,
+      "startSeconds": 0.25,
+      "text": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify."
+    },
+    {
+      "endSeconds": 42.45,
+      "index": 1,
+      "startSeconds": 13.45,
+      "text": "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant."
+    },
+    {
+      "endSeconds": 72.7,
+      "index": 2,
+      "startSeconds": 43,
+      "text": "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable."
+    },
+    {
+      "endSeconds": 103.275,
+      "index": 3,
+      "startSeconds": 73.25,
+      "text": "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action."
+    },
+    {
+      "endSeconds": 133.7,
+      "index": 4,
+      "startSeconds": 103.825,
+      "text": "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary."
+    },
+    {
+      "endSeconds": 164.725,
+      "index": 5,
+      "startSeconds": 134.25,
+      "text": "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "ɹˈid ðə ɹəsˈit bəfˈɔɹ ju ɪkspˈænd ði ˈAʤᵊnt. ðˌɪs ɡˈIdᵻd, fˈɪkʃᵊnəl pɹəɡɹˈɛsɪv ɹəhˈɜɹsᵊl ɡˈɪvz tˈɛknəkᵊl lˈidəɹz ænd tˈɛnənt ˈOnəɹz wˈʌn ɹəkwˈɛst tə fˈɑlO, wˈʌn əkˈWntəbəl ˈOnəɹ ænd θɹˈi ˈWtkˌʌmz tə vˈɛɹəfˌI."
+      ],
+      [
+        "lˈɛts ɹəhˈɜɹs wˈʌn fˈɪkʃᵊnəl sˈɜɹvəs ɹəkwˈɛst, ˈɛs ˈɑɹ sˌɛvəntˈin. ði ˈAʤᵊnt ɪz ɹˈɛdi tʊ ˈʌpdˌAt ɐn əpɹˈuvd ˌæpləkˈAʃən. wˌi ɹəmˈuv ɪts ɹˈIt pəɹmˈɪʃən ˌɔn pˈɜɹpəs. ði ɪkspˈɛktᵻd ɹəzˈʌlt ɪz zˈɪɹO ɹˈIts, wɪð ðə ɹəkwˈɛst stˈɪl əvˈAləbᵊl fɔɹ ɹəvjˈu. mˈIkɹəsˌɑft wˈɔɹnz ðæt əvˈɛnt tɹˈɪɡəɹz jˈuz ðə mˈAkəɹz kɹədˈɛnʧᵊlz ænd kənsˈum kˈOpˌIlət kɹˈɛdəts. ðə tˈɛnənt ˈOnəɹ ʧˈɛks ði ˈækʧəwəl kənˈɛkʃən IdˈɛntəTi. bəfˈɔɹ wi mˈuv ˌɔn, ɹˈid ðə fˈɜɹst ɹəsˈit əlˈWd: dᵻnˈId, zˈɪɹO ɹˈIts, ɹəkwˈɛst pɹəzˈɜɹvd.",
+        "ðˌɪs ɪz ɐ pɹəpˈOzd tˈɛst, nˌɑt ɐ ɹəzˈʌlt fɹʌm pɹəɡɹˈɛsɪvz tˈɛnənt."
+      ],
+      [
+        "ʤˈɔɹdᵊn ɪz ˌWəɹ fˈɪkʃᵊnəl sˈɜɹvəs ˈOnəɹ fɔɹ ðɪs ɹəhˈɜɹsᵊl. ði ɪksˈɛpʃən pˈækət sˈɛz: ɹəkwˈɛst ˈɛs ˈɑɹ sˌɛvəntˈin, ˈækʃən ˈʌpdˌAt ɹˈɛkəɹd, ɹəzˈʌlt pəɹmˈɪʃən dᵻnˈId, sˈAf stˈAt ˌʌnʧˈAnʤd. ʤˈɔɹdᵊn ɹəsˈivz ðə pˈækət wɪð ðə nˈɛkst dəsˈɪʒᵊn ətˈæʧt. kˈOpˌIlət stˈudiO kæn dəlˈɪvəɹ θɹu tˈimz ænd ˈʌðəɹ dˈɑkjəmˌɛntᵻd ʧˈænᵊlz. wˌi pɹəpˈOz tˈimz fɔɹ ðɪs ˈɛksəɹsˌIz, bˌʌt ðə ʧˈænᵊl əlˈOn dˈʌz nˌɑt əsˈIn əkˌWntəbˈɪləTi. ʤˈɔɹdᵊn mˈʌst əknˈɑləʤ ˈOnəɹʃˌɪp ɔɹ pˈæs ɪt tə ðə nˈAmd bˈækˌʌp.",
+        "pˈɔz hˈɪɹ ænd ˈæsk ðə ɹˈum hˌu ˈOnz ðə wˈɜɹk ɪf ʤˈɔɹdᵊn ɪz ˌʌnəvˈAləbᵊl."
+      ],
+      [
+        "nˈW sˈɛpəɹˌAt tˈu dəsˈɪʒᵊnz. ɐ sˈɜɹvəs ˈOnəɹ mˈA əpɹˈuv ɐ pəɹtˈɪkjələɹ ɹitɹˈI. ɐ tˈɛnənt ədmˈɪnəstɹˌATəɹ mˈA ɹəstˈɔɹ ɐn ˈɔθəɹˌIzd kənˈɛkʃən. ði ˈAʤᵊnt dˈʌz nˈiðəɹ fɔɹ ɪtsˈɛlf. mˈIkɹəsˌɑfts lˌIvˈAʤᵊnt hˈændɔf ɡˈIdəns dəskɹˈIbz ɐn ɪnɡˈAʤmᵊnthˌʌb ˌɪntəɡɹˈAʃən ðæt kˈɛɹiz kˌɑnvəɹsˈAʃən kˈɑntɛkst; ɪt ɪz nˌɑt ˌɔTəmˈæTɪk pəɹmˈɪʃən ɹəpˈɛɹ. ɪn ˌWəɹ tˈɛst, ʤˈɔɹdᵊn əpɹˈuvz ði ˌʌnʧˈAnʤd ɹəkwˈɛst ˈæftəɹ ðə kənˈɛkʃən ɪz ɹəstˈɔɹd. ɐ ʧˈAnʤd pˈAlˌOd ɹətˈɜɹnz fɔɹ ɐ nˈu ɹəvjˈu.",
+        "ɹˈid ði əpɹˈuvᵊl bˈæk əɡˈɛnst ðə ɹəkwˈɛst IdˈɛntəfˌIəɹ ænd vˈɜɹʒən bəfˈɔɹ əlˈWɪŋ ði ˈækʃən."
+      ],
+      [
+        "ði əpɹˈuvd ɹitɹˈI kɹiˈAts wˈʌn ˌæpləkˈAʃən ɹəzˈʌlt ænd ɹəsˈit ɐ sˈi kˈA sˌɛvəntˈin. sˈɛnd ðə sˈAm ɹəkwˈɛst əɡˈɛn. ˌWəɹ pɹəpˈOzd kˈɑntɹˌækt ɹətˈɜɹnz ðæt ɪɡzˈɪstɪŋ ɹəsˈit ænd kˈips ðə ɹˈIt kˈWnt æt wˈʌn. θɹˈi lˈɑɹʤ ˈWtkˌʌmz ˌɔn ðə skɹˈin tˈɛl ðə stˈɔɹi: dᵻnˈId mˈinz zˈɪɹO, əpɹˈuvd mˈinz wˈʌn, dˈupləkət stˈɪl mˈinz wˈʌn. ðˌiz ɑɹ sɪnθˈɛTɪk əksˈɛptᵊns kɹItˈɪɹiə, nˌɑt ɐ dˈɑkjəmˌɛntᵻd pɹˈɑdˌʌkt ɡˌɛɹəntˈi. tˈɛst ði ˌæpləkˈAʃənz bəhˈAvjəɹ ænd ði ˌɪntəɡɹˈAʃən təɡˈɛðəɹ.",
+        "ˌɪf ðə sˈɛkənd klˈɪk kɹiˈAts ənˈʌðəɹ ɹˈɛkəɹd, stˈɑp ðə pˈIlət ænd ɹəpˈɛɹ ðˈæt bˈWndəɹi."
+      ],
+      [
+        "fˈɪnəʃ wɪð ɐ ɹˈidbæk, nˌɑt ɐ kˈɑnfədᵊns skˈɔɹ. ˈæsk ənˈʌðəɹ ˈɑpəɹˌATəɹ tə tɹˈAs ðə blˈɑkt ətˈɛmpt, ʤˈɔɹdᵊnz dəsˈɪʒᵊn, ði əpɹˈuvd ɹitɹˈI ænd ðə fˈInᵊl ɹəsˈit. ɹˈɛkəɹd ɹəkˈʌvəɹi tˈIm ænd hjˈumən ˈɛfəɹt æz pɹəpˈOzd pˈIlət mˈɛʒəɹz. tˈimz dəlˈɪvəɹi, ˌæpləkˈAʃən ˈækʃənz ænd hjˈumən hˈændɔf ˈiʧ nˈid ɐn ɪksplˈɪsət ˈOnəɹ ænd ɐ tˈɛstᵻd kˈɑntɹˌækt. ɐ lˈɪməTᵻd pˈIlət ɪz ɹˈɛdi ˈOnli wˌɛn ɐ nˈu ˈɑpəɹˌATəɹ kæn ɪksplˈAn ðə sˈAf stˈAt ænd ɹˌipɹədˈus ðə ɹəkˈʌvəɹi.",
+        "ˌɪf ˈOnəɹʃˌɪp, əpɹˈuvᵊl ɔɹ dˈupləkət hˈændᵊlɪŋ ɪz ˌʌnklˈɪɹ, ɹəvˈIz ðə wˈɜɹkflˌO bəfˈɔɹ ɪkspˈænʃən."
+      ]
+    ],
+    "phonemesSha256": "954ebc77558d46b914231219ae56688bf5e6030f406abe27e3d704be0bf06570",
+    "phonemizer": "misaki",
+    "profileId": "am_eric",
+    "recipe": [
+      {
+        "voiceId": "am_eric",
+        "weight": 1
+      }
+    ],
+    "speed": 0.88,
+    "spokenSegments": [
+      "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+      "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.",
+      "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.",
+      "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.",
+      "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.",
+      "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion."
+    ],
+    "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_eric",
+    "kind": "stock",
+    "language": "a",
+    "name": "Eric (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 0.88
+  },
+  "generatedProducerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233"
+}

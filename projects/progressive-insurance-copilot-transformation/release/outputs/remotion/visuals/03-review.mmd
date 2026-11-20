@@ -1,0 +1,9 @@
+stateDiagram-v2
+ [*] --> Prepared
+ Prepared --> HumanReview
+ HumanReview --> Approved: Accept this change
+ HumanReview --> Rework: Correct details
+ Approved --> Committed: Constrained write
+ Committed --> Receipt
+ Rework --> Prepared
+ Receipt --> [*]

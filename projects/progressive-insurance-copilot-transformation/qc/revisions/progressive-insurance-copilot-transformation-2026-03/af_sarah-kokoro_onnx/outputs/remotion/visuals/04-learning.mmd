@@ -1,0 +1,8 @@
+flowchart LR
+ B[Owned evaluation baseline] --> C[Candidate change]
+ C --> T[Same-task comparison]
+ T --> D{Meets release criteria?}
+ D -->|Yes| R[Controlled rollout]
+ D -->|No| B
+ R --> P[Production observations]
+ P --> B

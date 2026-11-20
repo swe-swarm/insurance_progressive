@@ -1,0 +1,581 @@
+{
+  "schemaVersion": "1.0.0",
+  "type": "AudiencePerspectiveAgentCard",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-transform-03-investment-committee",
+    "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "discovery": {
+    "tool": "a2swe.project_cards",
+    "projectId": "progressive-insurance-copilot-transformation",
+    "outputCardSchema": "a2swe:///schemas/project-output-card.v1.json"
+  },
+  "cards": [
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/present.html",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Progressive Insurance: The Agent Factory Investment Committee — Present · Technical leaders and tenant owners",
+        "detail": "Technical leaders and tenant owners · facts 364995b189e8"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/present.html",
+        "format": "html",
+        "mediaType": "text/html",
+        "byteSize": 19037,
+        "modifiedAt": "2026-11-20T00:28:01.981Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    },
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.html",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Progressive Insurance: The Agent Factory Investment Committee — Human wiki · Technical leaders and tenant owners",
+        "detail": "Technical leaders and tenant owners · facts 364995b189e8"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.html",
+        "format": "html",
+        "mediaType": "text/html",
+        "byteSize": 17886,
+        "modifiedAt": "2026-11-20T00:28:01.981Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    },
+    {
+      "$schema": "a2swe:///schemas/project-output-card.v1.json",
+      "type": "ProjectOutputCard",
+      "version": "1.0",
+      "id": "a2swe:///projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.md",
+      "projectId": "progressive-insurance-copilot-transformation",
+      "front": {
+        "title": "Progressive Insurance: The Agent Factory Investment Committee — Wiki source",
+        "detail": "Technical leaders and tenant owners · facts 364995b189e8"
+      },
+      "back": {
+        "path": "projects/progressive-insurance-copilot-transformation/release/outputs/audience/technical-operations/wiki.md",
+        "format": "markdown",
+        "mediaType": "text/markdown",
+        "byteSize": 14221,
+        "modifiedAt": "2026-11-20T00:28:01.981Z"
+      },
+      "layout": {
+        "type": "adaptive-flipcard",
+        "faces": [
+          "front",
+          "back"
+        ]
+      },
+      "refresh": {
+        "method": "library.project",
+        "intervalMs": 15000
+      },
+      "actions": [
+        "open",
+        "download"
+      ]
+    }
+  ],
+  "title": "Progressive Insurance: The Agent Factory Investment Committee",
+  "summary": "Progressive's next Copilot investment should buy a repeatable ability to finish work. As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?",
+  "canonicalDecision": "Fund one reusable workflow capability and its evaluation system, with a business outcome owner and a joint technical/tenant release gate.",
+  "perspective": {
+    "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+    "questions": [
+      "How do integration and security boundaries map to tenant permissions and policies?",
+      "Which engineering and tenant administration owners must validate prerequisites?",
+      "What technical acceptance, monitoring and rollback criteria govern rollout?"
+    ],
+    "implications": [
+      "Evaluate architecture and tenant governance together using the cited facts.",
+      "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+    ]
+  },
+  "claims": [
+    {
+      "claimId": "claim-purpose",
+      "text": "Progressive describes a dedication to helping customers make progress.",
+      "evidenceIds": [
+        "ev-purpose"
+      ]
+    },
+    {
+      "claimId": "claim-direction",
+      "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+      "evidenceIds": [
+        "ev-direction"
+      ]
+    },
+    {
+      "claimId": "claim-availability",
+      "text": "Microsoft announced Home, Office in Copilot and Copilot Managed Runtime as generally available on November 17, while Autopilot began a Frontier rollout.",
+      "evidenceIds": [
+        "ev-availability"
+      ]
+    },
+    {
+      "claimId": "claim-crossplatform",
+      "text": "At Ignite 2026, Microsoft announced Salesforce in Copilot in preview, with actions using existing Salesforce permissions through authenticated Salesforce MCP access.",
+      "evidenceIds": [
+        "ev-crossplatform"
+      ]
+    },
+    {
+      "claimId": "claim-improvement",
+      "text": "The Ignite 2026 Book of News lists Foundry multi-turn evaluation, production insights and agent optimizer as generally available, with human annotation and training capabilities in preview.",
+      "evidenceIds": [
+        "ev-improvement"
+      ]
+    },
+    {
+      "claimId": "claim-controls",
+      "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+      "evidenceIds": [
+        "ev-controls"
+      ]
+    },
+    {
+      "claimId": "claim-channels",
+      "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+      "evidenceIds": [
+        "ev-channels"
+      ]
+    },
+    {
+      "claimId": "claim-abn",
+      "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+      "evidenceIds": [
+        "ev-abn"
+      ]
+    },
+    {
+      "claimId": "claim-ask",
+      "text": "Microsoft reports 61% lower latency in Ask Microsoft tests on its Microsoft 365 site and up to 70% lower total human-handled chat volume after introducing the web agent.",
+      "evidenceIds": [
+        "ev-ask"
+      ]
+    },
+    {
+      "claimId": "claim-askarchitecture",
+      "text": "Ask Microsoft uses specialized sub-agents, connects to Foundry agents, monitors operational signals and supports gradual rollout with fallback controls.",
+      "evidenceIds": [
+        "ev-askarchitecture"
+      ]
+    },
+    {
+      "claimId": "claim-support",
+      "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+      "evidenceIds": [
+        "ev-support"
+      ]
+    },
+    {
+      "claimId": "claim-factory",
+      "text": "Microsoft's Agent Factory version 1.0 white paper combines builder platforms, enterprise context, governance, skilling and engineering enablement in an operating model.",
+      "evidenceIds": [
+        "ev-factory"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-purpose",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-direction",
+      "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-availability",
+      "sourceTitle": "Copilot at Microsoft Ignite: Expanding what is possible with intelligence built for work",
+      "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-crossplatform",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-improvement",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-controls",
+      "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+      "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-abn",
+      "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-ask",
+      "sourceTitle": "Microsoft uses Copilot Studio to reshape customer experience and drive higher engagement",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/26166-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-askarchitecture",
+      "sourceTitle": "Microsoft uses Copilot Studio to reshape customer experience and drive higher engagement",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/26166-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-support",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-factory",
+      "sourceTitle": "The Microsoft Agent Factory, version 1.0",
+      "canonicalUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": "portfolio",
+      "title": "Fund the capability, then the portfolio",
+      "body": "Start with the operating model. Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement. Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness. Begin with employee service, then consider a document-review or operations-assistance journey. Reuse a proven boundary only after the next team has tested its own data and exception cases.",
+      "claimIds": [
+        "claim-factory",
+        "claim-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n F[Capability investment] --> C[Trusted connection]\n F --> E[Evaluation set]\n F --> G[Release and recovery gate]\n C --> W[Employee-service workflow]\n E --> W\n G --> W\n W --> N[Next domain validates reuse]",
+        "caption": "Proposed capability portfolio; workflow selection requires Progressive validation."
+      },
+      "claims": [
+        {
+          "claimId": "claim-factory",
+          "text": "Microsoft's Agent Factory version 1.0 white paper combines builder platforms, enterprise context, governance, skilling and engineering enablement in an operating model.",
+          "evidenceIds": [
+            "ev-factory"
+          ]
+        },
+        {
+          "claimId": "claim-purpose",
+          "text": "Progressive describes a dedication to helping customers make progress.",
+          "evidenceIds": [
+            "ev-purpose"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Fund the capability, then the portfolio: How do integration and security boundaries map to tenant permissions and policies?",
+          "Fund the capability, then the portfolio: Which engineering and tenant administration owners must validate prerequisites?",
+          "Fund the capability, then the portfolio: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "architecture",
+      "title": "Choose the smallest useful agent system",
+      "body": "The number of agents is an architectural consequence. Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls. Its Microsoft three sixty-five site tests reported sixty-one percent lower latency. Microsoft Support faced a different problem: too many topic-specific agents to maintain. It consolidated reasoning while retrieving reviewed skills. These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.",
+      "claimIds": [
+        "claim-ask",
+        "claim-askarchitecture",
+        "claim-support"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "marp",
+        "source": "# Two architectures. Two different constraints.\n\n**Ask Microsoft:** specialized knowledge + Foundry + fallback\n\n**Microsoft Support:** broad reasoning + reviewed skills\n\n**Committee test:** completion quality, latency, maintenance burden\n\n**Rule:** benchmark the workload before standardizing the pattern",
+        "caption": "Documented customer architectures; comparison is a design inference, not a vendor-wide benchmark."
+      },
+      "claims": [
+        {
+          "claimId": "claim-ask",
+          "text": "Microsoft reports 61% lower latency in Ask Microsoft tests on its Microsoft 365 site and up to 70% lower total human-handled chat volume after introducing the web agent.",
+          "evidenceIds": [
+            "ev-ask"
+          ]
+        },
+        {
+          "claimId": "claim-askarchitecture",
+          "text": "Ask Microsoft uses specialized sub-agents, connects to Foundry agents, monitors operational signals and supports gradual rollout with fallback controls.",
+          "evidenceIds": [
+            "ev-askarchitecture"
+          ]
+        },
+        {
+          "claimId": "claim-support",
+          "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+          "evidenceIds": [
+            "ev-support"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Choose the smallest useful agent system: How do integration and security boundaries map to tenant permissions and policies?",
+          "Choose the smallest useful agent system: Which engineering and tenant administration owners must validate prerequisites?",
+          "Choose the smallest useful agent system: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "cross-system",
+      "title": "Make a cross-system handoff tangible",
+      "body": "Consider a proposed service-review workflow. Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner. Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed. Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access. That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.",
+      "claimIds": [
+        "claim-channels",
+        "claim-crossplatform"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n participant T as Teams working group\n participant D as Evidence document\n participant A as Studio workflow\n participant S as Approved system of record\n T->>D: Review grounded recommendation\n T->>A: Approve specific next action\n A->>S: Call constrained interface\n S-->>A: Record receipt\n A-->>T: Report outcome and exceptions",
+        "caption": "Proposed service-review handoff. Salesforce announcement is a separate preview example, not a Progressive system assertion."
+      },
+      "claims": [
+        {
+          "claimId": "claim-channels",
+          "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+          "evidenceIds": [
+            "ev-channels"
+          ]
+        },
+        {
+          "claimId": "claim-crossplatform",
+          "text": "At Ignite 2026, Microsoft announced Salesforce in Copilot in preview, with actions using existing Salesforce permissions through authenticated Salesforce MCP access.",
+          "evidenceIds": [
+            "ev-crossplatform"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Make a cross-system handoff tangible: How do integration and security boundaries map to tenant permissions and policies?",
+          "Make a cross-system handoff tangible: Which engineering and tenant administration owners must validate prerequisites?",
+          "Make a cross-system handoff tangible: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "learning",
+      "title": "Treat evaluation as an owned asset",
+      "body": "At Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews. Our recommendation is to invest in the evaluation set alongside the workflow. Capture examples that domain owners judge correct, incomplete and unacceptable. Include multi-step failures and permission boundaries. Candidate changes should beat the current baseline on the same tasks before deployment. That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.",
+      "claimIds": [
+        "claim-improvement",
+        "claim-direction"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n B[Owned evaluation baseline] --> C[Candidate change]\n C --> T[Same-task comparison]\n T --> D{Meets release criteria?}\n D -->|Yes| R[Controlled rollout]\n D -->|No| B\n R --> P[Production observations]\n P --> B",
+        "caption": "Proposed improvement loop; approved evaluation criteria govern rollout."
+      },
+      "claims": [
+        {
+          "claimId": "claim-improvement",
+          "text": "The Ignite 2026 Book of News lists Foundry multi-turn evaluation, production insights and agent optimizer as generally available, with human annotation and training capabilities in preview.",
+          "evidenceIds": [
+            "ev-improvement"
+          ]
+        },
+        {
+          "claimId": "claim-direction",
+          "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+          "evidenceIds": [
+            "ev-direction"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Treat evaluation as an owned asset: How do integration and security boundaries map to tenant permissions and policies?",
+          "Treat evaluation as an owned asset: Which engineering and tenant administration owners must validate prerequisites?",
+          "Treat evaluation as an owned asset: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "economics",
+      "title": "Measure completed work and its burden",
+      "body": "The investment case needs a denominator. We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality. Include maintenance work and the cost of exceptions. ABN AMRO's reported cost improvements came with monitoring and delivery discipline. Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements. No customer result in this briefing is a forecast of Progressive's savings.",
+      "claimIds": [
+        "claim-abn",
+        "claim-controls"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "marp",
+        "source": "# An outcome has a denominator\n\n**Unit:** one successfully completed request\n\n**Cost:** usage + review + maintenance + exceptions\n\n**Quality:** corrections + escalation usefulness\n\n**Evidence:** compare with the same workflow baseline",
+        "caption": "Proposed economic scorecard. Baselines and targets must be supplied and agreed by Progressive."
+      },
+      "claims": [
+        {
+          "claimId": "claim-abn",
+          "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+          "evidenceIds": [
+            "ev-abn"
+          ]
+        },
+        {
+          "claimId": "claim-controls",
+          "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+          "evidenceIds": [
+            "ev-controls"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "Measure completed work and its burden: How do integration and security boundaries map to tenant permissions and policies?",
+          "Measure completed work and its burden: Which engineering and tenant administration owners must validate prerequisites?",
+          "Measure completed work and its burden: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    },
+    {
+      "sectionId": "investment-gate",
+      "title": "The investment committee decision",
+      "body": "Fund one workflow and the capabilities needed to operate it. Name a business owner, an engineering owner and a tenant owner. Require a demonstrated identity boundary, application receipt and tested rollback. Separate generally available production capabilities from previews. At the next review, bring the baseline, completed-work evidence, incident record and full cost. Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met. That is an Agent Factory decision grounded in progress for people.",
+      "claimIds": [
+        "claim-availability",
+        "claim-factory",
+        "claim-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Platform facts are sourced. Progressive workflows, owners, acceptance criteria and targets are proposals for discussion, not assertions about its tenant.",
+      "visual": {
+        "kind": "marp",
+        "source": "# Fund → prove → reuse\n\n**Fund:** workflow + trusted connection + evaluation\n\n**Prove:** completion, authority, cost, recovery\n\n**Reuse:** only after the next domain validates the contract\n\n**Owners:** business · engineering · tenant administration",
+        "caption": "Proposed investment decision. Progress is assessed against Progressive-approved outcomes."
+      },
+      "claims": [
+        {
+          "claimId": "claim-availability",
+          "text": "Microsoft announced Home, Office in Copilot and Copilot Managed Runtime as generally available on November 17, while Autopilot began a Frontier rollout.",
+          "evidenceIds": [
+            "ev-availability"
+          ]
+        },
+        {
+          "claimId": "claim-factory",
+          "text": "Microsoft's Agent Factory version 1.0 white paper combines builder platforms, enterprise context, governance, skilling and engineering enablement in an operating model.",
+          "evidenceIds": [
+            "ev-factory"
+          ]
+        },
+        {
+          "claimId": "claim-purpose",
+          "text": "Progressive describes a dedication to helping customers make progress.",
+          "evidenceIds": [
+            "ev-purpose"
+          ]
+        }
+      ],
+      "perspective": {
+        "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+        "questions": [
+          "The investment committee decision: How do integration and security boundaries map to tenant permissions and policies?",
+          "The investment committee decision: Which engineering and tenant administration owners must validate prerequisites?",
+          "The investment committee decision: What technical acceptance, monitoring and rollback criteria govern rollout?"
+        ],
+        "implications": [
+          "Evaluate architecture and tenant governance together using the cited facts.",
+          "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+        ]
+      }
+    }
+  ],
+  "handoff": "generation-handoff.json"
+}

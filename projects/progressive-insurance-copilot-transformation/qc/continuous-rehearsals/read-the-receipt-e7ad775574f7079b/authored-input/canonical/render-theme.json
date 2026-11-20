@@ -1,0 +1,26 @@
+{
+  "name": "progressive-guided-rehearsal",
+  "background": "#F6FAFC",
+  "foreground": "#123047",
+  "accent": "#0077B3",
+  "fontFamily": "'96 Sans', 'Segoe UI', Arial, sans-serif",
+  "headingFont": "'96 Sans Condensed', 'Segoe UI', Arial, sans-serif",
+  "radius": 10,
+  "palette": {
+    "primary": "#0077B3",
+    "header": "#0A3360",
+    "deep": "#0A3360",
+    "highlight": "#D3EAF6",
+    "paper": "#FFFFFF",
+    "line": "#BFD3E1",
+    "muted": "#526475",
+    "soft": "#EAF4FA",
+    "danger": "#B42318"
+  },
+  "source": {
+    "kind": "site",
+    "reference": "https://www.progressive.com/",
+    "retrievedAt": "2026-11-19T22:43:24.914Z",
+    "basis": "Authored interpretation of the verified Progressive site palette: Progressive blue #0077B3 and light blue #8FD8F2, with treatment-specific neutral backgrounds. Not an official brand kit."
+  }
+}

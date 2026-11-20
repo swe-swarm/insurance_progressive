@@ -1,0 +1,20 @@
+[
+  {
+    "id": "02-control-room",
+    "title": "A Tenant Owner’s Production Shift",
+    "perspective": "Tenant owner and incident commander: event-to-action operating shift",
+    "energy": "Crisp, urgent, concrete and reassuring; short sentences and decisive beats",
+    "paceIntent": "Brisk narration at 1.08 with hard scene turns",
+    "voice": "flo_voice",
+    "speed": 1.08
+  },
+  {
+    "id": "03-investment-committee",
+    "title": "The Agent Factory Investment Committee",
+    "perspective": "Business and platform investment committee: reusable capabilities and economic accountability",
+    "energy": "Confident and consultative; questions followed by reasoned answers",
+    "paceIntent": "Deliberate, reflective investment-chair delivery at 0.80; longer connected arguments",
+    "voice": "af_sarah",
+    "speed": 0.8
+  }
+]

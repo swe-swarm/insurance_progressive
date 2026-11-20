@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.0.0",
+  "domainId": "progressive-insurance-copilot-transformation",
+  "kind": "topic",
+  "canonicalName": "Progressive Insurance Copilot Transformation",
+  "asOf": "2026-11-19",
+  "windowStart": "2026-02-19",
+  "timezone": "UTC",
+  "state": "ready",
+  "sources": [
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-progressive-home",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://www.progressive.com/",
+      "publisher": "Progressive Insurance",
+      "title": "Progressive Insurance homepage",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:31.508Z",
+      "dateEvidence": "",
+      "contentHash": "5674c0aa9005b590a7a2040f34e91d8650e545fc4499c13732458e9aa842317a"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-progressive-about",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "publisher": "Progressive Insurance",
+      "title": "About Progressive",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:31.716Z",
+      "dateEvidence": "",
+      "contentHash": "256746b07f2686dd45893a6a68d51132214dbc9d8c450037b971efe206469375"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-keynote-video",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://www.youtube.com/watch?v=ZR4v1c4CClc",
+      "publisher": "Microsoft (YouTube)",
+      "title": "Microsoft Ignite: Opening Keynote 2026",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:31.785Z",
+      "dateEvidence": "",
+      "contentHash": "811c5e2701141cd663ce4f2a3802abdd73decfe03747a4e6ba955680c05680ae"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-book",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "publisher": "Microsoft News",
+      "title": "Microsoft Ignite 2026 Book of News",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:31.980Z",
+      "dateEvidence": "",
+      "contentHash": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-keynote",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "publisher": "Microsoft News",
+      "title": "Satya Nadella Ignite keynote transcript, November 2026",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:37.043Z",
+      "dateEvidence": "",
+      "contentHash": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-abn",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "publisher": "Microsoft Learn",
+      "title": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:37.404Z",
+      "dateEvidence": "",
+      "contentHash": "8071ee7e09e849e5146762e1ff116b9cb70b7383b8009008d513b82147136d01"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-support",
+      "domainId": "progressive-insurance-copilot-transformation",
+      "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "publisher": "Microsoft Customer Stories",
+      "title": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:50:41.306Z",
+      "dateEvidence": "",
+      "contentHash": "824ad24d4d97fdae6646314e35295cd9977fea5366fc095131f33f233f6f3fe8"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "ev-01",
+      "sourceId": "src-progressive-home",
+      "sourceDigest": "5674c0aa9005b590a7a2040f34e91d8650e545fc4499c13732458e9aa842317a",
+      "locator": "Homepage hero",
+      "quote": "A leading insurance company, trusted since 1937",
+      "quoteDigest": "227ced6806893a9fbc8dc684c74cd1f136265aedb5b1c748f269ece00f2c6772"
+    },
+    {
+      "evidenceId": "ev-02",
+      "sourceId": "src-progressive-home",
+      "sourceDigest": "5674c0aa9005b590a7a2040f34e91d8650e545fc4499c13732458e9aa842317a",
+      "locator": "Homepage statistics",
+      "quote": "43 million+ People trust us to insure what's important to them.",
+      "quoteDigest": "30645ae444ee8959a8cf46097630126cd69136244151f31036202bf0431e96da"
+    },
+    {
+      "evidenceId": "ev-03",
+      "sourceId": "src-keynote",
+      "sourceDigest": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+      "locator": "Trust pillar",
+      "quote": "It starts by making sure that you have observability at every layer of the stack.",
+      "quoteDigest": "8cc5ee6e2ad7c726d8282018b3280643587cb373384a261e6638a19f61eb8f9d"
+    },
+    {
+      "evidenceId": "ev-04",
+      "sourceId": "src-keynote",
+      "sourceDigest": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+      "locator": "Trust pillar, Agent 365",
+      "quote": "It’s the control plane that extends your existing governance, identity, security, and management systems to the agents across your enterprise.",
+      "quoteDigest": "699a424a3c4e287236f9575c16ebfc6df55aa7c496042d9d454a3d5cb1bfbba4"
+    },
+    {
+      "evidenceId": "ev-05",
+      "sourceId": "src-keynote",
+      "sourceDigest": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+      "locator": "Copilot Code",
+      "quote": "all of this can be hosted, managed securely inside of your tenant",
+      "quoteDigest": "5258330bb1f74585965721f9f9d5f05dde22f5bc7d6af48f24061eb1a0e70718"
+    },
+    {
+      "evidenceId": "ev-06",
+      "sourceId": "src-keynote",
+      "sourceDigest": "67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b",
+      "locator": "Autopilot",
+      "quote": "Autopilot is an autonomous agent that keeps moving your work 24/7.",
+      "quoteDigest": "9845823a1b10a0d95cb24c75df4c489de25c4c1fce00fe8eb271b461df9d1541"
+    },
+    {
+      "evidenceId": "ev-07",
+      "sourceId": "src-book",
+      "sourceDigest": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+      "locator": "Work IQ, proactive agents",
+      "quote": "A new listen capability will allow agents to respond when relevant events happen, such as a new message or business event, instead of requiring a person to initiate every interaction. In preview.",
+      "quoteDigest": "d6fb208850d2b4dd901c63b580662fa50e0d1ca2bc0f4865b12e2e7880dc7341"
+    },
+    {
+      "evidenceId": "ev-08",
+      "sourceId": "src-book",
+      "sourceDigest": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+      "locator": "Work IQ, enterprise controls",
+      "quote": "New governance capabilities will provide more-granular policies and human approval options to help organizations control what agents can access and what actions they can take. In preview.",
+      "quoteDigest": "56e60f20ee01dca8ba568646e91748bfaf9ec50e8de4c6b67c3f07e944c8cf91"
+    },
+    {
+      "evidenceId": "ev-09",
+      "sourceId": "src-book",
+      "sourceDigest": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+      "locator": "Copilot overview",
+      "quote": "Copilot Managed Runtime securely hosts what you build in Cowork, Code and Copilot Studio.",
+      "quoteDigest": "d7a78cf96bb3addd8b922acbca18ba56f7d228c9b84501aac162b7a5159c6445"
+    },
+    {
+      "evidenceId": "ev-10",
+      "sourceId": "src-book",
+      "sourceDigest": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+      "locator": "Agent 365 FinOps",
+      "quote": "Admins will be able to see what is driving spend; set spending policies, limits and alerts; and extend analysis through Microsoft Fabric for custom chargeback and reporting.",
+      "quoteDigest": "c033122efc91cf7ba79ba855020ea82d801141d8a90f003ad5a1d46fe89a0891"
+    },
+    {
+      "evidenceId": "ev-11",
+      "sourceId": "src-book",
+      "sourceDigest": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+      "locator": "Agent 365 Business Analytics",
+      "quote": "Agent 365 Business Analytics, now available in the Frontier program",
+      "quoteDigest": "790ba7714dbf6c586c761261784c4d7a2f315de6a4fb371be920e3df8ab5ad05"
+    },
+    {
+      "evidenceId": "ev-12",
+      "sourceId": "src-book",
+      "sourceDigest": "9ea40ae067109f299f64989fb0eeeef3f6590c7733f2b1c7167ca9cfd6db9f4e",
+      "locator": "Work IQ, more ways to act",
+      "quote": "New agent capabilities go beyond answering questions to creating and editing work content, handling longer-running tasks and executing more-complex workflows. Now generally available.",
+      "quoteDigest": "dfb8604d27396c3deffc065b6dd51e3c1e82a9079b75eb94296e3395eea32856"
+    },
+    {
+      "evidenceId": "ev-13",
+      "sourceId": "src-abn",
+      "sourceDigest": "8071ee7e09e849e5146762e1ff116b9cb70b7383b8009008d513b82147136d01",
+      "locator": "Introduction",
+      "quote": "The bank uses Azure services for platform monitoring and application lifecycle management, among other purposes. It uses Power BI for analyzing and visualizing Copilot key performance indicators.",
+      "quoteDigest": "84e1b42dac140661ac65aa83193b7c02099f41f9a6c300d0505790353c20afd4"
+    },
+    {
+      "evidenceId": "ev-14",
+      "sourceId": "src-abn",
+      "sourceDigest": "8071ee7e09e849e5146762e1ff116b9cb70b7383b8009008d513b82147136d01",
+      "locator": "Introduction",
+      "quote": "Because Copilot Studio includes out of the box the features the bank needs, ABN AMRO significantly reduced its operational and maintenance costs.",
+      "quoteDigest": "9861b7b170961e4285bcc18d5753dbf6f520bec9c0fd2b4adea05141b3556d03"
+    },
+    {
+      "evidenceId": "ev-15",
+      "sourceId": "src-support",
+      "sourceDigest": "824ad24d4d97fdae6646314e35295cd9977fea5366fc095131f33f233f6f3fe8",
+      "locator": "Executive summary",
+      "quote": "The new agent is able to resolve over three times more cases autonomously and better support technical support staff on more advanced cases.",
+      "quoteDigest": "195245c9c5f74ea5d86b4c33e91a4408236a062f8e808675dfca53d2978f06db"
+    },
+    {
+      "evidenceId": "ev-16",
+      "sourceId": "src-support",
+      "sourceDigest": "824ad24d4d97fdae6646314e35295cd9977fea5366fc095131f33f233f6f3fe8",
+      "locator": "Agent system",
+      "quote": "Customers submit support requests in the Power Platform Admin Center which triggers a case in Dynamics 365 Customer Service and handoff to a Case Management agent.",
+      "quoteDigest": "a951db64b9f90c9a7791a5f252a0a871247bc62401f61c3ede3ca919d1122cbe"
+    },
+    {
+      "evidenceId": "ev-17",
+      "sourceId": "src-keynote-video",
+      "sourceDigest": "811c5e2701141cd663ce4f2a3802abdd73decfe03747a4e6ba955680c05680ae",
+      "locator": "Video identity",
+      "quote": "Microsoft Ignite: Opening Keynote 2026",
+      "quoteDigest": "4e4dfbbb87613b7340c85598c868e40480d3a1cd2bf8137ae372238e45981c20"
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "cl-01",
+      "wording": "Progressive describes itself as a leading insurance company trusted since 1937 and says more than 43 million people trust it to insure what matters to them.",
+      "evidenceIds": [
+        "ev-01",
+        "ev-02"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-02",
+      "wording": "The Ignite keynote frames trust as observability at every layer of the stack, delivered through Agent 365 as a control plane that extends existing governance, identity, security and management systems to agents.",
+      "evidenceIds": [
+        "ev-03",
+        "ev-04"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-03",
+      "wording": "The keynote says apps built with Copilot Code can be hosted and managed securely inside the tenant, and the Book of News says Copilot Managed Runtime hosts what is built in Cowork, Code and Copilot Studio.",
+      "evidenceIds": [
+        "ev-05",
+        "ev-09"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-04",
+      "wording": "The keynote describes Autopilot as an autonomous agent that keeps moving work 24/7.",
+      "evidenceIds": [
+        "ev-06"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-05",
+      "wording": "In preview: a Work IQ listen capability lets agents respond to events such as a new message or business event instead of waiting for a person to start every interaction.",
+      "evidenceIds": [
+        "ev-07"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-06",
+      "wording": "In preview: new governance capabilities add more granular policies and human approval options that control what agents can access and what actions they can take.",
+      "evidenceIds": [
+        "ev-08"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-07",
+      "wording": "Generally available: new agent capabilities go beyond answering questions to creating and editing work content, longer-running tasks and more complex workflows.",
+      "evidenceIds": [
+        "ev-12"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-08",
+      "wording": "Agent 365 FinOps gives admins spend visibility, spending policies, limits and alerts, and Fabric-based chargeback analysis, in preview; Agent 365 Business Analytics is available in the Frontier program.",
+      "evidenceIds": [
+        "ev-10",
+        "ev-11"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-09",
+      "wording": "ABN AMRO uses Azure services for platform monitoring and application lifecycle management and Power BI to visualize Copilot key performance indicators, and reports significantly reduced operational and maintenance costs from Copilot Studio.",
+      "evidenceIds": [
+        "ev-13",
+        "ev-14"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-10",
+      "wording": "Microsoft Support reports that its Copilot Studio agent, designed with the Copilot harness, resolves over three times more cases autonomously; support requests in the Power Platform Admin Center trigger a Dynamics 365 Customer Service case handed to a Case Management agent.",
+      "evidenceIds": [
+        "ev-15",
+        "ev-16"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "cl-11",
+      "wording": "The opening keynote video is published by Microsoft as Microsoft Ignite: Opening Keynote 2026; spoken claims are cited to the official transcript, not the video metadata.",
+      "evidenceIds": [
+        "ev-17"
+      ],
+      "disposition": "supported"
+    }
+  ],
+  "knownGaps": [
+    "The cited sources contain no Microsoft statement naming an Agent Factory product or program; the Agent Factory operating model in this briefing is a proposal for Progressive, not a sourced Microsoft claim.",
+    "The cited sources do not describe Power Apps approval experiences or event-triggered workflows across Teams, Microsoft 365 Copilot and web; the listen and human-approval capabilities are in preview and their surfaces are unconfirmed.",
+    "Progressive tenant licensing, Entra identity posture, data classification, Purview policy and Agent 365 enrollment are unknown and must be confirmed by Progressive administrators.",
+    "No public source evaluates Progressive Insurance adoption of Microsoft 365 Copilot; no Progressive savings, ROI or volume figure is claimed.",
+    "The YouTube source is publisher metadata only; spoken keynote claims rely on the official transcript, and the transcript was not time-aligned to video frames.",
+    "Customer examples (ABN AMRO, Microsoft Support) are not insurers; their results are not predictions for Progressive."
+  ]
+}

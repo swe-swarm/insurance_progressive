@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "id": "am_eric",
+    "name": "Eric (stock, US)",
+    "language": "a",
+    "speed": 1.03,
+    "kind": "stock",
+    "description": "Stock Kokoro English style pack.",
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "narrationSha256": "309aaa969867eebbeb13f9bf252bbe594d2c0be0309dcf1e7864735f67d33c7a",
+  "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832",
+  "phonemesSha256": "5375aa1083b90bdc6f3c7b9cbbbb3fa3061f341b32907464716bbe9ecb1c50e3",
+  "cleanup": "off",
+  "waveformParity": "not_expected_independent_stochastic_excitation",
+  "outputs": [
+    {
+      "engine": "kokoro_onnx",
+      "audio": "kokoro_onnx.wav",
+      "metadata": "kokoro_onnx.json",
+      "sha256": "7a0bb91b0efddb7e2cfee806842f2ae2138eacaf075f207598c1e3ad0a38d5fc",
+      "durationSeconds": 60.4,
+      "rawAudio": {
+        "dc": 0.000005909014234608816,
+        "peak": 0.47068944573402405,
+        "rms": 0.053863762193786476
+      }
+    }
+  ]
+}

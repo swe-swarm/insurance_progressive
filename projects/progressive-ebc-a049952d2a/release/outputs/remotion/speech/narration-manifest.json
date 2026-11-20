@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-ebc-a049952d2a-content",
+  "contentDigest": "8dbf1cc4e409d147b914c70ddd8123b000768148bf95b5c2f549dcb6694c6317",
+  "text": "The leader decision, the governance handoff, and the scorecard that closes the loop.\n\nOne leader decision opens the pilot: name the accountable sponsor.\n\nThe sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.\n\nThe scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+  "segments": [
+    {
+      "text": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "sceneId": "title"
+    },
+    {
+      "text": "One leader decision opens the pilot: name the accountable sponsor.",
+      "sceneId": "leader"
+    },
+    {
+      "text": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "sceneId": "handoff"
+    },
+    {
+      "text": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "sceneId": "scorecard"
+    }
+  ],
+  "narrationSha256": "226ac164e7132630ce93cddb1a62c011f8580c40160d83d39f41ad6a3905c90d",
+  "language": "en",
+  "externalTransfer": false,
+  "voiceProfile": {
+    "id": "am_michael",
+    "name": "Michael",
+    "language": "a",
+    "speed": 1,
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "outputWav": "public/assets/progressive-ebc-a049952d2a-content/audio.wav",
+  "metadataPath": "audio/narration-metadata.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "expectedDurationSeconds": 100,
+  "maxDurationDriftSeconds": 0.06666666666666667,
+  "allowedEngines": [
+    "kokoro",
+    "kokoro_onnx"
+  ],
+  "modelPathContract": {
+    "kokoro": [
+      "A2SWE_KOKORO_CONFIG",
+      "A2SWE_KOKORO_WEIGHTS",
+      "KOKORO_ONNX_VOICES"
+    ],
+    "kokoro_onnx": [
+      "KOKORO_ONNX_MODEL",
+      "KOKORO_ONNX_VOICES"
+    ]
+  }
+}

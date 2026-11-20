@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "entries": [
+    {
+      "assetId": "stage-1-report",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-1-report",
+      "path": "outputs/remotion/visuals/01-stage-1-report.png",
+      "digest": "e60c9d557dcaa5c0e637998e3ef0b7b46b94491e7d9b9bec44bea8b05233b196",
+      "sourceDigest": "b7c11cfafe8cc9707ac507e1369d01e75993f8112bc51c99799ed3cacf18e987"
+    },
+    {
+      "assetId": "stage-2-assign",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-2-assign",
+      "path": "outputs/remotion/visuals/02-stage-2-assign.png",
+      "digest": "4eb5721e84522b9a8f70d4ccbcf13514efb977ce7359af9cb19230b3d9128bcb",
+      "sourceDigest": "dcc0bc0f2f250c449ede6a4e08a2cd0f93440fa99ad10c9cc6885ba823387bb3"
+    },
+    {
+      "assetId": "stage-3-evidence",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-3-evidence",
+      "path": "outputs/remotion/visuals/03-stage-3-evidence.png",
+      "digest": "d8efcc02675f7c2a5749ce0a298b830425b12e735612476b8d431bec973f2e5b",
+      "sourceDigest": "abe997120b8d5b77707e242605e7362c214a56c0bf6fb155a6a575d8e7f1dd3d"
+    },
+    {
+      "assetId": "stage-4-routes",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-4-routes",
+      "path": "outputs/remotion/visuals/04-stage-4-routes.png",
+      "digest": "0da3696991368b8f1caddf9fd9c6acfd6e8018424fc366559214c7616a112513",
+      "sourceDigest": "9cff9737f672420fed51c993f4885842b086b39df6af9c0954a8e6262edd6370"
+    },
+    {
+      "assetId": "stage-5-authorize",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-5-authorize",
+      "path": "outputs/remotion/visuals/05-stage-5-authorize.png",
+      "digest": "073aa8c1630f092967885b0bdd5a523c938b3aea9739f73cd28f83078b0f0a85",
+      "sourceDigest": "285b32f7f67fe59fb66b6ac90f4f59c1877407a4c387a64247f068ae88bd895b"
+    },
+    {
+      "assetId": "stage-6-supplement",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-6-supplement",
+      "path": "outputs/remotion/visuals/06-stage-6-supplement.png",
+      "digest": "d69892771215a33326b717ac11cfbe3144c18bbbaa2b62190ca5db9442bde461",
+      "sourceDigest": "a04ef9a55288c0f4c8ea87db7aeb2ecbf491bb6dc8cc36048636f7df054b6363"
+    },
+    {
+      "assetId": "stage-7-close",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "stage-7-close",
+      "path": "outputs/remotion/visuals/07-stage-7-close.png",
+      "digest": "49a8df9557f1222af4dd590de19173aea4c6684c01d42346d3dcf972c8b9a548",
+      "sourceDigest": "52c8412fdd444be7e2d563d8ca8dd7dd15dda9d5ebca7c8996a67ac43b7bf051"
+    }
+  ]
+}

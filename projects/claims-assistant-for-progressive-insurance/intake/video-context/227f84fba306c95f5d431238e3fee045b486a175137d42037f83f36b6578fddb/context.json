@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0.0",
+  "contextId": "227f84fba306c95f5d431238e3fee045b486a175137d42037f83f36b6578fddb",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "title": "What to do after your Guided Photo car repair estimate",
+  "createdAt": "2026-11-20T03:15:55.803Z",
+  "source": {
+    "kind": "youtube-reference",
+    "type": "video-metadata",
+    "title": "What to do after your Guided Photo car repair estimate",
+    "publisher": "Progressive Insurance",
+    "url": "https://www.youtube.com/watch?v=7LjBSAD5gZE",
+    "metadataUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7LjBSAD5gZE&format=json",
+    "embedUrl": "https://www.youtube.com/embed/7LjBSAD5gZE",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7LjBSAD5gZE/hqdefault.jpg",
+    "coverage": "Publisher metadata only. Cite a transcript for spoken claims.",
+    "metadataDigest": "sha256:45f8a506c479257c8fcf387b9e4db73bb0e2d17e1728f89b65c7bfdc56bd0969"
+  },
+  "rights": {
+    "basis": "public-reference",
+    "usage": "analysis-only",
+    "note": "Public publisher reference and available thumbnail are used for research only; no raw YouTube footage, identity/voice copying or production reuse is authorized."
+  },
+  "coverage": {
+    "status": "partial",
+    "frameCount": 0,
+    "ocrFrameCount": 0,
+    "captionCueCount": 0,
+    "notes": [
+      "Official provider metadata/embed reference. Raw YouTube footage was not downloaded or analyzed.",
+      "Only the provider thumbnail image was measured/read; no video timestamp or actor identity is inferred.",
+      "Spoken claims require actually available authorized captions or another cited source."
+    ]
+  },
+  "provenance": [
+    {
+      "engine": "Yumlog.Native.Cli",
+      "role": "Provider-thumbnail image receipt, not video analysis",
+      "sha256": "581d77568a73545dc68a4da3c41d8582d9e372260b15f01f9cd3b421a17a6591",
+      "status": "completed"
+    },
+    {
+      "engine": "Windows.Media.Ocr",
+      "role": "Classic local OCR of provider thumbnail only",
+      "sha256": "0db8e48e4f27055f7b7e45412761839b492f5b120b6245edadae61f3fe357ea1",
+      "version": "10.0.26100.9278 (WinBuild.160101.0800)",
+      "status": "completed"
+    },
+    {
+      "engine": "YouTube oEmbed",
+      "role": "SSRF-guarded public publisher metadata; not a transcript or identity verification",
+      "status": "completed"
+    }
+  ],
+  "frames": [],
+  "captions": [],
+  "observedRoleMentions": [],
+  "interpretation": {
+    "brand": "review-required",
+    "tone": "review-required",
+    "actors": "review-required",
+    "motion": "not-observed",
+    "identityAndVoiceInference": false,
+    "guidance": "Palette and pixel differences are measured only from sampled frames. Tone, brand attribution and on-screen roles/actors require cited review; a text mention does not identify a person or authorize reuse."
+  },
+  "artifacts": {
+    "manifest": "intake/video-context/227f84fba306c95f5d431238e3fee045b486a175137d42037f83f36b6578fddb/context.json",
+    "card": "intake/video-context/227f84fba306c95f5d431238e3fee045b486a175137d42037f83f36b6578fddb/card.html"
+  },
+  "thumbnail": {
+    "origin": "provider-thumbnail",
+    "path": "intake/video-context/227f84fba306c95f5d431238e3fee045b486a175137d42037f83f36b6578fddb/thumbnail.png",
+    "sha256": "9960da58d67b18bddf78dccc0a2669924c39ba5c64f8d4a54c8b97f0b1f5d97e",
+    "width": 480,
+    "height": 360,
+    "palette": [
+      {
+        "hex": "#000000",
+        "fraction": 0.22352430555555555
+      },
+      {
+        "hex": "#606060",
+        "fraction": 0.0798611111111111
+      },
+      {
+        "hex": "#808080",
+        "fraction": 0.0798611111111111
+      },
+      {
+        "hex": "#004060",
+        "fraction": 0.05946180555555555
+      },
+      {
+        "hex": "#404040",
+        "fraction": 0.036458333333333336
+      }
+    ],
+    "yumlog": {
+      "verified": true,
+      "sha256": "9960da58d67b18bddf78dccc0a2669924c39ba5c64f8d4a54c8b97f0b1f5d97e"
+    },
+    "ocr": {
+      "provider": "Windows.Media.Ocr",
+      "available": true,
+      "text": "After you estimate"
+    }
+  }
+}

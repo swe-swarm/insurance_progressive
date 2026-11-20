@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "mode": "hybrid",
+  "distribution": "internal",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationFrames": 3748,
+  "audio": "Silent picture track; mux role takes before distribution.",
+  "scenes": [
+    {
+      "sceneId": "operator06-opening",
+      "startFrame": 0,
+      "durationFrames": 332,
+      "posterPath": "scenes/operator06-opening/poster.png",
+      "clipPath": "scenes/operator06-opening/scene.mkv",
+      "metadataPath": "scenes/operator06-opening/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-opening/contact-sheet.png",
+      "dependencyDigest": "837ace933f75ca3df1e33615a8ba59b15f56f45af32153661d0f4df3e0b6c4cb",
+      "cacheHit": false,
+      "sha256": "437e35cf21154c9a231f7c45ebc2c066df685be7ac1d12814c89abdf28e17653"
+    },
+    {
+      "sceneId": "operator06-report",
+      "startFrame": 332,
+      "durationFrames": 360,
+      "posterPath": "scenes/operator06-report/poster.png",
+      "clipPath": "scenes/operator06-report/scene.mkv",
+      "metadataPath": "scenes/operator06-report/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-report/contact-sheet.png",
+      "dependencyDigest": "643cdfe80f8494ca6c3df24b02e7bf9f935816589dd3a58361964154446827af",
+      "cacheHit": false,
+      "sha256": "e3695b01cb918e542a85647aa0cff60aad2b373ede84530dad89735aa77e60cd"
+    },
+    {
+      "sceneId": "operator06-assign",
+      "startFrame": 692,
+      "durationFrames": 439,
+      "posterPath": "scenes/operator06-assign/poster.png",
+      "clipPath": "scenes/operator06-assign/scene.mkv",
+      "metadataPath": "scenes/operator06-assign/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-assign/contact-sheet.png",
+      "dependencyDigest": "f070f2bf7486c1f6973a1b0c4e2c631f94ade988656a42cdcf6702bf840940cc",
+      "cacheHit": false,
+      "sha256": "ede30d4938d73eecb0b5b8ad99c0313d7533eec9f2dd8b6c2763ab0061c37b1d"
+    },
+    {
+      "sceneId": "operator06-evidence",
+      "startFrame": 1131,
+      "durationFrames": 416,
+      "posterPath": "scenes/operator06-evidence/poster.png",
+      "clipPath": "scenes/operator06-evidence/scene.mkv",
+      "metadataPath": "scenes/operator06-evidence/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-evidence/contact-sheet.png",
+      "dependencyDigest": "a4ff3be7eae0f74aa9adbf2e0b849389ebc74274d1e9c0e5d17c01fff43f9f1a",
+      "cacheHit": false,
+      "sha256": "9777db7b690ae671d7127dc2254ddee5dd4708afd6edbc414c2ca0dd255025aa"
+    },
+    {
+      "sceneId": "operator06-route",
+      "startFrame": 1547,
+      "durationFrames": 426,
+      "posterPath": "scenes/operator06-route/poster.png",
+      "clipPath": "scenes/operator06-route/scene.mkv",
+      "metadataPath": "scenes/operator06-route/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-route/contact-sheet.png",
+      "dependencyDigest": "101b8913608988a84585be509f677dc6e54dd11c5cb948a7843e01a3a9d87803",
+      "cacheHit": false,
+      "sha256": "b3531895bc868f063f52cad52a0b2fd477869b586f051cae32d68f6fa964e24c"
+    },
+    {
+      "sceneId": "operator06-authorize",
+      "startFrame": 1973,
+      "durationFrames": 427,
+      "posterPath": "scenes/operator06-authorize/poster.png",
+      "clipPath": "scenes/operator06-authorize/scene.mkv",
+      "metadataPath": "scenes/operator06-authorize/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-authorize/contact-sheet.png",
+      "dependencyDigest": "63fbc898b1239092aa334251fb6a838dbbc0f3c6144813c8c7e47a3f19838d18",
+      "cacheHit": false,
+      "sha256": "d3bf6ea113b1bb18cba12c7f134cba58f0204b74cf7aed66c3196d518afc84e9"
+    },
+    {
+      "sceneId": "operator06-exception",
+      "startFrame": 2400,
+      "durationFrames": 431,
+      "posterPath": "scenes/operator06-exception/poster.png",
+      "clipPath": "scenes/operator06-exception/scene.mkv",
+      "metadataPath": "scenes/operator06-exception/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-exception/contact-sheet.png",
+      "dependencyDigest": "5e0421a95021296390917e474ff863c47d88383cdb1d09b6bdfce6012032e4f2",
+      "cacheHit": false,
+      "sha256": "91e70e18b669807fc2a3c6c78a6b3ced1e9af18fb0337425e01557b5d015949f"
+    },
+    {
+      "sceneId": "operator06-receipt",
+      "startFrame": 2831,
+      "durationFrames": 470,
+      "posterPath": "scenes/operator06-receipt/poster.png",
+      "clipPath": "scenes/operator06-receipt/scene.mkv",
+      "metadataPath": "scenes/operator06-receipt/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-receipt/contact-sheet.png",
+      "dependencyDigest": "8755c6b63efea3bbacfac85898c63f7cc5d6233ba78e276984803e3f5018ce40",
+      "cacheHit": false,
+      "sha256": "2b7c4f6a14fce94fe861f74c8392549f8c064578039921f932caba0a0703c5b0"
+    },
+    {
+      "sceneId": "operator06-closing",
+      "startFrame": 3301,
+      "durationFrames": 447,
+      "posterPath": "scenes/operator06-closing/poster.png",
+      "clipPath": "scenes/operator06-closing/scene.mkv",
+      "metadataPath": "scenes/operator06-closing/scene-manifest.json",
+      "contactSheetPath": "scenes/operator06-closing/contact-sheet.png",
+      "dependencyDigest": "171d656debb0d0485d0ceb2e72e77126daed206e205a6c9546a65ee598872f4a",
+      "cacheHit": false,
+      "sha256": "b84f8e5dabe11be2e479dd6f2a354c7db1041f7cbc747ae3ef698b3304777f66"
+    }
+  ],
+  "files": [
+    {
+      "path": "silent.mp4",
+      "sha256": "bb98edee0811ae46cdae4ea414625a2f55923d472296e760b7d625577430e3c3"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "cc01a2384370c04b7c134934bf652e33e6c9b0c53a949fd565b074e260ea006c"
+    },
+    {
+      "path": "source-to-scene.json",
+      "sha256": "b4a3be1a390c9bf494893490749da29e07f4787160c4ff1d66ec729936beef16"
+    }
+  ]
+}

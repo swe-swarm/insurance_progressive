@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "scenes": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-01-narration",
+      "beatId": "source-01-narration",
+      "startFrame": 0,
+      "durationFrames": 475,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "transition": "fade",
+      "label": "evidence",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-02-stage-1-report",
+      "beatId": "source-02-stage-1-report",
+      "startFrame": 475,
+      "durationFrames": 934,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-purpose",
+        "ev-report"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-purpose"
+      ],
+      "transition": "cut",
+      "label": "Stage 1 — Report the claim",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-03-stage-2-assign",
+      "beatId": "source-03-stage-2-assign",
+      "startFrame": 1409,
+      "durationFrames": 786,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-rfi"
+      ],
+      "overlayRefs": [
+        "claim-rfi"
+      ],
+      "transition": "cut",
+      "label": "Stage 2 — Assign an accountable representative",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-04-stage-3-evidence",
+      "beatId": "source-04-stage-3-evidence",
+      "startFrame": 2195,
+      "durationFrames": 963,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-photo",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-photo",
+        "claim-yt"
+      ],
+      "transition": "cut",
+      "label": "Stage 3 — Gather evidence",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-05-stage-4-routes",
+      "beatId": "source-05-stage-4-routes",
+      "startFrame": 3158,
+      "durationFrames": 860,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-pct",
+        "ev-route",
+        "ev-total"
+      ],
+      "overlayRefs": [
+        "claim-route",
+        "claim-total-loss",
+        "claim-pct"
+      ],
+      "transition": "cut",
+      "label": "Stage 4 — Inspect and discuss routes",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-06-stage-5-authorize",
+      "beatId": "source-06-stage-5-authorize",
+      "startFrame": 4018,
+      "durationFrames": 874,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-schedule"
+      ],
+      "overlayRefs": [
+        "claim-approvals",
+        "claim-schedule"
+      ],
+      "transition": "cut",
+      "label": "Stage 5 — Authorize a specific packet version",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-07-stage-6-supplement",
+      "beatId": "source-07-stage-6-supplement",
+      "startFrame": 4892,
+      "durationFrames": 845,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-multi",
+        "ev-supp"
+      ],
+      "overlayRefs": [
+        "claim-supplement",
+        "claim-multistage"
+      ],
+      "transition": "cut",
+      "label": "Stage 6 — Pause and review the supplement",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "sceneId": "classic-source-08-stage-7-close",
+      "beatId": "source-08-stage-7-close",
+      "startFrame": 5737,
+      "durationFrames": 863,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ],
+      "overlayRefs": [
+        "claim-brand"
+      ],
+      "transition": "cut",
+      "label": "Stage 7 — Close with receipts and pilot measures",
+      "disclosure": null
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-setup",
+      "beatId": "story-setup",
+      "startFrame": 0,
+      "durationFrames": 405,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "transition": "fade",
+      "label": "setup",
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-friction",
+      "beatId": "story-friction",
+      "startFrame": 405,
+      "durationFrames": 270,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "think",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "think",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [],
+      "overlayRefs": [],
+      "transition": "cut",
+      "label": "friction",
+      "disclosure": "Fictional dialogue used to frame the decision."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-01-stage-1-report",
+      "beatId": "story-01-stage-1-report",
+      "startFrame": 675,
+      "durationFrames": 749,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-purpose",
+        "ev-report"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-purpose"
+      ],
+      "transition": "cut",
+      "label": "Stage 1 — Report the claim",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-02-stage-2-assign",
+      "beatId": "story-02-stage-2-assign",
+      "startFrame": 1424,
+      "durationFrames": 600,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-rfi"
+      ],
+      "overlayRefs": [
+        "claim-rfi"
+      ],
+      "transition": "cut",
+      "label": "Stage 2 — Assign an accountable representative",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-03-stage-3-evidence",
+      "beatId": "story-03-stage-3-evidence",
+      "startFrame": 2024,
+      "durationFrames": 899,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-photo",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-photo",
+        "claim-yt"
+      ],
+      "transition": "cut",
+      "label": "Stage 3 — Gather evidence",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-04-stage-4-routes",
+      "beatId": "story-04-stage-4-routes",
+      "startFrame": 2923,
+      "durationFrames": 1124,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-pct",
+        "ev-route",
+        "ev-total"
+      ],
+      "overlayRefs": [
+        "claim-route",
+        "claim-total-loss",
+        "claim-pct"
+      ],
+      "transition": "cut",
+      "label": "Stage 4 — Inspect and discuss routes",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-05-stage-5-authorize",
+      "beatId": "story-05-stage-5-authorize",
+      "startFrame": 4047,
+      "durationFrames": 749,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-schedule"
+      ],
+      "overlayRefs": [
+        "claim-approvals",
+        "claim-schedule"
+      ],
+      "transition": "cut",
+      "label": "Stage 5 — Authorize a specific packet version",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-06-stage-6-supplement",
+      "beatId": "story-06-stage-6-supplement",
+      "startFrame": 4796,
+      "durationFrames": 899,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-multi",
+        "ev-supp"
+      ],
+      "overlayRefs": [
+        "claim-supplement",
+        "claim-multistage"
+      ],
+      "transition": "cut",
+      "label": "Stage 6 — Pause and review the supplement",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-07-stage-7-close",
+      "beatId": "story-07-stage-7-close",
+      "startFrame": 5695,
+      "durationFrames": 480,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ],
+      "overlayRefs": [
+        "claim-brand"
+      ],
+      "transition": "cut",
+      "label": "Stage 7 — Close with receipts and pilot measures",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "sceneId": "character-story-outcome",
+      "beatId": "story-outcome",
+      "startFrame": 6175,
+      "durationFrames": 425,
+      "shotType": "character",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "transition": "cut",
+      "label": "outcome",
+      "disclosure": "Proposed decision, not a claim of achieved results."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "beatId": "hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 532,
+      "shotType": "hybrid",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "transition": "fade",
+      "label": "setup",
+      "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result."
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-01-claim-report",
+      "beatId": "hybrid-card-01-claim-report",
+      "startFrame": 532,
+      "durationFrames": 514,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-report"
+      ],
+      "overlayRefs": [
+        "claim-report"
+      ],
+      "transition": "cut",
+      "label": "Stage 1 — Report the claim",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-02-claim-route",
+      "beatId": "hybrid-card-02-claim-route",
+      "startFrame": 1046,
+      "durationFrames": 408,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-route"
+      ],
+      "overlayRefs": [
+        "claim-route"
+      ],
+      "transition": "cut",
+      "label": "Stage 4 — Inspect and discuss routes",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-03-claim-schedule",
+      "beatId": "hybrid-card-03-claim-schedule",
+      "startFrame": 1454,
+      "durationFrames": 284,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-schedule"
+      ],
+      "overlayRefs": [
+        "claim-schedule"
+      ],
+      "transition": "cut",
+      "label": "Stage 5 — Authorize a specific packet version",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-04-claim-photo",
+      "beatId": "hybrid-card-04-claim-photo",
+      "startFrame": 1738,
+      "durationFrames": 461,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-photo"
+      ],
+      "overlayRefs": [
+        "claim-photo"
+      ],
+      "transition": "cut",
+      "label": "Stage 3 — Gather evidence",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-05-claim-supplement",
+      "beatId": "hybrid-card-05-claim-supplement",
+      "startFrame": 2199,
+      "durationFrames": 496,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-supp"
+      ],
+      "overlayRefs": [
+        "claim-supplement"
+      ],
+      "transition": "cut",
+      "label": "Stage 6 — Pause and review the supplement",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-06-claim-total-loss",
+      "beatId": "hybrid-card-06-claim-total-loss",
+      "startFrame": 2695,
+      "durationFrames": 425,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-total"
+      ],
+      "overlayRefs": [
+        "claim-total-loss"
+      ],
+      "transition": "cut",
+      "label": "Stage 4 — Inspect and discuss routes",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-07-claim-pct",
+      "beatId": "hybrid-card-07-claim-pct",
+      "startFrame": 3120,
+      "durationFrames": 390,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-pct"
+      ],
+      "overlayRefs": [
+        "claim-pct"
+      ],
+      "transition": "cut",
+      "label": "Stage 4 — Inspect and discuss routes",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-08-claim-yt",
+      "beatId": "hybrid-card-08-claim-yt",
+      "startFrame": 3510,
+      "durationFrames": 478,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-yt"
+      ],
+      "transition": "cut",
+      "label": "Stage 3 — Gather evidence",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-09-claim-rfi",
+      "beatId": "hybrid-card-09-claim-rfi",
+      "startFrame": 3988,
+      "durationFrames": 532,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-rfi"
+      ],
+      "overlayRefs": [
+        "claim-rfi"
+      ],
+      "transition": "cut",
+      "label": "Stage 2 — Assign an accountable representative",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-10-claim-approvals",
+      "beatId": "hybrid-card-10-claim-approvals",
+      "startFrame": 4520,
+      "durationFrames": 478,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr"
+      ],
+      "overlayRefs": [
+        "claim-approvals"
+      ],
+      "transition": "cut",
+      "label": "Stage 5 — Authorize a specific packet version",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-11-claim-multistage",
+      "beatId": "hybrid-card-11-claim-multistage",
+      "startFrame": 4998,
+      "durationFrames": 425,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-multi"
+      ],
+      "overlayRefs": [
+        "claim-multistage"
+      ],
+      "transition": "cut",
+      "label": "Stage 6 — Pause and review the supplement",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-12-claim-brand",
+      "beatId": "hybrid-card-12-claim-brand",
+      "startFrame": 5423,
+      "durationFrames": 408,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ],
+      "overlayRefs": [
+        "claim-brand"
+      ],
+      "transition": "cut",
+      "label": "Stage 7 — Close with receipts and pilot measures",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-card-13-claim-purpose",
+      "beatId": "hybrid-card-13-claim-purpose",
+      "startFrame": 5831,
+      "durationFrames": 248,
+      "shotType": "evidence",
+      "characterStates": [],
+      "props": [],
+      "backgroundRef": "classic-evidence-card",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-purpose"
+      ],
+      "overlayRefs": [
+        "claim-purpose"
+      ],
+      "transition": "cut",
+      "label": "Stage 1 — Report the claim",
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "beatId": "hybrid-cast-payoff",
+      "startFrame": 6079,
+      "durationFrames": 521,
+      "shotType": "hybrid",
+      "characterStates": [
+        {
+          "characterId": "rae",
+          "pose": "listen",
+          "expression": "neutral",
+          "wardrobeLabel": "Driver"
+        },
+        {
+          "characterId": "quinn",
+          "pose": "present",
+          "expression": "neutral",
+          "wardrobeLabel": "Claims adjuster"
+        }
+      ],
+      "props": [],
+      "backgroundRef": "original-office",
+      "demoClipRef": null,
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ],
+      "overlayRefs": [
+        "claim-report",
+        "claim-route",
+        "claim-schedule",
+        "claim-photo",
+        "claim-supplement",
+        "claim-total-loss",
+        "claim-pct",
+        "claim-yt",
+        "claim-rfi",
+        "claim-approvals",
+        "claim-multistage",
+        "claim-brand",
+        "claim-purpose"
+      ],
+      "transition": "cut",
+      "label": "outcome",
+      "disclosure": "Original fictional payoff and audience questions; no additional factual claims."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "checkedAt": "2026-11-20T03:24:11.282Z",
+  "pptx": {
+    "renderer": "Microsoft PowerPoint",
+    "version": "16.0",
+    "slides": 6,
+    "overflow": [],
+    "sha256": "63f5db32600ffba2dcb7f37d0edcf9e286b56042b133a3275f24176d51881887",
+    "preview": "qc/native-office/slides-contact.jpg"
+  },
+  "docx": {
+    "renderer": "Microsoft Word",
+    "version": "16.0",
+    "pages": 6,
+    "sha256": "c7e33e4b0ead6cd0120d6d4c386135f9466b569efe092b5f2cac8becf2838928",
+    "pdf": "qc/native-office/document-native.pdf",
+    "preview": "qc/native-office/word-contact.jpg"
+  },
+  "corePdf": {
+    "pages": 5,
+    "preview": "qc/native-office/core-contact.jpg"
+  }
+}

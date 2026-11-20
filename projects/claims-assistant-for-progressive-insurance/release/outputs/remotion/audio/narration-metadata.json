@@ -1,0 +1,221 @@
+{
+  "audioCleanup": {
+    "actions": [
+      "speech_dc_highpass",
+      "speech_boundary_fade"
+    ],
+    "after": {
+      "dcOffset": 9.25206417555502e-13,
+      "highFrequencyRatio8k": 0.0035050211292086634,
+      "rmsDbfs": -27.85297942505325,
+      "spectralFlatness": 4.4314783604219567e-07
+    },
+    "before": {
+      "dcOffset": 1.3339443285076413e-05,
+      "highFrequencyRatio8k": 0.0035045256962526286,
+      "rmsDbfs": -27.852329747737407,
+      "spectralFlatness": 4.2947954601737233e-07
+    },
+    "mode": "auto",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "auto"
+    }
+  },
+  "audioFile": "public/assets/claims-assistant-for-progressive-insurance-demo-a17/audio.wav",
+  "audioSha256": "c2273c211bd9fd13048fad4d84afa302f8892bc605eff743b441075909da8780",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "auto"
+  },
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "durationSeconds": 209.375,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 8.63,
+    "inputLufs": -24.41,
+    "limitedSampleRatio": 0.02888,
+    "maxLimiterReductionDb": 6.18,
+    "outputLufs": -16.03,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16.0,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "f52aaeb3e3daf45754eeb5153e39f5f4343fe94708bacc77de42ea01859dc9f8",
+  "producer": "scripts/synthesize-audio.py",
+  "producerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 1.3339444665596974e-05,
+    "peak": 0.6290510296821594,
+    "rms": 0.04049612206215577
+  },
+  "requestedDurationSeconds": 220.0,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 16.9,
+      "index": 0,
+      "sceneId": "title",
+      "startSeconds": 0.25,
+      "text": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made."
+    },
+    {
+      "endSeconds": 45.325,
+      "index": 1,
+      "sceneId": "stage-1-report",
+      "startSeconds": 17.45,
+      "text": "Meet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI."
+    },
+    {
+      "endSeconds": 70.6,
+      "index": 2,
+      "sceneId": "stage-2-assign",
+      "startSeconds": 45.875,
+      "text": "Next, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment."
+    },
+    {
+      "endSeconds": 96.875,
+      "index": 3,
+      "sceneId": "stage-3-evidence",
+      "startSeconds": 71.15,
+      "text": "Maya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech."
+    },
+    {
+      "endSeconds": 123.85,
+      "index": 4,
+      "sceneId": "stage-4-routes",
+      "startSeconds": 97.425,
+      "text": "Jordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path."
+    },
+    {
+      "endSeconds": 153.55,
+      "index": 5,
+      "sceneId": "stage-5-authorize",
+      "startSeconds": 124.4,
+      "text": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs."
+    },
+    {
+      "endSeconds": 179.625,
+      "index": 6,
+      "sceneId": "stage-6-supplement",
+      "startSeconds": 154.1,
+      "text": "During repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan."
+    },
+    {
+      "endSeconds": 208.875,
+      "index": 7,
+      "sceneId": "stage-7-close",
+      "startSeconds": 180.175,
+      "text": "We close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "\u0250 f\u02c8\u026ak\u0283\u1d4an\u0259l \u02c8\u0254TO kl\u02c8Am, d\u02c8\u025bmO \u02c8A s\u02cc\u025bv\u0259nt\u02c8in, f\u02c8\u0251lOz s\u02c8\u025bv\u0259n st\u02c8A\u02a4\u1d7bz w\u026a\u00f0 \u0250 hj\u02c8um\u0259n\u02ccOnd d\u0259s\u02c8\u026a\u0292\u1d4an \u00e6t \u02c8i\u02a7 st\u02c8\u025bp. v\u02c8\u025c\u0279\u0292\u0259nd \u0259p\u0279\u02c8uv\u1d4al, \u0279\u0259s\u02c8its \u00e6nd p\u0279\u0259p\u02c8Ozd p\u02c8Il\u0259t m\u02c8\u025b\u0292\u0259\u0279z \u0251\u0279 \u0283\u02c8On; n\u02c8O s\u02c8Av\u026a\u014bz, p\u0279\u02c8Iv\u0259tt\u02cc\u025bn\u0259nt \u0254\u0279 d\u0259pl\u02c8Ym\u0259nt kl\u02c8Am \u026az m\u02ccAd."
+      ],
+      [
+        "m\u02c8it d\u02c8\u025bmO \u02c8A s\u02cc\u025bv\u0259nt\u02c8in, \u0250 f\u02c8\u026ak\u0283\u1d4an\u0259l \u02c8\u0254TO kl\u02c8Am. m\u02c8I\u0259 \u0279\u0259p\u02c8\u0254\u0279ts \u026at. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av d\u02c8\u0251kj\u0259m\u0259nts \u00f0\u00e6t k\u02c8\u028cst\u0259m\u0259\u0279z k\u00e6n f\u02c8Il \u02cc\u0251nl\u02c8In, \u026an \u00f0\u0259 m\u02c8Ob\u1d4al \u02c8\u00e6p \u0254\u0279 bI f\u02c8On. \u02ccW\u0259\u0279 d\u02cc\u025bm\u0259nst\u0279\u02c8A\u0283\u0259n st\u02c8\u0251\u0279ts \u00f0\u02c8\u025b\u0279. \u00f0i \u0259s\u02c8\u026ast\u1d4ant \u02c8Op\u1d4anz \u0250 k\u02c8As \u0279\u02c8\u025bk\u0259\u0279d \u00e6nd \u0250 \u02a7\u02c8\u025bkl\u02cc\u026ast, \u00e6nd \u026at st\u02c8Ats w\u02c8\u028cn \u0279\u02c8ul \u02cc\u028cp f\u0279\u02c8\u028cnt: \u026at \u02c8\u0254\u0279\u0261\u0259n\u02ccIz\u1d7bz \u02c8\u025bv\u0259d\u1d4ans \u00e6nd w\u02c8\u025c\u0279k, w\u02ccIl kw\u02c8\u0251l\u0259f\u02ccId p\u02c8ip\u1d4al \u02c8On d\u0259s\u02c8\u026a\u0292\u1d4anz. \u00f0\u02cc\u026as w\u02c8\u025c\u0279ksp\u02ccAs \u026az \u0259\u0279\u02c8\u026a\u02a4\u0259n\u1d4al, s\u026an\u03b8\u02c8\u025bT\u026ak \u00e6nd n\u02cc\u0251t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av p\u0279\u02c8\u0251d\u02cc\u028ckt j\u02ccu\u02c8I."
+      ],
+      [
+        "n\u02c8\u025bkst, \u00f0\u0259 k\u02c8As n\u02c8idz \u0250 n\u02c8Amd \u02c8On\u0259\u0279. \u02a4\u02c8\u0254\u0279d\u1d4an, \u0250 f\u02c8\u026ak\u0283\u1d4an\u0259l kl\u02c8Amz \u0279\u02cc\u025bp\u0279\u0259z\u02c8\u025bnt\u0259T\u026av, \u026az \u0259s\u02c8Ind \u00e6nd \u0259ks\u02c8\u025bpts. \u00f0i \u0259s\u02c8\u026ast\u1d4ant k\u00e6n \u02c8\u00e6sk hj\u02c8um\u0259nz f\u0254\u0279 m\u02c8\u026as\u026a\u014b \u02cc\u026anf\u0259\u0279m\u02c8A\u0283\u0259n bI p\u02c8\u0254z\u026a\u014b \u0250 fl\u02c8O. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u02c8\u0251kj\u0259m\u02cc\u025bnts \u0250 \u0279\u0259kw\u02cc\u025bst\u02cc\u026anf\u0259\u0279m\u02c8A\u0283\u0259n \u02c8\u00e6k\u0283\u0259n \u00f0\u00e6t k\u0259l\u02c8\u025bkts \u02c8\u026anp\u02cc\u028at f\u0279\u028cm d\u02c8\u025bz\u026a\u0261n\u02ccAT\u1d7bd \u0279\u0259vj\u02c8u\u0259\u0279z b\u0259f\u02c8\u0254\u0279 \u00f0\u0259 fl\u02c8O k\u0259nt\u02c8\u026anjuz. h\u02c8\u026a\u0279 \u00f0\u02c8\u00e6t \u026az \u0250 p\u0279\u0259p\u02c8Ozd p\u02c8\u00e6T\u0259\u0279n, n\u02cc\u0251t \u0250 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av d\u0259pl\u02c8Ym\u0259nt."
+      ],
+      [
+        "m\u02c8I\u0259 \u0283\u02c8\u025b\u0279z f\u02c8OTOz. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av d\u0259sk\u0279\u02c8Ibz \u0261\u02c8Id\u1d7bd f\u02c8OTO \u00e6z \u0250 kw\u02c8\u026ak w\u02c8A t\u028a \u02c8\u028cpl\u02ccOd f\u02c8OTOz \u00e6nd v\u02c8\u026adiOz \u028cv d\u02c8\u00e6m\u026a\u02a4 t\u028a \u026ats \u02c8\u00e6p f\u0254\u0279 \u00f0\u0259 \u0279\u02cc\u025bp\u0279\u0259z\u02c8\u025bnt\u0259T\u026av. \u00f0i \u0259s\u02c8\u026ast\u1d4ant l\u02c8\u026asts w\u02cc\u028ct \u0259\u0279\u02c8Ivd \u00e6nd w\u02cc\u028ct \u026az m\u02c8\u026as\u026a\u014b, \u00f0\u02c8\u025bn \u02c8\u00e6sks m\u02c8I\u0259 f\u0254\u0279 \u026at. \u02cc\u026at d\u02c8\u028cz n\u02cc\u0251t \u02a4\u02c8\u028c\u02a4 d\u02c8\u00e6m\u026a\u02a4. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u02c8\u0254lsO p\u02c8\u028cbl\u026a\u0283\u1d7bz \u0250 v\u02c8\u026adiO \u0259b\u02c8Wt n\u02c8\u025bkst st\u02c8\u025bps \u02c8\u00e6ft\u0259\u0279 \u0250n \u02c8\u025bst\u0259m\u0259t; wi \u0279\u0259vj\u02c8ud \u02c8Onli \u026ats p\u02c8\u028cbl\u026ak t\u02c8IT\u1d4al, n\u02cc\u0251t \u026ats f\u02c8\u028aT\u026a\u02a4 \u0254\u0279 sp\u02c8i\u02a7."
+      ],
+      [
+        "\u02a4\u02c8\u0254\u0279d\u1d4an \u026ansp\u02c8\u025bkts \u00e6nd t\u02c8\u0254ks \u03b8\u0279u \u0279\u02c8uts. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av d\u02c8\u0251kj\u0259m\u0259nts \u00f0\u00e6t \u0250 \u0279\u02cc\u025bp\u0279\u0259z\u02c8\u025bnt\u0259T\u026av \u02c8\u00e6sks w\u02c8\u025b\u00f0\u0259\u0279 \u00f0\u0259 k\u02c8\u028cst\u0259m\u0259\u0279 w\u02c8\u0251nts \u0279\u0259p\u02c8\u025b\u0279z k\u0259mpl\u02c8iT\u1d7bd \u0254\u0279 p\u02c8Am\u1d4ant. t\u02c8OT\u1d4al l\u02c8\u0254s \u026az h\u02c8\u00e6nd\u0259ld s\u02c8\u025bp\u0259\u0279\u0259tli, \u02a4\u02c8\u025bn\u0259\u0279\u0259li w\u02cc\u025bn \u0279\u0259p\u02c8\u025b\u0279 k\u02c8\u0254st \u026aks\u02c8idz \u00f0\u0259 v\u02c8i\u0259k\u1d4al v\u02c8\u00e6lju. s\u02cc\u028cm st\u02c8Ats j\u02c8uz \u0250 p\u0259\u0279s\u02c8\u025bnt\u026a\u02a4 \u03b8\u0279\u02c8\u025b\u0283h\u02ccOld, s\u02ccO wi \u0259pl\u02c8I n\u02c8\u028cn. p\u02c8Am\u1d4ant \u00e6nd t\u02c8OT\u1d4al l\u02c8\u0254s \u0251\u0279 \u0254lt\u02c8\u025c\u0279n\u0259T\u026av d\u0259sk\u02c8\u028c\u0283\u0259nz. \u026an \u00f0\u026as st\u02c8\u0254\u0279i, m\u02c8I\u0259 f\u02c8\u0251lOz \u00f0\u0259 \u0279\u0259p\u02c8\u025b\u0279 p\u02c8\u00e6\u03b8."
+      ],
+      [
+        "\u02a4\u02c8\u0254\u0279d\u1d4an \u02c8\u0254\u03b8\u0259\u0279\u02ccIz\u1d7bz \u0279\u0259p\u02c8\u025b\u0279 p\u02c8\u00e6k\u0259t v\u02c8\u025c\u0279\u0292\u0259n w\u02c8\u028cn, \u0250 s\u026an\u03b8\u02c8\u025bT\u026ak \u02c8\u025bst\u0259m\u0259t \u028cv f\u02c8\u0254\u0279 \u03b8\u02c8Wz\u1d4and t\u02c8u h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279z. \u00f0i \u0259p\u0279\u02c8uv\u1d4al n\u02c8Amz \u00f0\u02c8\u00e6t v\u02c8\u025c\u0279\u0292\u0259n. \u0250 d\u02c8upl\u0259k\u0259t k\u0259m\u02c8\u00e6nd \u0279\u0259t\u02c8\u025c\u0279nz \u00f0i \u0259\u0279\u02c8\u026a\u02a4\u0259n\u1d4al \u0279\u0259s\u02c8it, \u00e6nd \u0250 d\u1d7bn\u02c8Id p\u0259\u0279m\u02c8\u026a\u0283\u0259n \u0254\u0279 \u02cc\u028cn\u0259v\u02c8Al\u0259b\u1d4al \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02a7\u02c8An\u02a4\u1d7bz n\u02c8\u028c\u03b8\u026a\u014b. p\u02c8W\u0259\u0279 \u02c8\u0254T\u0259m\u02ccAt d\u02c8\u0251kj\u0259m\u0259nts hj\u02c8um\u0259n \u0259p\u0279\u02c8uv\u1d4alz \u03b8\u0279u \u0250 st\u02c8\u0251\u0279t\u00e6ndw\u02c8At \u0259p\u0279\u02c8uv\u1d4al \u02c8\u00e6k\u0283\u0259n, \u0283\u02c8On h\u02c8\u026a\u0279 \u00e6z \u0250 p\u0279\u0259p\u02c8Ozd p\u02c8\u00e6T\u0259\u0279n. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av s\u02c8\u025bz \u026ats \u0279\u02cc\u025bp\u0279\u0259z\u02c8\u025bnt\u0259T\u026av sk\u02c8\u025b\u02a4\u02cculz \u00f0\u0259 \u0279\u0259p\u02c8\u025b\u0279z."
+      ],
+      [
+        "d\u02c8\u028a\u0279\u026a\u014b \u0279\u0259p\u02c8\u025b\u0279, \u02c8\u025bkst\u0279\u0259 d\u02c8\u00e6m\u026a\u02a4 \u0259p\u02c8\u026a\u0279z. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av s\u02c8\u025bz \u00f0\u026as \u026az s\u02c8\u028cmt\u02ccImz f\u02c8Wnd \u00e6nd \u00f0i \u02c8\u025bst\u0259m\u0259t \u026az \u02c8\u028cpd\u02ccAT\u1d7bd. \u0250 n\u02c8In h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279 s\u02c8\u028cpl\u0259m\u0259nt k\u0279i\u02c8Ats v\u02c8\u025c\u0279\u0292\u0259n t\u02c8u \u00e6t f\u02c8\u026afti w\u02c8\u028cn h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279z. \u00f0\u0259 v\u02c8\u025c\u0279\u0292\u0259n w\u02c8\u028cn \u0259p\u0279\u02c8uv\u1d4al d\u02c8\u028cz n\u02cc\u0251t k\u02c8\u025b\u0279i \u02c8Ov\u0259\u0279, s\u02ccO \u00f0\u0259 w\u02c8\u025c\u0279k p\u02c8\u0254z\u1d7bz. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u02c8\u0251kj\u0259m\u0259nts m\u02cc\u028cltist\u02c8A\u02a4 \u00e6nd \u02c8A\u02ccI \u0259p\u0279\u02c8uv\u1d4alz \u00e6z \u0250 p\u0279\u02c8ivj\u02ccu, s\u02ccO \u00f0i \u026amp\u02c8\u0254\u0279t\u1d4ant d\u0259s\u02c8\u026a\u0292\u1d4an st\u02c8Az w\u026a\u00f0 \u02a4\u02c8\u0254\u0279d\u1d4an."
+      ],
+      [
+        "w\u02cci kl\u02c8Oz w\u026a\u00f0 \u0279\u0259s\u02c8its f\u0254\u0279 \u02c8\u025bv\u0259\u0279i \u02c8\u00e6k\u0283\u0259n. p\u0279\u0259p\u02c8Ozd p\u02c8Il\u0259t m\u02c8\u025b\u0292\u0259\u0279z \u0251\u0279 k\u0259mpl\u02c8iT\u1d7bd \u0279\u0259kw\u02c8\u025bsts, m\u02cc\u026as\u026a\u014b\u02cc\u026anf\u0259\u0279m\u02c8A\u0283\u0259n \u0279iw\u02c8\u025c\u0279k, \u0259p\u0279\u02c8uv\u1d4al l\u02c8At\u1d4ansi, \u026aks\u02c8\u025bp\u0283\u0259n \u0279\u0259k\u02c8\u028cv\u0259\u0279i \u00e6nd f\u02c8\u028al k\u02c8\u0254st p\u025c\u0279 k\u0259mpl\u02c8iT\u1d7bd k\u02c8As. b\u02c8Asl\u02ccInz \u00e6nd t\u02c8\u0251\u0279\u0261\u0259ts \u0251\u0279 st\u02c8\u026al t\u0259 bi \u0259\u0261\u0279\u02c8id, \u00e6nd \u00f0\u025b\u0279 \u026az n\u02c8O s\u02c8Av\u026a\u014bz f\u02c8\u0254\u0279k\u02cc\u00e6st. st\u02c8Il f\u02c8\u0251lOz p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av p\u02c8\u028cbl\u026ak b\u0279\u02c8\u00e6nd \u0261\u02c8Id\u0259ns. d\u0259s\u02c8\u026a\u0292\u1d4an f\u0254\u0279 \u02c8On\u0259\u0279z: n\u02c8Am \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279\u026a\u014b \u00e6nd \u0259dm\u02cc\u026an\u0259st\u0279\u02c8A\u0283\u0259n \u02c8On\u0259\u0279z \u00e6nd \u0259\u0261\u0279\u02c8i w\u02c8\u028cn v\u02cc\u00e6l\u026ad\u02c8A\u0283\u0259n \u0261\u02c8At."
+      ]
+    ],
+    "phonemesSha256": "0f31ca845357a12bf2f2e6ce8ae071ca2d84f31856f45c387fcdcf1a1a9c1707",
+    "phonemizer": "misaki",
+    "profileId": "am_michael",
+    "recipe": [
+      {
+        "voiceId": "am_michael",
+        "weight": 1.0
+      }
+    ],
+    "speed": 1,
+    "spokenSegments": [
+      "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.",
+      "Meet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI.",
+      "Next, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment.",
+      "Maya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.",
+      "Jordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path.",
+      "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs.",
+      "During repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.",
+      "We close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate."
+    ],
+    "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_michael",
+    "kind": "stock",
+    "language": "a",
+    "name": "Michael (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 1
+  }
+}

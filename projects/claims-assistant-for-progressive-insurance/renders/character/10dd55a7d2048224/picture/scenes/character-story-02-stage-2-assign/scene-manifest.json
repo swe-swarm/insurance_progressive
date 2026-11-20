@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "99648d839d7fecf52e8134d986de7f0d154ee28e308290435eb3b4c398d279bf",
+  "sceneId": "character-story-02-stage-2-assign",
+  "startFrame": 0,
+  "durationFrames": 428,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-rfi"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Driver"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Claims adjuster"
+    }
+  ],
+  "mouthTiming": "Explicit utterance-relative mouth cues, source hashes e17f81b76eccbcb80e7df8e01344574e4e9877fe00443b75a8fdbcc2091213d8; no additional phoneme-alignment claim.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "2207e9f49f27af4f0bd529aaf609911f798276d5d33ce2f952d069dec8848c25"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "3902082e4ede45f27a0c82b1febf177941240399048def1574f0a548f100d5c9"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "37581a929e733e9c4e7fa4034494029702aab92c309623621e520a051a94196c"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "1e20fca7016a4f7e3ba283ee3438fffb01b875d76380581f2025a6a0a1942b33"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "b3d8a7a14908f122f169a56c31f73f5b52fef5cd0dc3859b43f1ba0e29081b28"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "791bc8fc7a64f04e2b5fa10d82eb70445a791e3ee6aa64cbfa2bb7e155917102"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "288dd495bebf3af089f4be67b193e2618bbd3fac25701618ed0aab50490f475d"
+    }
+  ]
+}

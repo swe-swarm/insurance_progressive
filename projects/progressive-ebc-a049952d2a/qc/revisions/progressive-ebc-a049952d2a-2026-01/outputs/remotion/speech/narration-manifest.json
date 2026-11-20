@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-ebc-a049952d2a-content",
+  "contentDigest": "12cdd442f157106f98d9d0998c890e4af10104de66d5710ffe188875ecb5cbf3",
+  "text": "The decision is whether to approve a small, governed Microsoft Copilot pilot. Progressive's stated purpose is helping customers make progress, and Microsoft's published responsible AI principles give a clear test for adoption: reliable, secure, and accountable.\n\nThe recommendation is yes, with named owners and clear stop or scale criteria.\n\nProgressive has operated since 1937 by doing things differently. Adopting AI deliberately, rather than letting it spread informally, fits that record and keeps leadership in control of the pace.\n\nMicrosoft's published principles give three practical tests. AI systems should perform reliably and safely. They should be secure and respect privacy. And people should be accountable for them.\n\nThe main risk is data handling. Microsoft documents that memory in Microsoft 365 Copilot retains information about users across conversations, and describes a privacy and security review for it. The pilot should therefore confirm what is retained before any sensitive data is in scope.\n\nProposed pilot: one business team, a fixed time window, and non-sensitive work first. Each use case has a named owner, and human review stays in place for every output that reaches a customer.\n\nBefore launch, leadership should set targets for time saved, review pass rate, and incidents, and agree the stop rule. Next actions: name the sponsor, choose the pilot team, and confirm data scope. Targets are for Progressive to set; none are claimed here.",
+  "segments": [
+    {
+      "text": "The decision is whether to approve a small, governed Microsoft Copilot pilot. Progressive's stated purpose is helping customers make progress, and Microsoft's published responsible AI principles give a clear test for adoption: reliable, secure, and accountable.",
+      "sceneId": "title"
+    },
+    {
+      "text": "The recommendation is yes, with named owners and clear stop or scale criteria."
+    },
+    {
+      "text": "Progressive has operated since 1937 by doing things differently. Adopting AI deliberately, rather than letting it spread informally, fits that record and keeps leadership in control of the pace.",
+      "sceneId": "why-now"
+    },
+    {
+      "text": "Microsoft's published principles give three practical tests. AI systems should perform reliably and safely. They should be secure and respect privacy. And people should be accountable for them.",
+      "sceneId": "guardrails"
+    },
+    {
+      "text": "The main risk is data handling. Microsoft documents that memory in Microsoft 365 Copilot retains information about users across conversations, and describes a privacy and security review for it. The pilot should therefore confirm what is retained before any sensitive data is in scope.",
+      "sceneId": "risk"
+    },
+    {
+      "text": "Proposed pilot: one business team, a fixed time window, and non-sensitive work first. Each use case has a named owner, and human review stays in place for every output that reaches a customer.",
+      "sceneId": "pilot"
+    },
+    {
+      "text": "Before launch, leadership should set targets for time saved, review pass rate, and incidents, and agree the stop rule. Next actions: name the sponsor, choose the pilot team, and confirm data scope. Targets are for Progressive to set; none are claimed here.",
+      "sceneId": "outcomes"
+    }
+  ],
+  "narrationSha256": "630271fdb210a4527783fb3e3f76bb9df4f01a5d1d952ffa3e0341aca20de78c",
+  "language": "en",
+  "externalTransfer": false,
+  "voiceProfile": {
+    "id": "am_michael",
+    "name": "Michael",
+    "language": "a",
+    "speed": 1,
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "outputWav": "public/assets/progressive-ebc-a049952d2a-content/audio.wav",
+  "metadataPath": "audio/narration-metadata.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "expectedDurationSeconds": 100,
+  "maxDurationDriftSeconds": 0.06666666666666667,
+  "allowedEngines": [
+    "kokoro",
+    "kokoro_onnx"
+  ],
+  "modelPathContract": {
+    "kokoro": [
+      "A2SWE_KOKORO_CONFIG",
+      "A2SWE_KOKORO_WEIGHTS",
+      "KOKORO_ONNX_VOICES"
+    ],
+    "kokoro_onnx": [
+      "KOKORO_ONNX_MODEL",
+      "KOKORO_ONNX_VOICES"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "364995b189e81cc96ac00befef05a74a5f4ae563e177a6b54393aeb5e9d236e6",
+  "audio": {
+    "required": true,
+    "path": "public/assets/progressive-transform-03-investment-committee/audio.wav",
+    "metadataPath": "audio/narration-metadata.json",
+    "narrationManifestPath": "speech/narration-manifest.json",
+    "narrationSha256": "8645f7403cfc03bd52dc0a7a05947fc28f2dcec53209772495638ed762543f43",
+    "expectedDurationSeconds": 286.2,
+    "maxDurationDriftSeconds": 0.06666666666666667,
+    "sampleRate": 48000,
+    "voiceProfile": {
+      "id": "af_sarah",
+      "name": "Sarah (stock, US)",
+      "language": "a",
+      "speed": 0.8,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack.",
+      "pronunciations": {
+        "Cowork": "co-work"
+      }
+    },
+    "source": "Generated locally from digest-bound narration via Python 3.15 Kokoro ONNX or optional Kokoro/Misaki using configured local model paths.",
+    "digestBoundInContentIR": true,
+    "command": "npm run audio"
+  },
+  "assets": []
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Claims Assistant for Progressive Insurance",
+  "kind": "company",
+  "brief": "Create a complete, practical Claims Assistant briefing around one fictional auto claim, DEMO-A17. Use seven stages: (1) report, (2) assign an accountable representative, (3) gather evidence, (4) inspect and discuss repair/payment/total-loss routes, (5) authorize a specific repair packet version, (6) pause and review a supplement, and (7) close the demonstration with receipts and pilot measures.\n\nMaya is a fictional claimant. Jordan is the accountable fictional claims representative/adjuster. The assistant organizes evidence and work; qualified people own coverage, repairability and financial decisions. Follow one repair path. Show payment and total loss as separate alternative discussions, not as three outcomes that all happened to this one case. Do not apply a universal total-loss percentage or calculate real coverage, deductible, valuation, settlement or statutory deadlines.\n\nUse synthetic estimate v1 of $4,200, a $900 supplement and reviewed v2 of $5,100 only to explain versioned approval. An approval for v1 must not authorize v2. A duplicate command returns the original receipt, and denied permissions or an unavailable application produce no unauthorized state change. All names, documents, vehicle art, amounts, approvals, receipts and statuses are fictional. Show a persistent label: \"Original demonstration workspace · synthetic data · not Progressive product UI.\"\n\nProduce genuinely distinct Classic, Character Story and Hybrid treatments with all eight native formats, actual full narration WAVs, captions, evidence and review artifacts. Classic should explain the seven-stage journey. Character Story should use natural, short Maya/Jordan turns with contractions, empathy and clear roles. Hybrid should show a readable original local demonstration workspace and specific actions at the matching stages, rather than generic diagrams or copied private software screens. Use the original claims-conversation-v1 character pack, Maya with Sarah at 1.0 and Jordan with Eric at 0.98, subject to actual audio review. No cloned voice, advertisement actor likeness or proprietary artwork.\n\nUse Progressive's public claims guidance and official color/voice guidelines. Keep the published Copilot Studio multistage/AI approvals preview status explicit; important decisions stay human-owned. Power Automate human approvals and Copilot Studio request-information actions are proposed implementation patterns, not claims of an existing Progressive deployment. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case, with baselines and targets still to be agreed. No savings forecast or private-tenant assertion.\n\nAfter generation, critically review each treatment and all eight output formats at concrete pages/times for clipping, text size, role continuity, ownership, source scope and unsupported promises. Preserve the native baseline and all receipts. Do not create or modify the old Progressive/EBC projects as part of this new project.",
+  "audience": "Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.",
+  "sources": [
+    "https://www.progressive.com/claims/auto-process/",
+    "https://www.progressive.com/claims/faq/guided-photo/",
+    "https://www.progressive.com/claims/faq/repair-estimates/",
+    "https://www.progressive.com/claims/faq/total-loss/",
+    "https://www.youtube.com/watch?v=7LjBSAD5gZE",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information",
+    "https://learn.microsoft.com/en-us/power-automate/modern-approvals",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals",
+    "https://design.progressive.com/color",
+    "https://design.progressive.com/brand-voice",
+    "https://www.progressive.com/about/purpose/",
+    "https://player.vimeo.com/progressive_redirect/playback/944878285/rendition/1080p/file.mp4?loc=external&signature=58991fa31eb8026bbf301990d18256c1a3a54786f521ec39c3d747670f7e47f2"
+  ],
+  "libraryPaths": [],
+  "voiceProfile": "am_michael",
+  "speed": 1,
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "mode": "auto",
+  "brandUrl": "https://www.progressive.com/",
+  "evaluation": "adversarial-bakeoff",
+  "narrativeVariants": {
+    "cast": [
+      {
+        "characterId": "narrator",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Narrator",
+        "role": "narrator",
+        "voiceProfileId": "af_heart",
+        "wardrobeLabel": "Narrator"
+      },
+      {
+        "characterId": "rae",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Maya",
+        "role": "lead",
+        "voiceProfileId": "af_sarah",
+        "wardrobeLabel": "Driver"
+      },
+      {
+        "characterId": "quinn",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Jordan",
+        "role": "guide",
+        "voiceProfileId": "am_eric",
+        "wardrobeLabel": "Claims adjuster"
+      }
+    ],
+    "characterPackId": "claims-conversation-v1",
+    "demoPolicy": "authentic-only",
+    "durationTargetSeconds": 220,
+    "enabled": true,
+    "mode": "all",
+    "reviewRequired": true,
+    "speech": {
+      "provider": "kokoro_onnx",
+      "roleVoices": [
+        {
+          "speakerId": "narrator",
+          "voiceProfileId": "af_heart"
+        },
+        {
+          "speakerId": "rae",
+          "voiceProfileId": "af_sarah"
+        },
+        {
+          "speakerId": "quinn",
+          "voiceProfileId": "am_eric"
+        }
+      ],
+      "voiceClone": false
+    },
+    "storyboardStyle": "cutout-office",
+    "stylePreset": "deadpan-corporate",
+    "tone": "deadpan-corporate"
+  },
+  "id": "claims-assistant-for-progressive-insurance"
+}

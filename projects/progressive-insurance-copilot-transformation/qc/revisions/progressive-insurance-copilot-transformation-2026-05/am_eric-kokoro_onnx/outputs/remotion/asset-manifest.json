@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+  "audio": {
+    "required": true,
+    "path": "public/assets/progressive-guided-rehearsal-05/audio.wav",
+    "metadataPath": "audio/narration-metadata.json",
+    "narrationManifestPath": "speech/narration-manifest.json",
+    "narrationSha256": "31be65714ab961ca37d88eb9be1ddb2483e82faf1946243fde6e0fb9318f417f",
+    "expectedDurationSeconds": 165.225,
+    "maxDurationDriftSeconds": 0.06666666666666667,
+    "sampleRate": 48000,
+    "voiceProfile": {
+      "id": "am_eric",
+      "name": "Eric (stock, US)",
+      "language": "a",
+      "speed": 0.88,
+      "kind": "stock",
+      "description": "Stock Kokoro English style pack.",
+      "pronunciations": {
+        "Cowork": "co-work"
+      }
+    },
+    "source": "Generated locally from digest-bound narration via Python 3.15 Kokoro ONNX or optional Kokoro/Misaki using configured local model paths.",
+    "digestBoundInContentIR": true,
+    "command": "npm run audio"
+  },
+  "assets": []
+}

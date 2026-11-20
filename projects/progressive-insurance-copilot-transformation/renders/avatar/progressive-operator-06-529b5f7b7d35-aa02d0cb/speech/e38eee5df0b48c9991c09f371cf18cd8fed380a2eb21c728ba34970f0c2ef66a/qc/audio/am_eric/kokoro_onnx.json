@@ -1,0 +1,223 @@
+{
+  "audioCleanup": {
+    "actions": [],
+    "after": {
+      "dcOffset": 0.000009113568012253381,
+      "highFrequencyRatio8k": 0.0006222343745000617,
+      "rmsDbfs": -25.06675786997475,
+      "spectralFlatness": 2.6639866390999384e-8
+    },
+    "before": {
+      "dcOffset": 0.000009113568012253381,
+      "highFrequencyRatio8k": 0.0006222343745000617,
+      "rmsDbfs": -25.06675786997475,
+      "spectralFlatness": 2.6639866390999384e-8
+    },
+    "mode": "off",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "off"
+    }
+  },
+  "audioFile": "kokoro_onnx.wav",
+  "audioSha256": "eadfba8d5656405eb8bd309e4db1d4529a602c6b586070e55c6113e37226c9a0",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "off"
+  },
+  "contentDigest": "85c15a41e3b6fa226a67a51dce2e983a5a93dc721effecc43476439891c82389",
+  "durationSeconds": 104.125,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 5.95,
+    "inputLufs": -21.95,
+    "limitedSampleRatio": 0.00156,
+    "maxLimiterReductionDb": 1.17,
+    "outputLufs": -16,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "85c15a41e3b6fa226a67a51dce2e983a5a93dc721effecc43476439891c82389",
+  "producer": "../../../../../../../../../../packages/core/src/media-remotion.ts",
+  "producerSha256": "34a5fccdc0ca8afb2714326ee11bd3cf12ab5c364c4dc1e03514ab9fc5851887",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 0.000009113549241691238,
+    "peak": 0.48018157482147217,
+    "rms": 0.05580350795675293
+  },
+  "requestedDurationSeconds": 102.4,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 9.225,
+      "index": 0,
+      "startSeconds": 0.25,
+      "text": "No. In this fictional demonstration, I’m the claims representative. The assistant organizes the work. I own the human decisions. Let’s follow one case, together."
+    },
+    {
+      "endSeconds": 18.4,
+      "index": 1,
+      "startSeconds": 9.775,
+      "text": "Keep DEMO A seventeen on every packet. Here’s the report receipt, and here’s your next step. These names and vehicle illustrations are synthetic."
+    },
+    {
+      "endSeconds": 30.225,
+      "index": 2,
+      "startSeconds": 18.95,
+      "text": "I am. The assistant prepares information; it doesn’t decide coverage or send money. Microsoft warns that event triggers use the maker’s credentials. We must check the actual connection identity."
+    },
+    {
+      "endSeconds": 41.95,
+      "index": 3,
+      "startSeconds": 30.775,
+      "text": "No. Our original demonstration labels what’s present and what’s missing. A qualified person reviews the evidence. We don’t invent unseen damage or pretend this is Progressive’s private software."
+    },
+    {
+      "endSeconds": 53.7,
+      "index": 4,
+      "startSeconds": 42.5,
+      "text": "They’re alternative discussions. This fictional case follows repair. The other routes need their own qualified review. We’re not calculating a real settlement or using a universal total-loss percentage."
+    },
+    {
+      "endSeconds": 66,
+      "index": 5,
+      "startSeconds": 54.25,
+      "text": "Watch the receipt. Jordan reviews the synthetic version-one packet for forty-two hundred dollars. Replaying that same command returns R A seventeen zero zero five. It doesn’t issue another action."
+    },
+    {
+      "endSeconds": 77.575,
+      "index": 6,
+      "startSeconds": 66.55,
+      "text": "No. The synthetic supplement is nine hundred dollars. Version two is fifty-one hundred. The prototype blocks closure until I review the new version. That’s a proposed control, not a product guarantee."
+    },
+    {
+      "endSeconds": 91,
+      "index": 7,
+      "startSeconds": 78.125,
+      "text": "All seven receipts still belong to DEMO A seventeen. We can trace the report, owner, evidence, route and both packet versions. Proposed pilot measures include rework, recovery and full cost. No savings are promised."
+    },
+    {
+      "endSeconds": 103.625,
+      "index": 8,
+      "startSeconds": 91.55,
+      "text": "Exactly. Copilot Studio supports Teams and other documented channels. Our proposed workflow still needs a tested handoff. Approve a limited pilot only after another operator can reproduce the safe state."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "nˈO. ɪn ðɪs fˈɪkʃᵊnəl dˌɛmənstɹˈAʃən, ˌIm ðə klˈAmz ɹˌɛpɹəzˈɛntəTɪv. ði əsˈɪstᵊnt ˈɔɹɡənˌIzᵻz ðə wˈɜɹk. ˌI ˈOn ðə hjˈumən dəsˈɪʒᵊnz. lˈɛts fˈɑlO wˈʌn kˈAs, təɡˈɛðəɹ."
+      ],
+      [
+        "kˈip dˈɛmO ɐ sˌɛvəntˈin ˌɔn ˈɛvəɹi pˈækət. hˈɪɹ”ˈɛs ðə ɹəpˈɔɹt ɹəsˈit, ænd hˈɪɹz jʊɹ nˈɛkst stˈɛp. ðˌiz nˈAmz ænd vˈiəkᵊl ˌɪləstɹˈAʃənz ɑɹ sɪnθˈɛTɪk."
+      ],
+      [
+        "ˌI æm. ði əsˈɪstᵊnt pɹipˈɛɹz ˌɪnfəɹmˈAʃən; ɪt dˈʌzᵊnt dəsˈId kˈʌvəɹɪʤ ɔɹ sˈɛnd mˈʌni. mˈIkɹəsˌɑft wˈɔɹnz ðæt əvˈɛnt tɹˈɪɡəɹz jˈuz ðə mˈAkəɹz kɹədˈɛnʧᵊlz. wˌi mˈʌst ʧˈɛk ði ˈækʧəwəl kənˈɛkʃən IdˈɛntəTi."
+      ],
+      [
+        "nˈO. ˌWəɹ əɹˈɪʤənᵊl dˌɛmənstɹˈAʃən lˈAbəlz wˌʌts pɹˈɛzᵊnt ænd wˌʌts mˈɪsɪŋ. ɐ kwˈɑləfˌId pˈɜɹsᵊn ɹəvjˈuz ði ˈɛvədᵊns. wˌi dˈOnt ɪnvˈɛnt ˌʌnsˈin dˈæmɪʤ ɔɹ pɹitˈɛnd ðɪs ɪz pɹəɡɹˈɛsɪvz pɹˈIvət sˈɔftwˌɛɹ."
+      ],
+      [
+        "ðˌɛɹ ɔltˈɜɹnəTɪv dəskˈʌʃənz. ðˌɪs fˈɪkʃᵊnəl kˈAs fˈɑlOz ɹəpˈɛɹ. ði ˈʌðəɹ ɹˈuts nˈid ðɛɹ ˈOn kwˈɑləfˌId ɹəvjˈu. wˌɪɹ nˌɑt kˈælkjəlˌATɪŋ ɐ ɹˈiᵊl sˈɛTᵊlmənt ɔɹ jˈuzɪŋ ɐ jˌunəvˈɜɹsᵊl tˈOTᵊllˌɔs pəɹsˈɛntɪʤ."
+      ],
+      [
+        "wˈɑʧ ðə ɹəsˈit. ʤˈɔɹdᵊn ɹəvjˈuz ðə sɪnθˈɛTɪk vˈɜɹʒənwˌʌn pˈækət fɔɹ fˈɔɹTitˌu hˈʌndɹəd dˈɑləɹz. ɹiplˈAɪŋ ðˈæt sˈAm kəmˈænd ɹətˈɜɹnz ˈɑɹ ɐ sˌɛvəntˈin zˈɪɹO zˈɪɹO fˈIv. ˌɪt dˈʌzᵊnt ˈɪʃu ənˈʌðəɹ ˈækʃən."
+      ],
+      [
+        "nˈO. ðə sɪnθˈɛTɪk sˈʌpləmənt ɪz nˈIn hˈʌndɹəd dˈɑləɹz. vˈɜɹʒən tˈu ɪz fˈɪftiwˌʌn hˈʌndɹəd. ðə pɹˈOTətˌIp blˈɑks klˈOʒəɹ ˌʌntˈɪl ˌI ɹəvjˈu ðə nˈu vˈɜɹʒən. ðˈæts ɐ pɹəpˈOzd kəntɹˈOl, nˌɑt ɐ pɹˈɑdˌʌkt ɡˌɛɹəntˈi."
+      ],
+      [
+        "ˈɔl sˈɛvən ɹəsˈits stˈɪl bəlˈɔŋ tə dˈɛmO ˈA sˌɛvəntˈin. wˌi kæn tɹˈAs ðə ɹəpˈɔɹt, ˈOnəɹ, ˈɛvədᵊns, ɹˈut ænd bˈOθ pˈækət vˈɜɹʒənz. pɹəpˈOzd pˈIlət mˈɛʒəɹz ɪnklˈud ɹiwˈɜɹk, ɹəkˈʌvəɹi ænd fˈʊl kˈɔst. nˈO sˈAvɪŋz ɑɹ pɹˈɑməst."
+      ],
+      [
+        "ɪɡzˈæktli. kˈOpˌIlət stˈudiO səpˈɔɹts tˈimz ænd ˈʌðəɹ dˈɑkjəmˌɛntᵻd ʧˈænᵊlz. ˌWəɹ pɹəpˈOzd wˈɜɹkflˌO stˈɪl nˈidz ɐ tˈɛstᵻd hˈændɔf. əpɹˈuv ɐ lˈɪməTᵻd pˈIlət ˈOnli ˈæftəɹ ənˈʌðəɹ ˈɑpəɹˌATəɹ kæn ɹˌipɹədˈus ðə sˈAf stˈAt."
+      ]
+    ],
+    "phonemesSha256": "67efc69a8e96cd071087e2e5243c047174d3eb40139cf0edec1a506b59ca44ab",
+    "phonemizer": "misaki",
+    "profileId": "am_eric",
+    "recipe": [
+      {
+        "voiceId": "am_eric",
+        "weight": 1
+      }
+    ],
+    "speed": 0.98,
+    "spokenSegments": [
+      "No. In this fictional demonstration, I’m the claims representative. The assistant organizes the work. I own the human decisions. Let’s follow one case, together.",
+      "Keep Demo A seventeen on every packet. Here’s the report receipt, and here’s your next step. These names and vehicle illustrations are synthetic.",
+      "I am. The assistant prepares information; it doesn’t decide coverage or send money. Microsoft warns that event triggers use the maker’s credentials. We must check the actual connection identity.",
+      "No. Our original demonstration labels what’s present and what’s missing. A qualified person reviews the evidence. We don’t invent unseen damage or pretend this is Progressive’s private software.",
+      "They’re alternative discussions. This fictional case follows repair. The other routes need their own qualified review. We’re not calculating a real settlement or using a universal total-loss percentage.",
+      "Watch the receipt. Jordan reviews the synthetic version-one packet for forty-two hundred dollars. Replaying that same command returns R A seventeen zero zero five. It doesn’t issue another action.",
+      "No. The synthetic supplement is nine hundred dollars. Version two is fifty-one hundred. The prototype blocks closure until I review the new version. That’s a proposed control, not a product guarantee.",
+      "All seven receipts still belong to Demo A seventeen. We can trace the report, owner, evidence, route and both packet versions. Proposed pilot measures include rework, recovery and full cost. No savings are promised.",
+      "Exactly. Copilot Studio supports Teams and other documented channels. Our proposed workflow still needs a tested handoff. Approve a limited pilot only after another operator can reproduce the safe state."
+    ],
+    "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_eric",
+    "kind": "stock",
+    "language": "a",
+    "name": "Eric (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work",
+      "DEMO A seventeen": "Demo A seventeen",
+      "Maya": "MY-uh"
+    },
+    "speed": 0.98
+  },
+  "generatedProducerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233"
+}

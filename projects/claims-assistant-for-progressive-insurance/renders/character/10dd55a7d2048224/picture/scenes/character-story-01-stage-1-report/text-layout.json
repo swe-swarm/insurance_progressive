@@ -1,0 +1,71 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 1 — Report the claim",
+    "pages": [
+      [
+        "Stage 1 — Report the claim"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-report",
+        "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+        "evidenceIds": [
+          "ev-report"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      },
+      {
+        "claimId": "claim-purpose",
+        "text": "Progressive states a purpose of helping people move forward and live fully.",
+        "evidenceIds": [
+          "ev-purpose"
+        ],
+        "sourceTitle": "Our Purpose"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-report · Auto Insurance Claims Process",
+          "claim-purpose · Our Purpose"
+        ],
+        "claimIds": [
+          "claim-report",
+          "claim-purpose"
+        ],
+        "text": "claim-report · Auto Insurance Claims Process\nclaim-purpose · Our Purpose",
+        "startFrame": 0,
+        "endFrame": 503
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

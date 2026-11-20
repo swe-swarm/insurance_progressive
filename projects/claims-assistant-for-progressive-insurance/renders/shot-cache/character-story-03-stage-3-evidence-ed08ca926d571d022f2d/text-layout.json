@@ -1,0 +1,71 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 3 — Gather evidence",
+    "pages": [
+      [
+        "Stage 3 — Gather evidence"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-photo",
+        "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+        "evidenceIds": [
+          "ev-photo"
+        ],
+        "sourceTitle": "Guided Photo"
+      },
+      {
+        "claimId": "claim-yt",
+        "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+        "evidenceIds": [
+          "ev-yt"
+        ],
+        "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-photo · Guided Photo",
+          "claim-yt · What to do after your Guided Photo car repair estimate (metadata only)"
+        ],
+        "claimIds": [
+          "claim-photo",
+          "claim-yt"
+        ],
+        "text": "claim-photo · Guided Photo\nclaim-yt · What to do after your Guided Photo car repair estimate (metadata only)",
+        "startFrame": 0,
+        "endFrame": 673
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

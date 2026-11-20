@@ -1,0 +1,665 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sampleRate": 48000,
+  "durationInFrames": 5672,
+  "scenes": [
+    {
+      "id": "title",
+      "kind": "title",
+      "title": "Progressive Insurance Copilot Transformation: an architect overview",
+      "body": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.",
+      "narration": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.",
+      "claims": [
+        "Progressive describes itself as a leading insurance company trusted since 1937 and says more than 43 million people trust it to insure what matters to them.",
+        "The Ignite keynote frames trust as observability at every layer of the stack, delivered through Agent 365 as a control plane that extends existing governance, identity, security and management systems to agents.",
+        "The keynote says apps built with Copilot Code can be hosted and managed securely inside the tenant, and the Book of News says Copilot Managed Runtime hosts what is built in Cowork, Code and Copilot Studio.",
+        "The keynote describes Autopilot as an autonomous agent that keeps moving work 24/7.",
+        "In preview: a Work IQ listen capability lets agents respond to events such as a new message or business event instead of waiting for a person to start every interaction.",
+        "In preview: new governance capabilities add more granular policies and human approval options that control what agents can access and what actions they can take.",
+        "Generally available: new agent capabilities go beyond answering questions to creating and editing work content, longer-running tasks and more complex workflows.",
+        "Agent 365 FinOps gives admins spend visibility, spending policies, limits and alerts, and Fabric-based chargeback analysis, in preview; Agent 365 Business Analytics is available in the Frontier program.",
+        "ABN AMRO uses Azure services for platform monitoring and application lifecycle management and Power BI to visualize Copilot key performance indicators, and reports significantly reduced operational and maintenance costs from Copilot Studio.",
+        "Microsoft Support reports that its Copilot Studio agent, designed with the Copilot harness, resolves over three times more cases autonomously; support requests in the Power Platform Admin Center trigger a Dynamics 365 Customer Service case handed to a Case Management agent."
+      ],
+      "claimSources": [
+        "Progressive Insurance homepage",
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Microsoft Ignite 2026 Book of News",
+        "Microsoft Ignite 2026 Book of News",
+        "Microsoft Ignite 2026 Book of News",
+        "Microsoft Ignite 2026 Book of News",
+        "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+        "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-01",
+          "sourceTitle": "Progressive Insurance homepage",
+          "canonicalUrl": "https://www.progressive.com/"
+        },
+        {
+          "evidenceId": "ev-02",
+          "sourceTitle": "Progressive Insurance homepage",
+          "canonicalUrl": "https://www.progressive.com/"
+        },
+        {
+          "evidenceId": "ev-03",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-04",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-05",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-09",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-06",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-07",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-08",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-12",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-10",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-11",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-13",
+          "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai"
+        },
+        {
+          "evidenceId": "ev-14",
+          "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai"
+        },
+        {
+          "evidenceId": "ev-15",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-16",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": null,
+      "visualId": null,
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 0,
+      "durationInFrames": 524,
+      "endFrame": 524,
+      "speechStartFrame": 8,
+      "speechEndFrame": 515
+    },
+    {
+      "id": "why-now",
+      "kind": "section",
+      "title": "1. Why now",
+      "body": "Progressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.",
+      "narration": "Progressive says it has been trusted since 1937 and by more than 43 million people. At Ignite, the keynote framed trust as observability at every layer of the stack. The architectural question is therefore how to add agents without loosening control.",
+      "claims": [
+        "Progressive describes itself as a leading insurance company trusted since 1937 and says more than 43 million people trust it to insure what matters to them.",
+        "The Ignite keynote frames trust as observability at every layer of the stack, delivered through Agent 365 as a control plane that extends existing governance, identity, security and management systems to agents."
+      ],
+      "claimSources": [
+        "Progressive Insurance homepage",
+        "Satya Nadella Ignite keynote transcript, November 2026"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-01",
+          "sourceTitle": "Progressive Insurance homepage",
+          "canonicalUrl": "https://www.progressive.com/"
+        },
+        {
+          "evidenceId": "ev-02",
+          "sourceTitle": "Progressive Insurance homepage",
+          "canonicalUrl": "https://www.progressive.com/"
+        },
+        {
+          "evidenceId": "ev-03",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-04",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  a[\"TRUST SINCE 1937\"] --> b[\"AGENTS ADDED\"]\n  b --> c[\"OBSERVABILITY AT EVERY LAYER\"]",
+        "caption": "Original illustration, not keynote footage: trust first, then agents."
+      },
+      "visualId": "01-why-now",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 524,
+      "durationInFrames": 585,
+      "endFrame": 1109,
+      "speechStartFrame": 532,
+      "speechEndFrame": 1100
+    },
+    {
+      "id": "control-plane",
+      "kind": "section",
+      "title": "2. The control plane",
+      "body": "Microsoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.",
+      "narration": "Microsoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents. For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.",
+      "claims": [
+        "The Ignite keynote frames trust as observability at every layer of the stack, delivered through Agent 365 as a control plane that extends existing governance, identity, security and management systems to agents.",
+        "The keynote says apps built with Copilot Code can be hosted and managed securely inside the tenant, and the Book of News says Copilot Managed Runtime hosts what is built in Cowork, Code and Copilot Studio."
+      ],
+      "claimSources": [
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Satya Nadella Ignite keynote transcript, November 2026"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-03",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-04",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-05",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-09",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TB\n  g[\"EXISTING GOVERNANCE, IDENTITY, SECURITY\"] --> p[\"AGENT 365 CONTROL PLANE\"]\n  p --> ag[\"AGENTS\"]",
+        "caption": "Original illustration of the control-plane idea described in the keynote."
+      },
+      "visualId": "02-control-plane",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 1109,
+      "durationInFrames": 671,
+      "endFrame": 1780,
+      "speechStartFrame": 1117,
+      "speechEndFrame": 1772
+    },
+    {
+      "id": "event-workflows",
+      "kind": "section",
+      "title": "3. Event-triggered workflows",
+      "body": "In preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.",
+      "narration": "In preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person. Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent. Preview means pilot scope only.",
+      "claims": [
+        "In preview: a Work IQ listen capability lets agents respond to events such as a new message or business event instead of waiting for a person to start every interaction.",
+        "Microsoft Support reports that its Copilot Studio agent, designed with the Copilot harness, resolves over three times more cases autonomously; support requests in the Power Platform Admin Center trigger a Dynamics 365 Customer Service case handed to a Case Management agent."
+      ],
+      "claimSources": [
+        "Microsoft Ignite 2026 Book of News",
+        "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-07",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-15",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-16",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  e[\"BUSINESS EVENT<br/>PREVIEW\"] --> a[\"AGENT\"]\n  a --> h[\"HUMAN APPROVAL<br/>PREVIEW\"]\n  h --> w[\"WORK COMPLETED\"]",
+        "caption": "Original illustration. Event trigger and approval are preview capabilities."
+      },
+      "visualId": "03-event-workflows",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 1780,
+      "durationInFrames": 680,
+      "endFrame": 2460,
+      "speechStartFrame": 1788,
+      "speechEndFrame": 2452
+    },
+    {
+      "id": "human-approval",
+      "kind": "section",
+      "title": "4. Human approval and boundaries",
+      "body": "Also in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.",
+      "narration": "Also in preview, new governance capabilities add granular policies and human approval options over what agents can access and do. Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.",
+      "claims": [
+        "In preview: new governance capabilities add more granular policies and human approval options that control what agents can access and what actions they can take.",
+        "Generally available: new agent capabilities go beyond answering questions to creating and editing work content, longer-running tasks and more complex workflows."
+      ],
+      "claimSources": [
+        "Microsoft Ignite 2026 Book of News",
+        "Microsoft Ignite 2026 Book of News"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-08",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-12",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  r[\"READ-ONLY<br/>AUTONOMOUS\"] --- s[\"STATE-CHANGING\"] --> ap[\"NAMED APPROVER<br/>PROPOSAL\"]",
+        "caption": "Original illustration. The approver rule is a proposal for Progressive."
+      },
+      "visualId": "04-human-approval",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 2460,
+      "durationInFrames": 634,
+      "endFrame": 3094,
+      "speechStartFrame": 2468,
+      "speechEndFrame": 3086
+    },
+    {
+      "id": "agent-factory",
+      "kind": "section",
+      "title": "5. A scaled Agent Factory model",
+      "body": "Proposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.",
+      "narration": "Proposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane. The sources do not define an Agent Factory, so this model is ours to agree and own.",
+      "claims": [
+        "The keynote says apps built with Copilot Code can be hosted and managed securely inside the tenant, and the Book of News says Copilot Managed Runtime hosts what is built in Cowork, Code and Copilot Studio.",
+        "Agent 365 FinOps gives admins spend visibility, spending policies, limits and alerts, and Fabric-based chargeback analysis, in preview; Agent 365 Business Analytics is available in the Frontier program."
+      ],
+      "claimSources": [
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Microsoft Ignite 2026 Book of News"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-05",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-09",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-10",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-11",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  i[\"INTAKE\"] --> b[\"BUILD\"] --> v[\"VALIDATE\"] --> p[\"PUBLISH\"] --> r[\"RETIRE\"]\n  fo[\"AGENT 365 SPEND AND ANALYTICS\"] --- p",
+        "caption": "Original illustration of a Progressive proposal."
+      },
+      "visualId": "05-agent-factory",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 3094,
+      "durationInFrames": 609,
+      "endFrame": 3703,
+      "speechStartFrame": 3102,
+      "speechEndFrame": 3695
+    },
+    {
+      "id": "direction",
+      "kind": "section",
+      "title": "6. Microsoft AI direction",
+      "body": "The keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.",
+      "narration": "The keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost. Spend controls are preview and analytics are in the Frontier program, so plan for change.",
+      "claims": [
+        "The keynote describes Autopilot as an autonomous agent that keeps moving work 24/7.",
+        "Agent 365 FinOps gives admins spend visibility, spending policies, limits and alerts, and Fabric-based chargeback analysis, in preview; Agent 365 Business Analytics is available in the Frontier program."
+      ],
+      "claimSources": [
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Microsoft Ignite 2026 Book of News"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-06",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-10",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        },
+        {
+          "evidenceId": "ev-11",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  ap[\"AUTOPILOT\"] --> gov[\"GOVERNED BY AGENT 365\"]\n  gov --> fin[\"SPEND AND ANALYTICS<br/>PREVIEW / FRONTIER\"]",
+        "caption": "Original illustration; no keynote footage is embedded in this video."
+      },
+      "visualId": "06-direction",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 3703,
+      "durationInFrames": 563,
+      "endFrame": 4266,
+      "speechStartFrame": 3711,
+      "speechEndFrame": 4257
+    },
+    {
+      "id": "public-examples",
+      "kind": "section",
+      "title": "7. Grounded public examples",
+      "body": "ABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.",
+      "narration": "ABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs. Microsoft Support reports over three times more cases resolved autonomously. These are not insurers, and results are not predictions for Progressive.",
+      "claims": [
+        "ABN AMRO uses Azure services for platform monitoring and application lifecycle management and Power BI to visualize Copilot key performance indicators, and reports significantly reduced operational and maintenance costs from Copilot Studio.",
+        "Microsoft Support reports that its Copilot Studio agent, designed with the Copilot harness, resolves over three times more cases autonomously; support requests in the Power Platform Admin Center trigger a Dynamics 365 Customer Service case handed to a Case Management agent."
+      ],
+      "claimSources": [
+        "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+        "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-13",
+          "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai"
+        },
+        {
+          "evidenceId": "ev-14",
+          "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+          "canonicalUrl": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai"
+        },
+        {
+          "evidenceId": "ev-15",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        },
+        {
+          "evidenceId": "ev-16",
+          "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+          "canonicalUrl": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  abn[\"ABN AMRO<br/>MONITORING AND KPIs\"] --- ms[\"MICROSOFT SUPPORT<br/>CASE HANDOFF\"]",
+        "caption": "Original illustration comparing two public examples."
+      },
+      "visualId": "07-public-examples",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 4266,
+      "durationInFrames": 741,
+      "endFrame": 5007,
+      "speechStartFrame": 4274,
+      "speechEndFrame": 4999
+    },
+    {
+      "id": "validation-gate",
+      "kind": "section",
+      "title": "8. Shared validation gate",
+      "body": "Proposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+      "narration": "Proposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch. Roll out to one pilot workflow, watch it, and roll back on any policy breach. Named owners are for Progressive to assign.",
+      "claims": [
+        "The Ignite keynote frames trust as observability at every layer of the stack, delivered through Agent 365 as a control plane that extends existing governance, identity, security and management systems to agents.",
+        "In preview: new governance capabilities add more granular policies and human approval options that control what agents can access and what actions they can take."
+      ],
+      "claimSources": [
+        "Satya Nadella Ignite keynote transcript, November 2026",
+        "Microsoft Ignite 2026 Book of News"
+      ],
+      "citations": [
+        {
+          "evidenceId": "ev-03",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-04",
+          "sourceTitle": "Satya Nadella Ignite keynote transcript, November 2026",
+          "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf"
+        },
+        {
+          "evidenceId": "ev-08",
+          "sourceTitle": "Microsoft Ignite 2026 Book of News",
+          "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+        }
+      ],
+      "assetIds": [],
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n  t[\"TENANT OWNER CHECKS\"] --> g{\"GATE\"}\n  e[\"ENGINEERING OWNER CHECKS\"] --> g\n  g --> pilot[\"PILOT\"] --> m[\"MONITOR\"] --> rb[\"ROLLBACK IF BREACH\"]",
+        "caption": "Original illustration of a proposed gate."
+      },
+      "visualId": "08-validation-gate",
+      "decision": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+      "startFrame": 5007,
+      "durationInFrames": 665,
+      "endFrame": 5672,
+      "speechStartFrame": 5015,
+      "speechEndFrame": 5657
+    }
+  ],
+  "subtitleCues": [
+    {
+      "text": "Bottom line: agents can fit Progressive if event triggers and human approvals run inside the existing governance, identity and monitoring boundary, and a shared engineering and tenant validation gate is agreed before any pilot.",
+      "startFrame": 8,
+      "endFrame": 515,
+      "sourceSegmentIndex": 0,
+      "sceneId": "title"
+    },
+    {
+      "text": "Progressive says it has been trusted since 1937 and by more than 43 million people.",
+      "startFrame": 532,
+      "endFrame": 722,
+      "sourceSegmentIndex": 1,
+      "sceneId": "why-now"
+    },
+    {
+      "text": "At Ignite, the keynote framed trust as observability at every layer of the stack.",
+      "startFrame": 722,
+      "endFrame": 908,
+      "sourceSegmentIndex": 1,
+      "sceneId": "why-now"
+    },
+    {
+      "text": "The architectural question is therefore how to add agents without loosening control.",
+      "startFrame": 908,
+      "endFrame": 1100,
+      "sourceSegmentIndex": 1,
+      "sceneId": "why-now"
+    },
+    {
+      "text": "Microsoft describes Agent 365 as the control plane that extends existing governance, identity, security and management systems to agents.",
+      "startFrame": 1117,
+      "endFrame": 1426,
+      "sourceSegmentIndex": 2,
+      "sceneId": "control-plane"
+    },
+    {
+      "text": "For tenant owners that means the existing Entra, security and management posture is the starting point, and Progressive must confirm what it already has.",
+      "startFrame": 1426,
+      "endFrame": 1772,
+      "sourceSegmentIndex": 2,
+      "sceneId": "control-plane"
+    },
+    {
+      "text": "In preview, a listen capability lets agents respond to a new message or business event instead of waiting for a person.",
+      "startFrame": 1788,
+      "endFrame": 2060,
+      "sourceSegmentIndex": 3,
+      "sceneId": "event-workflows"
+    },
+    {
+      "text": "Microsoft Support shows the pattern in production: a support request triggers a Dynamics 365 case that is handed to a Case Management agent.",
+      "startFrame": 2060,
+      "endFrame": 2381,
+      "sourceSegmentIndex": 3,
+      "sceneId": "event-workflows"
+    },
+    {
+      "text": "Preview means pilot scope only.",
+      "startFrame": 2381,
+      "endFrame": 2452,
+      "sourceSegmentIndex": 3,
+      "sceneId": "event-workflows"
+    },
+    {
+      "text": "Also in preview, new governance capabilities add granular policies and human approval options over what agents can access and do.",
+      "startFrame": 2468,
+      "endFrame": 2748,
+      "sourceSegmentIndex": 4,
+      "sceneId": "human-approval"
+    },
+    {
+      "text": "Proposal for Progressive: route every state-changing action through a named approver and keep read-only actions autonomous until the validation gate passes.",
+      "startFrame": 2748,
+      "endFrame": 3086,
+      "sourceSegmentIndex": 4,
+      "sceneId": "human-approval"
+    },
+    {
+      "text": "Proposal for Progressive, not a Microsoft claim: treat agent delivery as a factory with intake, build, validate, publish and retire stages, each tied to the control plane.",
+      "startFrame": 3102,
+      "endFrame": 3501,
+      "sourceSegmentIndex": 5,
+      "sceneId": "agent-factory"
+    },
+    {
+      "text": "The sources do not define an Agent Factory, so this model is ours to agree and own.",
+      "startFrame": 3501,
+      "endFrame": 3695,
+      "sourceSegmentIndex": 5,
+      "sceneId": "agent-factory"
+    },
+    {
+      "text": "The keynote presents Autopilot as an autonomous agent that keeps moving work 24/7, and Agent 365 spend controls and analytics extend to cost.",
+      "startFrame": 3711,
+      "endFrame": 4046,
+      "sourceSegmentIndex": 6,
+      "sceneId": "direction"
+    },
+    {
+      "text": "Spend controls are preview and analytics are in the Frontier program, so plan for change.",
+      "startFrame": 4046,
+      "endFrame": 4257,
+      "sourceSegmentIndex": 6,
+      "sceneId": "direction"
+    },
+    {
+      "text": "ABN AMRO uses Azure for monitoring and lifecycle management and Power BI for Copilot key performance indicators, and reports significantly lower operational and maintenance costs.",
+      "startFrame": 4274,
+      "endFrame": 4671,
+      "sourceSegmentIndex": 7,
+      "sceneId": "public-examples"
+    },
+    {
+      "text": "Microsoft Support reports over three times more cases resolved autonomously.",
+      "startFrame": 4671,
+      "endFrame": 4840,
+      "sourceSegmentIndex": 7,
+      "sceneId": "public-examples"
+    },
+    {
+      "text": "These are not insurers, and results are not predictions for Progressive.",
+      "startFrame": 4840,
+      "endFrame": 4999,
+      "sourceSegmentIndex": 7,
+      "sceneId": "public-examples"
+    },
+    {
+      "text": "Proposal: tenant owners confirm licensing, identity, data policy and monitoring; engineering owners confirm the agent design, the approval path and a rollback switch.",
+      "startFrame": 5015,
+      "endFrame": 5388,
+      "sourceSegmentIndex": 8,
+      "sceneId": "validation-gate"
+    },
+    {
+      "text": "Roll out to one pilot workflow, watch it, and roll back on any policy breach.",
+      "startFrame": 5388,
+      "endFrame": 5561,
+      "sourceSegmentIndex": 8,
+      "sceneId": "validation-gate"
+    },
+    {
+      "text": "Named owners are for Progressive to assign.",
+      "startFrame": 5561,
+      "endFrame": 5657,
+      "sourceSegmentIndex": 8,
+      "sceneId": "validation-gate"
+    }
+  ],
+  "narrationTimingProvenance": {
+    "source": "audio/narration-metadata.json",
+    "cueSource": "narration-metadata.segments",
+    "cueMode": "global-subtitle-cues",
+    "sceneTimingMode": "metadata-scene-id-ranges",
+    "sceneIdsPresent": true,
+    "segmentCount": 9,
+    "cueCount": 21
+  }
+}

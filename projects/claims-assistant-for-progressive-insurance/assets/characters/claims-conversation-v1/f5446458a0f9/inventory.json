@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "claims-conversation-v1",
+  "directory": "G:\\a2swe\\projects\\claims-assistant-for-progressive-insurance\\assets\\characters\\claims-conversation-v1\\f5446458a0f9",
+  "rigVersion": "original-editorial-claims-1",
+  "characters": [
+    {
+      "id": "rae",
+      "name": "Maya",
+      "role": "Claimant",
+      "skin": "#B87858",
+      "hair": "#253746",
+      "costume": "#087F8C",
+      "accent": "#B2E3DA",
+      "glasses": false,
+      "wardrobeLabel": "Driver"
+    },
+    {
+      "id": "quinn",
+      "name": "Jordan",
+      "role": "Claims adjuster",
+      "skin": "#E2B89D",
+      "hair": "#493F58",
+      "costume": "#393C70",
+      "accent": "#B9B6DF",
+      "glasses": true,
+      "wardrobeLabel": "Claims adjuster"
+    }
+  ],
+  "files": [
+    {
+      "path": "rig.json",
+      "sha256": "b29ef191a99c592ca5253dd4ddd75b286f8dcb6a62bae74c5953714a05e199d0"
+    },
+    {
+      "path": "characters/rae/definition.json",
+      "sha256": "e0b07c1998e54711031a93970b4772246bca5accf4420513a8b976197559f102"
+    },
+    {
+      "path": "characters/rae/front.svg",
+      "sha256": "c60f55564380b85704ae3529a6a390896f2f633d60299fa32d97568ed0234422"
+    },
+    {
+      "path": "characters/rae/side.svg",
+      "sha256": "ac8db17ab036aad0c9c12bd6ceee6449bf304eeb28402fe1b5405e91dad95840"
+    },
+    {
+      "path": "characters/rae/poses.svg",
+      "sha256": "ab41fdda32933a76cdc9fa309b16df7ea9759aacd1b8fae86d36e23cd7c247e6"
+    },
+    {
+      "path": "characters/rae/expressions.svg",
+      "sha256": "d01eb8701f6f19b6409ca6bf6e0f5bd27c0025079776878c7422eca04ce54195"
+    },
+    {
+      "path": "characters/rae/mouths.svg",
+      "sha256": "5185f027d74f83ee3bcf52397320b191d8cf3c990d4a7b1ea86df848ebfd69df"
+    },
+    {
+      "path": "characters/quinn/definition.json",
+      "sha256": "97c526a7ea2ab50c4dec6b24732b1991cbdfc4937a17bb4434e10f7e88acfd5f"
+    },
+    {
+      "path": "characters/quinn/front.svg",
+      "sha256": "1f6b4e0bcb42b2d63f05424e181b980c21e06b1c492f57534105f88654aea661"
+    },
+    {
+      "path": "characters/quinn/side.svg",
+      "sha256": "45527cfea0d514f60ff65ed1e0ee8e4cd862f266c72a016e1338f872b139eb40"
+    },
+    {
+      "path": "characters/quinn/poses.svg",
+      "sha256": "c705b148133ae77a8654bee8444951e6663851b4532cc4c0a25c1d1046ec2ab8"
+    },
+    {
+      "path": "characters/quinn/expressions.svg",
+      "sha256": "1d9da544db1f05fd8a15158c7d051dedf427eadd4275eac06c04a5290eeddec7"
+    },
+    {
+      "path": "characters/quinn/mouths.svg",
+      "sha256": "1412d60b733b769fb52b01f6ecea1829cf0efb53bfc6f6e73b0da0d9a822ec9b"
+    },
+    {
+      "path": "props.svg",
+      "sha256": "17e3644efa543e3ef0166ae9aac3b3a54159f5150718a445a5d1622edc9a018c"
+    },
+    {
+      "path": "backgrounds/briefing-room.svg",
+      "sha256": "ca822059a76ae15b620b97acbeb762115ae349c35d524f07df62106fb2734d77"
+    },
+    {
+      "path": "palette-lighting.json",
+      "sha256": "5d8b3911bdb33373bf1664719c650af0d7a4d4535bf04bac8c56559bbdfdca7e"
+    },
+    {
+      "path": "character-bible.md",
+      "sha256": "597cae9a928a3de06ca24e0c3454fe67ac847a742e0234cc4b4894b807d541e8"
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "4dfa878d47a746a3dab9ae4be023809d69fdba4247510ec19ca8f8efc55fd831"
+    },
+    {
+      "path": "attribution.json",
+      "sha256": "b624214b75e1cdf361b4ee5bdbc21f6d91f454d44ae8e1699e652b52d844c181"
+    },
+    {
+      "path": "storyboard-template.json",
+      "sha256": "4e59741a08dea6e1c7624401ed2c982d586d838b6ab6ba6e896bc5f7c3895111"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "28150572db055616d3b53c8e7228d5fef6ed985138d0d8f59b7ba161fc243d3f"
+    }
+  ],
+  "inventoryDigest": "b0a97b857ac8af8c44945da209a87a89b96e34e37c8b710f692c39e82d3bd7fd",
+  "license": "CC0-1.0"
+}

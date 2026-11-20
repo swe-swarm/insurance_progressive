@@ -1,0 +1,12 @@
+{
+  "variant": "hybrid",
+  "runId": "f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1",
+  "elapsedMs": 1085914,
+  "nodeCpuMicroseconds": {
+    "user": 152187000,
+    "system": 47062000
+  },
+  "childProcessCpuMeasured": false,
+  "nodeVersion": "v26.13.0",
+  "totalPrimaryBytes": 8906051
+}

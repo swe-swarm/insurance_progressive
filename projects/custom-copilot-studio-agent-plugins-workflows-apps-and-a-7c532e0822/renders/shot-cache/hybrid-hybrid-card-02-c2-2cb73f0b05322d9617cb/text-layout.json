@@ -1,0 +1,69 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "2. What Copilot Studio can supply",
+    "pages": [
+      [
+        "2. What Copilot Studio can supply"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "c2",
+        "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+        "evidenceIds": [
+          "ev-connectors",
+          "ev-flows"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "c2",
+        "claimLines": [
+          "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents",
+          "and include human review steps."
+        ],
+        "sourceLines": [
+          "c2 · Copilot Studio overview"
+        ],
+        "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+        "sourceTitle": "Copilot Studio overview",
+        "evidenceIds": [
+          "ev-connectors",
+          "ev-flows"
+        ],
+        "startFrame": 0,
+        "endFrame": 355
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 4.6
+  }
+}

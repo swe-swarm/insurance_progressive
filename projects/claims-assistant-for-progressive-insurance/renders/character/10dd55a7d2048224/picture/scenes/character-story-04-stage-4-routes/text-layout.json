@@ -1,0 +1,81 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 4 — Inspect and discuss routes",
+    "pages": [
+      [
+        "Stage 4 — Inspect and discuss routes"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-route",
+        "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "evidenceIds": [
+          "ev-route"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      },
+      {
+        "claimId": "claim-total-loss",
+        "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+        "evidenceIds": [
+          "ev-total"
+        ],
+        "sourceTitle": "Total Loss Claims"
+      },
+      {
+        "claimId": "claim-pct",
+        "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+        "evidenceIds": [
+          "ev-pct"
+        ],
+        "sourceTitle": "Total Loss Claims"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-route · Auto Insurance Claims Process",
+          "claim-total-loss · Total Loss Claims",
+          "claim-pct · Total Loss Claims"
+        ],
+        "claimIds": [
+          "claim-route",
+          "claim-total-loss",
+          "claim-pct"
+        ],
+        "text": "claim-route · Auto Insurance Claims Process\nclaim-total-loss · Total Loss Claims\nclaim-pct · Total Loss Claims",
+        "startFrame": 0,
+        "endFrame": 675
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

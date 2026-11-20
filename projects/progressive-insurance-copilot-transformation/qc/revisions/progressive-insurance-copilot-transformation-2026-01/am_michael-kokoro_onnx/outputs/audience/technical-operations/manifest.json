@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Progressive Insurance technical leaders and Microsoft 365 tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-insurance-copilot-transformation",
+    "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+    "domainDigest": "55c13d8fb65137e374f791e791c1cb11347e6474f854f736ec52d6a6f07f18ea",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "files": [
+    {
+      "name": "present.html",
+      "digest": "14a3ca7a1d5818d0e371e485bca19c6de3c39bfd9bd20edcd4bab9226d14976d"
+    },
+    {
+      "name": "wiki.html",
+      "digest": "a8bc0041a97a3f042d687407fb8cca794f3e92287aa7893405702392cf3451ce"
+    },
+    {
+      "name": "wiki.md",
+      "digest": "1c5083d8dd35e52bb8a7b8a7cedea2b79ed4878893c0f5ae783c0dfb9dbd2e26"
+    },
+    {
+      "name": "agentcard.json",
+      "digest": "20c3dc2d477dbb4cd5c35e36e85d95a97cb1e24493254de878e48d0ab372f7a3"
+    },
+    {
+      "name": "generation-handoff.json",
+      "digest": "6bc2abe566f0f91e1010b7f96b6f7a71f03e6df66c325b82c846f065566e6aa3"
+    }
+  ]
+}

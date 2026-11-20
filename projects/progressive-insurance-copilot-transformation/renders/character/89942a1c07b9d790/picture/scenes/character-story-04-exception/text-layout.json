@@ -1,0 +1,71 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "08:35 — the exception matters",
+    "pages": [
+      [
+        "08:35 — the exception matters"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-handoff",
+        "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+        "evidenceIds": [
+          "ev-handoff"
+        ],
+        "sourceTitle": "Publish agents to channels and clients"
+      },
+      {
+        "claimId": "claim-support",
+        "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+        "evidenceIds": [
+          "ev-support"
+        ],
+        "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-handoff · Publish agents to channels and clients",
+          "claim-support · Microsoft accelerates customer support with an agent built on Copilot Studio"
+        ],
+        "claimIds": [
+          "claim-handoff",
+          "claim-support"
+        ],
+        "text": "claim-handoff · Publish agents to channels and clients\nclaim-support · Microsoft accelerates customer support with an agent built on Copilot Studio",
+        "startFrame": 0,
+        "endFrame": 722
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

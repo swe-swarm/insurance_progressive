@@ -1,0 +1,7 @@
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-decision-opener/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-card-01-c1/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-card-02-c2/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-card-03-c3/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-card-04-c4/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-card-05-c5/scene.mkv'
+file 'G:/a2swe/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/scenes/hybrid-hybrid-cast-payoff/scene.mkv'

@@ -1,0 +1,17 @@
+[
+  {
+    "input": "thumbnail.png",
+    "kind": "image",
+    "width": 480,
+    "height": 360,
+    "sizeBytes": 220085,
+    "sha256": "9960da58d67b18bddf78dccc0a2669924c39ba5c64f8d4a54c8b97f0b1f5d97e",
+    "ocr": {
+      "provider": "none",
+      "isAvailable": true,
+      "message": "OCR disabled.",
+      "text": "",
+      "lines": []
+    }
+  }
+]

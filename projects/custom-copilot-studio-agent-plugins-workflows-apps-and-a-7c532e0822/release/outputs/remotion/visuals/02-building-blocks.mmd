@@ -1,0 +1,6 @@
+flowchart TB
+  studio["COPILOT STUDIO"] --> agents["AGENTS\nConversation + tasks"]
+  studio --> flows["WORKFLOWS\nHuman review"]
+  studio --> apps["APPS\nPreview"]
+  agents --> conn["CONNECTORS\nData + systems"]
+  flows --> conn

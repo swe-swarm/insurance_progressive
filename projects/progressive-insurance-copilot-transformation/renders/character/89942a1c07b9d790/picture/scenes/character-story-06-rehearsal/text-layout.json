@@ -1,0 +1,71 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Before tomorrow — rehearse recovery",
+    "pages": [
+      [
+        "Before tomorrow — rehearse recovery"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "claim-direction",
+        "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+        "evidenceIds": [
+          "ev-direction"
+        ],
+        "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript"
+      },
+      {
+        "claimId": "claim-abn",
+        "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+        "evidenceIds": [
+          "ev-abn"
+        ],
+        "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript",
+          "claim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services"
+        ],
+        "claimIds": [
+          "claim-direction",
+          "claim-abn"
+        ],
+        "text": "claim-direction · Microsoft Ignite 2026: Satya Nadella keynote transcript\nclaim-abn · ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+        "startFrame": 0,
+        "endFrame": 666
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

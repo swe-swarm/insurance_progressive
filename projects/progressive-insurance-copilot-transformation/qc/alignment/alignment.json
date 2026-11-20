@@ -1,0 +1,871 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "generatedAt": "2026-11-20T00:43:57.006Z",
+  "source": "canonical",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+  "declaredDistribution": "external",
+  "derivedDistribution": "external",
+  "effectiveDistribution": "external",
+  "model": {
+    "id": "a2swe-sentence-embedding",
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimensions": 384
+  },
+  "profiles": {
+    "path": "library/assets/alignment/audience-profiles.json",
+    "digest": "cb096e2fb4d0569fce00b636ad65ff5a443f1213c60793605f6fa171d354933b"
+  },
+  "thresholds": {
+    "weakGrounding": 0.45,
+    "leakSimilarity": 0.6,
+    "leakMargin": 0.08,
+    "visualAligned": 0.45,
+    "visualWeak": 0.3,
+    "lowRelevance": 0.18
+  },
+  "sources": [
+    {
+      "sourceId": "src-progressive",
+      "title": "About Progressive",
+      "host": "www.progressive.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-keynote",
+      "title": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+      "host": "news.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-ignite",
+      "title": "Microsoft Ignite 2026 Book of News",
+      "host": "news.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-copilot",
+      "title": "Copilot at Microsoft Ignite: Expanding what is possible with intelligence built for work",
+      "host": "www.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-agent365",
+      "title": "What is new in Microsoft Agent 365: Ignite 2026",
+      "host": "techcommunity.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-triggers",
+      "title": "Event trigger overview",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-channels",
+      "title": "Publish agents to channels and clients",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-abn",
+      "title": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "host": "learn.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-ask",
+      "title": "Microsoft uses Copilot Studio to reshape customer experience and drive higher engagement",
+      "host": "www.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-support",
+      "title": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "host": "www.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    },
+    {
+      "sourceId": "src-factory",
+      "title": "The Microsoft Agent Factory, version 1.0",
+      "host": "cdn-dynmedia-1.microsoft.com",
+      "distribution": "public",
+      "basis": "explicit"
+    }
+  ],
+  "audiences": {
+    "internal": {
+      "audience": "internal",
+      "label": "Internal: account team and leadership",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "arrival: weakly grounded sentence (0.047): \"Eight thirty.\"",
+        "arrival: weakly grounded sentence (0.166): \"A new employee-service request lands in an approved SharePoint list.\"",
+        "arrival: weakly grounded sentence (0.259): \"This is our proposed Progressive rehearsal, using test data.\"",
+        "arrival: weakly grounded sentence (0.383): \"The event can start work without a user message.\"",
+        "arrival: weakly grounded sentence (0.266): \"That changes the control problem.\"",
+        "arrival: weakly grounded sentence (0.293): \"Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.\"",
+        "identity-check: weakly grounded sentence (0.007): \"Eight thirty-one.\"",
+        "identity-check: weakly grounded sentence (0.231): \"Stop at the credential boundary.\"",
+        "identity-check: weakly grounded sentence (0.322): \"Do not assume the employee's permissions follow a background run.\"",
+        "identity-check: weakly grounded sentence (0.175): \"Our proposed acceptance test uses a deliberately restricted connection and a denied-access case.\"",
+        "identity-check: weakly grounded sentence (0.287): \"The tenant owner checks the payload, connector policy and output destinations.\"",
+        "identity-check: weakly grounded sentence (0.258): \"The engineer proves that a permission failure stops the action and leaves an understandable receipt.\"",
+        "review: weakly grounded sentence (-0.005): \"Eight thirty-three.\"",
+        "review: weakly grounded sentence (0.229): \"The draft reaches the request owner in Teams.\"",
+        "review: weakly grounded sentence (0.095): \"The person sees the proposed change, its source and the record it would affect.\"",
+        "review: weakly grounded sentence (0.051): \"Approval is specific to that change.\"",
+        "review: weakly grounded sentence (0.173): \"Then a deterministic flow writes through a narrow application interface and returns a durable receipt.\"",
+        "review: weakly grounded sentence (0.197): \"This is the workflow we propose, not a statement about Progressive's systems.\"",
+        "exception: weakly grounded sentence (0.077): \"Eight thirty-five.\"",
+        "exception: weakly grounded sentence (0.164): \"The request is ambiguous.\"",
+        "exception: weakly grounded sentence (0.268): \"It is an integration, not a magic transfer button.\"",
+        "exception: weakly grounded sentence (0.331): \"That result belongs to Microsoft Support, not this proposed pilot.\"",
+        "watch: weakly grounded sentence (-0.007): \"Nine o'clock.\"",
+        "watch: weakly grounded sentence (0.387): \"Capabilities vary by platform.\"",
+        "watch: weakly grounded sentence (0.201): \"Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow.\"",
+        "watch: weakly grounded sentence (0.058): \"Track completed requests and corrections beside credits consumed.\"",
+        "watch: weakly grounded sentence (0.107): \"A cheap failed run is still a failed run.\"",
+        "watch: weakly grounded sentence (0.121): \"Revoke or pause access when the boundary is crossed.\"",
+        "rehearsal: weakly grounded sentence (0.09): \"Before tomorrow, replay the shift.\"",
+        "rehearsal: weakly grounded sentence (0.076): \"Send a duplicate event.\"",
+        "rehearsal: weakly grounded sentence (0.136): \"Remove a permission.\"",
+        "rehearsal: weakly grounded sentence (0.078): \"Make the application unavailable.\"",
+        "rehearsal: weakly grounded sentence (0.111): \"Verify that the employee sees a clear status and the service owner gets a useful exception.\"",
+        "rehearsal: weakly grounded sentence (0.29): \"We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence.\"",
+        "rehearsal: weakly grounded sentence (0.24): \"No expansion until the team can show the completed work and the recovery path.\""
+      ],
+      "eligibleEvidence": 16,
+      "totalEvidence": 16,
+      "leadClaim": "claim-handoff",
+      "recommendedOrder": [
+        "identity-check",
+        "rehearsal",
+        "exception",
+        "arrival",
+        "review",
+        "watch"
+      ],
+      "sections": [
+        {
+          "sectionId": "identity-check",
+          "title": "08:31 — show the identity",
+          "relevance": 0.425,
+          "intent": "blockers",
+          "grounding": 0.294,
+          "decision": 0.396,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.544,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "Eight thirty-one.",
+              "grounding": 0.007
+            },
+            {
+              "text": "Stop at the credential boundary.",
+              "grounding": 0.231
+            },
+            {
+              "text": "Do not assume the employee's permissions follow a background run.",
+              "grounding": 0.322
+            },
+            {
+              "text": "Our proposed acceptance test uses a deliberately restricted connection and a denied-access case.",
+              "grounding": 0.175
+            },
+            {
+              "text": "The tenant owner checks the payload, connector policy and output destinations.",
+              "grounding": 0.287
+            },
+            {
+              "text": "The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+              "grounding": 0.258
+            }
+          ]
+        },
+        {
+          "sectionId": "rehearsal",
+          "title": "Before tomorrow — rehearse recovery",
+          "relevance": 0.408,
+          "intent": "accountability",
+          "grounding": 0.195,
+          "decision": 0.439,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.482,
+          "rank": 2,
+          "weakSentences": [
+            {
+              "text": "Before tomorrow, replay the shift.",
+              "grounding": 0.09
+            },
+            {
+              "text": "Send a duplicate event.",
+              "grounding": 0.076
+            },
+            {
+              "text": "Remove a permission.",
+              "grounding": 0.136
+            },
+            {
+              "text": "Make the application unavailable.",
+              "grounding": 0.078
+            },
+            {
+              "text": "Verify that the employee sees a clear status and the service owner gets a useful exception.",
+              "grounding": 0.111
+            },
+            {
+              "text": "We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence.",
+              "grounding": 0.29
+            },
+            {
+              "text": "No expansion until the team can show the completed work and the recovery path.",
+              "grounding": 0.24
+            }
+          ]
+        },
+        {
+          "sectionId": "exception",
+          "title": "08:35 — the exception matters",
+          "relevance": 0.318,
+          "intent": "engagement-progress",
+          "grounding": 0.421,
+          "decision": 0.247,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.472,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "Eight thirty-five.",
+              "grounding": 0.077
+            },
+            {
+              "text": "The request is ambiguous.",
+              "grounding": 0.164
+            },
+            {
+              "text": "It is an integration, not a magic transfer button.",
+              "grounding": 0.268
+            },
+            {
+              "text": "That result belongs to Microsoft Support, not this proposed pilot.",
+              "grounding": 0.331
+            }
+          ]
+        },
+        {
+          "sectionId": "arrival",
+          "title": "08:30 — the event arrives",
+          "relevance": 0.241,
+          "intent": "accountability",
+          "grounding": 0.336,
+          "decision": 0.409,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.433,
+          "rank": 4,
+          "weakSentences": [
+            {
+              "text": "Eight thirty.",
+              "grounding": 0.047
+            },
+            {
+              "text": "A new employee-service request lands in an approved SharePoint list.",
+              "grounding": 0.166
+            },
+            {
+              "text": "This is our proposed Progressive rehearsal, using test data.",
+              "grounding": 0.259
+            },
+            {
+              "text": "The event can start work without a user message.",
+              "grounding": 0.383
+            },
+            {
+              "text": "That changes the control problem.",
+              "grounding": 0.266
+            },
+            {
+              "text": "Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+              "grounding": 0.293
+            }
+          ]
+        },
+        {
+          "sectionId": "review",
+          "title": "08:33 — hand off to a person",
+          "relevance": 0.325,
+          "intent": "accountability",
+          "grounding": 0.191,
+          "decision": 0.433,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.41,
+          "rank": 5,
+          "weakSentences": [
+            {
+              "text": "Eight thirty-three.",
+              "grounding": -0.005
+            },
+            {
+              "text": "The draft reaches the request owner in Teams.",
+              "grounding": 0.229
+            },
+            {
+              "text": "The person sees the proposed change, its source and the record it would affect.",
+              "grounding": 0.095
+            },
+            {
+              "text": "Approval is specific to that change.",
+              "grounding": 0.051
+            },
+            {
+              "text": "Then a deterministic flow writes through a narrow application interface and returns a durable receipt.",
+              "grounding": 0.173
+            },
+            {
+              "text": "This is the workflow we propose, not a statement about Progressive's systems.",
+              "grounding": 0.197
+            }
+          ]
+        },
+        {
+          "sectionId": "watch",
+          "title": "09:00 — watch the estate",
+          "relevance": 0.284,
+          "intent": "blockers",
+          "grounding": 0.25,
+          "decision": 0.268,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.336,
+          "rank": 6,
+          "weakSentences": [
+            {
+              "text": "Nine o'clock.",
+              "grounding": -0.007
+            },
+            {
+              "text": "Capabilities vary by platform.",
+              "grounding": 0.387
+            },
+            {
+              "text": "Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow.",
+              "grounding": 0.201
+            },
+            {
+              "text": "Track completed requests and corrections beside credits consumed.",
+              "grounding": 0.058
+            },
+            {
+              "text": "A cheap failed run is still a failed run.",
+              "grounding": 0.107
+            },
+            {
+              "text": "Revoke or pause access when the boundary is crossed.",
+              "grounding": 0.121
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "claim-handoff",
+          "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+          "eligible": true,
+          "relevance": 0.303,
+          "intent": "engagement-progress",
+          "support": 0.707,
+          "decision": 0.169,
+          "score": 0.531,
+          "rank": 1
+        },
+        {
+          "claimId": "claim-identity",
+          "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+          "eligible": true,
+          "relevance": 0.271,
+          "intent": "customer-signals",
+          "support": 0.702,
+          "decision": 0.203,
+          "score": 0.512,
+          "rank": 2
+        },
+        {
+          "claimId": "claim-direction",
+          "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+          "eligible": true,
+          "relevance": 0.333,
+          "intent": "decision",
+          "support": 0.546,
+          "decision": 0.057,
+          "score": 0.501,
+          "rank": 3
+        },
+        {
+          "claimId": "claim-controls",
+          "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+          "eligible": true,
+          "relevance": 0.29,
+          "intent": "platform-strategy",
+          "support": 0.542,
+          "decision": 0.185,
+          "score": 0.489,
+          "rank": 4
+        },
+        {
+          "claimId": "claim-support",
+          "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+          "eligible": true,
+          "relevance": 0.269,
+          "intent": "engagement-progress",
+          "support": 0.587,
+          "decision": 0.008,
+          "score": 0.461,
+          "rank": 5
+        },
+        {
+          "claimId": "claim-channels",
+          "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+          "eligible": true,
+          "relevance": 0.224,
+          "intent": "platform-strategy",
+          "support": 0.684,
+          "decision": 0.139,
+          "score": 0.439,
+          "rank": 6
+        },
+        {
+          "claimId": "claim-abn",
+          "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+          "eligible": true,
+          "relevance": 0.241,
+          "intent": "platform-strategy",
+          "support": 0.446,
+          "decision": 0.067,
+          "score": 0.349,
+          "rank": 7
+        },
+        {
+          "claimId": "claim-event",
+          "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+          "eligible": true,
+          "relevance": 0.146,
+          "intent": "accountability",
+          "support": 0.475,
+          "decision": 0.176,
+          "score": 0.301,
+          "rank": 8
+        }
+      ],
+      "leakage": []
+    },
+    "external": {
+      "audience": "external",
+      "label": "External: customer and partner executives",
+      "ready": true,
+      "readiness": 1,
+      "blockers": [],
+      "warnings": [
+        "arrival: weakly grounded sentence (0.047): \"Eight thirty.\"",
+        "arrival: weakly grounded sentence (0.166): \"A new employee-service request lands in an approved SharePoint list.\"",
+        "arrival: weakly grounded sentence (0.259): \"This is our proposed Progressive rehearsal, using test data.\"",
+        "arrival: weakly grounded sentence (0.383): \"The event can start work without a user message.\"",
+        "arrival: weakly grounded sentence (0.266): \"That changes the control problem.\"",
+        "arrival: weakly grounded sentence (0.293): \"Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.\"",
+        "identity-check: weakly grounded sentence (0.007): \"Eight thirty-one.\"",
+        "identity-check: weakly grounded sentence (0.231): \"Stop at the credential boundary.\"",
+        "identity-check: weakly grounded sentence (0.322): \"Do not assume the employee's permissions follow a background run.\"",
+        "identity-check: weakly grounded sentence (0.175): \"Our proposed acceptance test uses a deliberately restricted connection and a denied-access case.\"",
+        "identity-check: weakly grounded sentence (0.287): \"The tenant owner checks the payload, connector policy and output destinations.\"",
+        "identity-check: weakly grounded sentence (0.258): \"The engineer proves that a permission failure stops the action and leaves an understandable receipt.\"",
+        "review: weakly grounded sentence (-0.005): \"Eight thirty-three.\"",
+        "review: weakly grounded sentence (0.229): \"The draft reaches the request owner in Teams.\"",
+        "review: weakly grounded sentence (0.095): \"The person sees the proposed change, its source and the record it would affect.\"",
+        "review: weakly grounded sentence (0.051): \"Approval is specific to that change.\"",
+        "review: weakly grounded sentence (0.173): \"Then a deterministic flow writes through a narrow application interface and returns a durable receipt.\"",
+        "review: weakly grounded sentence (0.197): \"This is the workflow we propose, not a statement about Progressive's systems.\"",
+        "exception: weakly grounded sentence (0.077): \"Eight thirty-five.\"",
+        "exception: weakly grounded sentence (0.164): \"The request is ambiguous.\"",
+        "exception: weakly grounded sentence (0.268): \"It is an integration, not a magic transfer button.\"",
+        "exception: weakly grounded sentence (0.331): \"That result belongs to Microsoft Support, not this proposed pilot.\"",
+        "watch: weakly grounded sentence (-0.007): \"Nine o'clock.\"",
+        "watch: weakly grounded sentence (0.387): \"Capabilities vary by platform.\"",
+        "watch: weakly grounded sentence (0.201): \"Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow.\"",
+        "watch: weakly grounded sentence (0.058): \"Track completed requests and corrections beside credits consumed.\"",
+        "watch: weakly grounded sentence (0.107): \"A cheap failed run is still a failed run.\"",
+        "watch: weakly grounded sentence (0.121): \"Revoke or pause access when the boundary is crossed.\"",
+        "rehearsal: weakly grounded sentence (0.09): \"Before tomorrow, replay the shift.\"",
+        "rehearsal: weakly grounded sentence (0.076): \"Send a duplicate event.\"",
+        "rehearsal: weakly grounded sentence (0.136): \"Remove a permission.\"",
+        "rehearsal: weakly grounded sentence (0.078): \"Make the application unavailable.\"",
+        "rehearsal: weakly grounded sentence (0.111): \"Verify that the employee sees a clear status and the service owner gets a useful exception.\"",
+        "rehearsal: weakly grounded sentence (0.29): \"We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence.\"",
+        "rehearsal: weakly grounded sentence (0.24): \"No expansion until the team can show the completed work and the recovery path.\""
+      ],
+      "eligibleEvidence": 16,
+      "totalEvidence": 16,
+      "leadClaim": "claim-channels",
+      "recommendedOrder": [
+        "identity-check",
+        "exception",
+        "rehearsal",
+        "arrival",
+        "review",
+        "watch"
+      ],
+      "sections": [
+        {
+          "sectionId": "identity-check",
+          "title": "08:31 — show the identity",
+          "relevance": 0.343,
+          "intent": "assurance",
+          "grounding": 0.294,
+          "decision": 0.396,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.478,
+          "rank": 1,
+          "weakSentences": [
+            {
+              "text": "Eight thirty-one.",
+              "grounding": 0.007
+            },
+            {
+              "text": "Stop at the credential boundary.",
+              "grounding": 0.231
+            },
+            {
+              "text": "Do not assume the employee's permissions follow a background run.",
+              "grounding": 0.322
+            },
+            {
+              "text": "Our proposed acceptance test uses a deliberately restricted connection and a denied-access case.",
+              "grounding": 0.175
+            },
+            {
+              "text": "The tenant owner checks the payload, connector policy and output destinations.",
+              "grounding": 0.287
+            },
+            {
+              "text": "The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+              "grounding": 0.258
+            }
+          ]
+        },
+        {
+          "sectionId": "exception",
+          "title": "08:35 — the exception matters",
+          "relevance": 0.324,
+          "intent": "joint-actions",
+          "grounding": 0.421,
+          "decision": 0.247,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.477,
+          "rank": 2,
+          "weakSentences": [
+            {
+              "text": "Eight thirty-five.",
+              "grounding": 0.077
+            },
+            {
+              "text": "The request is ambiguous.",
+              "grounding": 0.164
+            },
+            {
+              "text": "It is an integration, not a magic transfer button.",
+              "grounding": 0.268
+            },
+            {
+              "text": "That result belongs to Microsoft Support, not this proposed pilot.",
+              "grounding": 0.331
+            }
+          ]
+        },
+        {
+          "sectionId": "rehearsal",
+          "title": "Before tomorrow — rehearse recovery",
+          "relevance": 0.352,
+          "intent": "joint-actions",
+          "grounding": 0.195,
+          "decision": 0.439,
+          "eligibleClaims": 2,
+          "claims": 2,
+          "leakage": 0,
+          "score": 0.438,
+          "rank": 3,
+          "weakSentences": [
+            {
+              "text": "Before tomorrow, replay the shift.",
+              "grounding": 0.09
+            },
+            {
+              "text": "Send a duplicate event.",
+              "grounding": 0.076
+            },
+            {
+              "text": "Remove a permission.",
+              "grounding": 0.136
+            },
+            {
+              "text": "Make the application unavailable.",
+              "grounding": 0.078
+            },
+            {
+              "text": "Verify that the employee sees a clear status and the service owner gets a useful exception.",
+              "grounding": 0.111
+            },
+            {
+              "text": "We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence.",
+              "grounding": 0.29
+            },
+            {
+              "text": "No expansion until the team can show the completed work and the recovery path.",
+              "grounding": 0.24
+            }
+          ]
+        },
+        {
+          "sectionId": "arrival",
+          "title": "08:30 — the event arrives",
+          "relevance": 0.237,
+          "intent": "joint-actions",
+          "grounding": 0.336,
+          "decision": 0.409,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.429,
+          "rank": 4,
+          "weakSentences": [
+            {
+              "text": "Eight thirty.",
+              "grounding": 0.047
+            },
+            {
+              "text": "A new employee-service request lands in an approved SharePoint list.",
+              "grounding": 0.166
+            },
+            {
+              "text": "This is our proposed Progressive rehearsal, using test data.",
+              "grounding": 0.259
+            },
+            {
+              "text": "The event can start work without a user message.",
+              "grounding": 0.383
+            },
+            {
+              "text": "That changes the control problem.",
+              "grounding": 0.266
+            },
+            {
+              "text": "Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+              "grounding": 0.293
+            }
+          ]
+        },
+        {
+          "sectionId": "review",
+          "title": "08:33 — hand off to a person",
+          "relevance": 0.321,
+          "intent": "architecture-choices",
+          "grounding": 0.191,
+          "decision": 0.433,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.407,
+          "rank": 5,
+          "weakSentences": [
+            {
+              "text": "Eight thirty-three.",
+              "grounding": -0.005
+            },
+            {
+              "text": "The draft reaches the request owner in Teams.",
+              "grounding": 0.229
+            },
+            {
+              "text": "The person sees the proposed change, its source and the record it would affect.",
+              "grounding": 0.095
+            },
+            {
+              "text": "Approval is specific to that change.",
+              "grounding": 0.051
+            },
+            {
+              "text": "Then a deterministic flow writes through a narrow application interface and returns a durable receipt.",
+              "grounding": 0.173
+            },
+            {
+              "text": "This is the workflow we propose, not a statement about Progressive's systems.",
+              "grounding": 0.197
+            }
+          ]
+        },
+        {
+          "sectionId": "watch",
+          "title": "09:00 — watch the estate",
+          "relevance": 0.247,
+          "intent": "joint-actions",
+          "grounding": 0.25,
+          "decision": 0.268,
+          "eligibleClaims": 1,
+          "claims": 1,
+          "leakage": 0,
+          "score": 0.307,
+          "rank": 6,
+          "weakSentences": [
+            {
+              "text": "Nine o'clock.",
+              "grounding": -0.007
+            },
+            {
+              "text": "Capabilities vary by platform.",
+              "grounding": 0.387
+            },
+            {
+              "text": "Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow.",
+              "grounding": 0.201
+            },
+            {
+              "text": "Track completed requests and corrections beside credits consumed.",
+              "grounding": 0.058
+            },
+            {
+              "text": "A cheap failed run is still a failed run.",
+              "grounding": 0.107
+            },
+            {
+              "text": "Revoke or pause access when the boundary is crossed.",
+              "grounding": 0.121
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "claim-channels",
+          "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+          "eligible": true,
+          "relevance": 0.334,
+          "intent": "architecture-choices",
+          "support": 0.684,
+          "decision": 0.139,
+          "score": 0.55,
+          "rank": 1
+        },
+        {
+          "claimId": "claim-handoff",
+          "text": "Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+          "eligible": true,
+          "relevance": 0.295,
+          "intent": "architecture-choices",
+          "support": 0.707,
+          "decision": 0.169,
+          "score": 0.522,
+          "rank": 2
+        },
+        {
+          "claimId": "claim-identity",
+          "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+          "eligible": true,
+          "relevance": 0.207,
+          "intent": "risk-mitigation",
+          "support": 0.702,
+          "decision": 0.203,
+          "score": 0.449,
+          "rank": 3
+        },
+        {
+          "claimId": "claim-controls",
+          "text": "Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+          "eligible": true,
+          "relevance": 0.247,
+          "intent": "risk-mitigation",
+          "support": 0.542,
+          "decision": 0.185,
+          "score": 0.446,
+          "rank": 4
+        },
+        {
+          "claimId": "claim-support",
+          "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+          "eligible": true,
+          "relevance": 0.232,
+          "intent": "architecture-choices",
+          "support": 0.587,
+          "decision": 0.008,
+          "score": 0.424,
+          "rank": 5
+        },
+        {
+          "claimId": "claim-direction",
+          "text": "In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+          "eligible": true,
+          "relevance": 0.21,
+          "intent": "joint-actions",
+          "support": 0.546,
+          "decision": 0.057,
+          "score": 0.378,
+          "rank": 6
+        },
+        {
+          "claimId": "claim-abn",
+          "text": "Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+          "eligible": true,
+          "relevance": 0.249,
+          "intent": "architecture-choices",
+          "support": 0.446,
+          "decision": 0.067,
+          "score": 0.357,
+          "rank": 7
+        },
+        {
+          "claimId": "claim-event",
+          "text": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+          "eligible": true,
+          "relevance": 0.167,
+          "intent": "joint-actions",
+          "support": 0.475,
+          "decision": 0.176,
+          "score": 0.322,
+          "rank": 8
+        }
+      ],
+      "leakage": []
+    }
+  },
+  "audiovisual": {
+    "status": "not-rendered",
+    "meanSimilarity": null,
+    "scenes": []
+  }
+}

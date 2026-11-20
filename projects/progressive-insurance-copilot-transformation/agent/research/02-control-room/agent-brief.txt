@@ -1,0 +1,30 @@
+Progressive Insurance Copilot Transformation
+
+Company: Progressive Insurance
+Official brand URL: https://www.progressive.com/
+Presenter: Microsoft
+Audience: Progressive Insurance technical leaders and tenant owners
+Context: executive briefing, not an assertion that the audience is only executives
+Evidence cutoff: November 19, 2026
+
+The briefing should make a concrete delivery decision. Connect Microsoft 365 Copilot, Teams, documents, Copilot Studio, constrained flows and application actions, Foundry extensions and human handoffs. Explain useful action beyond chat. Clearly label all Progressive journeys, owners, acceptance tests and proposed investment choices as proposals. No private tenant facts or customer savings forecasts.
+
+This week's Ignite evidence:
+- November 17 official keynote: human ambition, organizational learning and trust; separate AI intelligence from authority. The official Nadella transcript is corroboration for that keynote segment. The supplied YouTube title is accessible, but full audio and captions were not retrieved.
+- November 17 Copilot product blog: Home, Office in Copilot and Managed Runtime generally available; Autopilot begins a Frontier rollout; Code general availability follows in coming weeks. Avoid collapsing those states into one GA assertion.
+- Ignite Book of News: Foundry multi-turn evaluation, production insights and agent optimizer GA. Human annotation and new training capabilities preview. Salesforce in Copilot preview, with actions using Salesforce permissions through authenticated MCP. Do not imply Progressive uses Salesforce.
+- November 17 Agent 365 blog: expanded platform identities, platform-dependent support; dynamic risk preview; Business Analytics Frontier preview. Verify tenant eligibility and rollout before use.
+
+Documented implementation lessons:
+- ABN AMRO: Copilot Studio plus Azure monitoring, Power BI, Azure DevOps/Power Platform Build Tools and CI/CD; Microsoft reports lower operational and maintenance costs. Historical case, last updated May 13, 2025.
+- Ask Microsoft, February 27, 2026: specialized sub-agents and Foundry integration, operational dashboard and gradual rollout/fallback. 61% lower latency in Microsoft 365 site tests; up to 70% less total human-handled chat after introducing the agent. Scope the metrics precisely.
+- Microsoft Support, November 18, 2026: consolidated topic agents into Dynamic Resolution Agent, reviewed skills, peer review and engineer escalation. About 10% to nearly 35% autonomous case resolution, as reported by Microsoft.
+
+Agent Factory model: use Microsoft's version 1.0 white paper as a historical operating-model reference: builder platforms, context, governance, skilling and engineering enablement. Propose a shared platform capability with domain-owned workflows, evaluations and economic accountability. Revalidate current program terms.
+
+Treatments:
+1. App-generated original: retained reference; automatically rejected by bakeoff policy.
+2. A Tenant Owner's Production Shift: crisp Flo narration, event-to-action rehearsal, identity boundary, specific review, application receipt, escalation, estate controls, recovery. Six original authored control-room diagrams/slides.
+3. The Agent Factory Investment Committee: consultative Sarah narration, federated capability investment, contrasting customer architectures, cross-system handoffs, owned evaluations and completed-work economics. Six independently authored portfolio/decision diagrams/slides.
+
+Every challenger uses real core ContentIR/DomainPack/RenderSpec/ApprovalManifest contracts, full local narration and the eight original output formats. Keep full WAVs, source assets, evidence receipts, wiki, agent cards and captions. Evaluate actual rendered audio/video and artifact integrity; do not substitute renamed files or visual recompositions for authored challengers.

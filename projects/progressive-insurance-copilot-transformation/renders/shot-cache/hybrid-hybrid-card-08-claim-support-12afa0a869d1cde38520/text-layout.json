@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "08:35 — the exception matters",
+    "pages": [
+      [
+        "08:35 — the exception matters"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-support",
+        "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+        "evidenceIds": [
+          "ev-support"
+        ],
+        "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-support",
+        "claimLines": [
+          "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly",
+          "35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers."
+        ],
+        "sourceLines": [
+          "claim-support · Microsoft accelerates customer support with an agent built on Copilot Studio"
+        ],
+        "text": "Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+        "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+        "evidenceIds": [
+          "ev-support"
+        ],
+        "startFrame": 0,
+        "endFrame": 567
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 6
+  }
+}

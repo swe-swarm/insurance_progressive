@@ -1,0 +1,503 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "plans": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "inputDigests": {
+        "content": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+        "renderSpec": "59437a86aeda33003c22b0984160e0a4bb0b41073261636e02d98b2305d303da",
+        "approval": "0381e5e836af9c384890a0f0eed88778fe9ab47323cb709e03d3e3b13789ef0c",
+        "generationSpec": "b81834022249e0f71377003830f01aed662fb9afb8bf2cf9b8d87942dfe0467c",
+        "narrative": null
+      },
+      "sceneOrder": [
+        "classic-source-01-narration",
+        "classic-source-02-stage-1-report",
+        "classic-source-03-stage-2-assign",
+        "classic-source-04-stage-3-evidence",
+        "classic-source-05-stage-4-routes",
+        "classic-source-06-stage-5-authorize",
+        "classic-source-07-stage-6-supplement",
+        "classic-source-08-stage-7-close"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-classic-pass-through-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "98982be07c02d22b62347c9e44701e8d4dd56c87a67ded662c50761b22203235"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "ccb9e2ecb9c8e53cf04fc1308a88462bdfb9ec9dba1ee183cd8848635228d2d2"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "0cdd91a0be3e2ae9f4ba4a226e3171957d60b05e6a8fa34db4b9b415df588b8e"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "d375ad854773463ee52954c3b07fd1f58ae953642da3aa3bc6cf332657a61d0b"
+        },
+        {
+          "id": "classic-source-01-narration",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "b310780702c93ece550e750771d3566d57953e3c3d1bb7e5c10f06a5ae95df6b"
+        },
+        {
+          "id": "classic-source-02-stage-1-report",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "ddbfade59ced3a677edfd8482ad3bd5158da2584d56baf877cd3a5fb64cec1eb"
+        },
+        {
+          "id": "classic-source-03-stage-2-assign",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7021fc27f01f0695acf0fd4e698c9ebd465278991d860eefd99a6627e9fffe62"
+        },
+        {
+          "id": "classic-source-04-stage-3-evidence",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "1d80250d650de9d4fdb0f11e450cfdcdd9547c50a02e1c65f4190aacbce3390a"
+        },
+        {
+          "id": "classic-source-05-stage-4-routes",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "5cbfa8904987dcb5acc753b4921cf53fe99d511cbf728c221208644199d7ec16"
+        },
+        {
+          "id": "classic-source-06-stage-5-authorize",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "10821bcadeacf6eed13fa17fb87459deb935c356c40d77b3e64674b803c1ea3d"
+        },
+        {
+          "id": "classic-source-07-stage-6-supplement",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "4017c04c7da013c5f4ee50ed65214ef5ceeac6e895aca31ad5948225160957ad"
+        },
+        {
+          "id": "classic-source-08-stage-7-close",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "f9227e479d8d0a0fe40d2675d7fb6ce7f2a93d33fb1aa0255f33d1ab21f00d5b"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "inputDigests": {
+        "content": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+        "renderSpec": "59437a86aeda33003c22b0984160e0a4bb0b41073261636e02d98b2305d303da",
+        "approval": "0381e5e836af9c384890a0f0eed88778fe9ab47323cb709e03d3e3b13789ef0c",
+        "generationSpec": "b81834022249e0f71377003830f01aed662fb9afb8bf2cf9b8d87942dfe0467c",
+        "narrative": "8f7beefb6f544f18b5b41a794d3620271bd8d895230e10aedb640b730e46bd45"
+      },
+      "sceneOrder": [
+        "character-story-setup",
+        "character-story-friction",
+        "character-story-01-stage-1-report",
+        "character-story-02-stage-2-assign",
+        "character-story-03-stage-3-evidence",
+        "character-story-04-stage-4-routes",
+        "character-story-05-stage-5-authorize",
+        "character-story-06-stage-6-supplement",
+        "character-story-07-stage-7-close",
+        "character-story-outcome"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-character-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "98982be07c02d22b62347c9e44701e8d4dd56c87a67ded662c50761b22203235"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "ccb9e2ecb9c8e53cf04fc1308a88462bdfb9ec9dba1ee183cd8848635228d2d2"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "0cdd91a0be3e2ae9f4ba4a226e3171957d60b05e6a8fa34db4b9b415df588b8e"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "d375ad854773463ee52954c3b07fd1f58ae953642da3aa3bc6cf332657a61d0b"
+        },
+        {
+          "id": "character-story-setup",
+          "dependsOn": [
+            "character-narrator",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "6d3fe504f64deb802e179e3e8c9af6d03ecce754901472bdcd41b4ca649e2970"
+        },
+        {
+          "id": "character-story-friction",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "f95c0286f1f66c5925647535f80f39f12d39ac9ae58579a6f6b21faa7185494b"
+        },
+        {
+          "id": "character-story-01-stage-1-report",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "5b0b64b6eab267505d674c1a866ed211734e9384634c6b17e2e46a6206dd6016"
+        },
+        {
+          "id": "character-story-02-stage-2-assign",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "bdc5726a4aa9b7fd8f2dff210d02cfcc0160b455ee4985b66cc25b3ce9047f68"
+        },
+        {
+          "id": "character-story-03-stage-3-evidence",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "5fc3e1308dcae28b6048d91bdb28999768f6cb15529b1ca57d8eff63fd3eadff"
+        },
+        {
+          "id": "character-story-04-stage-4-routes",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "3cf95c718c6cb54e5dd753f57ffb9c5b29502c37fa3f813ad27de0f602f6581b"
+        },
+        {
+          "id": "character-story-05-stage-5-authorize",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "de539a5eb7e4467c165c6f803c8faf4d2fd01d05d9319bd5eac686766d733cfb"
+        },
+        {
+          "id": "character-story-06-stage-6-supplement",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "d0d342a2f6531ca57ee62bff9fb093030268b8c43a5ffb141011816ad3f52347"
+        },
+        {
+          "id": "character-story-07-stage-7-close",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "52f5d5e3c3793d0fb006539e4a891a4b586a6633dc40e8d31ba2c9b52014bda1"
+        },
+        {
+          "id": "character-story-outcome",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "783642ea4b6978c3b6f6a8382a8c8cacfec5800364f43e630efd073df7523184"
+        }
+      ],
+      "status": "review"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "inputDigests": {
+        "content": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+        "renderSpec": "59437a86aeda33003c22b0984160e0a4bb0b41073261636e02d98b2305d303da",
+        "approval": "0381e5e836af9c384890a0f0eed88778fe9ab47323cb709e03d3e3b13789ef0c",
+        "generationSpec": "b81834022249e0f71377003830f01aed662fb9afb8bf2cf9b8d87942dfe0467c",
+        "narrative": "8f7beefb6f544f18b5b41a794d3620271bd8d895230e10aedb640b730e46bd45"
+      },
+      "sceneOrder": [
+        "hybrid-hybrid-decision-opener",
+        "hybrid-hybrid-card-01-claim-report",
+        "hybrid-hybrid-card-02-claim-route",
+        "hybrid-hybrid-card-03-claim-schedule",
+        "hybrid-hybrid-card-04-claim-photo",
+        "hybrid-hybrid-card-05-claim-supplement",
+        "hybrid-hybrid-card-06-claim-total-loss",
+        "hybrid-hybrid-card-07-claim-pct",
+        "hybrid-hybrid-card-08-claim-yt",
+        "hybrid-hybrid-card-09-claim-rfi",
+        "hybrid-hybrid-card-10-claim-approvals",
+        "hybrid-hybrid-card-11-claim-multistage",
+        "hybrid-hybrid-card-12-claim-brand",
+        "hybrid-hybrid-card-13-claim-purpose",
+        "hybrid-hybrid-cast-payoff"
+      ],
+      "formatTargets": [
+        "html",
+        "adaptiveDeck",
+        "pptx",
+        "docx",
+        "pdf",
+        "png",
+        "jpeg",
+        "remotion"
+      ],
+      "adapterVersion": "a2swe-original-hybrid-1",
+      "dependencyGraph": [
+        {
+          "id": "evidence-snapshot",
+          "dependsOn": [],
+          "digest": "98982be07c02d22b62347c9e44701e8d4dd56c87a67ded662c50761b22203235"
+        },
+        {
+          "id": "theme",
+          "dependsOn": [],
+          "digest": "ccb9e2ecb9c8e53cf04fc1308a88462bdfb9ec9dba1ee183cd8848635228d2d2"
+        },
+        {
+          "id": "character-narrator",
+          "dependsOn": [],
+          "digest": "6e5bb34ec3edce63bcc1fa332aeb3397ec44b4dcac44a3a09b4972867328d8fe"
+        },
+        {
+          "id": "character-rae",
+          "dependsOn": [],
+          "digest": "0cdd91a0be3e2ae9f4ba4a226e3171957d60b05e6a8fa34db4b9b415df588b8e"
+        },
+        {
+          "id": "character-quinn",
+          "dependsOn": [],
+          "digest": "d375ad854773463ee52954c3b07fd1f58ae953642da3aa3bc6cf332657a61d0b"
+        },
+        {
+          "id": "hybrid-hybrid-decision-opener",
+          "dependsOn": [
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "94f76323195204dc180f299abaa1b0e7aea2d39d816c932cafcd82914dc85324"
+        },
+        {
+          "id": "hybrid-hybrid-card-01-claim-report",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "b570c5569dfd0939b772d830e87af80c50fca6c6b745daa10d0b966a20e4fee4"
+        },
+        {
+          "id": "hybrid-hybrid-card-02-claim-route",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "0df9601aeb8eea623a4a5fea7fc569a5d1ce2b64ba8b6d1ebadd8cebfa558ba6"
+        },
+        {
+          "id": "hybrid-hybrid-card-03-claim-schedule",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "4b9fed77b7a99b3b25480370a4a6a2b757ac3268eb00780b772b856a02525e86"
+        },
+        {
+          "id": "hybrid-hybrid-card-04-claim-photo",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "7370fd9fdc5d2aa0a7953210981afc363cf3680de705f987c920c40c1f0f8fd7"
+        },
+        {
+          "id": "hybrid-hybrid-card-05-claim-supplement",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "1d5d97f8ca5869a6ed0cbe64ddf98f07e454a4aace1985bbe935b987ad1db0c4"
+        },
+        {
+          "id": "hybrid-hybrid-card-06-claim-total-loss",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "9f1b86a25aec652f676fd839a5ca7356aa5831a830e9aabf9fd7c7bea2c66c01"
+        },
+        {
+          "id": "hybrid-hybrid-card-07-claim-pct",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "bf9b04e8666035f94f1b870639d9bd7b88d4cda2e3cb643af693d0d18da66b64"
+        },
+        {
+          "id": "hybrid-hybrid-card-08-claim-yt",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "dae3c867ad9437e7feebf40701567337c240b232455e118b82bc89263175364c"
+        },
+        {
+          "id": "hybrid-hybrid-card-09-claim-rfi",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "30f97078eff45322c710fd1db1e1e6a87b9ef2f8e4f7bab4c9586740c8877a97"
+        },
+        {
+          "id": "hybrid-hybrid-card-10-claim-approvals",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "16db29d6e6358add10a5b2d6a9c54b4519569b2a73cef83ea89c859ae906724d"
+        },
+        {
+          "id": "hybrid-hybrid-card-11-claim-multistage",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "c246503b01176afa43508276cfc8e8b0cd6c4734b870c258b34179df11ce7d09"
+        },
+        {
+          "id": "hybrid-hybrid-card-12-claim-brand",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "ea94254afde259d65f4737c14066fe7ad859578f980a1d3a8ba4a88bc3b8b1d2"
+        },
+        {
+          "id": "hybrid-hybrid-card-13-claim-purpose",
+          "dependsOn": [
+            "character-narrator",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "520370b65fe0e9f2b1983fd8a79372ae0ffd92361570b7d3ca0a53221c46e692"
+        },
+        {
+          "id": "hybrid-hybrid-cast-payoff",
+          "dependsOn": [
+            "character-quinn",
+            "character-rae",
+            "evidence-snapshot",
+            "theme"
+          ],
+          "digest": "abe5b5abe3ab2d6cc6936721bc89cd58b3993f9f188f95c93dc894a5dfa8e1af"
+        }
+      ],
+      "status": "review"
+    }
+  ]
+}

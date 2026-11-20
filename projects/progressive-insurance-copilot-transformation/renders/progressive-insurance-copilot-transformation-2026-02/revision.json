@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "title": "progressive-insurance-copilot-transformation-2026-02",
+  "year": 2026,
+  "number": 2,
+  "createdAt": "2026-11-20T00:21:04.303Z",
+  "pipeline": "core-release",
+  "status": "superseded",
+  "source": "qc/revisions/progressive-insurance-copilot-transformation-2026-02",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "outputs": [
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "73dc8c36fd647b258f6a5109cb81fd26e62bcc29128e8b7863bde819d23e1b14",
+      "byteSize": 4721,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+      "byteSize": 24981854,
+      "mediaType": "video/mp4",
+      "durationSeconds": 197.653,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "flo_voice",
+        "voiceName": "Flo-style synthetic spokesperson"
+      },
+      "releaseDigest": "f6881c4f19fd8e272d94a30f92155bd7f8470c6ec43a230ea4f15edd0dcf876b",
+      "package": "release",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 17.467
+        },
+        {
+          "id": "arrival",
+          "startSeconds": 17.467,
+          "endSeconds": 44.633
+        },
+        {
+          "id": "identity-check",
+          "startSeconds": 44.633,
+          "endSeconds": 71.633
+        },
+        {
+          "id": "review",
+          "startSeconds": 71.633,
+          "endSeconds": 99.467
+        },
+        {
+          "id": "exception",
+          "startSeconds": 99.467,
+          "endSeconds": 132.9
+        },
+        {
+          "id": "watch",
+          "startSeconds": 132.9,
+          "endSeconds": 164.733
+        },
+        {
+          "id": "rehearsal",
+          "startSeconds": 164.733,
+          "endSeconds": 197.6
+        }
+      ],
+      "captions": "progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps).",
+    "Imported unchanged, verified native release package from isolated treatment 02-control-room. Render/caption filenames and revision metadata remapped; digest-bound authoring package bytes preserved.",
+    "Promoted flo_voice-kokoro_onnx to release/; the other variant packages remain local under qc/revisions/progressive-insurance-copilot-transformation-2026-02."
+  ]
+}

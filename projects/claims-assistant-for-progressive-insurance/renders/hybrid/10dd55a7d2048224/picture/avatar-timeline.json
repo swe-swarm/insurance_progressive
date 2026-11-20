@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "mode": "hybrid",
+  "distribution": "external",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationFrames": 4995,
+  "audio": "Silent picture track; mux role takes before distribution.",
+  "scenes": [
+    {
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "startFrame": 0,
+      "durationFrames": 418,
+      "posterPath": "scenes/hybrid-hybrid-decision-opener/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-decision-opener/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-decision-opener/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-decision-opener/contact-sheet.png",
+      "dependencyDigest": "8f8d91146e2e97acd7745fa2f40dd5d11d67e5a48bca59b0706a63c14c349153",
+      "cacheHit": true,
+      "sha256": "402a291e798fd0619c7f6ee3dd7c0a4eee4ba92cef4566b763391d3e8514ab23"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-01-claim-report",
+      "startFrame": 418,
+      "durationFrames": 324,
+      "posterPath": "scenes/hybrid-hybrid-card-01-claim-report/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-01-claim-report/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-01-claim-report/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-01-claim-report/contact-sheet.png",
+      "dependencyDigest": "c78b56d353d35ae041eb5afc908f8003c4754f2ffb0e22a2d6bc7e9909893ff3",
+      "cacheHit": true,
+      "sha256": "e3782ce6bd9607b5d52b0f6713819659f68db04c76393dc738d4a47d4416f2f2"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-02-claim-route",
+      "startFrame": 742,
+      "durationFrames": 317,
+      "posterPath": "scenes/hybrid-hybrid-card-02-claim-route/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-02-claim-route/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-02-claim-route/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-02-claim-route/contact-sheet.png",
+      "dependencyDigest": "29d9da1d5a0bba775fedd88ba8aa45134a3284ed7178c23c4929ad436bd57a40",
+      "cacheHit": true,
+      "sha256": "8c03779d1507d2fb9bd94234ebdefcf4cf300b7550cee7a20858e791f5ef3efe"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-03-claim-schedule",
+      "startFrame": 1059,
+      "durationFrames": 230,
+      "posterPath": "scenes/hybrid-hybrid-card-03-claim-schedule/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-03-claim-schedule/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-03-claim-schedule/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-03-claim-schedule/contact-sheet.png",
+      "dependencyDigest": "59013a4d436e0c54ef28910d355508479b7a91300a4ed349ab432a2a8952782c",
+      "cacheHit": true,
+      "sha256": "40d85b8aad7b3db85fa8597e067d1a7ac75a6939bcb326835747d140578a698a"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-04-claim-photo",
+      "startFrame": 1289,
+      "durationFrames": 317,
+      "posterPath": "scenes/hybrid-hybrid-card-04-claim-photo/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-04-claim-photo/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-04-claim-photo/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-04-claim-photo/contact-sheet.png",
+      "dependencyDigest": "03b70be66d71a73318fde89a7b8911d7191acd18dc88b77e2f3c70d4e3130709",
+      "cacheHit": true,
+      "sha256": "ed673b9ad4a3b18568cc7d1778e82ac097769fca40f66d5616d3ef5409707801"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-05-claim-supplement",
+      "startFrame": 1606,
+      "durationFrames": 390,
+      "posterPath": "scenes/hybrid-hybrid-card-05-claim-supplement/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-05-claim-supplement/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-05-claim-supplement/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-05-claim-supplement/contact-sheet.png",
+      "dependencyDigest": "eddf78eec60b3512519a95da63bb1963b93a39fc1e18eaf889c0f7ece86f31a3",
+      "cacheHit": true,
+      "sha256": "970a9223ff455629e487c4d00a0a5ce4eb5a1d5cc6b2755348291e016afbae48"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-06-claim-total-loss",
+      "startFrame": 1996,
+      "durationFrames": 307,
+      "posterPath": "scenes/hybrid-hybrid-card-06-claim-total-loss/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-06-claim-total-loss/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-06-claim-total-loss/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-06-claim-total-loss/contact-sheet.png",
+      "dependencyDigest": "b13b8ab9c3362634f3d34d080d6a812425ca9a96538b0f94d26122b51982102f",
+      "cacheHit": true,
+      "sha256": "e94f417c102e8323d78f5d3e214d8c0ff341dad7b9c6fac3fc558180cfa0e988"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-07-claim-pct",
+      "startFrame": 2303,
+      "durationFrames": 318,
+      "posterPath": "scenes/hybrid-hybrid-card-07-claim-pct/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-07-claim-pct/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-07-claim-pct/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-07-claim-pct/contact-sheet.png",
+      "dependencyDigest": "c389a610c4240cdb3c3f63f93fbc2bc9f471fe66a61e35c786dd739a846fe023",
+      "cacheHit": true,
+      "sha256": "1585f98c5ba233493e12a894ae25408304c77c7ff12c8112d1029937afb5b47c"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-08-claim-yt",
+      "startFrame": 2621,
+      "durationFrames": 358,
+      "posterPath": "scenes/hybrid-hybrid-card-08-claim-yt/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-08-claim-yt/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-08-claim-yt/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-08-claim-yt/contact-sheet.png",
+      "dependencyDigest": "a0150a9a931ce2531dc87998460059a1d849047dd44c0d4827612dbee0a07e54",
+      "cacheHit": true,
+      "sha256": "7454e5cffd520d0dabce4ea35ee9134e813e1843520af3f1596a1b77840d94ce"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-09-claim-rfi",
+      "startFrame": 2979,
+      "durationFrames": 444,
+      "posterPath": "scenes/hybrid-hybrid-card-09-claim-rfi/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-09-claim-rfi/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-09-claim-rfi/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-09-claim-rfi/contact-sheet.png",
+      "dependencyDigest": "50e4162f7500524cda45b9d2bc41ea40239eb698352e89a099b973362377e501",
+      "cacheHit": true,
+      "sha256": "b8dffe6ae2e0827dda07ee0c6600e1e5f5adc734b6805aca7d53edd59d9096cf"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-10-claim-approvals",
+      "startFrame": 3423,
+      "durationFrames": 342,
+      "posterPath": "scenes/hybrid-hybrid-card-10-claim-approvals/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-10-claim-approvals/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-10-claim-approvals/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-10-claim-approvals/contact-sheet.png",
+      "dependencyDigest": "01bee57cc1a5e2596832396f673f843932bb6a7eb33691a8198a53b765f40f73",
+      "cacheHit": true,
+      "sha256": "44f5e33826010cab39f1703b646ad1ba93c33ecaf41fc0db7353e564b7724314"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-11-claim-multistage",
+      "startFrame": 3765,
+      "durationFrames": 397,
+      "posterPath": "scenes/hybrid-hybrid-card-11-claim-multistage/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-11-claim-multistage/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-11-claim-multistage/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-11-claim-multistage/contact-sheet.png",
+      "dependencyDigest": "ddce0a1e08c68cdb37de0bbb60772f88568dbb814f0773699acd01dc8ab552a9",
+      "cacheHit": true,
+      "sha256": "0d891a7a3e42b00259d19276fd0630ed2116220b193cd3dc82a0caf48f8727ff"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-12-claim-brand",
+      "startFrame": 4162,
+      "durationFrames": 326,
+      "posterPath": "scenes/hybrid-hybrid-card-12-claim-brand/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-12-claim-brand/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-12-claim-brand/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-12-claim-brand/contact-sheet.png",
+      "dependencyDigest": "8cc8df091fb872aeafbbb5e5a7b74f151873323c232cd0c357da0799a4441251",
+      "cacheHit": true,
+      "sha256": "3a1c7778cf0b8801e53ce81437c3afdff4ad372009848b66a8da073bf8c251fe"
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-13-claim-purpose",
+      "startFrame": 4488,
+      "durationFrames": 184,
+      "posterPath": "scenes/hybrid-hybrid-card-13-claim-purpose/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-card-13-claim-purpose/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-card-13-claim-purpose/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-card-13-claim-purpose/contact-sheet.png",
+      "dependencyDigest": "35227e30eb3bd129986807da916526147b592c03356a3ba1ef0adb410d524d69",
+      "cacheHit": true,
+      "sha256": "3428b7c459a675c1bc589e74dda97b95de6fd0766c8dbf4414caa4d16eacba2c"
+    },
+    {
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "startFrame": 4672,
+      "durationFrames": 323,
+      "posterPath": "scenes/hybrid-hybrid-cast-payoff/poster.png",
+      "clipPath": "scenes/hybrid-hybrid-cast-payoff/scene.mkv",
+      "metadataPath": "scenes/hybrid-hybrid-cast-payoff/scene-manifest.json",
+      "contactSheetPath": "scenes/hybrid-hybrid-cast-payoff/contact-sheet.png",
+      "dependencyDigest": "9bf8cf047f591def6a39975ab5466a27322f8358b756a2476eaa82fc203e7cef",
+      "cacheHit": true,
+      "sha256": "ee61b359965c1e319da6960a708907bce073c5205d5f3d81d52d8e62b9f1a180"
+    }
+  ],
+  "files": [
+    {
+      "path": "silent.mp4",
+      "sha256": "a970ebc61e35adc16a3e521553a8f10156973c44809eafba09c57fa2fcd967e9"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "16ab8d0a3d13c1748982dc983d42064787490b7adf05c6d7503aa5e2e89f86c6"
+    },
+    {
+      "path": "source-to-scene.json",
+      "sha256": "fdd57bbd2d47cdf5e41466882a2f80c69e27062c74286374f135b93cf503faab"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "round": 3,
+  "lens": "audience-narrative",
+  "formatsReviewed": ["html", "adaptiveDeck", "pptx", "docx", "remotion"],
+  "findings": [
+    {
+      "id": "an-1",
+      "severity": "low",
+      "status": "resolved",
+      "message": "Correction to round 2 finding sg-3: the synthetic amounts are present in the narration text, spelled out (four thousand two hundred dollars; nine hundred dollar supplement; fifty one hundred dollars), in HTML stages 5 and 6. The earlier numeric-digit search missed them. v1 approval not carrying over to v2 is stated explicitly.",
+      "formats": ["html"]
+    },
+    {
+      "id": "an-2",
+      "severity": "low",
+      "status": "resolved",
+      "message": "HTML stages 4-7 read: each stage cites evidence IDs, preview and proposed-pattern status is explicit, and no savings forecast or private-tenant claim is made. The ending names the decision for owners (name engineering and administration owners, agree one validation gate).",
+      "formats": ["html"]
+    },
+    {
+      "id": "an-3",
+      "severity": "medium",
+      "status": "open",
+      "message": "The bottom line and decision appear in the page header and in stage 7 but the narration is a seven-stage walkthrough. For an executive briefing the decision should come first in the narrated video. Reordering needs a content-ir edit and re-production, which did not fit the remaining time.",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx", "remotion"]
+    },
+    {
+      "id": "an-4",
+      "severity": "medium",
+      "status": "open",
+      "message": "Narrative variant production is partial: Classic and Character are ready, Hybrid failed. Bakeoff challengers were never produced. PDF, PNG and JPEG content was not text-inspected; the Remotion directory was listed only.",
+      "formats": ["pdf", "png", "jpeg", "remotion"]
+    }
+  ],
+  "toneFit": {
+    "score": 78,
+    "rubric": "Narration is plain, confident and appropriately hedged (proposed patterns, preview status, no savings forecast, synthetic labels). It avoids sales language. Deductions: stage-by-stage walkthrough structure rather than bottom line first, and some slightly stiff phrasing. Scored from the HTML text only; audio was not listened to."
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+  "captionSha256": "43710134a4a01416283ef89075dbcf087c5bbfc7f141771da3eae3dc0c78ea75",
+  "durationSeconds": 118.379,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 14,
+    "maximumLineWidthPixels": 1518.5,
+    "safeWidthPixels": 1528,
+    "maximumLines": 3,
+    "font": "700 40px '96 Sans', 'Segoe UI', Arial, sans-serif",
+    "measuredDurationSeconds": 118.379,
+    "cues": [
+      {
+        "startSeconds": 0.267,
+        "endSeconds": 14.3,
+        "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+        "lines": [
+          "Bottom line: fund a single, human-supervised agent-and-workflow pilot at",
+          "Progressive, with a named sponsor, a spending ceiling and evidence gates before",
+          "any autopilot or app expansion."
+        ],
+        "maximumWidthPixels": 1518.5
+      },
+      {
+        "startSeconds": 14.867,
+        "endSeconds": 19.433,
+        "text": "Decide whether to sponsor a single pilot, not a platform program.",
+        "lines": [
+          "Decide whether to sponsor a single pilot, not a platform program."
+        ],
+        "maximumWidthPixels": 1239.2
+      },
+      {
+        "startSeconds": 19.433,
+        "endSeconds": 30.267,
+        "text": "Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work.",
+        "lines": [
+          "Microsoft describes Copilot Studio as a low-code studio for agents and",
+          "workflows that connect to organizational data and publish where users already",
+          "work."
+        ],
+        "maximumWidthPixels": 1484.3199
+      },
+      {
+        "startSeconds": 30.267,
+        "endSeconds": 38.9,
+        "text": "Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process.",
+        "lines": [
+          "Progressive's public site shows 30+ products and a claims area, so the value case",
+          "sits in one customer or employee process."
+        ],
+        "maximumWidthPixels": 1506.5601
+      },
+      {
+        "startSeconds": 38.9,
+        "endSeconds": 43.067,
+        "text": "Recommendation: name one executive sponsor and one process.",
+        "lines": [
+          "Recommendation: name one executive sponsor and one process."
+        ],
+        "maximumWidthPixels": 1213.4399
+      },
+      {
+        "startSeconds": 43.633,
+        "endSeconds": 48.367,
+        "text": "Agents, workflows and agent flows are the documented building blocks.",
+        "lines": [
+          "Agents, workflows and agent flows are the documented building blocks."
+        ],
+        "maximumWidthPixels": 1360.9399
+      },
+      {
+        "startSeconds": 48.367,
+        "endSeconds": 55.133,
+        "text": "Connectors link other data sources, and agent flows can call agents and include human review steps.",
+        "lines": [
+          "Connectors link other data sources, and agent flows can call agents and include",
+          "human review steps."
+        ],
+        "maximumWidthPixels": 1490.23
+      },
+      {
+        "startSeconds": 55.133,
+        "endSeconds": 67.533,
+        "text": "Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls.",
+        "lines": [
+          "Some agents can have their own account to work proactively, which is the",
+          "documented basis for autopilot-style agents, while workflows include testing",
+          "and human-in-the-loop controls."
+        ],
+        "maximumWidthPixels": 1447.66
+      },
+      {
+        "startSeconds": 67.533,
+        "endSeconds": 71.3,
+        "text": "App creation is in preview, so apps are a later option.",
+        "lines": [
+          "App creation is in preview, so apps are a later option."
+        ],
+        "maximumWidthPixels": 997.13
+      },
+      {
+        "startSeconds": 71.867,
+        "endSeconds": 79.633,
+        "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found.",
+        "lines": [
+          "Sources show capability, not Progressive results: no deployment, cost, volume or",
+          "return figures were found."
+        ],
+        "maximumWidthPixels": 1513.89
+      },
+      {
+        "startSeconds": 79.633,
+        "endSeconds": 92.2,
+        "text": "Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data.",
+        "lines": [
+          "Require baseline process metrics, a spending ceiling, human review on",
+          "customer-affecting steps, and security and compliance sign-off before",
+          "connecting claims or policy data."
+        ],
+        "maximumWidthPixels": 1320.4301
+      },
+      {
+        "startSeconds": 92.2,
+        "endSeconds": 97.467,
+        "text": "Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+        "lines": [
+          "Keep autopilot agents out of scope until the pilot evidence is reviewed."
+        ],
+        "maximumWidthPixels": 1336.25
+      },
+      {
+        "startSeconds": 98,
+        "endSeconds": 109.767,
+        "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review.",
+        "lines": [
+          "Within the next planning cycle, name the accountable sponsor, choose the single",
+          "process, set the investment ceiling, and commission a short architecture and risk",
+          "review."
+        ],
+        "maximumWidthPixels": 1516.04
+      },
+      {
+        "startSeconds": 109.767,
+        "endSeconds": 117.833,
+        "text": "Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+        "lines": [
+          "Return for a stop-or-expand decision with measured evidence before any",
+          "autopilot agents, plugins or apps are funded."
+        ],
+        "maximumWidthPixels": 1373.2
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 2.9,
+        "endSeconds": 8.3,
+        "durationSeconds": 5.4
+      },
+      {
+        "startSeconds": 8.3,
+        "endSeconds": 13.2,
+        "durationSeconds": 4.9
+      },
+      {
+        "startSeconds": 17.2,
+        "endSeconds": 19.4,
+        "durationSeconds": 2.2
+      },
+      {
+        "startSeconds": 19.6,
+        "endSeconds": 23.2,
+        "durationSeconds": 3.6
+      },
+      {
+        "startSeconds": 23.2,
+        "endSeconds": 30.3,
+        "durationSeconds": 7.1
+      },
+      {
+        "startSeconds": 34.4,
+        "endSeconds": 38.9,
+        "durationSeconds": 4.5
+      },
+      {
+        "startSeconds": 38.9,
+        "endSeconds": 43,
+        "durationSeconds": 4.1
+      },
+      {
+        "startSeconds": 46.1,
+        "endSeconds": 48.4,
+        "durationSeconds": 2.3
+      },
+      {
+        "startSeconds": 48.4,
+        "endSeconds": 52,
+        "durationSeconds": 3.6
+      },
+      {
+        "startSeconds": 52,
+        "endSeconds": 55.1,
+        "durationSeconds": 3.1
+      },
+      {
+        "startSeconds": 55.2,
+        "endSeconds": 58.1,
+        "durationSeconds": 2.9
+      },
+      {
+        "startSeconds": 58.2,
+        "endSeconds": 67.5,
+        "durationSeconds": 9.3
+      },
+      {
+        "startSeconds": 68.6,
+        "endSeconds": 71.3,
+        "durationSeconds": 2.7
+      },
+      {
+        "startSeconds": 74.2,
+        "endSeconds": 78.6,
+        "durationSeconds": 4.4
+      },
+      {
+        "startSeconds": 80.2,
+        "endSeconds": 88.5,
+        "durationSeconds": 8.3
+      },
+      {
+        "startSeconds": 88.5,
+        "endSeconds": 92.2,
+        "durationSeconds": 3.7
+      },
+      {
+        "startSeconds": 92.2,
+        "endSeconds": 96.9,
+        "durationSeconds": 4.7
+      },
+      {
+        "startSeconds": 100.3,
+        "endSeconds": 105.2,
+        "durationSeconds": 4.9
+      },
+      {
+        "startSeconds": 105.4,
+        "endSeconds": 109.8,
+        "durationSeconds": 4.4
+      },
+      {
+        "startSeconds": 111.2,
+        "endSeconds": 113.5,
+        "durationSeconds": 2.3
+      },
+      {
+        "startSeconds": 113.6,
+        "endSeconds": 117.8,
+        "durationSeconds": 4.2
+      }
+    ],
+    "decodedFrames": 1183,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "title",
+        "startSeconds": 0,
+        "endSeconds": 14.6,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "decision",
+        "startSeconds": 14.6,
+        "endSeconds": 43.367,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 43.367,
+        "endSeconds": 71.6,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "risks-evidence",
+        "startSeconds": 71.6,
+        "endSeconds": 97.733,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "next-action",
+        "startSeconds": 97.733,
+        "endSeconds": 118.333,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "title",
+        "startSeconds": 2.9,
+        "endSeconds": 8.3,
+        "durationSeconds": 5.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "title",
+        "startSeconds": 8.3,
+        "endSeconds": 13.2,
+        "durationSeconds": 4.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "decision",
+        "startSeconds": 17.2,
+        "endSeconds": 19.4,
+        "durationSeconds": 2.2,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "decision",
+        "startSeconds": 19.6,
+        "endSeconds": 23.2,
+        "durationSeconds": 3.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "decision",
+        "startSeconds": 23.2,
+        "endSeconds": 30.3,
+        "durationSeconds": 7.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "decision",
+        "startSeconds": 34.4,
+        "endSeconds": 38.9,
+        "durationSeconds": 4.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "decision",
+        "startSeconds": 38.9,
+        "endSeconds": 43,
+        "durationSeconds": 4.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 46.1,
+        "endSeconds": 48.4,
+        "durationSeconds": 2.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 48.4,
+        "endSeconds": 52,
+        "durationSeconds": 3.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 52,
+        "endSeconds": 55.1,
+        "durationSeconds": 3.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 55.2,
+        "endSeconds": 58.1,
+        "durationSeconds": 2.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 58.2,
+        "endSeconds": 67.5,
+        "durationSeconds": 9.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "building-blocks",
+        "startSeconds": 68.6,
+        "endSeconds": 71.3,
+        "durationSeconds": 2.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "risks-evidence",
+        "startSeconds": 74.2,
+        "endSeconds": 78.6,
+        "durationSeconds": 4.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "risks-evidence",
+        "startSeconds": 80.2,
+        "endSeconds": 88.5,
+        "durationSeconds": 8.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "risks-evidence",
+        "startSeconds": 88.5,
+        "endSeconds": 92.2,
+        "durationSeconds": 3.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "risks-evidence",
+        "startSeconds": 92.2,
+        "endSeconds": 96.9,
+        "durationSeconds": 4.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "next-action",
+        "startSeconds": 100.3,
+        "endSeconds": 105.2,
+        "durationSeconds": 4.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "next-action",
+        "startSeconds": 105.4,
+        "endSeconds": 109.8,
+        "durationSeconds": 4.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "next-action",
+        "startSeconds": 111.2,
+        "endSeconds": 113.5,
+        "durationSeconds": 2.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "next-action",
+        "startSeconds": 113.6,
+        "endSeconds": 117.8,
+        "durationSeconds": 4.2,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

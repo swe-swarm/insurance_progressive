@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "c7b29302a8bd28999a5d42a91871ce65204a73ef0042bbb9f0ecae4fe1b20626",
+  "sceneId": "character-story-outcome",
+  "startFrame": 0,
+  "durationFrames": 305,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-abn",
+    "ev-channels",
+    "ev-controls",
+    "ev-direction",
+    "ev-event",
+    "ev-handoff",
+    "ev-identity",
+    "ev-support"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "pleased",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "pleased",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Proposed decision, not a claim of achieved results.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "3b51705b03ceb52a2ec63cfa768de1661f64f75f24d14c1ae69a1f5a5fdc9bc1"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "b2b8b13aa3cc52be8ed8d944faa1182a11d03c78fd0f9be40ea4148929f8d5b9"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "a5226e696749fdcb6d74c9264c684a15ef72844493e21ce1a3e483adfde817f0"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "4c98567bc5140963dfb381b57c7b99f1f6b1480c87f3fa703b14f2029ed4362c"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "3d9722f0ba5c55ed0cb7ac5f60d610b700f505346e5b0ed19ba2f513b8520fe1"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "06e97f477ad89df883bd721d71cea9caaa9d58549575672e8715cfadf39ddba3"
+    }
+  ]
+}

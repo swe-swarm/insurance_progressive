@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-ebc-a049952d2a",
+  "title": "progressive-ebc-a049952d2a-2026-03",
+  "year": 2026,
+  "number": 3,
+  "createdAt": "2026-11-19T22:13:08.479Z",
+  "pipeline": "core-release",
+  "status": "current",
+  "source": "qc/revisions/progressive-ebc-a049952d2a-2026-03",
+  "contentDigest": "8dbf1cc4e409d147b914c70ddd8123b000768148bf95b5c2f549dcb6694c6317",
+  "outputs": [
+    {
+      "path": "progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "3238205cd9aa3568ce23acf71450b7c5d3699f959858ed808ce025e4853231a9",
+      "byteSize": 806,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+      "byteSize": 5542575,
+      "mediaType": "video/mp4",
+      "durationSeconds": 44.096,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael"
+      },
+      "releaseDigest": "7d9eadaa39dd6b576c39a51f470fbdd3ff9156c0d94959d6022918e74c9287df",
+      "package": "release",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 6.333
+        },
+        {
+          "id": "leader",
+          "startSeconds": 6.333,
+          "endSeconds": 12.233
+        },
+        {
+          "id": "handoff",
+          "startSeconds": 12.233,
+          "endSeconds": 27.133
+        },
+        {
+          "id": "scorecard",
+          "startSeconds": 27.133,
+          "endSeconds": 44.033
+        }
+      ],
+      "captions": "progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps).",
+    "Promoted am_michael-kokoro_onnx to release/; the other variant packages remain local under qc/revisions/progressive-ebc-a049952d2a-2026-03."
+  ]
+}

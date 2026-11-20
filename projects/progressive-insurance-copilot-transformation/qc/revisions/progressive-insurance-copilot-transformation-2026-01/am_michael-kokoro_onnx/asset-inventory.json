@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "0ef7c023435ffa393b27bce16550296d93187141d54eb9b2aa8f9df248b48713",
+  "entries": [
+    {
+      "assetId": "why-now",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "why-now",
+      "path": "outputs/remotion/visuals/01-why-now.png",
+      "digest": "cfa94fa4210ec7019fa410e9809981b08063f1b662b4836ae2d6f7d964c02246",
+      "sourceDigest": "deffa25fdfa59e7912696547bbfd8cd000e70d381f50fbec76f6e4ee8f139d61"
+    },
+    {
+      "assetId": "control-plane",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "control-plane",
+      "path": "outputs/remotion/visuals/02-control-plane.png",
+      "digest": "5a1cc289318e395e7e22e3454c8fc5b239e96d2b6334e0c8639d81c50d9b7315",
+      "sourceDigest": "0c7e572fbada460c4ffdda85b7b73080454e50afcca2e045a0783cafc88ba36b"
+    },
+    {
+      "assetId": "event-workflows",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "event-workflows",
+      "path": "outputs/remotion/visuals/03-event-workflows.png",
+      "digest": "5fe1a7b55a8f5b3bfb6b751dbb649da026749fc3befb842238bdc3aa2954042c",
+      "sourceDigest": "eb47c1c4f6eb86e3f0e76e4a19fe2827855f8a5ec1e118fdd1fe9acafa749b42"
+    },
+    {
+      "assetId": "human-approval",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "human-approval",
+      "path": "outputs/remotion/visuals/04-human-approval.png",
+      "digest": "6a550ed470c8fbf5e4abc77c2c0612e8af2f143f9119a0660deee791dcfa148d",
+      "sourceDigest": "122d8d3d7d85eda094d7b7bd7a1f93a5084a91f8c6d65836cea80e1fe92cd931"
+    },
+    {
+      "assetId": "agent-factory",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "agent-factory",
+      "path": "outputs/remotion/visuals/05-agent-factory.png",
+      "digest": "18529a81db166058ca87c915f24c61ad2a9bbb7fae18ec123dcec15d1f22d006",
+      "sourceDigest": "b9cad1b848dc81f513c606d5ce416436fad0b0df0ccccb829c20f48cafb19e11"
+    },
+    {
+      "assetId": "direction",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "direction",
+      "path": "outputs/remotion/visuals/06-direction.png",
+      "digest": "d442efe64051aa1f2e74f7003f37dd91924db7d15346708dbc0b9f0d5d881b39",
+      "sourceDigest": "6097c16f7ff8b74439950ef2f94594080d82c12a9ed8ed7bea04b51e9bfa9978"
+    },
+    {
+      "assetId": "public-examples",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "public-examples",
+      "path": "outputs/remotion/visuals/07-public-examples.png",
+      "digest": "f21106aa4c3590dc42be1744a50fc62508888e220082943219567683bac37c6e",
+      "sourceDigest": "ed1795522c4c065d390e12ab6eafa57cf76bb3adcd297ba36961152a0041b828"
+    },
+    {
+      "assetId": "validation-gate",
+      "kind": "generated_visual",
+      "role": "diagram",
+      "sectionId": "validation-gate",
+      "path": "outputs/remotion/visuals/08-validation-gate.png",
+      "digest": "2b78069083d06186ffe471d8178efb6895d3c10aaf009400a0cc34a97728e4d6",
+      "sourceDigest": "db033f3b9848a5403f851f3a985dd575c983e76ae179d72c079fa64255220dde"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-13",
+  "contentDigest": "12cdd442f157106f98d9d0998c890e4af10104de66d5710ffe188875ecb5cbf3",
+  "output": "dist/render.mp4",
+  "outputSha256": "62d5963cae3003f55aab028bd436b2daa9dd5ba75941f4c54d9fdfb6f9156645",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sampleRate": 48000,
+  "assets": []
+}

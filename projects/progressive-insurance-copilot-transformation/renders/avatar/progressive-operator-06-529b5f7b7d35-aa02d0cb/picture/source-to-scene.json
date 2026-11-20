@@ -1,0 +1,669 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceFrameOrigin": 0,
+  "scenes": [
+    {
+      "sceneId": "operator06-opening",
+      "startFrame": 0,
+      "durationFrames": 332,
+      "evidenceRefs": [],
+      "demoClipRef": null,
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Who owns this claim?",
+          "pages": [
+            [
+              "Who owns this claim?"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-report",
+      "startFrame": 332,
+      "durationFrames": 360,
+      "evidenceRefs": [],
+      "demoClipRef": "operator06-demo-0",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "One case, one next step",
+          "pages": [
+            [
+              "One case, one next step"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-assign",
+      "startFrame": 692,
+      "durationFrames": 439,
+      "evidenceRefs": [
+        "ev-identity"
+      ],
+      "demoClipRef": "operator06-demo-1",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "An owner before an action",
+          "pages": [
+            [
+              "An owner before an action"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-identity",
+              "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+              "evidenceIds": [
+                "ev-identity"
+              ],
+              "sourceTitle": "Event trigger overview"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-identity",
+              "claimLines": [
+                "Microsoft warns that event triggers use the agent maker's credentials and",
+                "that trigger activity consumes Copilot Credits."
+              ],
+              "sourceLines": [
+                "claim-identity · Event trigger overview"
+              ],
+              "text": "Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+              "sourceTitle": "Event trigger overview",
+              "evidenceIds": [
+                "ev-identity"
+              ],
+              "startFrame": 0,
+              "endFrame": 439
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 3.4
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-evidence",
+      "startFrame": 1131,
+      "durationFrames": 416,
+      "evidenceRefs": [],
+      "demoClipRef": "operator06-demo-2",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Review the same packet",
+          "pages": [
+            [
+              "Review the same packet"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-route",
+      "startFrame": 1547,
+      "durationFrames": 426,
+      "evidenceRefs": [],
+      "demoClipRef": "operator06-demo-3",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "One path through the case",
+          "pages": [
+            [
+              "One path through the case"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-authorize",
+      "startFrame": 1973,
+      "durationFrames": 427,
+      "evidenceRefs": [],
+      "demoClipRef": "operator06-demo-4",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Approve this version",
+          "pages": [
+            [
+              "Approve this version"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-exception",
+      "startFrame": 2400,
+      "durationFrames": 431,
+      "evidenceRefs": [],
+      "demoClipRef": "operator06-demo-5",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Changed facts, fresh review",
+          "pages": [
+            [
+              "Changed facts, fresh review"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-receipt",
+      "startFrame": 2831,
+      "durationFrames": 470,
+      "evidenceRefs": [],
+      "demoClipRef": "operator06-demo-6",
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Close with evidence",
+          "pages": [
+            [
+              "Close with evidence"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [],
+          "pages": [],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 0
+        }
+      }
+    },
+    {
+      "sceneId": "operator06-closing",
+      "startFrame": 3301,
+      "durationFrames": 447,
+      "evidenceRefs": [
+        "ev-channels"
+      ],
+      "demoClipRef": null,
+      "disclosure": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+      "textLayout": {
+        "font": {
+          "family": "A2SWE Caption Noto Sans SC",
+          "path": "template/public/fonts/NotoSansSC.ttf",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+          "license": "SIL Open Font License 1.1",
+          "licensePath": "template/public/fonts/LICENSE.md"
+        },
+        "caption": {
+          "size": 32,
+          "weight": 600,
+          "safeWidth": 1690,
+          "maximumLines": 2
+        },
+        "label": {
+          "text": "Show the operator the safe state",
+          "pages": [
+            [
+              "Show the operator the safe state"
+            ]
+          ]
+        },
+        "disclosure": {
+          "text": "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI",
+          "pages": [
+            [
+              "Original fictional DEMO-A17 case · synthetic data · not Progressive product UI"
+            ]
+          ]
+        },
+        "evidence": {
+          "kind": "exact-claim-pages",
+          "width": 1030,
+          "fullWidth": false,
+          "cards": [
+            {
+              "claimId": "claim-channels",
+              "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+              "evidenceIds": [
+                "ev-channels"
+              ],
+              "sourceTitle": "Publish agents to channels and clients"
+            }
+          ],
+          "pages": [
+            {
+              "claimId": "claim-channels",
+              "claimLines": [
+                "Microsoft documents native Copilot Studio channels including Teams,",
+                "Microsoft Copilot, SharePoint and Power Pages, and custom clients",
+                "through Direct Line."
+              ],
+              "sourceLines": [
+                "claim-channels · Publish agents to channels and clients"
+              ],
+              "text": "Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+              "sourceTitle": "Publish agents to channels and clients",
+              "evidenceIds": [
+                "ev-channels"
+              ],
+              "startFrame": 0,
+              "endFrame": 447
+            }
+          ],
+          "readingRateLimitWordsPerMinute": 300,
+          "minimumReadingSeconds": 4
+        }
+      }
+    }
+  ],
+  "performances": [
+    {
+      "utteranceId": "operator06-opening-rae",
+      "sceneId": "operator06-opening",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 4,
+      "durationFrames": 64,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-opening-quinn",
+      "sceneId": "operator06-opening",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 76,
+      "durationFrames": 249,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-report-rae",
+      "sceneId": "operator06-report",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 336,
+      "durationFrames": 77,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-report-quinn",
+      "sceneId": "operator06-report",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 421,
+      "durationFrames": 239,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-assign-rae",
+      "sceneId": "operator06-assign",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 696,
+      "durationFrames": 102,
+      "evidenceRefs": [
+        "ev-identity"
+      ]
+    },
+    {
+      "utteranceId": "operator06-assign-quinn",
+      "sceneId": "operator06-assign",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 806,
+      "durationFrames": 318,
+      "evidenceRefs": [
+        "ev-identity"
+      ]
+    },
+    {
+      "utteranceId": "operator06-evidence-rae",
+      "sceneId": "operator06-evidence",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 1135,
+      "durationFrames": 81,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-evidence-quinn",
+      "sceneId": "operator06-evidence",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 1224,
+      "durationFrames": 316,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-route-rae",
+      "sceneId": "operator06-route",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 1551,
+      "durationFrames": 91,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-route-quinn",
+      "sceneId": "operator06-route",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 1650,
+      "durationFrames": 316,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-authorize-rae",
+      "sceneId": "operator06-authorize",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 1977,
+      "durationFrames": 76,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-authorize-quinn",
+      "sceneId": "operator06-authorize",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 2061,
+      "durationFrames": 332,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-exception-rae",
+      "sceneId": "operator06-exception",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 2404,
+      "durationFrames": 101,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-exception-quinn",
+      "sceneId": "operator06-exception",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 2513,
+      "durationFrames": 311,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-receipt-rae",
+      "sceneId": "operator06-receipt",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 2835,
+      "durationFrames": 83,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-receipt-quinn",
+      "sceneId": "operator06-receipt",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 2926,
+      "durationFrames": 368,
+      "evidenceRefs": []
+    },
+    {
+      "utteranceId": "operator06-closing-rae",
+      "sceneId": "operator06-closing",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "startFrame": 3305,
+      "durationFrames": 87,
+      "evidenceRefs": [
+        "ev-channels"
+      ]
+    },
+    {
+      "utteranceId": "operator06-closing-quinn",
+      "sceneId": "operator06-closing",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "startFrame": 3399,
+      "durationFrames": 342,
+      "evidenceRefs": [
+        "ev-channels"
+      ]
+    }
+  ]
+}

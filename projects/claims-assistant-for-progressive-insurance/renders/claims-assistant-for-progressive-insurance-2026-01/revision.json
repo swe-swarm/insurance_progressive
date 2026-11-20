@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "title": "claims-assistant-for-progressive-insurance-2026-01",
+  "year": 2026,
+  "number": 1,
+  "createdAt": "2026-11-20T03:22:42.692Z",
+  "pipeline": "core-release",
+  "status": "current",
+  "source": "qc/revisions/claims-assistant-for-progressive-insurance-2026-01",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "outputs": [
+    {
+      "path": "claims-assistant-for-progressive-insurance-2026-01-am_michael-kokoro_onnx.vtt",
+      "role": "captions",
+      "digest": "1383b26ab62b755f9c7d8c60e422024fe4042bdf3ea55346c2999c662f5a9fe8",
+      "byteSize": 4171,
+      "mediaType": "text/vtt"
+    },
+    {
+      "path": "claims-assistant-for-progressive-insurance-2026-01-am_michael-kokoro_onnx.mp4",
+      "role": "video",
+      "digest": "7dc2bb6b54707b3ac29d552233a6d5e42299cfc00cc9b6903ddf14d510ed1c7d",
+      "byteSize": 25175910,
+      "mediaType": "video/mp4",
+      "durationSeconds": 209.451,
+      "width": 1920,
+      "height": 1080,
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael (stock, US)"
+      },
+      "releaseDigest": "71ce767367f117848cb4f4fb9b5c43ab1dad00b1807098baab7e294e855f56e6",
+      "package": "release",
+      "scenes": [
+        {
+          "id": "title",
+          "startSeconds": 0,
+          "endSeconds": 17.2
+        },
+        {
+          "id": "stage-1-report",
+          "startSeconds": 17.2,
+          "endSeconds": 45.6
+        },
+        {
+          "id": "stage-2-assign",
+          "startSeconds": 45.6,
+          "endSeconds": 70.9
+        },
+        {
+          "id": "stage-3-evidence",
+          "startSeconds": 70.9,
+          "endSeconds": 97.167
+        },
+        {
+          "id": "stage-4-routes",
+          "startSeconds": 97.167,
+          "endSeconds": 124.133
+        },
+        {
+          "id": "stage-5-authorize",
+          "startSeconds": 124.133,
+          "endSeconds": 153.833
+        },
+        {
+          "id": "stage-6-supplement",
+          "startSeconds": 153.833,
+          "endSeconds": 179.9
+        },
+        {
+          "id": "stage-7-close",
+          "startSeconds": 179.9,
+          "endSeconds": 209.4
+        }
+      ],
+      "captions": "claims-assistant-for-progressive-insurance-2026-01-am_michael-kokoro_onnx.vtt"
+    }
+  ],
+  "notes": [
+    "Rendered 1 complete core releases from canonical inputs; each variant changes only the narration voice profile and speech engine.",
+    "Render profile: full (30 fps).",
+    "Promoted am_michael-kokoro_onnx to release/; the other variant packages remain local under qc/revisions/claims-assistant-for-progressive-insurance-2026-01."
+  ]
+}

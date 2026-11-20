@@ -1,0 +1,368 @@
+{
+  "fps": 30,
+  "totalFrames": 4995,
+  "provider": "kokoro_onnx",
+  "utterances": [
+    {
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Decision under review: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot. First, let us examine the evidence.",
+      "startFrame": 4,
+      "durationFrames": 407,
+      "sourceSha256": "3bfe6742ec777735e5cf96e7eba3104e5ef0d3eb5913a33a76e50fc2a80416ab",
+      "metadata": "speech/9f201204da08076837adb6cd9bae31f72c8da3af139aeb5d5cbaea1f184b51ec/qc/audio/af_sarah/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.42,
+        "trimEndSeconds": 0.6400000000000006,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-decision-opener-utterance.json",
+        "sha256": "b766b5ede94b0f0c42086f284987279c402f0ab9d8cf580540727e0a22ad0989",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-01-claim-report-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 1. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+      "startFrame": 422,
+      "durationFrames": 313,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.34500000000000064,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-01-claim-report-utterance.json",
+        "sha256": "0ac0f936a290ff8b55867ddc4e73c49ba1753da7b4137cae2f0dc33f3f8bcdd3",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-02-claim-route-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 2. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+      "startFrame": 746,
+      "durationFrames": 306,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.3949999999999996,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-02-claim-route-utterance.json",
+        "sha256": "188cb8a8979fc0961e983e5abbd3c1d3eae10d18500e343e5d3f5e0dfc22b250",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-03-claim-schedule-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 3. Progressive documents that its representative schedules repairs through a network shop or another shop.",
+      "startFrame": 1063,
+      "durationFrames": 219,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.3600000000000021,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-03-claim-schedule-utterance.json",
+        "sha256": "1cfb9c45a9dff215573a6020123687a2899a95fdd3c0625bc4876a45d93a522f",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-04-claim-photo-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 4. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+      "startFrame": 1293,
+      "durationFrames": 306,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.37500000000000355,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-04-claim-photo-utterance.json",
+        "sha256": "66170f4b5b7b687cf08314996078229aad932b37d3f635e09ad7dae8fcb3012c",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-05-claim-supplement-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 5. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+      "startFrame": 1610,
+      "durationFrames": 379,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.4200000000000035,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-05-claim-supplement-utterance.json",
+        "sha256": "4590757418fce3808753e3f7c782b30a4bcfd72af19494ab98cb10e064c9233d",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-06-claim-total-loss-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 6. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+      "startFrame": 2000,
+      "durationFrames": 296,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.4399999999999977,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-06-claim-total-loss-utterance.json",
+        "sha256": "20f567b1fe30d38ab6e0c0a899db91bc16ef2d0c444d2a6e01a6ec4c3e7f6511",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-07-claim-pct-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 7. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+      "startFrame": 2307,
+      "durationFrames": 307,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.3949999999999996,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-07-claim-pct-utterance.json",
+        "sha256": "8bc8792f767bad833644c52dc2c4bdb72308fa79bb771d4c3c8ae626cdd1cb84",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-08-claim-yt-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 8. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+      "startFrame": 2625,
+      "durationFrames": 347,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.384999999999998,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-08-claim-yt-utterance.json",
+        "sha256": "19190a27213b688ec3757435b39e4aed5a8a4f1931de2e08017f7386c1cac31c",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-09-claim-rfi-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 9. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+      "startFrame": 2983,
+      "durationFrames": 433,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.3950000000000031,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-09-claim-rfi-utterance.json",
+        "sha256": "2d44bcc4f0e60d6dad921ca93750de13eaa1ad7c716b660ba6046d1190d9fd54",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-10-claim-approvals-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 10. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+      "startFrame": 3427,
+      "durationFrames": 331,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.3949999999999978,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-10-claim-approvals-utterance.json",
+        "sha256": "45520dfa2fb707b75f46bcedb4d1e9ccc88708a373bac101ae669b63f9259fd2",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-11-claim-multistage-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 11. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+      "startFrame": 3769,
+      "durationFrames": 386,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.4350000000000058,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-11-claim-multistage-utterance.json",
+        "sha256": "12387a6d7fa294f1ae5c5740854c4e8929245666469327b0a1c3fe534ae19083",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-12-claim-brand-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 12. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+      "startFrame": 4166,
+      "durationFrames": 315,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.41999999999997684,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-12-claim-brand-utterance.json",
+        "sha256": "547344dc98c6e5356b81101e3a50067e9107ca1c67fa584bb166560ecf37caf1",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-card-13-claim-purpose-utterance",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 13. Progressive states a purpose of helping people move forward and live fully.",
+      "startFrame": 4492,
+      "durationFrames": 173,
+      "sourceSha256": "6d2b06b2b4a88df9bc5bb6c7dc3d90d1e3be2f94e40e4db7de19c783dc22c6e0",
+      "metadata": "speech/48f306a462e03cfb5c403d375df1ad2d97d48528c46e41e8d6cf98a6acc1270e/qc/audio/af_heart/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.25,
+        "trimEndSeconds": 0.4000000000000057,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-card-13-claim-purpose-utterance.json",
+        "sha256": "4f0ab9641ecfce7006ec489c94e5581acf5b6de6b9e579aab32ea78c9101689c",
+        "method": "decoded_audio_energy_envelope"
+      }
+    },
+    {
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "The evidence is on the table. A question for this audience: Evaluate architecture and tenant governance together using the cited facts. We are reviewing a proposal, not promising results.",
+      "startFrame": 4676,
+      "durationFrames": 312,
+      "sourceSha256": "2a0a476013e8e35ca2d53b5f747040193c9e69bd28c1e5d45918211396404448",
+      "metadata": "speech/40d2beaf4233556e500dfe3ee48a802ff4d5624e0cf7ce0e8db07f6685e22b94/qc/audio/am_eric/kokoro_onnx.json",
+      "conversation": {
+        "trimStartSeconds": 0.21999999999999997,
+        "trimEndSeconds": 0.40000000000000036,
+        "thresholdDbfs": -48,
+        "safetyLeadSeconds": 0.08,
+        "safetyTailSeconds": 0.1,
+        "leadFrames": 4,
+        "responseGapFrames": 7
+      },
+      "mouthTiming": {
+        "path": "audio/mouth/hybrid-hybrid-cast-payoff-utterance.json",
+        "sha256": "bf2567b2a446fce1a6d745d7a1bf3c16fd453765f689330e984ae881e8c28b69",
+        "method": "decoded_audio_energy_envelope"
+      }
+    }
+  ],
+  "sha256": "a2ee2e7ab24b43123da9898f70730e7912f5993d3a3694c85801567631ae4e42"
+}

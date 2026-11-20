@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Progressive Insurance Copilot Transformation",
+  "kind": "topic",
+  "brief": "Progressive Insurance Copilot Transformation\nCompany: Progressive Insurance. Website and brand: https://www.progressive.com/ . Microsoft is presenting to Progressive Insurance technical leaders and tenant owners in an executive briefing context. Use https://www.youtube.com/watch?v=ZR4v1c4CClc and Microsoft's November 17, 2026 Ignite Book of News https://news.microsoft.com/events/ignite/2026/book-of-news and official keynote transcript. Cover event-triggered workflows, Power Apps and human approvals across Teams, Microsoft 365 Copilot and web, a scaled Agent Factory operating model, Microsoft's AI direction, and grounded public customer examples. Mark proposals for Progressive explicitly and keep GA/preview labels accurate. Generate the project-specific SWE agent, evidence, all eight full output formats and one narrated original using local Kokoro ONNX and Misaki. This is bakeoff candidate 1, a calm architect overview. Record the actual first output for mandatory adversarial rejection. Retain the original evidence and artifacts. The production team will independently author the subsequent candidates with different transcripts, viewpoints, delivery energies, and visual assets. Defer visual variations. Use revision-produce with defer-visual-variations=true when appropriate. Finish after the first complete release so the independent challengers can run. Distinguish original illustrations from keynote footage.",
+  "audience": "Progressive Insurance technical leaders and Microsoft 365 tenant owners",
+  "sources": [
+    "https://www.progressive.com/",
+    "https://www.progressive.com/about/",
+    "https://www.youtube.com/watch?v=ZR4v1c4CClc",
+    "https://news.microsoft.com/events/ignite/2026/book-of-news",
+    "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+    "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+    "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio"
+  ],
+  "libraryPaths": [],
+  "voiceProfile": "am_michael",
+  "speed": 1,
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "mode": "auto",
+  "brandUrl": "https://www.progressive.com/",
+  "id": "progressive-insurance-copilot-transformation"
+}

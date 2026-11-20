@@ -1,0 +1,171 @@
+{
+  "audioCleanup": {
+    "actions": [],
+    "after": {
+      "dcOffset": 0.000011029234883608297,
+      "highFrequencyRatio8k": 0.0012062899836895946,
+      "rmsDbfs": -25.245618922380633,
+      "spectralFlatness": 3.8939102368306616e-8
+    },
+    "before": {
+      "dcOffset": 0.000011029234883608297,
+      "highFrequencyRatio8k": 0.0012062899836895946,
+      "rmsDbfs": -25.245618922380633,
+      "spectralFlatness": 3.8939102368306616e-8
+    },
+    "mode": "off",
+    "policy": {
+      "lowpassHz": "11500",
+      "mode": "off"
+    }
+  },
+  "audioFile": "kokoro_onnx.wav",
+  "audioSha256": "fe72bb0b608a0342a4bc958c6754737dea55303b157331daeec0e46fb0e560fb",
+  "channels": 2,
+  "cleanupPolicy": {
+    "lowpassHz": "11500",
+    "mode": "off"
+  },
+  "contentDigest": "8ef68062b95e7b8b54c2a20c30c6753e43aa81a0cfbadf524a99f54b7ad3fcf4",
+  "durationSeconds": 70.925,
+  "engine": "kokoro_onnx",
+  "forks": {
+    "kokoro": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "83098d9978ecda299c69205d76cc15e8faa053e5267296416c86f1989672e712",
+      "url": "https://github.com/dayour/kokoro/commit/af3f19bff5ecc3cdba4a7be3cbb242ef59f632da",
+      "version": "0.9.4"
+    },
+    "kokoro-onnx": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.6.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "cf3b08b2eabbe2843f57ad525c73072ff446c433dbb5e30b55a2d25803f8d4da",
+      "url": "https://github.com/dayour/kokoro-onnx/commit/40906b172c7cecff3713f8ecae2e5c9a12687717",
+      "version": "0.6.1"
+    },
+    "misaki": {
+      "installed_source": {
+        "archive_info": {},
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.1-py3-none-any.whl"
+      },
+      "locked_wheel_sha256": "c0ae1243c9bf33ae033f1ad4b1df6a16646acbe4c4a41c4adf477d2b8e8f57e7",
+      "url": "https://github.com/dayour/misaki/commit/71ce0f636d5ea3ce58dd9b94e35a99f519f2197c",
+      "version": "0.9.4+py315.1"
+    }
+  },
+  "inputSampleRate": 24000,
+  "interpreter": "G:\\a2swe\\.a2swe\\speech315\\python.exe",
+  "mastering": {
+    "gainDb": 6.32,
+    "inputLufs": -22.32,
+    "limitedSampleRatio": 0.0018,
+    "maxLimiterReductionDb": 1.28,
+    "outputLufs": -16.01,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "models": {
+    "voices": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    },
+    "weights": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    }
+  },
+  "narrationSha256": "8ef68062b95e7b8b54c2a20c30c6753e43aa81a0cfbadf524a99f54b7ad3fcf4",
+  "producer": "../../../../../../../../../../packages/core/src/media-remotion.ts",
+  "producerSha256": "34a5fccdc0ca8afb2714326ee11bd3cf12ab5c364c4dc1e03514ab9fc5851887",
+  "python": "3.15.2",
+  "rawAudio": {
+    "dc": 0.000011029249509341282,
+    "peak": 0.4690251648426056,
+    "rms": 0.054666145888080594
+  },
+  "requestedDurationSeconds": 81.2,
+  "requirementsLockSha256": "0dad9987e0adc0574ed09bfa475005edf2828c21ac06f168664384bb5fb58d8c",
+  "sampleRate": 48000,
+  "schemaVersion": "1.0.0",
+  "segments": [
+    {
+      "endSeconds": 14.775,
+      "index": 0,
+      "startSeconds": 0.25,
+      "text": "Here is the documented point. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment. Let us connect that to our decision."
+    },
+    {
+      "endSeconds": 38.2,
+      "index": 1,
+      "startSeconds": 15.325,
+      "text": "Here is the documented point. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage. Let us connect that to our decision."
+    },
+    {
+      "endSeconds": 59.35,
+      "index": 2,
+      "startSeconds": 38.75,
+      "text": "Here is the documented point. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned. Let us connect that to our decision."
+    },
+    {
+      "endSeconds": 70.425,
+      "index": 3,
+      "startSeconds": 59.9,
+      "text": "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot."
+    }
+  ],
+  "speechRuntimeSha256": "a9e6106191c935032636fc52d1b15feb26695b8c6ac0aefa59e96c1d783923a7",
+  "speechSourcesSha256": "eef641f3d47774f81a651f6dfe559803c41defa6a3cbe5060ef8608a4666bec4",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "hˈɪɹ ɪz ðə dˈɑkjəmˌɛntᵻd pˈYnt. mˈIkɹəsˌɑft dˈɑkjəmˌɛnts ɐ kˈOpˌIlət stˈudiO ɹəkwˌɛstˌɪnfəɹmˈAʃən ˈækʃən ðæt kəlˈɛkts ˈɪnpˌʊt fɹʌm dˈɛzɪɡnˌATᵻd hjˈumən ɹəvjˈuəɹz bəfˈɔɹ ɐ flˈO pɹˈOsˌidz; hˈɪɹ ɪt ɪz ɐ pɹəpˈOzd pˈæTəɹn, nˌɑt ɐ pɹəɡɹˈɛsɪv dəplˈYmənt. lˈɛt ˌʌs kənˈɛkt ðˈæt tʊ ˌWəɹ dəsˈɪʒᵊn."
+      ],
+      [
+        "hˈɪɹ ɪz ðə dˈɑkjəmˌɛntᵻd pˈYnt. pɹəɡɹˈɛsɪv dˈɑkjəmənts ðæt ɐ ɹˌɛpɹəzˈɛntəTɪv ˈæsks wˈɛðəɹ ðə kˈʌstəməɹ wˈɑnts ɹəpˈɛɹz kəmplˈiTᵻd ɔɹ pˈAmᵊnt, sˌO ɹəpˈɛɹ ænd pˈAmᵊnt ɑɹ dəstˈɪŋkt ʧˈYsᵻz. pɹəɡɹˈɛsɪv dˈɑkjəmənts tˈOTᵊl lˈɔs æz ɐ sˈɛpəɹət ɹˈut, ʤˈɛnəɹəli wˌɛn ðə kˈɔst tə ɹətˈɜɹn ɐ vˈiəkᵊl tə pɹˌilˈɔs kəndˈɪʃən ɪksˈidz ɪts vˈælju. pɹəɡɹˈɛsɪv nˈOts ðæt sˌʌm stˈAts mˈA əplˈI ɐ pəɹsˈɛntɪʤ θɹˈɛʃhˌOld fɔɹ tˈOTᵊl lˈɔs, sˌO ðɪs dˌɛmənstɹˈAʃən əplˈIz nˈO jˌunəvˈɜɹsᵊl pəɹsˈɛntɪʤ. lˈɛt ˌʌs kənˈɛkt ðˈæt tʊ ˌWəɹ dəsˈɪʒᵊn."
+      ],
+      [
+        "hˈɪɹ ɪz ðə dˈɑkjəmˌɛntᵻd pˈYnt. pɹəɡɹˈɛsɪv dˈɑkjəmənts ðæt ədˈɪʃənᵊl dˈæmɪʤ ɪz sˈʌmtˌImz fˈWnd dˈʊɹɪŋ ɹəpˈɛɹz, wˌɪʧ ɪz wˌI ɐn ˈɛstəmət kæn bi ˈʌpdˌATᵻd; ðə dˌɛmənstɹˈAʃən jˈuzᵻz ðɪs tʊ ɪksplˈAn vˈɜɹʒənd əpɹˈuvᵊl. mˈIkɹəsˌɑft dˈɑkjəmənts mˌʌltistˈAʤ ænd ˈAˌI əpɹˈuvᵊlz ɪn ˈAʤᵊnt flˈOz æz pɹˈivjˌu fˌʌŋkʃənˈæləTi kəmbˈInɪŋ hjˈumən ænd ˈAˌI ɹəvjˈu, sˌO ɪmpˈɔɹtᵊnt dəsˈɪʒᵊnz stˈA hjˈumənˌOnd. lˈɛt ˌʌs kənˈɛkt ðˈæt tʊ ˌWəɹ dəsˈɪʒᵊn."
+      ],
+      [
+        "ðˈɛn hˈɪɹ ɪz ðə pɹəpˈOzᵊl tʊ əvˈæljʊˌAt: əɡɹˈi ˌɑɹkətˈɛkʧəɹəl fˈɪt ænd tˈɛnənt ɹˈɛdinəs, nˈAm ˌɛnʤənˈɪɹɪŋ ænd ədmˌɪnəstɹˈAʃən ˈOnəɹz, ænd dəfˈIn ɐ ʃˈɛɹd vˌælɪdˈAʃən ɡˈAt fɔɹ ɐ pɹəpˈOzd pˈIlət."
+      ]
+    ],
+    "phonemesSha256": "0201cb83d8c9aa41935f24407dd872f2a76d71562a41ad502207d377b4c52703",
+    "phonemizer": "misaki",
+    "profileId": "am_eric",
+    "recipe": [
+      {
+        "voiceId": "am_eric",
+        "weight": 1
+      }
+    ],
+    "speed": 1.03,
+    "spokenSegments": [
+      "Here is the documented point. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment. Let us connect that to our decision.",
+      "Here is the documented point. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage. Let us connect that to our decision.",
+      "Here is the documented point. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned. Let us connect that to our decision.",
+      "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot."
+    ],
+    "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+  },
+  "voiceProfile": {
+    "description": "Stock Kokoro English style pack.",
+    "id": "am_eric",
+    "kind": "stock",
+    "language": "a",
+    "name": "Eric (stock, US)",
+    "pronunciations": {
+      "Cowork": "co-work"
+    },
+    "speed": 1.03
+  },
+  "generatedProducerSha256": "0bba1bd05594dbadf57a41913581dcfc4d7af7011f0ef748f490ee1e1d404233"
+}

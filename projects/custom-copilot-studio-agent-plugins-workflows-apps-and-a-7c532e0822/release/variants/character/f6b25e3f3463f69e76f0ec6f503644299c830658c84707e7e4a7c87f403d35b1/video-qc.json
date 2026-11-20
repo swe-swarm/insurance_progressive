@@ -1,0 +1,415 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "f06ddca950e51b19b9be22f0840caffeda623b618013c84b9cfcd88635ff1e05",
+  "captionSha256": "2577f0c2e41ebd0168bf8efa558625c2baa92a0c7c41a709601a29d1dff004d9",
+  "durationSeconds": 122.533,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 31,
+    "maximumLineWidthPixels": 1283.27,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": {
+      "family": "A2SWE Caption Noto Sans SC",
+      "path": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licensePath": "template/public/fonts/LICENSE.md"
+    },
+    "measuredDurationSeconds": 122.533,
+    "cues": [
+      {
+        "startSeconds": 0.167,
+        "endSeconds": 5.967,
+        "text": "An illustrated conversation for Executive decision-makers. Rae has a question.",
+        "lines": [
+          "An illustrated conversation for Executive decision-makers. Rae has a question."
+        ],
+        "maximumWidthPixels": 1082.5601
+      },
+      {
+        "startSeconds": 6.3,
+        "endSeconds": 9.6,
+        "text": "Before we decide, let me ask: Which",
+        "lines": [
+          "Before we decide, let me ask: Which"
+        ],
+        "maximumWidthPixels": 500.7
+      },
+      {
+        "startSeconds": 9.6,
+        "endSeconds": 12.9,
+        "text": "measurable business outcome justifies a decision now?",
+        "lines": [
+          "measurable business outcome justifies a decision now?"
+        ],
+        "maximumWidthPixels": 774.66
+      },
+      {
+        "startSeconds": 13.233,
+        "endSeconds": 17.9,
+        "text": "I want to understand this first. Microsoft describes Copilot Studio as a",
+        "lines": [
+          "I want to understand this first. Microsoft describes Copilot Studio as a"
+        ],
+        "maximumWidthPixels": 964.99
+      },
+      {
+        "startSeconds": 17.9,
+        "endSeconds": 22.6,
+        "text": "low-code studio for building and managing AI-powered agents and workflows, which can",
+        "lines": [
+          "low-code studio for building and managing AI-powered agents and workflows, which can"
+        ],
+        "maximumWidthPixels": 1242.5601
+      },
+      {
+        "startSeconds": 22.6,
+        "endSeconds": 27.267,
+        "text": "be connected to organizational data and systems and published to the channels",
+        "lines": [
+          "be connected to organizational data and systems and published to the channels"
+        ],
+        "maximumWidthPixels": 1120.16
+      },
+      {
+        "startSeconds": 27.267,
+        "endSeconds": 31.967,
+        "text": "where users already work. Progressive presents 30+ insurance and finance products and",
+        "lines": [
+          "where users already work. Progressive presents 30+ insurance and finance products and"
+        ],
+        "maximumWidthPixels": 1224.87
+      },
+      {
+        "startSeconds": 31.967,
+        "endSeconds": 36.633,
+        "text": "a claims area for reporting or tracking a claim, which defines the",
+        "lines": [
+          "a claims area for reporting or tracking a claim, which defines the"
+        ],
+        "maximumWidthPixels": 892.13
+      },
+      {
+        "startSeconds": 36.633,
+        "endSeconds": 41.333,
+        "text": "customer-facing surface where any agent would operate. What should we check next?",
+        "lines": [
+          "customer-facing surface where any agent would operate. What should we check next?"
+        ],
+        "maximumWidthPixels": 1192.16
+      },
+      {
+        "startSeconds": 41.667,
+        "endSeconds": 44.933,
+        "text": "Here is the documented point. Copilot Studio connects to other data",
+        "lines": [
+          "Here is the documented point. Copilot Studio connects to other data"
+        ],
+        "maximumWidthPixels": 959.87
+      },
+      {
+        "startSeconds": 44.933,
+        "endSeconds": 48.233,
+        "text": "sources through prebuilt or custom connectors, and agent flows can call",
+        "lines": [
+          "sources through prebuilt or custom connectors, and agent flows can call"
+        ],
+        "maximumWidthPixels": 1008.71
+      },
+      {
+        "startSeconds": 48.233,
+        "endSeconds": 51.5,
+        "text": "agents and include human review steps. Some Copilot Studio agents can",
+        "lines": [
+          "agents and include human review steps. Some Copilot Studio agents can"
+        ],
+        "maximumWidthPixels": 1019.23
+      },
+      {
+        "startSeconds": 51.5,
+        "endSeconds": 54.8,
+        "text": "be given their own account to work proactively and take part",
+        "lines": [
+          "be given their own account to work proactively and take part"
+        ],
+        "maximumWidthPixels": 844.55
+      },
+      {
+        "startSeconds": 54.8,
+        "endSeconds": 58.067,
+        "text": "in shared business processes, and workflows include built-in testing and human-in-the-loop",
+        "lines": [
+          "in shared business processes, and workflows include built-in testing and human-in-the-loop"
+        ],
+        "maximumWidthPixels": 1283.27
+      },
+      {
+        "startSeconds": 58.067,
+        "endSeconds": 61.367,
+        "text": "controls. The app creation experience in Copilot Studio is documented as",
+        "lines": [
+          "controls. The app creation experience in Copilot Studio is documented as"
+        ],
+        "maximumWidthPixels": 1025.92
+      },
+      {
+        "startSeconds": 61.367,
+        "endSeconds": 64.367,
+        "text": "being in preview. Let us connect that to our decision.",
+        "lines": [
+          "being in preview. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 736.32
+      },
+      {
+        "startSeconds": 64.7,
+        "endSeconds": 69.133,
+        "text": "I want to understand this first. Some Copilot Studio agents can",
+        "lines": [
+          "I want to understand this first. Some Copilot Studio agents can"
+        ],
+        "maximumWidthPixels": 872.19
+      },
+      {
+        "startSeconds": 69.133,
+        "endSeconds": 73.6,
+        "text": "be given their own account to work proactively and take part",
+        "lines": [
+          "be given their own account to work proactively and take part"
+        ],
+        "maximumWidthPixels": 844.55
+      },
+      {
+        "startSeconds": 73.6,
+        "endSeconds": 77.667,
+        "text": "in shared business processes, and workflows include built-in testing and",
+        "lines": [
+          "in shared business processes, and workflows include built-in testing and"
+        ],
+        "maximumWidthPixels": 1007.78
+      },
+      {
+        "startSeconds": 77.667,
+        "endSeconds": 81.733,
+        "text": "human-in-the-loop controls. The app creation experience in Copilot Studio is",
+        "lines": [
+          "human-in-the-loop controls. The app creation experience in Copilot Studio is"
+        ],
+        "maximumWidthPixels": 1073.95
+      },
+      {
+        "startSeconds": 81.733,
+        "endSeconds": 85.8,
+        "text": "documented as being in preview. What should we check next?",
+        "lines": [
+          "documented as being in preview. What should we check next?"
+        ],
+        "maximumWidthPixels": 865.79
+      },
+      {
+        "startSeconds": 86.133,
+        "endSeconds": 89.5,
+        "text": "Here is the documented point. Microsoft describes Copilot Studio as a",
+        "lines": [
+          "Here is the documented point. Microsoft describes Copilot Studio as a"
+        ],
+        "maximumWidthPixels": 977.7
+      },
+      {
+        "startSeconds": 89.5,
+        "endSeconds": 92.867,
+        "text": "low-code studio for building and managing AI-powered agents and workflows, which",
+        "lines": [
+          "low-code studio for building and managing AI-powered agents and workflows, which"
+        ],
+        "maximumWidthPixels": 1184.42
+      },
+      {
+        "startSeconds": 92.867,
+        "endSeconds": 96.233,
+        "text": "can be connected to organizational data and systems and published to",
+        "lines": [
+          "can be connected to organizational data and systems and published to"
+        ],
+        "maximumWidthPixels": 990.75
+      },
+      {
+        "startSeconds": 96.233,
+        "endSeconds": 99.6,
+        "text": "the channels where users already work. Some Copilot Studio agents can",
+        "lines": [
+          "the channels where users already work. Some Copilot Studio agents can"
+        ],
+        "maximumWidthPixels": 1007.23
+      },
+      {
+        "startSeconds": 99.6,
+        "endSeconds": 102.667,
+        "text": "be given their own account to work proactively and take",
+        "lines": [
+          "be given their own account to work proactively and take"
+        ],
+        "maximumWidthPixels": 780.35
+      },
+      {
+        "startSeconds": 102.667,
+        "endSeconds": 105.733,
+        "text": "part in shared business processes, and workflows include built-in testing",
+        "lines": [
+          "part in shared business processes, and workflows include built-in testing"
+        ],
+        "maximumWidthPixels": 1010.18
+      },
+      {
+        "startSeconds": 105.733,
+        "endSeconds": 108.833,
+        "text": "and human-in-the-loop controls. Let us connect that to our decision.",
+        "lines": [
+          "and human-in-the-loop controls. Let us connect that to our decision."
+        ],
+        "maximumWidthPixels": 958.15
+      },
+      {
+        "startSeconds": 109.167,
+        "endSeconds": 113.8,
+        "text": "Then here is the proposal to evaluate: Approve one bounded Copilot Studio",
+        "lines": [
+          "Then here is the proposal to evaluate: Approve one bounded Copilot Studio"
+        ],
+        "maximumWidthPixels": 1057.67
+      },
+      {
+        "startSeconds": 113.8,
+        "endSeconds": 118.067,
+        "text": "pilot for a single Progressive process only after a named executive",
+        "lines": [
+          "pilot for a single Progressive process only after a named executive"
+        ],
+        "maximumWidthPixels": 914.91
+      },
+      {
+        "startSeconds": 118.067,
+        "endSeconds": 122.367,
+        "text": "sponsor, an investment ceiling, success evidence and human-review controls are agreed.",
+        "lines": [
+          "sponsor, an investment ceiling, success evidence and human-review controls are agreed."
+        ],
+        "maximumWidthPixels": 1238.47
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 0,
+        "endSeconds": 6.1,
+        "durationSeconds": 6.1
+      }
+    ],
+    "decodedFrames": 1225,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 0,
+        "endSeconds": 6.133333333333334,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "character-story-friction",
+        "startSeconds": 6.133333333333334,
+        "endSeconds": 13.066666666666666,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 6.3,
+            "endSeconds": 12.9
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-01-decision",
+        "startSeconds": 13.066666666666666,
+        "endSeconds": 41.5,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 13.233333333333333,
+            "endSeconds": 41.333333333333336
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-02-building-blocks",
+        "startSeconds": 41.5,
+        "endSeconds": 64.53333333333333,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 41.666666666666664,
+            "endSeconds": 64.36666666666666
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-03-risks-evidence",
+        "startSeconds": 64.53333333333333,
+        "endSeconds": 85.96666666666667,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 64.7,
+            "endSeconds": 85.8
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-04-next-action",
+        "startSeconds": 85.96666666666667,
+        "endSeconds": 109,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 86.13333333333334,
+            "endSeconds": 108.83333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "character-story-outcome",
+        "startSeconds": 109,
+        "endSeconds": 122.53333333333333,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 109.16666666666667,
+            "endSeconds": 122.36666666666666
+          }
+        ]
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "character-story-setup",
+        "startSeconds": 0,
+        "endSeconds": 6.1,
+        "durationSeconds": 6.1,
+        "disposition": "intentional",
+        "reason": "Documented off-screen narration over authored illustration"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

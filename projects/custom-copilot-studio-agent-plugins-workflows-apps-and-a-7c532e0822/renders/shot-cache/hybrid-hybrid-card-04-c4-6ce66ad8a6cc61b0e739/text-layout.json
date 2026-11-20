@@ -1,0 +1,66 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "2. What Copilot Studio can supply",
+    "pages": [
+      [
+        "2. What Copilot Studio can supply"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "c4",
+        "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+        "evidenceIds": [
+          "ev-apps-preview"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "c4",
+        "claimLines": [
+          "The app creation experience in Copilot Studio is documented as being in preview."
+        ],
+        "sourceLines": [
+          "c4 · Copilot Studio overview"
+        ],
+        "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+        "sourceTitle": "Copilot Studio overview",
+        "evidenceIds": [
+          "ev-apps-preview"
+        ],
+        "startFrame": 0,
+        "endFrame": 224
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 2.6
+  }
+}

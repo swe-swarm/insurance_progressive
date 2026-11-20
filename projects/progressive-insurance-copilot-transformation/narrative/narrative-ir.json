@@ -1,0 +1,682 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "9fbbbba5e0d28128d639b95e8dfa5e5d243b0498f0c9a37a750e24a76299508a",
+  "evidenceSnapshotDigest": "160d0534c8200331aea9af8eb9e6862b1a30855cbeb5b664805ac32792d94c98",
+  "audience": "Technical leaders and tenant owners",
+  "storyArc": {
+    "setup": "An illustrated conversation for Technical leaders and tenant owners. Rae has a question.",
+    "friction": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+    "intervention": "Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+    "outcome": "Then here is the proposal to evaluate: Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated."
+  },
+  "claimRefs": [
+    "claim-direction",
+    "claim-controls",
+    "claim-event",
+    "claim-identity",
+    "claim-channels",
+    "claim-handoff",
+    "claim-abn",
+    "claim-support"
+  ],
+  "characters": [
+    {
+      "characterId": "narrator",
+      "name": "Narrator",
+      "role": "narrator",
+      "voiceProfileId": "af_heart",
+      "wardrobeLabel": "Narrator",
+      "designOrigin": "original",
+      "designAssetId": null
+    },
+    {
+      "characterId": "rae",
+      "name": "Rae",
+      "role": "lead",
+      "voiceProfileId": "af_sarah",
+      "wardrobeLabel": "Team",
+      "designOrigin": "original",
+      "designAssetId": null
+    },
+    {
+      "characterId": "quinn",
+      "name": "Quinn",
+      "role": "guide",
+      "voiceProfileId": "am_eric",
+      "wardrobeLabel": "Guide",
+      "designOrigin": "original",
+      "designAssetId": null
+    }
+  ],
+  "beats": [
+    {
+      "beatId": "story-setup",
+      "kind": "setup",
+      "text": "An illustrated conversation for Technical leaders and tenant owners. Rae has a question.",
+      "speakerId": "narrator",
+      "claimRefs": [
+        "claim-direction",
+        "claim-controls",
+        "claim-event",
+        "claim-identity",
+        "claim-channels",
+        "claim-handoff",
+        "claim-abn",
+        "claim-support"
+      ],
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ],
+      "characterIds": [
+        "rae"
+      ],
+      "sourceSectionId": null,
+      "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+    },
+    {
+      "beatId": "story-friction",
+      "kind": "friction",
+      "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+      "speakerId": "rae",
+      "claimRefs": [],
+      "evidenceRefs": [],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": null,
+      "disclosure": "Fictional dialogue used to frame the decision."
+    },
+    {
+      "beatId": "story-01-arrival",
+      "kind": "intervention",
+      "text": "I want to understand this first. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-event"
+      ],
+      "evidenceRefs": [
+        "ev-event"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "arrival",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-02-identity-check",
+      "kind": "evidence",
+      "text": "Here is the documented point. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits. Let us connect that to our decision.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-identity"
+      ],
+      "evidenceRefs": [
+        "ev-identity"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "identity-check",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-03-review",
+      "kind": "evidence",
+      "text": "I want to understand this first. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-channels"
+      ],
+      "evidenceRefs": [
+        "ev-channels"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "review",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-04-exception",
+      "kind": "evidence",
+      "text": "Here is the documented point. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers. Let us connect that to our decision.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-handoff",
+        "claim-support"
+      ],
+      "evidenceRefs": [
+        "ev-handoff",
+        "ev-support"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "exception",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-05-watch",
+      "kind": "evidence",
+      "text": "I want to understand this first. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026. What should we check next?",
+      "speakerId": "rae",
+      "claimRefs": [
+        "claim-controls"
+      ],
+      "evidenceRefs": [
+        "ev-controls"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "watch",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-06-rehearsal",
+      "kind": "evidence",
+      "text": "Here is the documented point. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery. Let us connect that to our decision.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-abn",
+        "claim-direction"
+      ],
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-direction"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": "rehearsal",
+      "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+    },
+    {
+      "beatId": "story-outcome",
+      "kind": "outcome",
+      "text": "Then here is the proposal to evaluate: Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated.",
+      "speakerId": "quinn",
+      "claimRefs": [
+        "claim-direction",
+        "claim-controls",
+        "claim-event",
+        "claim-identity",
+        "claim-channels",
+        "claim-handoff",
+        "claim-abn",
+        "claim-support"
+      ],
+      "evidenceRefs": [
+        "ev-abn",
+        "ev-channels",
+        "ev-controls",
+        "ev-direction",
+        "ev-event",
+        "ev-handoff",
+        "ev-identity",
+        "ev-support"
+      ],
+      "characterIds": [
+        "rae",
+        "quinn"
+      ],
+      "sourceSectionId": null,
+      "disclosure": "Proposed decision, not a claim of achieved results."
+    }
+  ],
+  "variantBeats": {
+    "character": [
+      {
+        "beatId": "story-setup",
+        "kind": "setup",
+        "text": "An illustrated conversation for Technical leaders and tenant owners. Rae has a question.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-direction",
+          "claim-controls",
+          "claim-event",
+          "claim-identity",
+          "claim-channels",
+          "claim-handoff",
+          "claim-abn",
+          "claim-support"
+        ],
+        "evidenceRefs": [
+          "ev-abn",
+          "ev-channels",
+          "ev-controls",
+          "ev-direction",
+          "ev-event",
+          "ev-handoff",
+          "ev-identity",
+          "ev-support"
+        ],
+        "characterIds": [
+          "rae"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original illustrated scenario; not a claim of observed customer behavior."
+      },
+      {
+        "beatId": "story-friction",
+        "kind": "friction",
+        "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+        "speakerId": "rae",
+        "claimRefs": [],
+        "evidenceRefs": [],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Fictional dialogue used to frame the decision."
+      },
+      {
+        "beatId": "story-01-arrival",
+        "kind": "intervention",
+        "text": "I want to understand this first. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-event"
+        ],
+        "evidenceRefs": [
+          "ev-event"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "arrival",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-02-identity-check",
+        "kind": "evidence",
+        "text": "Here is the documented point. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-identity"
+        ],
+        "evidenceRefs": [
+          "ev-identity"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "identity-check",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-03-review",
+        "kind": "evidence",
+        "text": "I want to understand this first. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-channels"
+        ],
+        "evidenceRefs": [
+          "ev-channels"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "review",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-04-exception",
+        "kind": "evidence",
+        "text": "Here is the documented point. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-handoff",
+          "claim-support"
+        ],
+        "evidenceRefs": [
+          "ev-handoff",
+          "ev-support"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "exception",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-05-watch",
+        "kind": "evidence",
+        "text": "I want to understand this first. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026. What should we check next?",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-controls"
+        ],
+        "evidenceRefs": [
+          "ev-controls"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "watch",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-06-rehearsal",
+        "kind": "evidence",
+        "text": "Here is the documented point. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery. Let us connect that to our decision.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-abn",
+          "claim-direction"
+        ],
+        "evidenceRefs": [
+          "ev-abn",
+          "ev-direction"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": "rehearsal",
+        "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording."
+      },
+      {
+        "beatId": "story-outcome",
+        "kind": "outcome",
+        "text": "Then here is the proposal to evaluate: Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-direction",
+          "claim-controls",
+          "claim-event",
+          "claim-identity",
+          "claim-channels",
+          "claim-handoff",
+          "claim-abn",
+          "claim-support"
+        ],
+        "evidenceRefs": [
+          "ev-abn",
+          "ev-channels",
+          "ev-controls",
+          "ev-direction",
+          "ev-event",
+          "ev-handoff",
+          "ev-identity",
+          "ev-support"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Proposed decision, not a claim of achieved results."
+      }
+    ],
+    "hybrid": [
+      {
+        "beatId": "hybrid-decision-opener",
+        "kind": "setup",
+        "text": "Decision under review: Authorize a limited employee-service rehearsal only after identity, write boundaries, escalation and rollback are demonstrated. First, let us examine the evidence.",
+        "speakerId": "rae",
+        "claimRefs": [
+          "claim-direction",
+          "claim-controls",
+          "claim-event",
+          "claim-identity",
+          "claim-channels",
+          "claim-handoff",
+          "claim-abn",
+          "claim-support"
+        ],
+        "evidenceRefs": [
+          "ev-abn",
+          "ev-channels",
+          "ev-controls",
+          "ev-direction",
+          "ev-event",
+          "ev-handoff",
+          "ev-identity",
+          "ev-support"
+        ],
+        "characterIds": [
+          "rae"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original illustrated setup; the decision is proposed, not an achieved result."
+      },
+      {
+        "beatId": "hybrid-card-01-claim-direction",
+        "kind": "evidence",
+        "text": "Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued that authority over AI should be separated from the supply of intelligence.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-direction"
+        ],
+        "evidenceRefs": [
+          "ev-direction"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "rehearsal",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-02-claim-controls",
+        "kind": "evidence",
+        "text": "Evidence 2. Microsoft announced dynamic agent risk in preview, expanded connected-platform identity support with platform-dependent capabilities, and Agent 365 Business Analytics in Frontier preview at Ignite 2026.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-controls"
+        ],
+        "evidenceRefs": [
+          "ev-controls"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "watch",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-03-claim-event",
+        "kind": "evidence",
+        "text": "Evidence 3. Microsoft documents event triggers for standard-harness agents with generative orchestration, including SharePoint item creation and scheduled recurrence.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-event"
+        ],
+        "evidenceRefs": [
+          "ev-event"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "arrival",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-04-claim-identity",
+        "kind": "evidence",
+        "text": "Evidence 4. Microsoft warns that event triggers use the agent maker's credentials and that trigger activity consumes Copilot Credits.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-identity"
+        ],
+        "evidenceRefs": [
+          "ev-identity"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "identity-check",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-05-claim-channels",
+        "kind": "evidence",
+        "text": "Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-channels"
+        ],
+        "evidenceRefs": [
+          "ev-channels"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "review",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-06-claim-handoff",
+        "kind": "evidence",
+        "text": "Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or another engagement hub, with conversation context relayed through the integration.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-handoff"
+        ],
+        "evidenceRefs": [
+          "ev-handoff"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "exception",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-07-claim-abn",
+        "kind": "evidence",
+        "text": "Evidence 7. Microsoft reports that ABN AMRO reduced operational and maintenance costs after migrating to Copilot Studio; its implementation uses Azure monitoring, Power BI and continuous integration and delivery.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-abn"
+        ],
+        "evidenceRefs": [
+          "ev-abn"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "rehearsal",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-card-08-claim-support",
+        "kind": "evidence",
+        "text": "Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous case resolution from about 10% to nearly 35%; its architecture combines reviewed skills, automated peer review and escalation to support engineers.",
+        "speakerId": "narrator",
+        "claimRefs": [
+          "claim-support"
+        ],
+        "evidenceRefs": [
+          "ev-support"
+        ],
+        "characterIds": [],
+        "sourceSectionId": "exception",
+        "disclosure": null
+      },
+      {
+        "beatId": "hybrid-cast-payoff",
+        "kind": "outcome",
+        "text": "The evidence is on the table. A question for this audience: Evaluate architecture and tenant governance together using the cited facts. We are reviewing a proposal, not promising results.",
+        "speakerId": "quinn",
+        "claimRefs": [
+          "claim-direction",
+          "claim-controls",
+          "claim-event",
+          "claim-identity",
+          "claim-channels",
+          "claim-handoff",
+          "claim-abn",
+          "claim-support"
+        ],
+        "evidenceRefs": [
+          "ev-abn",
+          "ev-channels",
+          "ev-controls",
+          "ev-direction",
+          "ev-event",
+          "ev-handoff",
+          "ev-identity",
+          "ev-support"
+        ],
+        "characterIds": [
+          "rae",
+          "quinn"
+        ],
+        "sourceSectionId": null,
+        "disclosure": "Original fictional payoff and audience questions; no additional factual claims."
+      }
+    ]
+  },
+  "tone": "Restrained, curious, original workplace dialogue. No promised outcomes.",
+  "sourceRefs": [
+    {
+      "evidenceId": "ev-direction",
+      "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+      "url": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-controls",
+      "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+      "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-event",
+      "sourceTitle": "Event trigger overview",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-identity",
+      "sourceTitle": "Event trigger overview",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceTitle": "Publish agents to channels and clients",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-abn",
+      "sourceTitle": "ABN AMRO Bank enhances AI capabilities with Copilot Studio and Azure services",
+      "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/abn-amro-enhances-ai",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-support",
+      "sourceTitle": "Microsoft accelerates customer support with an agent built on Copilot Studio",
+      "url": "https://www.microsoft.com/en/customers/story/27645-microsoft-microsoft-copilot-studio",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ],
+  "demoTrack": [],
+  "disclosures": [
+    "Fictional dialogue used to frame the decision.",
+    "No authentic demo supplied. Illustrated scenario — not product UI.",
+    "Original fictional payoff and audience questions; no additional factual claims.",
+    "Original illustrated scenario; not a claim of observed customer behavior.",
+    "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "Proposed decision, not a claim of achieved results."
+  ],
+  "assetRefs": []
+}

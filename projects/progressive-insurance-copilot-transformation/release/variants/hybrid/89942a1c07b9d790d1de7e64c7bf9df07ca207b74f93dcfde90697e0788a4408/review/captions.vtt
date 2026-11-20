@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.167 --> 00:00:06.867
+Decision under review: Authorize a limited employee-service rehearsal only after identity, write
+
+00:00:06.867 --> 00:00:13.600
+boundaries, escalation and rollback are demonstrated. First, let us examine the evidence.
+
+00:00:13.933 --> 00:00:20.033
+Evidence 1. In his November 17, 2026 Ignite keynote, Satya Nadella argued
+
+00:00:20.033 --> 00:00:26.133
+that authority over AI should be separated from the supply of intelligence.
+
+00:00:26.467 --> 00:00:32.400
+Evidence 2. Microsoft announced dynamic agent risk in preview,
+
+00:00:32.400 --> 00:00:38.367
+expanded connected-platform identity support with platform-dependent capabilities, and Agent
+
+00:00:38.367 --> 00:00:44.333
+365 Business Analytics in Frontier preview at Ignite 2026.
+
+00:00:44.667 --> 00:00:50.767
+Evidence 3. Microsoft documents event triggers for standard-harness agents with
+
+00:00:50.767 --> 00:00:56.300
+generative orchestration, including SharePoint item creation and scheduled recurrence.
+
+00:00:56.633 --> 00:01:01.800
+Evidence 4. Microsoft warns that event triggers use the agent
+
+00:01:01.800 --> 00:01:06.467
+maker's credentials and that trigger activity consumes Copilot Credits.
+
+00:01:06.800 --> 00:01:13.000
+Evidence 5. Microsoft documents native Copilot Studio channels including Teams, Microsoft
+
+00:01:13.000 --> 00:01:19.233
+Copilot, SharePoint and Power Pages, and custom clients through Direct Line.
+
+00:01:19.567 --> 00:01:26.733
+Evidence 6. Microsoft documents live-agent handoff through Dynamics 365 Omnichannel or
+
+00:01:26.733 --> 00:01:33.267
+another engagement hub, with conversation context relayed through the integration.
+
+00:01:33.600 --> 00:01:39.433
+Evidence 7. Microsoft reports that ABN AMRO reduced operational and
+
+00:01:39.433 --> 00:01:45.300
+maintenance costs after migrating to Copilot Studio; its implementation uses
+
+00:01:45.300 --> 00:01:50.600
+Azure monitoring, Power BI and continuous integration and delivery.
+
+00:01:50.933 --> 00:01:57.300
+Evidence 8. Microsoft reports that its Dynamic Resolution Agent increased autonomous
+
+00:01:57.300 --> 00:02:03.667
+case resolution from about 10% to nearly 35%; its architecture combines
+
+00:02:03.667 --> 00:02:09.500
+reviewed skills, automated peer review and escalation to support engineers.
+
+00:02:09.833 --> 00:02:13.600
+The evidence is on the table. A question for this
+
+00:02:13.600 --> 00:02:17.400
+audience: Evaluate architecture and tenant governance together using the cited
+
+00:02:17.400 --> 00:02:20.833
+facts. We are reviewing a proposal, not promising results.

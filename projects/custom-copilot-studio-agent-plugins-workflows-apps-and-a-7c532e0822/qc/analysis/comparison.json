@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "generatedAt": "2026-11-20T03:25:04.646Z",
+  "rows": [
+    {
+      "title": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01",
+      "status": "current",
+      "pipeline": "core-release",
+      "file": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01.mp4",
+      "role": "video",
+      "analysis": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/analysis.json",
+      "voice": {
+        "engine": "kokoro_onnx",
+        "profileId": "am_michael",
+        "voiceName": "Michael (stock, US)"
+      },
+      "durationSeconds": 118.379,
+      "width": 1920,
+      "height": 1080,
+      "integratedLufs": -16,
+      "truePeakDbtp": -1.5,
+      "loudnessRangeLu": 3,
+      "speechRmsDbfs": -18.55,
+      "noiseFloorDbfs": -60.52,
+      "snrDb": 41.97,
+      "speechRatio": 0.8118,
+      "longestPauseSeconds": 1.65,
+      "speechCentroidHz": 808,
+      "speechHf8k": 0.003604,
+      "speechFlatness": 0.000106,
+      "humProminenceDb": 6.14,
+      "transitions": 15,
+      "staticHolds": 7,
+      "captionDetail": 18.051,
+      "flickerSeconds": 0,
+      "motionBelow2Hz": 0.8794029671718027,
+      "bodyFineDetail": 0.20696,
+      "captionFineDetail": 0.08136,
+      "findings": [
+        "info:dual-mono",
+        "info:static-hold",
+        "info:static-hold",
+        "info:static-hold",
+        "info:static-hold",
+        "info:static-hold",
+        "info:static-hold",
+        "info:static-hold"
+      ]
+    }
+  ]
+}

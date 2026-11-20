@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "status": "indexed_not_quality_approved",
+  "excludedRoots": [
+    "qc/revisions/"
+  ],
+  "entries": [
+    {
+      "path": "qc/alignment/alignment.json",
+      "digest": "d5cb03139e1863ff70634111b116465af91645277d9f57f047ee32f009fa84ca",
+      "byteSize": 16060
+    },
+    {
+      "path": "qc/alignment/report.md",
+      "digest": "359ae29c8e1c5dcf3db778bd53b876fbe4697ebccebc3a39900f1c1f67bc5849",
+      "byteSize": 7133
+    },
+    {
+      "path": "qc/analysis/comparison.json",
+      "digest": "50ad17a60142fb40daa8f1d61cf46779aac77ade5e9d0dddd9f783053568b5fc",
+      "byteSize": 1708
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/analysis.json",
+      "digest": "1691c1ea79f66cc8103bb977d8fb46ab4e146388f0355f66e2c5f91baae27e1a",
+      "byteSize": 17233
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/chunks/01-title.jpg",
+      "digest": "5d2d9573497dc0310441c1d89f17a14f0eee6fa34811f5ed5da754d7d1eacde8",
+      "byteSize": 91094
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/chunks/02-decision.jpg",
+      "digest": "10337f733833a60c4f2a061d164dff2b0ca3853e6f3006a8ea4ae38f9e3358c8",
+      "byteSize": 99644
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/chunks/03-building-blocks.jpg",
+      "digest": "cdc0865515e7f407e6ccc63e7ffe2b05aecc5198168f7f59ff9f17df60a3bf18",
+      "byteSize": 98349
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/chunks/04-risks-evidence.jpg",
+      "digest": "442a0bb0bb8968fd741c5bf9550ee512e9b175fb16ec6fe758dd34908a84e6d0",
+      "byteSize": 99709
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/chunks/05-next-action.jpg",
+      "digest": "4291595d2ff10d98e07d7434f207f4a675c5e7aada950d805ea6563a99525997",
+      "byteSize": 95549
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/contact-sheet.jpg",
+      "digest": "1fd0a6a856974df067f64e37f30180736459c48eb206c6f6b6e7b4ab073a0954",
+      "byteSize": 422738
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/frame-strip.jpg",
+      "digest": "a8a4b8817de48e4bb609d2f06b009e79dcbac11d0b7196fd70f76f5767cd7152",
+      "byteSize": 49327
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/layers.png",
+      "digest": "f161cb7e5f4bb5d57b07eb5136f568ea415d013d088d009b3d7d23c2b69fdc20",
+      "byteSize": 82002
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/spatial-spectrogram.jpg",
+      "digest": "93adc922839c1548cc6c5b1f78e4e9fedca6249ed125a5ca91f79c1f700fa412",
+      "byteSize": 104083
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/spectrogram-speech.jpg",
+      "digest": "64a37cb3b82ebcebbed9c046527719a0db0a0ee27e06d16ae9217a98a70e90ed",
+      "byteSize": 250565
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/spectrogram.jpg",
+      "digest": "aca6f31697f3311e1a6cb9275c188c0188164cca764b660b13c4fcbc0bc79f97",
+      "byteSize": 162478
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/video-spectrogram.jpg",
+      "digest": "fb663f123fe6b906a9bb70a53898628671147438f89cc52bb46b8326170a6b8c",
+      "byteSize": 77977
+    },
+    {
+      "path": "qc/analysis/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/waveform.png",
+      "digest": "7742aa87fd017eab153aca838924af84c89b200f82bef7d8439cf4edc99752f5",
+      "byteSize": 10770
+    },
+    {
+      "path": "qc/analysis/frames-grid.jpg",
+      "digest": "3b01e1a9a3854daaa75d4d26f2064b5f2d966dcbd588b49b20801b0552a97532",
+      "byteSize": 55395
+    },
+    {
+      "path": "qc/analysis/layers-stack.jpg",
+      "digest": "9def0b1a51b4beccc75c0f98941d26a662d2fb490e05ead293b592d1b521de9a",
+      "byteSize": 49299
+    },
+    {
+      "path": "qc/analysis/report.md",
+      "digest": "0c9317bc8679542f0b30d12c3e5953d171169b12d351450fd79b79e01a89c190",
+      "byteSize": 4023
+    },
+    {
+      "path": "qc/analysis/spatial-spectrogram-stack.jpg",
+      "digest": "9ed00c3d421a6c7f10ad7b4676f9d4b83605a68ddb418dc05a33239bbfd32369",
+      "byteSize": 67201
+    },
+    {
+      "path": "qc/analysis/spectrogram-stack.jpg",
+      "digest": "95bf98899371d2a267bae405872f71255117533a3b9f63373ecbbe424f065a27",
+      "byteSize": 74219
+    },
+    {
+      "path": "qc/analysis/video-spectrogram-stack.jpg",
+      "digest": "2a9373017a488dc14b37ca031c10e8f1f91d3dee3735c045dabd3e52e83fc755",
+      "byteSize": 58225
+    },
+    {
+      "path": "qc/brand/brand-source.json",
+      "digest": "6179ea76251b7f310da230c9963663ac9399dc2ca1845be475963985d958f7f0",
+      "byteSize": 4553
+    },
+    {
+      "path": "qc/native-office/core-contact.jpg",
+      "digest": "846130dadc50eceab0da2b9b376b5c0984ee5bb567987ad3a6c42bb8665de7cb",
+      "byteSize": 147494
+    },
+    {
+      "path": "qc/native-office/document-native.pdf",
+      "digest": "547244d92e6c0550a0b57c4ac122ce7ebab3f93aabca6c7ddacc5fba93b66c32",
+      "byteSize": 320502
+    },
+    {
+      "path": "qc/native-office/native-render.json",
+      "digest": "5c5a3361a7b1b4eca912bbba9c1bfa9ee16ac15033756791138ab8bd66aab934",
+      "byteSize": 773
+    },
+    {
+      "path": "qc/native-office/pages/core-01.png",
+      "digest": "c6ef9050084e24a236f6617ec737370bebc61e7b699995694dd20abbaa7e45c5",
+      "byteSize": 131091
+    },
+    {
+      "path": "qc/native-office/pages/core-02.png",
+      "digest": "939d64bda323765776113cf5fc7b919c6cbb87631a56098627ce5af7397e3d2c",
+      "byteSize": 98931
+    },
+    {
+      "path": "qc/native-office/pages/core-03.png",
+      "digest": "829743622c144e8e7df285cea140487983ffaab62b10fb5b1771df9f0aa0b689",
+      "byteSize": 112676
+    },
+    {
+      "path": "qc/native-office/pages/core-04.png",
+      "digest": "475c5b6617bcf54b72613a761bbc4b1ae74b66eaed6cc30c91484a2486d0aedf",
+      "byteSize": 94921
+    },
+    {
+      "path": "qc/native-office/pages/core-05.png",
+      "digest": "cf8cad46f470d5b7fde86855955c7b0d0087a5154474261a65afe9ec8f20d819",
+      "byteSize": 84939
+    },
+    {
+      "path": "qc/native-office/pages/word-01.png",
+      "digest": "9427fafe0d1f5d98c5ec166b968a730aa11bb034df3ca75ae7322a7c9433c12f",
+      "byteSize": 100809
+    },
+    {
+      "path": "qc/native-office/pages/word-02.png",
+      "digest": "cf06651e79b74afcb8b3c689cefb90cd13fb067f311aec5a06dd81e751926e00",
+      "byteSize": 92933
+    },
+    {
+      "path": "qc/native-office/pages/word-03.png",
+      "digest": "ed3a89913d2dff8407699bd30a80ff2ee1ce61850991fd584d986100f6935f10",
+      "byteSize": 88132
+    },
+    {
+      "path": "qc/native-office/pages/word-04.png",
+      "digest": "26654d8b81260b3b5150edd78dc80513ba4e0f9aa7fc00e5cf67c9211c390a73",
+      "byteSize": 85604
+    },
+    {
+      "path": "qc/native-office/pages/word-05.png",
+      "digest": "490b0d802d5f10654946a0c48242ebf6a11759087dc98ab41e43a255a5b4d7f2",
+      "byteSize": 80812
+    },
+    {
+      "path": "qc/native-office/pages/word-06.png",
+      "digest": "f2d6d13d06a8e0cc618f8b453e44487fb6e4f6c4cd628847f425adc701a22b1c",
+      "byteSize": 48364
+    },
+    {
+      "path": "qc/native-office/slides-contact.jpg",
+      "digest": "a0d1b9a1b9fb9ce256482661f32d082506a21f98ba686aa075c3189a39517eed",
+      "byteSize": 165101
+    },
+    {
+      "path": "qc/native-office/slides/Slide1.PNG",
+      "digest": "2d75c912c601dcc80a24d407d2239b5218956eefd546c414a8bad04a0eeddcd6",
+      "byteSize": 60597
+    },
+    {
+      "path": "qc/native-office/slides/Slide2.PNG",
+      "digest": "a953394baa61596b7ac2848389979e4193b6ccd5dbae57305a5f7511150e6a89",
+      "byteSize": 98379
+    },
+    {
+      "path": "qc/native-office/slides/Slide3.PNG",
+      "digest": "3e0cd6ac86ab7588a507ccf670a084deca87b4d782db67491d79e9b742fb366c",
+      "byteSize": 134046
+    },
+    {
+      "path": "qc/native-office/slides/Slide4.PNG",
+      "digest": "6e7f1d5e8f1d8fe03bdd30b5dabe3198875e5081911f6a742c6f90716a40a5e8",
+      "byteSize": 115972
+    },
+    {
+      "path": "qc/native-office/slides/Slide5.PNG",
+      "digest": "812191489f66532bb8062388c117ab46e4001c65ca4c6274042a9f01f3fedb41",
+      "byteSize": 103510
+    },
+    {
+      "path": "qc/native-office/slides/Slide6.PNG",
+      "digest": "54ec52fe6eb08efe94f61bf33b8e6022f6f32acf8bef71a0faedacdd603fc7d8",
+      "byteSize": 16065
+    },
+    {
+      "path": "qc/native-office/word-contact.jpg",
+      "digest": "ca0108e414e3dcaa053f8041978efaba39e6975e1458488a9e05fcae274e01d3",
+      "byteSize": 134317
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-qa.json",
+      "digest": "4e6418058888b562fcfbbaca4dd276a37383876b19e9a3094773c99a56623e4d",
+      "byteSize": 7178
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+      "digest": "957c4dc7ca4b1f62b6a69dc1f59c76a8404e4152afe7744b8939bd3a5b81d840",
+      "byteSize": 446503
+    },
+    {
+      "path": "release/outputs/remotion/qc/mp4-qc.json",
+      "digest": "eb96e62c1e483f650b5d31fbd9ab81528b4592e33dc4cbbb043705e74b22bcee",
+      "byteSize": 3570
+    },
+    {
+      "path": "release/outputs/remotion/qc/render-receipt.json",
+      "digest": "872847aaf5db92979e75ed06712f98099e02f990c5abc673b0efe61da59f8810",
+      "byteSize": 368
+    }
+  ]
+}

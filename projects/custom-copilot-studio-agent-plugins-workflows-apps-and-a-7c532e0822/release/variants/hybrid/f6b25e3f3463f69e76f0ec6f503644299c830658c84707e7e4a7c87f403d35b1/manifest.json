@@ -1,0 +1,155 @@
+{
+  "id": "hybrid",
+  "status": "ready",
+  "formats": {
+    "html": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/html/index.html",
+      "sha256": "d8ddff017d63b27fea6c6c8603d478f87d74e48ce03b68e79f59944ea3c6e892",
+      "bytes": 1095322
+    },
+    "adaptiveDeck": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/adaptiveDeck/deck.deck.json",
+      "sha256": "d9d4df0d3703aa9f6229be221a8e0c7ccfbb02d1aa1fac3146a071ec0efa71d3",
+      "bytes": 1113262
+    },
+    "pptx": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/pptx/deck.pptx",
+      "sha256": "0b4832effe733c1996ce04e0a9e0a33db9ed341f380027799ac25ec24badef43",
+      "bytes": 926626
+    },
+    "docx": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/docx/document.docx",
+      "sha256": "ca52e85c514674611729d506b97ea203b012e986121740094a95ee2a33e60378",
+      "bytes": 840994
+    },
+    "pdf": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/pdf/document.pdf",
+      "sha256": "40ed2fc9186e62918119cec258616425a60a4c2d54faec13dd2be70034ee7b35",
+      "bytes": 659210
+    },
+    "png": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/png/raster.png",
+      "sha256": "e96a49d9f7b4dd756f68f9f8a73f39d8903df693a12bb688e84a441b3d763fe6",
+      "bytes": 247073
+    },
+    "jpeg": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/jpeg/raster.jpg",
+      "sha256": "8e04d1ed8e6c9d0a20a386394bb664256f6efbcd1917bface0ee0d4ac5d60549",
+      "bytes": 258531
+    },
+    "mp4": {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/mp4/hybrid.mp4",
+      "sha256": "18db869b980c846a79f1529f36c7171c666ef3b936eae5981bd29336ca9e3652",
+      "bytes": 3765033
+    }
+  },
+  "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "sourceIds": [
+    "ev-apps-preview",
+    "ev-autonomous",
+    "ev-connectors",
+    "ev-flows",
+    "ev-hitl",
+    "ev-prog-claims",
+    "ev-prog-products",
+    "ev-publish",
+    "ev-what"
+  ],
+  "evidenceDigest": "f945856f4feb063d5d1425ecdc2c67e48a0dab77faeff01562c1a6034bd742f6",
+  "scenes": [
+    {
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "startSeconds": 0,
+      "endSeconds": 17.933333333333334
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-01-c1",
+      "startSeconds": 17.933333333333334,
+      "endSeconds": 35.03333333333333
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-02-c2",
+      "startSeconds": 35.03333333333333,
+      "endSeconds": 46.86666666666667
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-03-c3",
+      "startSeconds": 46.86666666666667,
+      "endSeconds": 61.13333333333333
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-04-c4",
+      "startSeconds": 61.13333333333333,
+      "endSeconds": 68.6
+    },
+    {
+      "sceneId": "hybrid-hybrid-card-05-c5",
+      "startSeconds": 68.6,
+      "endSeconds": 82.7
+    },
+    {
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "startSeconds": 82.7,
+      "endSeconds": 93.63333333333334
+    }
+  ],
+  "disclosures": [
+    "Fictional dialogue used to frame the decision.",
+    "No authentic demo supplied. Illustrated scenario — not product UI.",
+    "Original fictional payoff and audience questions; no additional factual claims.",
+    "Original illustrated scenario; not a claim of observed customer behavior.",
+    "Original illustrated setup; the decision is proposed, not an achieved result.",
+    "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "Proposed decision, not a claim of achieved results."
+  ],
+  "captions": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/captions.vtt",
+  "contactSheet": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/contact-sheet.png",
+  "attachments": [
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/captions.vtt",
+      "sha256": "8c4101b6b0b23ce68288df840f87958cb369f54fbb6ec190b5b5f1ed1c1275f3",
+      "bytes": 1952
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/contact-sheet.png",
+      "sha256": "0e4057279a7c335fbdd481bd36e7d12789ddd1c9ae355b16db408082a114d356",
+      "bytes": 63047
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/qc.json",
+      "sha256": "d57fc7613f4c595a24003cd3367c7e3e7ec481bcadea74d25fd1b02b44989959",
+      "bytes": 741
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/source-to-scene.json",
+      "sha256": "68f14155806d742caa6742c067b8e7223a067d30445bcba6a513017e0a7f746b",
+      "bytes": 25074
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/avatar-timeline.json",
+      "sha256": "747ac3472f9651c109ea338bff0da6850f2623ac08facbe21c3ab39a208b831e",
+      "bytes": 4914
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/performance-receipt.json",
+      "sha256": "5ce614dff19e744544849f515aea0b595cd19829031f04ffcb5d6dd4d86745c2",
+      "bytes": 4482
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/review/content-ir.json",
+      "sha256": "1666a73b76be910fd7330f458063e139c84cb2b8fefd2783fe734c89eb60b1b8",
+      "bytes": 13897
+    },
+    {
+      "path": "release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/video-qc.json",
+      "sha256": "35860aabdf084248e24400a50af7f9a999fb8d7fbc89feebba83c02bc471d263",
+      "bytes": 11238
+    }
+  ]
+}

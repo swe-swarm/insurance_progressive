@@ -1,0 +1,9 @@
+sequenceDiagram
+ participant O as Service owner
+ participant A as Agent
+ participant S as Approved application
+ O->>A: Approve specific retry
+ A->>S: Same request key
+ S-->>A: One result and receipt
+ A->>S: Duplicate replay
+ S-->>A: Existing result, no second write

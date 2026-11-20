@@ -1,0 +1,1895 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "status": "indexed_not_quality_approved",
+  "excludedRoots": [
+    "qc/revisions/"
+  ],
+  "entries": [
+    {
+      "path": "qc/alignment/alignment.json",
+      "digest": "3c7e28445584b8852c41ba0789346f4c43f98d049e1e4e05e93f5764010aedb1",
+      "byteSize": 34678
+    },
+    {
+      "path": "qc/alignment/report.md",
+      "digest": "bd2e801523d8f99d9527cf4e46721bca63b56805bb78a77c19e53f15e456d72c",
+      "byteSize": 14584
+    },
+    {
+      "path": "qc/analysis/comparison.json",
+      "digest": "231d71565ddacd71824ca9c6a850134fce3ae69f479f17664cace9a8cef48aef",
+      "byteSize": 7430
+    },
+    {
+      "path": "qc/analysis/frames-grid.jpg",
+      "digest": "024cc0970196a82512fc517fd711ab811eb4f9fa6fddf2fdb7408e91df251883",
+      "byteSize": 270902
+    },
+    {
+      "path": "qc/analysis/layers-stack.jpg",
+      "digest": "d71cac80e1764a890cf0eac0562834de363a273de11c254f253703b3191887dc",
+      "byteSize": 265608
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/analysis.json",
+      "digest": "87537360a86f13e71744381635632f39f5c1754e31e0303e02edb7d6dcdce2a8",
+      "byteSize": 21489
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "e5cc695cfdaff85fb03c7a090580213a2e1cc37f2effb3ab13c728ea22e2e381",
+      "byteSize": 93543
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/02-why-now.jpg",
+      "digest": "2d8965f98da3bc690e5583835472057a79787231dfc79e36d021cd3f50cfdbe7",
+      "byteSize": 94778
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/03-control-plane.jpg",
+      "digest": "36f41db3c9415831e1affce182c0a578784bcee2bd920a63d709b84dc96ab7e6",
+      "byteSize": 97049
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/04-event-workflows.jpg",
+      "digest": "5bd7804705b6db64211bad5b1626ec31753d7e7e71f70e9061d22127279bfc70",
+      "byteSize": 97707
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/05-human-approval.jpg",
+      "digest": "c8ae5b774a3c39d7f9c4dd7b9c6a4559c71c8e59190a0445dd0d933692de2998",
+      "byteSize": 96907
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/06-agent-factory.jpg",
+      "digest": "adf58f78ac8b4c75fd73cec9240c009d93d1b81689c03801b69011d63b5aa0d7",
+      "byteSize": 95446
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/07-direction.jpg",
+      "digest": "c58072421d427727998039206ed7ceae2e04f1b67fbe3911bfe3f13780d18604",
+      "byteSize": 95813
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/08-public-examples.jpg",
+      "digest": "9d9bb903baf96dda81380e3c1a17bfa31e8cbfb1efb8acb2ce10c56ef128d33e",
+      "byteSize": 98185
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/chunks/09-validation-gate.jpg",
+      "digest": "1be194733dff03e66173638e02ae040349fa2dd97cf8714ac1b711f2ae9497d6",
+      "byteSize": 96702
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/contact-sheet.jpg",
+      "digest": "77be4e34236d228e9933e309e5efe4d6fec54f993fc3788d985a2534180f98af",
+      "byteSize": 513380
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/frame-strip.jpg",
+      "digest": "715aa5ef5897595683179442849b14c25711001a532a999ad064735fe5ff828d",
+      "byteSize": 44043
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/layers.png",
+      "digest": "d4b6b4de831066ff77a7cc567ac248a7e0912aa6c751515df51ac12a279e9a61",
+      "byteSize": 87141
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "93383fe7f775568c0bfc878120370969af1236b42383dc1c2822f8ba40e49091",
+      "byteSize": 107223
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "7af5d174e1184db445732fe9187332079911339fe50e25a2c6a3e21033f68ed9",
+      "byteSize": 248962
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/spectrogram.jpg",
+      "digest": "38b72ebfba499e003425d65364694a1d133006835e5bfcf7b795855edf799e5d",
+      "byteSize": 158539
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "fe47e6a7ec0d699fca78ec47f6454eaa45fb2e454d897ef08f5f87c9ce2edda4",
+      "byteSize": 83227
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx/waveform.png",
+      "digest": "2c7299192fdf5f5b3a15a04e0ef1c8f3e71fe26cc67a84e3f4a8ddafef9c3086",
+      "byteSize": 10910
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/analysis.json",
+      "digest": "4a5d4d450cd1efddc84730963efcbe8fb9a5fbb1586835bed4489f4affcee397",
+      "byteSize": 20299
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "cc1d6cd94da98c18c17f2e4fc41d4034d62947c01a4b4cca10aeb4cba0add8c6",
+      "byteSize": 98242
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/02-arrival.jpg",
+      "digest": "b1ad536afa4147e3558e87c0848131afd2e2f6305ea996d581de2f7caf4a26ea",
+      "byteSize": 104510
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/03-identity-check.jpg",
+      "digest": "87f1cdaa4c8a24287d1bf8836c160def5fdc97f649fabeb1ed838757a7627e9d",
+      "byteSize": 104508
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/04-review.jpg",
+      "digest": "04f668bbc6e9b4ac11ada2f5feba433b07261b1c5b18ac3d169092d1f3d49a95",
+      "byteSize": 102453
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/05-exception.jpg",
+      "digest": "df4a075b7acd0b375115ecb1d13e9b5b4f3353c04524acb637b3afc1eec461bb",
+      "byteSize": 104145
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/06-watch.jpg",
+      "digest": "dbba88eaf7d7ebc02b11499d2fd1a8ffb6cc1cf13b812d523d0c5bee5cc1f947",
+      "byteSize": 103897
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/chunks/07-rehearsal.jpg",
+      "digest": "b01df8a5d8df81821bb91f7d0bbf524957120fbe44ec95a8ce38d4b98154d8e0",
+      "byteSize": 103956
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/contact-sheet.jpg",
+      "digest": "9c57cb37bf1b04eeb6720e3d198879e24e5d354381a8aa6db9a89c6209d1d210",
+      "byteSize": 486073
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/frame-strip.jpg",
+      "digest": "e7c3c67cc2b6fa2ef71e6c2caa4837be7e182e7127a0bd25c9b7b33346b74b5b",
+      "byteSize": 46102
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/layers.png",
+      "digest": "a456d635d56d44fa7a8bec1921dc0c9b5f506b3c9c521a416dde10e3c6f4dac1",
+      "byteSize": 96171
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "a2adea316cce587f83186dc717a09a2b7abe4e38de3de88eab440d61d8f93962",
+      "byteSize": 114580
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "7cfde9dbabc425bcf48fdf5e267ffec2fa13b5cf92a758d26fea34f8e41be2d1",
+      "byteSize": 264496
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/spectrogram.jpg",
+      "digest": "8f48a5bc3347d8df2ebf40a6cb55de1d65a34aa44d8fc38d0318cbe1e4685124",
+      "byteSize": 164768
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "9af6dab1437febb0a539e7b3dd91a129855f2360d3585441ff38fb8ecb5a4feb",
+      "byteSize": 103052
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx/waveform.png",
+      "digest": "8bd39a16399ad69bc6b524639748861323e135d47295d38889b7641f58da3d53",
+      "byteSize": 11053
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/analysis.json",
+      "digest": "a4cef5da917084f834631b060f92161b12eddb8a3da246709086a8f4486a0a9f",
+      "byteSize": 22296
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "07591647f8736755816fb2f780bfb73c0b018a959e4f46faba9280c922ea1f5c",
+      "byteSize": 99928
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/02-portfolio.jpg",
+      "digest": "c2aeae282920216bfa5eab8ff9fb9adbce468f3c70945221b18350db414d697a",
+      "byteSize": 103346
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/03-architecture.jpg",
+      "digest": "611b52e090c99006e7364706171740d6e15c2386bda3ec371cc65fef84ee8e37",
+      "byteSize": 104680
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/04-cross-system.jpg",
+      "digest": "c0f26554f608ea32cd567d2a9808fc5d357d600b4d03cfb9c84ea01a4ee52483",
+      "byteSize": 105297
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/05-learning.jpg",
+      "digest": "b8a7415cbeddc7f11f398e63144fca5b7a7248f6c33d3f1fb251a870539c10f7",
+      "byteSize": 104088
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/06-economics.jpg",
+      "digest": "b7e842c9a8e2383029cd34d054f8db23f9436b7fca527c0e454f0f42e356c25d",
+      "byteSize": 104472
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/chunks/07-investment-gate.jpg",
+      "digest": "a9afa8c9af77d99bea6f514fab628feb4fa7adf864b240f0fd272447a3a7662b",
+      "byteSize": 102780
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/contact-sheet.jpg",
+      "digest": "0ab891cc3242ec1dbc6c49f6c5d602a8aecdd6cbbaab6f876df1e2196257b732",
+      "byteSize": 562264
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/frame-strip.jpg",
+      "digest": "632f7627913b0d881c28faf5205deaa87ffc0182e20412d92ed79ef8b967cc76",
+      "byteSize": 45221
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/layers.png",
+      "digest": "88882ab3e34a7a5648bb3b939bcfe013dbaca5b389f8b2f9bfafd286bdb37898",
+      "byteSize": 94405
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "57f9e8ae200702a49061ea8c801e26091714f43e0b7c227318990457864004a0",
+      "byteSize": 112871
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "e64d6afcff97ca3efbccf0545d02f240b21b1494ba716081a3085434ec5425d8",
+      "byteSize": 267587
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/spectrogram.jpg",
+      "digest": "3b1ebc4b4c5869c48bb7422f0d279cc877edbe106bfd5b6e6e6a664d7a808d05",
+      "byteSize": 161829
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "2b3f8a51f2c6d716a1d91d60427cdb2f1c4a4b77524fa42a7e96b78cc4d8beca",
+      "byteSize": 86216
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx/waveform.png",
+      "digest": "7d078f899315dfdc648ac1e9d13d9f9510bfd7d7f97a913d9ae91db9e71beba0",
+      "byteSize": 10522
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/analysis.json",
+      "digest": "2b6bdd3fd8c222770986890e9881b8a0e3052cc27dc4972e4fcd51ed519ebe19",
+      "byteSize": 18435
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "26e83af89675639649b34819530a93459edf209e95c380c654f7baa1425b07a7",
+      "byteSize": 90132
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/chunks/02-deny.jpg",
+      "digest": "792a8abdea3b86546d2f3d9bb501faf8adc7f8bef65d73193c9002d920db510a",
+      "byteSize": 97394
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/chunks/03-packet.jpg",
+      "digest": "5e73a50c40ce2573b563af14963ec5589ef5283f85e4dbcab0c8871128b28756",
+      "byteSize": 98865
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/chunks/04-supervise.jpg",
+      "digest": "ad07fccad899863385a3e723e544c8fea8bb146c4483bc5a3116ede3ad913446",
+      "byteSize": 97756
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/chunks/05-retry.jpg",
+      "digest": "53717193d1d17d0251ea8d85a5bac0dbf95b7d85693be380a6034d4a5579ad02",
+      "byteSize": 99082
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/chunks/06-decision.jpg",
+      "digest": "c0530a4880085714b8721b66f816818cb65718c160e3c8322bd4d2feb7889c7e",
+      "byteSize": 97920
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/contact-sheet.jpg",
+      "digest": "536f5fa721c69c83f8b0614d2dc05cd789560c14489165fa559a2ffea34ef9c3",
+      "byteSize": 467024
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/frame-strip.jpg",
+      "digest": "d8c100327bea72974a0a079d0439a5b6cf0e6c789bbace5b53809d5b25778bc1",
+      "byteSize": 49159
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/layers.png",
+      "digest": "37d43f2fbe9af6331b4321310f93a6f321249b05fd50d08f31f4d62274e73cc4",
+      "byteSize": 81778
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "40de10d0f937603db7e9cac4ac8fdc6e29e36b2cc9d4d2eadd11d6d97dbaaad3",
+      "byteSize": 109620
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "8d891825e59657ae10fa4f90cdd981c3bde296e4a5a07a42547ae7f6d7b72622",
+      "byteSize": 256573
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/spectrogram.jpg",
+      "digest": "2f3599b3006634e93aa76103011e08de7a8382ff4d09db116ae04eebb1043f46",
+      "byteSize": 151403
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "1119183c042d7b3bb16f5d294e270df28aa5136aa49d594c059ceeab0b13a342",
+      "byteSize": 83748
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx/waveform.png",
+      "digest": "5388e633fc6f3ad7dd56858d144b905b1de20c1753990808cd56381b9282c9c2",
+      "byteSize": 11208
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/analysis.json",
+      "digest": "38fe361f0a25bf77aa572fa1926fcb5c2c29c3b34792882c19474e78828324a5",
+      "byteSize": 19078
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/chunks/01-title.jpg",
+      "digest": "350d347ba969d4c183b0895391a38895788e133a3747655be2abd35098a689f3",
+      "byteSize": 92998
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/chunks/02-blocked.jpg",
+      "digest": "0aa514de6ee65d4d427bf32a981b232bbceec0b57aa15f802f8ccdae662979e1",
+      "byteSize": 98741
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/chunks/03-owner.jpg",
+      "digest": "15e4bc09a46694f5724064d02e4772331ce862cabda3f31220f2098c1ab33351",
+      "byteSize": 98812
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/chunks/04-approval.jpg",
+      "digest": "f35f2fc4e603e4c950c0177500500272a2ab3bc439653ae9ac9f0326001282a7",
+      "byteSize": 99579
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/chunks/05-duplicate.jpg",
+      "digest": "583f30d850e94a21f5a3c0e35fa32ead82bf57c97c0b1556dcf847b5c803c845",
+      "byteSize": 99044
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/chunks/06-decision.jpg",
+      "digest": "c3fc37473d1dea4cc210b6e8bfc800609221a000f63a5c12629729f0ae826e54",
+      "byteSize": 98724
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/contact-sheet.jpg",
+      "digest": "bf99ae3718f265d2cc2f4175a1b9cf0acc31a183aa8f9245e1da6585963c449c",
+      "byteSize": 486475
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/frame-strip.jpg",
+      "digest": "c5f6e9ec1ce8f990e01efdc462057a089013b7496067d9a92a0acae458958bd1",
+      "byteSize": 48954
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/layers.png",
+      "digest": "c02b94097d054f1f7e9a7ee8e9738a9327109b7e18b853466dba2fc563be393b",
+      "byteSize": 86567
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/spatial-spectrogram.jpg",
+      "digest": "392e14ce58d5c51068355ba2d1d06a240a3c64af2e6631756a20521dcf4db2b8",
+      "byteSize": 111163
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/spectrogram-speech.jpg",
+      "digest": "73fdb9c602aa26c6532bd44a0ddcedce7ccd78ae470923ac2f56ea1025272fa6",
+      "byteSize": 256567
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/spectrogram.jpg",
+      "digest": "8603a1a28cbfcdbcf2b9e0bd3da8f06563a0d22ebf26a6bbb5bee07cb4e7afb4",
+      "byteSize": 149864
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/video-spectrogram.jpg",
+      "digest": "b7513f547ac4e33d568162d279864a21e150a04c2caa9e9c37d1a8e2a975fe36",
+      "byteSize": 87157
+    },
+    {
+      "path": "qc/analysis/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx/waveform.png",
+      "digest": "11a0f2d9838349fabf80fb803b57659a63f4e034b0ae23fcb4faa40bc805c729",
+      "byteSize": 11257
+    },
+    {
+      "path": "qc/analysis/report.md",
+      "digest": "a33f1d859ba6eab605c170412b03e6febf55b597c8657671b9c90e1b4e6de6c2",
+      "byteSize": 11509
+    },
+    {
+      "path": "qc/analysis/spatial-spectrogram-stack.jpg",
+      "digest": "537ac7fc39ab4b8d44577ac287f59df45c16c639ce6b0cc3e5fa97f0209956dd",
+      "byteSize": 362592
+    },
+    {
+      "path": "qc/analysis/spectrogram-stack.jpg",
+      "digest": "f1071c898c0419064cabdf6449ee2c5b384a4701be6fae929a54aeb19f536aa4",
+      "byteSize": 353163
+    },
+    {
+      "path": "qc/analysis/video-spectrogram-stack.jpg",
+      "digest": "d954aec5f996e7c07e148c3d575fa53dce8aa20f5fd7cef2ceb60bd00974112e",
+      "byteSize": 313862
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/canonical/approval-manifest.json",
+      "digest": "30cb4acab9f4dd000afc8985d820fc18cfe687d923b5c39ccae260110881d5be",
+      "byteSize": 343
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/canonical/content-ir.json",
+      "digest": "087d6150c09071985fdddc8e1b435e73d85f335bc56a3e84f1149351df2dee7d",
+      "byteSize": 18570
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/canonical/domain-pack.json",
+      "digest": "3defc4f76524d024b3bf2aebff15ca9f2827ce8b0550b48a34ffaf56b82493e1",
+      "byteSize": 16387
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/canonical/generation-request.json",
+      "digest": "2253854d57ce91b1ea0c150bd5ef980b92cd7e56d05df600ba5849929ec00bf6",
+      "byteSize": 2475
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/canonical/render-spec.json",
+      "digest": "95a0769eddddd013063308cf8f11bf3ddf42363aafaa4e1b8925c29251f09a5e",
+      "byteSize": 1449
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/canonical/render-theme.json",
+      "digest": "448eeb4694f7b74afc2d3542e9ae84d15788e06ef542d7907a6f86fdac8a8078",
+      "byteSize": 897
+    },
+    {
+      "path": "qc/authored-inputs/01-app-native-original/runbook-at-generation.json",
+      "digest": "5f10758d2d613627b3bf6e290d0736148f0d27b25cb712daa2713224d79d6e28",
+      "byteSize": 9001
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/canonical/approval-manifest.json",
+      "digest": "eb66542510669181c8e32bde4d3c98209fdc9db1e235b2acdbb5fbf2e23be302",
+      "byteSize": 329
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/canonical/content-ir.json",
+      "digest": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91",
+      "byteSize": 16626
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/canonical/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/canonical/generation-request.json",
+      "digest": "4facffa5051cd000ab78400ad1fe763a9bbe4c58e1aa62450b03b70f27e5e546",
+      "byteSize": 2086
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/canonical/render-spec.json",
+      "digest": "06c2963990b10b877f283d0c45fdbfb651e5ac202ac365df5f35a36f257f2674",
+      "byteSize": 1387
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/canonical/render-theme.json",
+      "digest": "62f5c1f7e68ff3896e1cf9c9cc6ad8e79c0785272be4b5eeb4b149699953eb39",
+      "byteSize": 845
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/content-ir.json",
+      "digest": "c6e5175f9cf0e2f908a04bb9a6c309d699082a18841a396a5cc55d05da220a48",
+      "byteSize": 16626
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/script.txt",
+      "digest": "ceb4e337d09ed8c9a0e80b1c2805d77ce014164deb633cdcd12751d3eac1aecc",
+      "byteSize": 3292
+    },
+    {
+      "path": "qc/authored-inputs/02-control-room/treatment.json",
+      "digest": "fdc76f01db85cd2a8eac85f45d3b1b449eb5495816de13288eb2bff35592e339",
+      "byteSize": 579
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/canonical/approval-manifest.json",
+      "digest": "3b59d8b11ad425bb0795744857fdfe0fef6df956aaa729839fbcafc34aea7a8e",
+      "byteSize": 337
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/canonical/content-ir.json",
+      "digest": "72fe9eca137fcf5126a682b927ca846b2833562d2c0426d0e56cba6aa9010578",
+      "byteSize": 20187
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/canonical/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/canonical/generation-request.json",
+      "digest": "1dcd6523b33218849acc1a9d88c2eace15886d9107c17bf8832d372645538f75",
+      "byteSize": 2087
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/canonical/render-spec.json",
+      "digest": "d7abe45ff83d551b28a63dd900cb4cae7d81c3fee65e0408245f627465745aba",
+      "byteSize": 1403
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/canonical/render-theme.json",
+      "digest": "f9eeaa933f54b3b61a3208d16f2f126bbfa279e1e2b4fe9a30e2a7f8cbc37bf3",
+      "byteSize": 853
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/content-ir.json",
+      "digest": "d5dae4bc8868111863dfcca34825a18ffa8401ed281ace67c2dd8bad233aaa52",
+      "byteSize": 20187
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/script.txt",
+      "digest": "272954d587bbf13b6747c7e25e359789c04ce7202f6bcda258e34adabb812930",
+      "byteSize": 3624
+    },
+    {
+      "path": "qc/authored-inputs/03-investment-committee/treatment.json",
+      "digest": "fd1373e5d5e2bad70f0ed9a28ee51c2cca8d67e63fd2167f6c199634586de34f",
+      "byteSize": 644
+    },
+    {
+      "path": "qc/bakeoff-treatments.json",
+      "digest": "624fce49ee310221df2f1ad39337758bd535f739a2bdb53a4efa63ad79d5fe26",
+      "byteSize": 6828
+    },
+    {
+      "path": "qc/bakeoff/report.html",
+      "digest": "1bdb8f4a2eb9793cbadbf1c175a8a3ebbfbef98bf8ba415de9a122769f6ae9d3",
+      "byteSize": 10255
+    },
+    {
+      "path": "qc/bakeoff/report.json",
+      "digest": "62a110499719a228f3dc2c5f9cd170539684da21ddcc999bf45a6c3f287bc8f5",
+      "byteSize": 123652
+    },
+    {
+      "path": "qc/bakeoff/report.md",
+      "digest": "3e886d4ae7971c6483966f82cbc0e3291878c56cd6b60e1041036edc4c3eb011",
+      "byteSize": 13339
+    },
+    {
+      "path": "qc/bakeoff/selection.json",
+      "digest": "ced2716c9dfc912c4fd5f1698afa13397a490a60bfbfd2d4f1b501ffad172ed3",
+      "byteSize": 2480
+    },
+    {
+      "path": "qc/brand/brand-source.json",
+      "digest": "e728a285bc54db8989adad4f2b6a583e63425f6f0b1931683b01e672da3afa67",
+      "byteSize": 4554
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/app-request.json",
+      "digest": "eaa9b8fedc1c0af6d1880c40aefc4ae511e816307fbe48e82711758c6beb7ee1",
+      "byteSize": 2102
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/approved-release-before.json",
+      "digest": "d7f4085126ea1499bc1617794f9cd7357621190ad0ee136fdfa974048ac05586",
+      "byteSize": 27068
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/canonical/approval-manifest.json",
+      "digest": "d91813e24d094bc0ccace38dc7940a87266057a3391cb4b06c6fd1ca75e20e1f",
+      "byteSize": 315
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/canonical/content-ir.json",
+      "digest": "4565b02f3c1ed9bbcdc2ba212aaba9d86c57ce8d745f7ab488a7d392d0564e02",
+      "byteSize": 13716
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/canonical/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/canonical/generation-request.json",
+      "digest": "eaa9b8fedc1c0af6d1880c40aefc4ae511e816307fbe48e82711758c6beb7ee1",
+      "byteSize": 2102
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/canonical/render-spec.json",
+      "digest": "a1b543ce752b6230143e8d129c788145f94b267b42de870141035293f2baa163",
+      "byteSize": 1390
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/canonical/render-theme.json",
+      "digest": "8a5825d306a5ca343e487066b1e81fedb1523dcb3298792f9e7390b52fe5b4ca",
+      "byteSize": 850
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/authored-input/treatment.json",
+      "digest": "e9b19e16fd544f99918a36aefc313d99812319510a8766fe80443c2912165d00",
+      "byteSize": 590
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/bakeoff-treatments.json",
+      "digest": "88e699a65374e7561184a3050a3feb6d1e315cedb159f7a9c0165f4cd1091272",
+      "byteSize": 9954
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/bakeoff/report.html",
+      "digest": "94149f96a864e63c2ef5c964dc0b68003e0fa9d64491aca25cdd0c9a0a66023c",
+      "byteSize": 13418
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/bakeoff/report.json",
+      "digest": "17200e0ba5099cc40db7cd17914d5810034e1426d3bf5a35d5a961e31853e13a",
+      "byteSize": 162937
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/bakeoff/report.md",
+      "digest": "72d98bd77c801cad280ecb931ead362329c3b388c90fbd03aff493710c2a7515",
+      "byteSize": 17245
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/approval-manifest.json",
+      "digest": "8b16b261c9c3bd1b4ae0dc2e1176d4e6933ea4cfa9c49e84ca7e2af9a945da9e",
+      "byteSize": 329
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/content-ir.json",
+      "digest": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91",
+      "byteSize": 16626
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/generation-request.json",
+      "digest": "4facffa5051cd000ab78400ad1fe763a9bbe4c58e1aa62450b03b70f27e5e546",
+      "byteSize": 2086
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/generation-spec.json",
+      "digest": "b2523b6d4732b8340eba5a3a4fc23f7e00c52afecfeb784ec56f4cbd0be4dd04",
+      "byteSize": 293
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/render-spec.json",
+      "digest": "624edd5c4c80f59a0a8aa705e8a5608bf42ada8e69845b29bb3aedb9cf50e9da",
+      "byteSize": 1424
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/canonical-before/render-theme.json",
+      "digest": "62f5c1f7e68ff3896e1cf9c9cc6ad8e79c0785272be4b5eeb4b149699953eb39",
+      "byteSize": 845
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-7ffbb578213d46de/job.json",
+      "digest": "33826a9716edb15f9526e40869311be7e7a0ce4a9228727712b7ed61070f0cd9",
+      "byteSize": 19624
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/app-request.json",
+      "digest": "eaa9b8fedc1c0af6d1880c40aefc4ae511e816307fbe48e82711758c6beb7ee1",
+      "byteSize": 2102
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/approved-release-before.json",
+      "digest": "d7f4085126ea1499bc1617794f9cd7357621190ad0ee136fdfa974048ac05586",
+      "byteSize": 27068
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/canonical/approval-manifest.json",
+      "digest": "06bd0a960ce6d9d5f3613af09465075533d0d414a8e2e719d616bc16ad047d22",
+      "byteSize": 315
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/canonical/content-ir.json",
+      "digest": "792b7d9b286a7ce6b4290fceef7d7b696e6ca5948f0a845829167815c8d02cc8",
+      "byteSize": 13716
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/canonical/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/canonical/generation-request.json",
+      "digest": "eaa9b8fedc1c0af6d1880c40aefc4ae511e816307fbe48e82711758c6beb7ee1",
+      "byteSize": 2102
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/canonical/render-spec.json",
+      "digest": "1e7ffaa6d144dd41adeb11e0c9f6277ce52daed2442f8bcd7babeedce91a0803",
+      "byteSize": 1390
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/canonical/render-theme.json",
+      "digest": "8a5825d306a5ca343e487066b1e81fedb1523dcb3298792f9e7390b52fe5b4ca",
+      "byteSize": 850
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/authored-input/treatment.json",
+      "digest": "afe0d47479fd1591fb1950e0198e4582abd04bf8c1aaaadbd2bce54de32b11c6",
+      "byteSize": 590
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/approval-manifest.json",
+      "digest": "8b16b261c9c3bd1b4ae0dc2e1176d4e6933ea4cfa9c49e84ca7e2af9a945da9e",
+      "byteSize": 329
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/content-ir.json",
+      "digest": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91",
+      "byteSize": 16626
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/generation-request.json",
+      "digest": "4facffa5051cd000ab78400ad1fe763a9bbe4c58e1aa62450b03b70f27e5e546",
+      "byteSize": 2086
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/generation-spec.json",
+      "digest": "b2523b6d4732b8340eba5a3a4fc23f7e00c52afecfeb784ec56f4cbd0be4dd04",
+      "byteSize": 293
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/render-spec.json",
+      "digest": "624edd5c4c80f59a0a8aa705e8a5608bf42ada8e69845b29bb3aedb9cf50e9da",
+      "byteSize": 1424
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/canonical-before/render-theme.json",
+      "digest": "62f5c1f7e68ff3896e1cf9c9cc6ad8e79c0785272be4b5eeb4b149699953eb39",
+      "byteSize": 845
+    },
+    {
+      "path": "qc/continuous-rehearsals/prove-the-stop-ea084ee4227b842b/job.json",
+      "digest": "1ddf7d6a7412514613438e3f59589cf043c7a12a0561788c1d84f21bbb7f4819",
+      "byteSize": 2354
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/app-request.json",
+      "digest": "7be4c99895f3977290b568a2edc3cd1439b9c0eec72725f989fc2160ba81cfea",
+      "byteSize": 2095
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/approved-release-before.json",
+      "digest": "d7f4085126ea1499bc1617794f9cd7357621190ad0ee136fdfa974048ac05586",
+      "byteSize": 27068
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/audio-preflight-speed092.json",
+      "digest": "daa70fa3e927c33150a2b927f87db3f8221b55d22aad13183a2d5c2701780d55",
+      "byteSize": 1435
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/audio-preflight-speed1.json",
+      "digest": "8e8ab5f52ba36bc2f4254508f3bfe7c00f301c530912db469a12da9738ce89db",
+      "byteSize": 1434
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/audio-preflight.json",
+      "digest": "5ea8320df3ad78af22a7218d288220aa124d3050664f03200c390e7a3dea4a5b",
+      "byteSize": 1437
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/canonical/approval-manifest.json",
+      "digest": "21e8f25026943de0a4fb77f6a051357e9c1d0254052da7f426599c13028a10e3",
+      "byteSize": 311
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/canonical/content-ir.json",
+      "digest": "96b2ae44ecdcba0f4a73bbe3a1a2e368e89813e071eb1c319f58fbd33edc0568",
+      "byteSize": 12256
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/canonical/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/canonical/generation-request.json",
+      "digest": "7be4c99895f3977290b568a2edc3cd1439b9c0eec72725f989fc2160ba81cfea",
+      "byteSize": 2095
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/canonical/render-spec.json",
+      "digest": "4148397ce9c684a41474a5bc4053cac8821a65935ef2765973f238be795aef15",
+      "byteSize": 1382
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/canonical/render-theme.json",
+      "digest": "5dec19fd5cd699f0030f74563bfa86915a94a7cda280114edef98cb70c90e41d",
+      "byteSize": 846
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/qc/audio/am_eric/comparison.json",
+      "digest": "9437abca3938e0536711e42d6b1dc374ee41f70bde85a964a173c461b1270eb7",
+      "byteSize": 1024
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/qc/audio/am_eric/kokoro_onnx.json",
+      "digest": "cff7d874c067b0053c60dd402c2d033e98d30d4f549a42035ad27d849b55f5c3",
+      "byteSize": 15507
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/qc/audio/am_eric/kokoro_onnx.wav",
+      "digest": "672cd073cb455872f8d6e9b1f2bae12e82213ffc91cb50f7034e4e714002cabb",
+      "byteSize": 31723244
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/authored-input/treatment.json",
+      "digest": "284b06843ac5b885f874b0ec70a6385321207c27c860cbf24c0ce29f7ca60d1d",
+      "byteSize": 690
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/bakeoff-treatments.json",
+      "digest": "e9bfcaeacbaf1029dd870435a1935774ecdccd1e8a34261861a5e9a471f2cba1",
+      "byteSize": 10039
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/approval-manifest.json",
+      "digest": "8b16b261c9c3bd1b4ae0dc2e1176d4e6933ea4cfa9c49e84ca7e2af9a945da9e",
+      "byteSize": 329
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/content-ir.json",
+      "digest": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91",
+      "byteSize": 16626
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/domain-pack.json",
+      "digest": "58d9c2908ed1efc51ab6e04e8fa903a9bfa123de09c6d738e2827a12e6c1c56d",
+      "byteSize": 20577
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/generation-request.json",
+      "digest": "4facffa5051cd000ab78400ad1fe763a9bbe4c58e1aa62450b03b70f27e5e546",
+      "byteSize": 2086
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/generation-spec.json",
+      "digest": "b2523b6d4732b8340eba5a3a4fc23f7e00c52afecfeb784ec56f4cbd0be4dd04",
+      "byteSize": 293
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/render-spec.json",
+      "digest": "624edd5c4c80f59a0a8aa705e8a5608bf42ada8e69845b29bb3aedb9cf50e9da",
+      "byteSize": 1424
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/canonical-before/render-theme.json",
+      "digest": "62f5c1f7e68ff3896e1cf9c9cc6ad8e79c0785272be4b5eeb4b149699953eb39",
+      "byteSize": 845
+    },
+    {
+      "path": "qc/continuous-rehearsals/read-the-receipt-e7ad775574f7079b/job.json",
+      "digest": "7a56f62e0ee7affb5839f99b60bbe26c1a6d118bc5d55b50f2b0963d46605e42",
+      "byteSize": 19653
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/core-contact.jpg",
+      "digest": "79b26cda6a54663a5554d6e8c5b0afde27bc95a7c48a3200cdfc151f034e09e4",
+      "byteSize": 257307
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/document-native.pdf",
+      "digest": "90972043fd24c4f408f87265c49aa90c3e1efdb01913d1f8c8b866e47229d179",
+      "byteSize": 456953
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/native-render.json",
+      "digest": "576f6a26e06f8218866f5627951c698f817e38b2379c8526e11ac919cf588de7",
+      "byteSize": 753
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-01.png",
+      "digest": "1ca9526bde4cb1664533be8afb00e2a3785897b8ff5331bca0dfea46dbd506f6",
+      "byteSize": 144848
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-02.png",
+      "digest": "3bcf7ac01ccd6e6417f7cc0d93a17ae4d114240b600e30f6d9b17a051271e4ce",
+      "byteSize": 94861
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-03.png",
+      "digest": "49b482929e7e1e0792678dbb900b94b3badcb00a41767906865991cc87fa68f9",
+      "byteSize": 93596
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-04.png",
+      "digest": "4a62303aab0875a337c05216afffaf4982e997c958bac2df1028744c8ab1a581",
+      "byteSize": 91509
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-05.png",
+      "digest": "cb5a1b77878e7a6210076e97a91eb9a5f1d949da764d3d076d6283ae353637de",
+      "byteSize": 96590
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-06.png",
+      "digest": "c5c1ae3cc9092de125e008e4d6f632528da347ed9e3d9fd92667529a51310cc4",
+      "byteSize": 93069
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-07.png",
+      "digest": "bd3ec2e705e89cf73e05443bba7e21ac9d3b8acc99c0a0fdaba6992f8d93a2c4",
+      "byteSize": 101438
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-08.png",
+      "digest": "deba5cb7b4e83fabc2c94cf8f3b6f08785c517b0fa3f67337d1643417908e82f",
+      "byteSize": 83668
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-09.png",
+      "digest": "31885981ce6dfed7319e8a733544e9ea1ff7b44bdd7dde7088d3ae0594163c66",
+      "byteSize": 90627
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/core-10.png",
+      "digest": "61b2bcc97030b79f8c77d5a21dd315f839f13ab62c36d7350d913d234d6f6f37",
+      "byteSize": 20812
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-01.png",
+      "digest": "fe883aa2a04162d2876f428ef775a0d682df22b416d0542eb3be30bc40880496",
+      "byteSize": 84606
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-02.png",
+      "digest": "dd95fd046cbc5187d1d97f5f8d9ab8659f9be5b642f6974422209705c94cffcf",
+      "byteSize": 133019
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-03.png",
+      "digest": "e8cec46c9559eeb0dd540d528e00313880b448564cb950921e1270a17bff7993",
+      "byteSize": 78177
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-04.png",
+      "digest": "869c6c3b5fc0559a045733896f40c2cd380136337c944cd9595821a12ae01421",
+      "byteSize": 93413
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-05.png",
+      "digest": "e0385191766d857c1fca7ea578a09ff3e5f0aa679bfe809fe67674b1841575d5",
+      "byteSize": 75461
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-06.png",
+      "digest": "aae35f8061019d9586804fecee4a8ae4cdb246a05c4bdeca7d0124912057fab2",
+      "byteSize": 79453
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-07.png",
+      "digest": "200ed2fd543e9526cf1094416059a133a31a4a2a69f4f90fd6d6a2af9e7488e2",
+      "byteSize": 66061
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-08.png",
+      "digest": "37d26f6bd5a20220590296437b52738310132e988261eb1d69e660d13fd649c4",
+      "byteSize": 83766
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-09.png",
+      "digest": "bb90518cd49406e4af6b1748e44f6d7f254ee15cdcad5c2271301871501e91ac",
+      "byteSize": 75964
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/pages/word-10.png",
+      "digest": "edc4ced8f24e5ae07c7041db09104e1a6f575cfbbc1af57519b543095a19c258",
+      "byteSize": 64258
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides-contact.jpg",
+      "digest": "88d161c0fdf3cdb7fe30990c8d2449e1c8c29c46f10004d0b4f1fc5290c7dd25",
+      "byteSize": 293986
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide1.PNG",
+      "digest": "63f1c697ff2b98a6fb8fa50394a90981409172bd69c6929962400d1093612b52",
+      "byteSize": 56253
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide10.PNG",
+      "digest": "a928d4f97ecbc4e70d297ca855ff67ad9bbcb16c73872f91befb82f983b158bf",
+      "byteSize": 31713
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide2.PNG",
+      "digest": "8d296f4abbf8a6306e26c11061515e7da30397271cb0fc88e834c5be3da7a65e",
+      "byteSize": 89418
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide3.PNG",
+      "digest": "bd38077b8b02e20cd5a3779fd8ba792e997cb1ff371fa5ea943895a1a499785c",
+      "byteSize": 104735
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide4.PNG",
+      "digest": "ced6bd289fea3f3a1cb079eef6317e95f5adce3115b659d94734ecfa861127be",
+      "byteSize": 95636
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide5.PNG",
+      "digest": "996f487e21d372be55beae126dd0380620b7cfc839722bfa7bd18549685deeaf",
+      "byteSize": 97056
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide6.PNG",
+      "digest": "1901b592f8b8a3dfd108f0049cb304d1be27aef96f1d0c30903d9387ecdba666",
+      "byteSize": 91801
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide7.PNG",
+      "digest": "7cbf439c3ae4cf85f0b0f5e9e6fe2f435a30089c31356270553cd52abd7019c6",
+      "byteSize": 98614
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide8.PNG",
+      "digest": "2b13d20b69bb19e3c6c186ee64a475ba92e6842206023d8b71bfe8f83429feaf",
+      "byteSize": 106230
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/slides/Slide9.PNG",
+      "digest": "f58e4f94259849ee6e17291abea4a9ffbea229f846fb3e8a2600c9c6f21e0e30",
+      "byteSize": 96897
+    },
+    {
+      "path": "qc/native-office-by-treatment/01-app-native-original/word-contact.jpg",
+      "digest": "470da1dcd3a90ad32be593d67b86eca6723a8ec857f71f87356afa42efbfd2ed",
+      "byteSize": 217883
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/core-contact.jpg",
+      "digest": "e767cff13ef3d006ab6ffd6baf8ecec140346fc2daa85b6e39eaaf87a4b9c138",
+      "byteSize": 256614
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/document-native.pdf",
+      "digest": "805e36dce0f4794500f6452d34fd6975328d80227563d205e3871228ac93f4da",
+      "byteSize": 483635
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/native-render.json",
+      "digest": "3d410c948eda46d5573d63b093d56c4252aac7b7aa2ae6ddd3cca9767f26521a",
+      "byteSize": 750
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-01.png",
+      "digest": "101a5a0009312fe481f196b86acfc933db39ea78982898559c669e9702c56a17",
+      "byteSize": 145248
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-02.png",
+      "digest": "f0e561ecaeb8f5e42efbf854ac5b0d311cecc50c9d3b13d3f3b2a8eaa2c224b4",
+      "byteSize": 110753
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-03.png",
+      "digest": "4f079735e36c66edc373aeaad1e8b04156f95371483401a8052e28306a9d72c4",
+      "byteSize": 85955
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-04.png",
+      "digest": "74b1feeee6bf8ee988afbb8c5e26850a03501847c9d182e0d46bf9b9eb832f02",
+      "byteSize": 95352
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-05.png",
+      "digest": "7630939e0781ffbb057ff423f91db05b7179ec9df489d4340e8ea896c585c3f8",
+      "byteSize": 96536
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-06.png",
+      "digest": "7fe7f2f59e05cc4054b185d970188a9cb34c2fc2ccc5481bbe5647a330e95403",
+      "byteSize": 111332
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-07.png",
+      "digest": "d62e7cb87c343f8c8e68246fdf0c0a69ef8986dea90b29b7793c9befe9566386",
+      "byteSize": 105615
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-08.png",
+      "digest": "4231cc9d81e27af946a1883df8e9565cbf2e92ac016d5ffe25785a015a117cea",
+      "byteSize": 120701
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/core-09.png",
+      "digest": "d26379d6e4e4758d4ff4ad4699527b18cca6e08349a2ea7e5017f916424ed32f",
+      "byteSize": 20439
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-01.png",
+      "digest": "c5c245eb5ffc604b66089854ea72fa7d1610509a234a9b7c452787d5deb071e8",
+      "byteSize": 98710
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-02.png",
+      "digest": "a1ca49157a60eb66e562de9529404db889e2f2b6819945e75a9ed8d5ef650846",
+      "byteSize": 161868
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-03.png",
+      "digest": "7349e61dcb9ca7d6d8597d1c72da0a7f3a2be128eef4951b4e963c2550ce55c0",
+      "byteSize": 87551
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-04.png",
+      "digest": "3d15ef6ab9e0567408741a712595007fbb8853ba7e1273bf08d0fff820cd9cd3",
+      "byteSize": 87834
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-05.png",
+      "digest": "1001dfec825b88e20800c021364cbae8dfd64061cd85e73ed769e64685392a0b",
+      "byteSize": 91589
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-06.png",
+      "digest": "c16590f954d22c23292c48ff13a923e72f8f72b0e4ae7ffd1e6a62a5740d8e27",
+      "byteSize": 102432
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-07.png",
+      "digest": "fc5891a45f5439ea0c89ff47f13510d59d5e1a8c33f9e138ce407924a8821fc3",
+      "byteSize": 117529
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/pages/word-08.png",
+      "digest": "c23dfdd59de335be127e12851772438e65221b944b77cfab044c193b725b1cc7",
+      "byteSize": 84083
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides-contact.jpg",
+      "digest": "0a8cc66f3c365f2d5e00b8db61650f3345857c4b00d18a96955ebef25d3df201",
+      "byteSize": 278110
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide1.PNG",
+      "digest": "3cb7fe655ec3866ab54da26f603d29aea57460c18874fc2221fd7a782259cead",
+      "byteSize": 55373
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide2.PNG",
+      "digest": "3be52ce4c1aff1bfca25f1bef7848ae0ee50e490c6550b19f7c464d48585f7fb",
+      "byteSize": 106923
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide3.PNG",
+      "digest": "0d83a95960628f46e7bf887944578cf31b1cb2e116a7c55d55dea3dd98075e31",
+      "byteSize": 135507
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide4.PNG",
+      "digest": "531fbb7e43fb45cde05be00af33ca754c78fdb6f31983083e5efeb6e0cbbb8e0",
+      "byteSize": 94565
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide5.PNG",
+      "digest": "75056c25fbf861ceb18d895ee2a6610a17013f147b5c60ee6bc05d83277f8065",
+      "byteSize": 167700
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide6.PNG",
+      "digest": "8c890c7cbd3682c75b77d8da0b8157955d03f75f27dd82df95a1754e4bbb1fac",
+      "byteSize": 116561
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide7.PNG",
+      "digest": "6c2c21a8a40fcf75313e7666bef2dbe5dadf227abf2454455e398e1e39d53eed",
+      "byteSize": 156906
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/slides/Slide8.PNG",
+      "digest": "3c31a5ddac87afa7b41aaa4e6fc93c09c4c22b09f32e02abe2990e0b5bd39131",
+      "byteSize": 72066
+    },
+    {
+      "path": "qc/native-office-by-treatment/02-control-room/word-contact.jpg",
+      "digest": "0d81dcfc565452328f43b56383536810cd1996791819905604f1452b8f91248b",
+      "byteSize": 211851
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/core-contact.jpg",
+      "digest": "2b5d0e2df9b32c027cb42dcf4376fd29170b553734e0b42d6e1569ff5455a19c",
+      "byteSize": 289023
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/document-native.pdf",
+      "digest": "eb0ba9f3c08e38d69266dbdbd70808ebb0625df3a3d86ca370b6b6de1970247f",
+      "byteSize": 446382
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/native-render.json",
+      "digest": "cb9ee9484a65188c1a79e568c8cb0f526220780cba9cc7b9bdd6db5f3a12eab8",
+      "byteSize": 750
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-01.png",
+      "digest": "6e26ccbf19caa596ddd71f0a611d2ceb4986c0b1d11c4785a831607dcd62af34",
+      "byteSize": 153682
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-02.png",
+      "digest": "41100d98b5ffbfea1eb369de850ed900ecbd4f9907c69c9ca241d9bba361b3c2",
+      "byteSize": 134929
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-03.png",
+      "digest": "489f08103683ec959110a86b5f347203a5dec2c6237e144bff645b5165e7ae87",
+      "byteSize": 102335
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-04.png",
+      "digest": "25b53437ce63ceca931c7d44eac1f51091be57dc0cd4db6b24ed9fee12b04b8b",
+      "byteSize": 131458
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-05.png",
+      "digest": "bb18e6966fd17acf756cb1730cf51f7a34b2ee998f00f13080b077d8a1881bc0",
+      "byteSize": 109283
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-06.png",
+      "digest": "e8c199baf44e8bcbaa27512eb78e75a547b0bee23ed2a9c930ce6fb8e303525b",
+      "byteSize": 98551
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-07.png",
+      "digest": "d1115072a0dbb0dfcb48a803b7ad3a5f89b8c2937a83b2f345880795f9e0cba5",
+      "byteSize": 113948
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-08.png",
+      "digest": "f4bb2524f17b4e5b1a1150481596688f396ff299b291d1fdcf1a501a14cfd06e",
+      "byteSize": 107074
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/core-09.png",
+      "digest": "bfd8e1da3e244e9d60ff8eedaa83afda4f04666385609f4623011902d741b085",
+      "byteSize": 84913
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-01.png",
+      "digest": "0519e6ac2d2ef05ea80262b5fe858313c8df4f2447f4cd656aa9aa00afe3cb45",
+      "byteSize": 107935
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-02.png",
+      "digest": "8963f996c1f2360b3f6ec1a22236be2c9f9d57b0490f6cb001f5f90a15a8c6f7",
+      "byteSize": 168903
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-03.png",
+      "digest": "3126ff6cfb7bd8207cbb52136dad14716055dc427d4710306f878cbf03e26fc0",
+      "byteSize": 96935
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-04.png",
+      "digest": "64147b73b6fc9e85a35c3a809ce2cb8f2b406d0fc8cff0b2667b9d05b4cf8345",
+      "byteSize": 114428
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-05.png",
+      "digest": "c0af6f1d4ce0232497d1828e461810817dafbde0e53a70249045af7e414cd2fd",
+      "byteSize": 97981
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-06.png",
+      "digest": "72e05dff46069a2003e3dd004b2f8f5c348d99afdf867dd6cd4284062d4978b9",
+      "byteSize": 86437
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-07.png",
+      "digest": "f5060f4a658f41ec5b0b90c282710176e6673388be95b0834c1714115076fe06",
+      "byteSize": 105247
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-08.png",
+      "digest": "c29f927277af21a8a1a9d784f56a4b07eb6fb4e6eede007d1dfe42fc81aee982",
+      "byteSize": 94702
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/pages/word-09.png",
+      "digest": "0af2a0551754889e4cef19026b0c8d4ea2370b8e6a18c537f8f033a6cd9dad42",
+      "byteSize": 52486
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides-contact.jpg",
+      "digest": "2b9a5f7a25d236f5329b41ea579b470f356146b75ecaf6e2aa5498f72450f866",
+      "byteSize": 309847
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide1.PNG",
+      "digest": "5c292be29a19ef473ec5c1f1f527b6dd0698ceed78357f922d22ddb1e5b4fd09",
+      "byteSize": 59314
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide2.PNG",
+      "digest": "248d638af527c102ed8498bd81946b1f3c3c5d1684ce1ec320723da5ec241f34",
+      "byteSize": 106746
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide3.PNG",
+      "digest": "59c0c4dda83a870af467f97bcbb01193772e62e2261758a0ff8ee3c53dabc57e",
+      "byteSize": 148133
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide4.PNG",
+      "digest": "d93dc7735f5ee16a120e0dfa12e1d789a15d8879207ed73de50633c5751c8103",
+      "byteSize": 118310
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide5.PNG",
+      "digest": "a158ed5325df2de4dba4004cbc85ef7412d9d9892cc16cffe14d3f614e8790cb",
+      "byteSize": 93276
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide6.PNG",
+      "digest": "c1810edb0a948a782766be3b8a81a9c36aba13680c60ff69ea22f56603693c48",
+      "byteSize": 129395
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide7.PNG",
+      "digest": "951ef91dbd06286c02312fbeea14fcb8ffa2a2f36bb52ddb7b1681b2b5d299b9",
+      "byteSize": 120433
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide8.PNG",
+      "digest": "83628d1f542a2f7a10d9709f5d6dc78b0fc617a730efc5963018132d1f3a15bb",
+      "byteSize": 81499
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/slides/Slide9.PNG",
+      "digest": "8a383e195fd443940228582b5b3db6a9096e2f08f2baf8140ca4ee2083ae0094",
+      "byteSize": 47071
+    },
+    {
+      "path": "qc/native-office-by-treatment/03-investment-committee/word-contact.jpg",
+      "digest": "cffffdc99e15f2f01372af79ba5058ccd7833af3279abe4dee0b271c06164a8c",
+      "byteSize": 244441
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/core-contact.jpg",
+      "digest": "7a39b4c7e99ac86b850421dc860f2250942f08fd699d4c7ee945664ca46284bb",
+      "byteSize": 203369
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/document-native.pdf",
+      "digest": "2de1f8cf3da7041b58ce2be80d071a4a57f02ec5ee13ef98d9e851f0f927fdeb",
+      "byteSize": 382349
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/native-render.json",
+      "digest": "ea9161e9c26ff5e72a27f4b500cede8f4793600d6f1f6d215575bf2915c3c4fb",
+      "byteSize": 727
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-01.png",
+      "digest": "fbe4860af6243a7d148b1b056de64a34f10d9f28e4f6f0c3cc7f9e986b9baa06",
+      "byteSize": 139338
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-02.png",
+      "digest": "d5631d3d354b7778f2fef55adf6d1374c42f10d29b1ba76ababb767ea9a745be",
+      "byteSize": 85812
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-03.png",
+      "digest": "b9631a81ef0672e153c9744ee44a60a33d5f205d436c6b0c7763d2f17172903d",
+      "byteSize": 84164
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-04.png",
+      "digest": "5f37d133fe21525a48df4473f5a3454ebd353d4dc7d4472cc1f8430f54c8a6fb",
+      "byteSize": 94416
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-05.png",
+      "digest": "545a46ffca2a0f5f84e87701856a4a0f1242dee2a79cce91132f1a3d42f068e8",
+      "byteSize": 101991
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-06.png",
+      "digest": "f5b7752adb0629d5130ea42c639cb3877d8e673d1210407d6201915963d1a521",
+      "byteSize": 96055
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/core-07.png",
+      "digest": "dcd78a21c5a195bb330e50a8c8127dbfea5620b202e18747cb36ca7740c36be6",
+      "byteSize": 106654
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-01.png",
+      "digest": "91a3880dd9cb5100569d20ec6a32f070a407ac9c0ae35cd0caf0fa4cedd9e3fe",
+      "byteSize": 107965
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-02.png",
+      "digest": "9ca8f6f8b7aa75842105f177008d87f8b68490792788ebd8d8403c4267b0406c",
+      "byteSize": 134273
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-03.png",
+      "digest": "aca7cb2b364f7981c20a92c86a5fb2e603c32848161bab0681e132499a4f8a4b",
+      "byteSize": 77332
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-04.png",
+      "digest": "329cda9ce306b41709ec998774428b4944c834b45a9eee07101ffd472e78d395",
+      "byteSize": 88867
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-05.png",
+      "digest": "987f9c037d59a0da5b492f81b0ee8455953d6af6b1c0f61e213b68bc3bcc2922",
+      "byteSize": 94355
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-06.png",
+      "digest": "c553137205823fe6e091a94f046eeab66d2cba4d1433a1204f9412dfdad5d06c",
+      "byteSize": 89714
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/pages/word-07.png",
+      "digest": "3a1e43bd112de07d47390893cbb2ceae8c0d4827a69d549d17afed742ae067bd",
+      "byteSize": 69780
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides-contact.jpg",
+      "digest": "062fa93a9349989f335cb01f1cf38241498a5ad3bc72fd84778f9de86fb692c9",
+      "byteSize": 217773
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide1.PNG",
+      "digest": "bfaab52aac87799cff9da46ace59ce90403583e3b9b96d9a0897b2f67700ec96",
+      "byteSize": 57275
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide2.PNG",
+      "digest": "2d5fd3a230805098061640adc1decd88943d464cd3e952028c629a71fee0c5b6",
+      "byteSize": 87199
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide3.PNG",
+      "digest": "f07bb60675646e9d8bfa8c64dbb60591320ace4e8334dbde03226b47acbf2f6a",
+      "byteSize": 107396
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide4.PNG",
+      "digest": "f7a6c1d49582faad4690026daedf3b8a0b0807ca11d08abccec6cdf0dc0e981f",
+      "byteSize": 121589
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide5.PNG",
+      "digest": "cad708ae620da82ba51ecb0bfc327e0563381f95cf7c9489df977c8f90eca88c",
+      "byteSize": 101655
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide6.PNG",
+      "digest": "2642278bdd7ff8de70f13bec60d1cd424a936dbd2d01eff22901a8542fe63275",
+      "byteSize": 126103
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/slides/Slide7.PNG",
+      "digest": "057cd99ef20a596123258077e639a24d117fde719ef17a3eea1a64026717bfd1",
+      "byteSize": 52182
+    },
+    {
+      "path": "qc/native-office-by-treatment/04-permission-rehearsal/word-contact.jpg",
+      "digest": "7aa06f01f440e8aef30af1aa4356fb9c7e1e15aaf6f09b085bbc26f869f9a9a3",
+      "byteSize": 173766
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/core-contact.jpg",
+      "digest": "1cc828b0be2ab2c7749a1a9adcdfbd7547f5be48ab5803e512cc3b72bddfa55c",
+      "byteSize": 204684
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/document-native.pdf",
+      "digest": "df1a31082045c42a2e00806c7169f6cf63a950022bc9e1f9a20f35397d92ea0b",
+      "byteSize": 345921
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/native-render.json",
+      "digest": "ecc201c1462692880736fd1e96cd9a53b686edb6d5dc973432499717a6b7fb33",
+      "byteSize": 727
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-01.png",
+      "digest": "27640106fd29a2c63a79366536bd6da6af8247287081df477d62a1a1a59c0008",
+      "byteSize": 148031
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-02.png",
+      "digest": "3942b8cf37135ba578575001052126ffc42cea839419e3f238bb899d94f196d0",
+      "byteSize": 87441
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-03.png",
+      "digest": "736ceaac6da6d35a736fc59f28fa582dc8527cff4057ba852888f7905d2e6640",
+      "byteSize": 93659
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-04.png",
+      "digest": "1385cfe9b6578e8b2b6b1e178544ffdba2308b02e23ae379189ff34ece84830c",
+      "byteSize": 95932
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-05.png",
+      "digest": "dd40c338545c1ea36d7cca661ea1a570dd381d5aaba238f427c9968388b8a359",
+      "byteSize": 95060
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-06.png",
+      "digest": "d228732a948e891a928775fbe87209f8267d9bc3dcee868e0db95ef78bcaaccd",
+      "byteSize": 92495
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/core-07.png",
+      "digest": "75e4f752384c524953b60ad12144c70d5ef8765cc7a3af99db707a58dc878164",
+      "byteSize": 79756
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-01.png",
+      "digest": "e71df17404157d3dd8b6ad53027940361deb7e5f0f860438cd893818a421a2c6",
+      "byteSize": 94561
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-02.png",
+      "digest": "92d1ee46b394c567286bbe926ccfb5852f9ad9f36301ccfc34e8fe37df7b279a",
+      "byteSize": 146698
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-03.png",
+      "digest": "b9fb8b7aa46319d9a410446db5c7a95c2bac417a74bdef85647fe4696c6417f0",
+      "byteSize": 86890
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-04.png",
+      "digest": "dc2631f4f030a35ec4336e47988c8c85a3d46bd37a9d4c98912d5b86589014b2",
+      "byteSize": 89091
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-05.png",
+      "digest": "6c650b022ee3e6bf0e7b73d6c000326bc062cf6d33374a23d3c67445d750e89e",
+      "byteSize": 88127
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-06.png",
+      "digest": "eeaeb1f2090c982d7240fe2adb496458423653d75cf40bb338150b9fdd326931",
+      "byteSize": 86474
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/pages/word-07.png",
+      "digest": "99d7a18d2532bb3f49013df082fe2fd32876c138358b6c2e57be8c11a6167e22",
+      "byteSize": 65053
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides-contact.jpg",
+      "digest": "2051255fc9a15c324bcfa211c18be0a0d4e61a018d5a6b7d85af6076d77aba91",
+      "byteSize": 205228
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide1.PNG",
+      "digest": "ab08bdd08812d54c7d4a901430ab3e324d8f25ff5abe443cab106b9848e45bd0",
+      "byteSize": 53985
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide2.PNG",
+      "digest": "3de96632c1dce6b24d1703735f07d63f6e93439847b63cef2f518d9f1f10d4be",
+      "byteSize": 93550
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide3.PNG",
+      "digest": "0abbdd3b1a74d6726eb88e264e000f47a3554c3e0bff63a22d340e7d93b8d3b9",
+      "byteSize": 102627
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide4.PNG",
+      "digest": "a6fe58941f653923fac4e2f8b9120ea402ee71e2aaca54924d3227a5743c03da",
+      "byteSize": 107429
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide5.PNG",
+      "digest": "77b38de5d37b17a9b39daa9152e41597cfc801d30b25020f3ddd59b1a9d51ed9",
+      "byteSize": 95754
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide6.PNG",
+      "digest": "4262fc202afb2e10f08a8b2305c8164c7d3985d586539a78dbb59bacf7f9d7ed",
+      "byteSize": 111058
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/slides/Slide7.PNG",
+      "digest": "50bf687b962dd283a4e0637a3a608eda8178706a9f0adb1e836a9a179fb1a377",
+      "byteSize": 16515
+    },
+    {
+      "path": "qc/native-office-by-treatment/05-guided-rehearsal/word-contact.jpg",
+      "digest": "4a8b128134e561c230a55d6ac7801938e1e1abf1add8ddeaebb50ac4fb6a92d1",
+      "byteSize": 178518
+    },
+    {
+      "path": "qc/native-office/core-contact.jpg",
+      "digest": "e767cff13ef3d006ab6ffd6baf8ecec140346fc2daa85b6e39eaaf87a4b9c138",
+      "byteSize": 256614
+    },
+    {
+      "path": "qc/native-office/document-native.pdf",
+      "digest": "805e36dce0f4794500f6452d34fd6975328d80227563d205e3871228ac93f4da",
+      "byteSize": 483635
+    },
+    {
+      "path": "qc/native-office/native-render.json",
+      "digest": "3d410c948eda46d5573d63b093d56c4252aac7b7aa2ae6ddd3cca9767f26521a",
+      "byteSize": 750
+    },
+    {
+      "path": "qc/native-office/pages/core-01.png",
+      "digest": "101a5a0009312fe481f196b86acfc933db39ea78982898559c669e9702c56a17",
+      "byteSize": 145248
+    },
+    {
+      "path": "qc/native-office/pages/core-02.png",
+      "digest": "f0e561ecaeb8f5e42efbf854ac5b0d311cecc50c9d3b13d3f3b2a8eaa2c224b4",
+      "byteSize": 110753
+    },
+    {
+      "path": "qc/native-office/pages/core-03.png",
+      "digest": "4f079735e36c66edc373aeaad1e8b04156f95371483401a8052e28306a9d72c4",
+      "byteSize": 85955
+    },
+    {
+      "path": "qc/native-office/pages/core-04.png",
+      "digest": "74b1feeee6bf8ee988afbb8c5e26850a03501847c9d182e0d46bf9b9eb832f02",
+      "byteSize": 95352
+    },
+    {
+      "path": "qc/native-office/pages/core-05.png",
+      "digest": "7630939e0781ffbb057ff423f91db05b7179ec9df489d4340e8ea896c585c3f8",
+      "byteSize": 96536
+    },
+    {
+      "path": "qc/native-office/pages/core-06.png",
+      "digest": "7fe7f2f59e05cc4054b185d970188a9cb34c2fc2ccc5481bbe5647a330e95403",
+      "byteSize": 111332
+    },
+    {
+      "path": "qc/native-office/pages/core-07.png",
+      "digest": "d62e7cb87c343f8c8e68246fdf0c0a69ef8986dea90b29b7793c9befe9566386",
+      "byteSize": 105615
+    },
+    {
+      "path": "qc/native-office/pages/core-08.png",
+      "digest": "4231cc9d81e27af946a1883df8e9565cbf2e92ac016d5ffe25785a015a117cea",
+      "byteSize": 120701
+    },
+    {
+      "path": "qc/native-office/pages/core-09.png",
+      "digest": "d26379d6e4e4758d4ff4ad4699527b18cca6e08349a2ea7e5017f916424ed32f",
+      "byteSize": 20439
+    },
+    {
+      "path": "qc/native-office/pages/core-10.png",
+      "digest": "61b2bcc97030b79f8c77d5a21dd315f839f13ab62c36d7350d913d234d6f6f37",
+      "byteSize": 20812
+    },
+    {
+      "path": "qc/native-office/pages/word-01.png",
+      "digest": "c5c245eb5ffc604b66089854ea72fa7d1610509a234a9b7c452787d5deb071e8",
+      "byteSize": 98710
+    },
+    {
+      "path": "qc/native-office/pages/word-02.png",
+      "digest": "a1ca49157a60eb66e562de9529404db889e2f2b6819945e75a9ed8d5ef650846",
+      "byteSize": 161868
+    },
+    {
+      "path": "qc/native-office/pages/word-03.png",
+      "digest": "7349e61dcb9ca7d6d8597d1c72da0a7f3a2be128eef4951b4e963c2550ce55c0",
+      "byteSize": 87551
+    },
+    {
+      "path": "qc/native-office/pages/word-04.png",
+      "digest": "3d15ef6ab9e0567408741a712595007fbb8853ba7e1273bf08d0fff820cd9cd3",
+      "byteSize": 87834
+    },
+    {
+      "path": "qc/native-office/pages/word-05.png",
+      "digest": "1001dfec825b88e20800c021364cbae8dfd64061cd85e73ed769e64685392a0b",
+      "byteSize": 91589
+    },
+    {
+      "path": "qc/native-office/pages/word-06.png",
+      "digest": "c16590f954d22c23292c48ff13a923e72f8f72b0e4ae7ffd1e6a62a5740d8e27",
+      "byteSize": 102432
+    },
+    {
+      "path": "qc/native-office/pages/word-07.png",
+      "digest": "fc5891a45f5439ea0c89ff47f13510d59d5e1a8c33f9e138ce407924a8821fc3",
+      "byteSize": 117529
+    },
+    {
+      "path": "qc/native-office/pages/word-08.png",
+      "digest": "c23dfdd59de335be127e12851772438e65221b944b77cfab044c193b725b1cc7",
+      "byteSize": 84083
+    },
+    {
+      "path": "qc/native-office/pages/word-09.png",
+      "digest": "bb90518cd49406e4af6b1748e44f6d7f254ee15cdcad5c2271301871501e91ac",
+      "byteSize": 75964
+    },
+    {
+      "path": "qc/native-office/pages/word-10.png",
+      "digest": "edc4ced8f24e5ae07c7041db09104e1a6f575cfbbc1af57519b543095a19c258",
+      "byteSize": 64258
+    },
+    {
+      "path": "qc/native-office/slides-contact.jpg",
+      "digest": "0a8cc66f3c365f2d5e00b8db61650f3345857c4b00d18a96955ebef25d3df201",
+      "byteSize": 278110
+    },
+    {
+      "path": "qc/native-office/slides/Slide1.PNG",
+      "digest": "3cb7fe655ec3866ab54da26f603d29aea57460c18874fc2221fd7a782259cead",
+      "byteSize": 55373
+    },
+    {
+      "path": "qc/native-office/slides/Slide10.PNG",
+      "digest": "a928d4f97ecbc4e70d297ca855ff67ad9bbcb16c73872f91befb82f983b158bf",
+      "byteSize": 31713
+    },
+    {
+      "path": "qc/native-office/slides/Slide2.PNG",
+      "digest": "3be52ce4c1aff1bfca25f1bef7848ae0ee50e490c6550b19f7c464d48585f7fb",
+      "byteSize": 106923
+    },
+    {
+      "path": "qc/native-office/slides/Slide3.PNG",
+      "digest": "0d83a95960628f46e7bf887944578cf31b1cb2e116a7c55d55dea3dd98075e31",
+      "byteSize": 135507
+    },
+    {
+      "path": "qc/native-office/slides/Slide4.PNG",
+      "digest": "531fbb7e43fb45cde05be00af33ca754c78fdb6f31983083e5efeb6e0cbbb8e0",
+      "byteSize": 94565
+    },
+    {
+      "path": "qc/native-office/slides/Slide5.PNG",
+      "digest": "75056c25fbf861ceb18d895ee2a6610a17013f147b5c60ee6bc05d83277f8065",
+      "byteSize": 167700
+    },
+    {
+      "path": "qc/native-office/slides/Slide6.PNG",
+      "digest": "8c890c7cbd3682c75b77d8da0b8157955d03f75f27dd82df95a1754e4bbb1fac",
+      "byteSize": 116561
+    },
+    {
+      "path": "qc/native-office/slides/Slide7.PNG",
+      "digest": "6c2c21a8a40fcf75313e7666bef2dbe5dadf227abf2454455e398e1e39d53eed",
+      "byteSize": 156906
+    },
+    {
+      "path": "qc/native-office/slides/Slide8.PNG",
+      "digest": "3c31a5ddac87afa7b41aaa4e6fc93c09c4c22b09f32e02abe2990e0b5bd39131",
+      "byteSize": 72066
+    },
+    {
+      "path": "qc/native-office/slides/Slide9.PNG",
+      "digest": "f58e4f94259849ee6e17291abea4a9ffbea229f846fb3e8a2600c9c6f21e0e30",
+      "byteSize": 96897
+    },
+    {
+      "path": "qc/native-office/word-contact.jpg",
+      "digest": "0d81dcfc565452328f43b56383536810cd1996791819905604f1452b8f91248b",
+      "byteSize": 211851
+    },
+    {
+      "path": "qc/review/grades-round-2.json",
+      "digest": "31039536154aef9489475c3964fdee917bf33a555fb29cca2c6a5d36c27ee837",
+      "byteSize": 3624
+    },
+    {
+      "path": "qc/review/grades-round-3.json",
+      "digest": "b26159757c93dd8ce2d82d996f769cbe2f1cbc23b9d167b03f29b248edc80d27",
+      "byteSize": 3711
+    },
+    {
+      "path": "qc/review/round-1.json",
+      "digest": "7272d85bd8f18a4bdfec4859fe1f174f2d2172c9a700252677844eaccc580568",
+      "byteSize": 685
+    },
+    {
+      "path": "qc/review/round-2.json",
+      "digest": "b523eee009265bbb6058dd43530857d72f29e76f94d3ba17b968b903aec70463",
+      "byteSize": 1113
+    },
+    {
+      "path": "qc/review/round-3.json",
+      "digest": "77a597f0304fbd6a1af179f9816e92b2da097a443be521bf813a96cbfcd169a9",
+      "byteSize": 1416
+    },
+    {
+      "path": "qc/review/round-4.json",
+      "digest": "18baf2c03ef412a2655c9e97d0666b03f2c4b7b73b8bcaea84761d16e9b27fe3",
+      "byteSize": 481
+    },
+    {
+      "path": "qc/review/rounds.json",
+      "digest": "95f69826b641885ab5b04dabe21175078ea48a755cca7c2d27ce61b382d79ac6",
+      "byteSize": 5862
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-qa.json",
+      "digest": "009d715708542c7b47e277a60fedec1ff8b2f4dfa194a343b2acfcc431fe1b52",
+      "byteSize": 11353
+    },
+    {
+      "path": "release/outputs/remotion/qc/audio-spectrogram.svg",
+      "digest": "ab64ad9fcd9d7f9e0fcea3adec553fc6a1ea78c67ca9a65ebd8b2885f3b898d7",
+      "byteSize": 446878
+    },
+    {
+      "path": "release/outputs/remotion/qc/mp4-qc.json",
+      "digest": "03c9c9f38484244fcb4bff145928d4a31a4117e8a1b6252134e576fca9ef66a8",
+      "byteSize": 3571
+    },
+    {
+      "path": "release/outputs/remotion/qc/render-receipt.json",
+      "digest": "f5e8cf74351d362ba52f4558d8de221661d158a576404c501fc90c4f0f949035",
+      "byteSize": 368
+    }
+  ]
+}

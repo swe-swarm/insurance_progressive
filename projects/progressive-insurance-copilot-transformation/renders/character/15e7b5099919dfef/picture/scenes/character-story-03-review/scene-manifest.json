@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "ed610c94178fe6ed43c252f26aa4e2cacba97df3dba6350f55b2a2eb6de2b546",
+  "sceneId": "character-story-03-review",
+  "startFrame": 0,
+  "durationFrames": 448,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-channels"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "685cf4ab67ad0aa40fa0784c782c3dd44fc6664a91c6809ecc0fd7c52b7d0f69"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "4d5cefd48935b8f4a5b04a6c65e017d13f6238c30a7bfa6dae50039b9f1faae9"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "c58ecbf6ae8eb1bc13ebf9900256b22fb78c7c3cbca35464bf1cba0250006e7d"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "525ae4033c500a30e128b998beba36faff3bc410b182e28c298db43e73bed3ee"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "87d172d68a01b611c4465d306787b840a800f923607a423f8f330e4d3bf8a086"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "eaa407e589d1bf8140b8337a5dbcc12aa471ff8b214c18bd8cd6c4c3137b4fe0"
+    }
+  ]
+}

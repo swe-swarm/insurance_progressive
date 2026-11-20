@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "contextId": "ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1",
+  "projectId": "progressive-insurance-copilot-transformation",
+  "title": "Operator06 actual output review",
+  "createdAt": "2026-11-20T03:51:45.914Z",
+  "source": {
+    "kind": "local-video",
+    "path": "renders/avatar/progressive-operator-06-529b5f7b7d35-aa02d0cb/avatar.mp4",
+    "sha256": "c5fb8f78f64727cf9516b92da51bc16896b93496dae88d5ea1cdec2b1f79d3b7",
+    "durationSeconds": 124.933333,
+    "fps": 30,
+    "width": 1920,
+    "height": 1080
+  },
+  "rights": {
+    "basis": "user-provided",
+    "usage": "analysis-only",
+    "note": "Caller-owned original user production, actual synthetic workspace and original cast. No external stock/ad/actor footage. Analyze this rendered output only."
+  },
+  "coverage": {
+    "status": "analyzed",
+    "frameCount": 12,
+    "ocrFrameCount": 12,
+    "captionCueCount": 0,
+    "notes": [
+      "Sparse stills do not establish continuous motion, sound, identity, tone, factual truth or permission to reuse actors/voices.",
+      "Palette is quantized sampled pixels; motion fields are pixel differences, not recognized actions."
+    ]
+  },
+  "provenance": [
+    {
+      "engine": "FFmpeg/FFprobe",
+      "role": "Local source probe, decoded media PTS and sampled images",
+      "status": "completed"
+    },
+    {
+      "engine": "Yumlog.Native.Cli",
+      "role": "Authentic sampled image hashes/dimensions; native OCR explicitly disabled",
+      "sha256": "581d77568a73545dc68a4da3c41d8582d9e372260b15f01f9cd3b421a17a6591",
+      "status": "completed"
+    },
+    {
+      "engine": "Windows.Media.Ocr",
+      "role": "Classic local OS OCR downstream of frame receipts; no speech transcription",
+      "sha256": "0db8e48e4f27055f7b7e45412761839b492f5b120b6245edadae61f3fe357ea1",
+      "version": "10.0.26100.9278 (WinBuild.160101.0800)",
+      "status": "completed"
+    }
+  ],
+  "frames": [
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0001.png",
+      "timestampSeconds": 0,
+      "sourceFrameIndex": 0,
+      "sha256": "236e7192b7cdcc0f9a952605cbf566e73b4ec296dc5aaac97a119727ea1a7bda",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.6684027777777778
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.057291666666666664
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.048177083333333336
+        },
+        {
+          "hex": "#c0e0e0",
+          "fraction": 0.04123263888888889
+        },
+        {
+          "hex": "#004060",
+          "fraction": 0.03993055555555555
+        }
+      ],
+      "yumlog": {
+        "verified": true,
+        "sha256": "236e7192b7cdcc0f9a952605cbf566e73b4ec296dc5aaac97a119727ea1a7bda"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Who owns this claim? Review INTERNAL Receipt Maya • Claimant ILLUSTRATED WORKFLOW Prepare DEMO-A17 Jordan • Claims adjuster"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0002.png",
+      "timestampSeconds": 11.366667,
+      "sourceFrameIndex": 341,
+      "sha256": "f8ec0b4a4408c9c044771d7a96a56dc85ac912dbe6c3b9b740d3af311a12eb71",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3246527777777778
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.10416666666666667
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.10286458333333333
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.0798611111111111
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.04079861111111111
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.24790078068264343,
+      "yumlog": {
+        "verified": true,
+        "sha256": "f8ec0b4a4408c9c044771d7a96a56dc85ac912dbe6c3b9b740d3af311a12eb71"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION One case, one next step • ORIGINAL DEMO Report received A clear next step Maya • fictional claimant Authentic source footage — see timestamp mapping ' vereported the damage. What happens next? INTERNAL DEMO.A17 Repo rt receipt DEMO-AIT Maya rep—"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0003.png",
+      "timestampSeconds": 22.7,
+      "sourceFrameIndex": 681,
+      "sha256": "4df72de9d8dfe4ee4331add29f0e109416e5bdbf2d974d4959eeecc85289f4ca",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.4361979166666667
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.1037326388888889
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.0703125
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.06293402777777778
+        },
+        {
+          "hex": "#004060",
+          "fraction": 0.03993055555555555
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.08286980301379811,
+      "yumlog": {
+        "verified": true,
+        "sha256": "4df72de9d8dfe4ee4331add29f0e109416e5bdbf2d974d4959eeecc85289f4ca"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION One case, one next step • ORIGINAL DEMO Report received A clear next step Maya • fictional claimant origin a' Authentic source footage — see timestamp mapping INTERNAL DEMO.A17 Repo rt receipt DEMO-A17 Keep rep—"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0004.png",
+      "timestampSeconds": 34.066667,
+      "sourceFrameIndex": 1022,
+      "sha256": "e6a25b794ae7399fba0cd485933ab7012a7c59a987cbbc21b84999ce7177e93f",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3207465277777778
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.10807291666666667
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.08333333333333333
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.08203125
+        },
+        {
+          "hex": "#202040",
+          "fraction": 0.04470486111111111
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.09686195079883805,
+      "yumlog": {
+        "verified": true,
+        "sha256": "e6a25b794ae7399fba0cd485933ab7012a7c59a987cbbc21b84999ce7177e93f"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION An owner before an action CLAWS ASSISTANT • ORIGINAL DEMO A person owns the decision o Assistant Orga n ft status o Jordan Own the outcome INTERNAL DEMO.A17 o Estimator nsp«t da Cmage. mpainblity \"d stay with lined Authentic source footage — see timestamp mapping or send money. Microsoft warns that event triggers use the"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0005.png",
+      "timestampSeconds": 45.433333,
+      "sourceFrameIndex": 1363,
+      "sha256": "76390d6e6ac93ea6558235677be63cd0a8a30c57554a29368ae3edc62b814a7c",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3151041666666667
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.09331597222222222
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.0915798611111111
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.08680555555555555
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.04123263888888889
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.011265432098765432,
+      "yumlog": {
+        "verified": true,
+        "sha256": "76390d6e6ac93ea6558235677be63cd0a8a30c57554a29368ae3edc62b814a7c"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Review the same packet CLAWS ASSISTANT • ORIGINAL DEMO Evidence packet • version 1 Mi\"ing is nagged. detail INTERNAL DEMO.A17 packet $4,200 Authentic source footage — see timestamp mapping A qualified person reviews the evidence. We don' t invent"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0006.png",
+      "timestampSeconds": 56.766667,
+      "sourceFrameIndex": 1703,
+      "sha256": "fa53be224779a103e616603d2cd11058e761bd08c5aeb81d06b1b348e9e20312",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3116319444444444
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.10416666666666667
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.08940972222222222
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.0881076388888889
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.043402777777777776
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.012343409586056646,
+      "yumlog": {
+        "verified": true,
+        "sha256": "fa53be224779a103e616603d2cd11058e761bd08c5aeb81d06b1b348e9e20312"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION One path through the case CLAWS ASSISTANT • ORIGINAL DEMO Three routes, one reviewed choice REPAIR sel«ted PAYMENT deductible INTERNAL DEMO.A17 TOTAL Loss Sepa red No total .10\" percentage is tied in this demo. Authentic source footage — see timestamp mapping They' realternative discussions. This fictional case follows repair. The other"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0007.png",
+      "timestampSeconds": 68.133333,
+      "sourceFrameIndex": 2044,
+      "sha256": "48d8b6c96b8c8a1b8c8b1d0ea47bf19f4cfc67379d20d70114ff480e87c74557",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3177083333333333
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.10069444444444445
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.09765625
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.0759548611111111
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.04383680555555555
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.012394471677559913,
+      "yumlog": {
+        "verified": true,
+        "sha256": "48d8b6c96b8c8a1b8c8b1d0ea47bf19f4cfc67379d20d70114ff480e87c74557"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Approve this version CLAWS ASSISTANT • ORIGINAL DEMO Approve a specific packet version Synthetic estimate • VI $1,800 S 1,600 Authentic source footage — see timestamp mapping I clicked twice. Did I create two requests? INTERNAL DEMO.A17 Human review required packet apVm:_"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0008.png",
+      "timestampSeconds": 79.466667,
+      "sourceFrameIndex": 2384,
+      "sha256": "7b06b4e4dee35b785353ac0ca888b9da79bd7ebf6feabf91bb851214da0d7c86",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3151041666666667
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.10894097222222222
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.0798611111111111
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.0763888888888889
+        },
+        {
+          "hex": "#202040",
+          "fraction": 0.052083333333333336
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.00908848493100944,
+      "yumlog": {
+        "verified": true,
+        "sha256": "7b06b4e4dee35b785353ac0ca888b9da79bd7ebf6feabf91bb851214da0d7c86"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Approve this version CLAWS ASSISTANT • ORIGINAL DEMO Approve a specific packet version Synthetic estimate • VI $1,800 Authentic source footage — see timestamp mapping seventeen zero zero five. It doesn' tissue another action. INTERNAL DEMO.A17 V I approved repair pmket"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0009.png",
+      "timestampSeconds": 90.833333,
+      "sourceFrameIndex": 2725,
+      "sha256": "dc2b546433fc7286b67f33e9ff3a15e96a4172de9c4703a43892f93e87a74149",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3111979166666667
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.09765625
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.07899305555555555
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.078125
+        },
+        {
+          "hex": "#202040",
+          "fraction": 0.04600694444444445
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.009489606027596223,
+      "yumlog": {
+        "verified": true,
+        "sha256": "dc2b546433fc7286b67f33e9ff3a15e96a4172de9c4703a43892f93e87a74149"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Changed facts, fresh review CLAWS ASSISTANT • ORIGINAL DEMO Changed evidence pauses the action New evidence • estimate v2 $4,200 *$900 $5,100 INTERNAL DEMO.A17 Version 2 reviewed detai reqmted Jordan reviews the NEW TOTAL Authentic source footage — see timestamp mapping newversion. That' s a proposed control, not a product guarantee."
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0010.png",
+      "timestampSeconds": 102.2,
+      "sourceFrameIndex": 3066,
+      "sha256": "15eb8242c3878009c58233a199d689fe3f9197c1f7bec1291540e9396e5dda83",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.3172743055555556
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.1193576388888889
+        },
+        {
+          "hex": "#002040",
+          "fraction": 0.0842013888888889
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.07682291666666667
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.04210069444444445
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.01420150236020334,
+      "yumlog": {
+        "verified": true,
+        "sha256": "15eb8242c3878009c58233a199d689fe3f9197c1f7bec1291540e9396e5dda83"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Close with evidence CLAWS ASSISTANT • ORIGINAL DEMO Demo complete • receipts retained The receipt Chain belongs to one Case. 2 pted by JMda n Pilot measures, not promised results • • latency • • Authentic source footage — see timestamp mapping the report, owner, evidence, route and both packet versions. Proposed pilot INTERNAL DEMO.A17"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0011.png",
+      "timestampSeconds": 113.533333,
+      "sourceFrameIndex": 3406,
+      "sha256": "786fc894ac3169d863490a6285dc04e932ec082ae35fc3fc1bd670df9a332bee",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.5295138888888888
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.0876736111111111
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.0546875
+        },
+        {
+          "hex": "#004060",
+          "fraction": 0.03993055555555555
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.03298611111111111
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.16218568445896878,
+      "yumlog": {
+        "verified": true,
+        "sha256": "786fc894ac3169d863490a6285dc04e932ec082ae35fc3fc1bd670df9a332bee"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Show the operator the safe state INTERNAL Maya • Claimant SUPPORTED EVIDENCE Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line. claim-channels • Publish agents tochannelsandclients • I wpvgrtedclaim DEMO-AI 7 • • Jordan • Claims adjuster Exactly. Copilot Studio supports Teams and other documented channels. Our"
+      }
+    },
+    {
+      "path": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/frames/frame-0012.png",
+      "timestampSeconds": 124.9,
+      "sourceFrameIndex": 3747,
+      "sha256": "f1211a68065a26efc87095c688fc04e0bb2f43a8c207b3e8de8a38ad6471b4ec",
+      "width": 960,
+      "height": 540,
+      "palette": [
+        {
+          "hex": "#ffffff",
+          "fraction": 0.6354166666666666
+        },
+        {
+          "hex": "#e0e0e0",
+          "fraction": 0.0859375
+        },
+        {
+          "hex": "#e0ffff",
+          "fraction": 0.05164930555555555
+        },
+        {
+          "hex": "#004060",
+          "fraction": 0.03993055555555555
+        },
+        {
+          "hex": "#204060",
+          "fraction": 0.029947916666666668
+        }
+      ],
+      "pixelDifferenceFromPrevious": 0.08240457062454612,
+      "yumlog": {
+        "verified": true,
+        "sha256": "f1211a68065a26efc87095c688fc04e0bb2f43a8c207b3e8de8a38ad6471b4ec"
+      },
+      "ocr": {
+        "provider": "Windows.Media.Ocr",
+        "available": true,
+        "text": "HYBRID EVIDENCE INTO ACTION Show the operator the safe state INTERNAL SUPPORTED EVIDENCE Microsoft documents native Copilot Studio channels including Teams, Microsoft Copilot, SharePoint and Power Pages, and custom clients through Direct Line. claim-channels • Publish agents tochannelsandclients Maya • Claimant JO • I wpp;.rtedclaim DEMO-A1? • Claims adjuster • • not"
+      }
+    }
+  ],
+  "captions": [],
+  "observedRoleMentions": [
+    {
+      "role": "claimant",
+      "origin": "visible-text",
+      "timestampSeconds": 0,
+      "excerpt": " ACTION Who owns this claim? Review INTERNAL Receipt Maya • Claimant ILLUSTRATED WORKFLOW Prepare DEMO-A17 Jordan • Claims adjuster"
+    },
+    {
+      "role": "adjuster",
+      "origin": "visible-text",
+      "timestampSeconds": 0,
+      "excerpt": "imant ILLUSTRATED WORKFLOW Prepare DEMO-A17 Jordan • Claims adjuster"
+    },
+    {
+      "role": "claimant",
+      "origin": "visible-text",
+      "timestampSeconds": 11.366667,
+      "excerpt": "NAL DEMO Report received A clear next step Maya • fictional claimant Authentic source footage — see timestamp mapping ' vereported the damage. What happens next"
+    },
+    {
+      "role": "claimant",
+      "origin": "visible-text",
+      "timestampSeconds": 22.7,
+      "excerpt": "NAL DEMO Report received A clear next step Maya • fictional claimant origin a' Authentic source footage — see timestamp mapping INTERNAL DEMO.A17 Repo rt receip"
+    },
+    {
+      "role": "claimant",
+      "origin": "visible-text",
+      "timestampSeconds": 113.533333,
+      "excerpt": "NTO ACTION Show the operator the safe state INTERNAL Maya • Claimant SUPPORTED EVIDENCE Microsoft documents native Copilot Studio channels including Teams, Micr"
+    },
+    {
+      "role": "adjuster",
+      "origin": "visible-text",
+      "timestampSeconds": 113.533333,
+      "excerpt": "sandclients • I wpvgrtedclaim DEMO-AI 7 • • Jordan • Claims adjuster Exactly. Copilot Studio supports Teams and other documented channels. Our"
+    },
+    {
+      "role": "claimant",
+      "origin": "visible-text",
+      "timestampSeconds": 124.9,
+      "excerpt": "claim-channels • Publish agents tochannelsandclients Maya • Claimant JO • I wpp;.rtedclaim DEMO-A1? • Claims adjuster • • not"
+    },
+    {
+      "role": "adjuster",
+      "origin": "visible-text",
+      "timestampSeconds": 124.9,
+      "excerpt": "nts Maya • Claimant JO • I wpp;.rtedclaim DEMO-A1? • Claims adjuster • • not"
+    }
+  ],
+  "interpretation": {
+    "brand": "review-required",
+    "tone": "review-required",
+    "actors": "review-required",
+    "motion": "sampled-pixel-differences-only",
+    "identityAndVoiceInference": false,
+    "guidance": "Palette and pixel differences are measured only from sampled frames. Tone, brand attribution and on-screen roles/actors require cited review; a text mention does not identify a person or authorize reuse."
+  },
+  "artifacts": {
+    "manifest": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/context.json",
+    "card": "intake/video-context/ca05a2f4a3b21602fe102a84ef9a7cb4ade666c3c5a390a820b7686ce5e49fb1/card.html"
+  }
+}

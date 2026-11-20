@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapterVersion": "a2swe-avatar-1.0.0",
+  "dependencyDigest": "9b7bf85b203c376fab11dd90d7d2d32f2058a65fc13973bcb15e12ab689d6011",
+  "sceneId": "character-story-01-decision",
+  "startFrame": 0,
+  "durationFrames": 853,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "mode": "character",
+  "distribution": "external",
+  "evidenceRefs": [
+    "ev-prog-claims",
+    "ev-prog-products",
+    "ev-publish",
+    "ev-what"
+  ],
+  "characterStates": [
+    {
+      "characterId": "rae",
+      "pose": "listen",
+      "expression": "neutral",
+      "wardrobeLabel": "Team"
+    },
+    {
+      "characterId": "quinn",
+      "pose": "present",
+      "expression": "neutral",
+      "wardrobeLabel": "Guide"
+    }
+  ],
+  "mouthTiming": "Procedural utterance envelope; no forced phoneme alignment asserted.",
+  "captionTiming": "Uniform word groups within measured utterance boundaries; no word-level alignment asserted.",
+  "disclosure": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+  "demo": null,
+  "files": [
+    {
+      "path": "scene.mkv",
+      "sha256": "470ffd472ee589d48541c8e81ee13495d7134fa5b751be15a29c6945afab9648"
+    },
+    {
+      "path": "poster.png",
+      "sha256": "3410c4f020df5f4ac58a3a690a810587c788993ce9aa497e0906f757876d5761"
+    },
+    {
+      "path": "poster.svg",
+      "sha256": "edbf46fdc7b87625d27ef5201de413c73f3fcc0b6240955c6a92c63c467809f5"
+    },
+    {
+      "path": "contact-sheet.png",
+      "sha256": "f95531132a0a2637c6c96b53ad56e33394d47dec741e9882c4612bbf2716b3d3"
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "d903d1fb00ed83c42a0d121551b19236d30bd50c922bbc52cd70337ceab82992"
+    },
+    {
+      "path": "frame-hashes.json",
+      "sha256": "0aacd032cc896efe44b6a0d8a283d2269c70e4aad204193d3894d4ac2125c4fa"
+    },
+    {
+      "path": "text-layout.json",
+      "sha256": "0bde81bdcc766e809e327718d159fd0a1937ebb9f92f32df64fe5d2441cfd4a4"
+    }
+  ]
+}

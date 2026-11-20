@@ -1,0 +1,67 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "Stage 4 — Inspect and discuss routes",
+    "pages": [
+      [
+        "Stage 4 — Inspect and discuss routes"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Illustrated scenario — not product UI",
+    "pages": [
+      [
+        "Illustrated scenario — not product UI"
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "exact-claim-pages",
+    "width": 1660,
+    "fullWidth": true,
+    "cards": [
+      {
+        "claimId": "claim-route",
+        "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "evidenceIds": [
+          "ev-route"
+        ],
+        "sourceTitle": "Auto Insurance Claims Process"
+      }
+    ],
+    "pages": [
+      {
+        "claimId": "claim-route",
+        "claimLines": [
+          "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so",
+          "repair and payment are distinct choices."
+        ],
+        "sourceLines": [
+          "claim-route · Auto Insurance Claims Process"
+        ],
+        "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+        "sourceTitle": "Auto Insurance Claims Process",
+        "evidenceIds": [
+          "ev-route"
+        ],
+        "startFrame": 0,
+        "endFrame": 317
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 4.2
+  }
+}

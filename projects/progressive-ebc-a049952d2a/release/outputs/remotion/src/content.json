@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-ebc-a049952d2a-content",
+  "domainDigest": "d2ac300482bafe39ba1da5c4aadd278535963613dd5a05a46665bb063bec9b32",
+  "title": "Progressive EBC: Operating the Pilot",
+  "audience": "Executive decision-makers",
+  "decision": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+  "language": "en",
+  "summary": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+  "claims": [
+    {
+      "claimId": "claim-prog-purpose",
+      "text": "Progressive states that at its heart is a dedication to helping customers make progress.",
+      "evidenceIds": [
+        "ev-prog-purpose"
+      ]
+    },
+    {
+      "claimId": "claim-prog-founded",
+      "text": "Progressive has operated since its founding in 1937.",
+      "evidenceIds": [
+        "ev-prog-founded"
+      ]
+    },
+    {
+      "claimId": "claim-rai-safe",
+      "text": "Microsoft says AI systems should perform reliably and safely.",
+      "evidenceIds": [
+        "ev-rai-safe"
+      ]
+    },
+    {
+      "claimId": "claim-rai-privacy",
+      "text": "Microsoft says AI systems should be secure and respect privacy.",
+      "evidenceIds": [
+        "ev-rai-privacy"
+      ]
+    },
+    {
+      "claimId": "claim-rai-account",
+      "text": "Microsoft says people should be accountable for AI systems.",
+      "evidenceIds": [
+        "ev-rai-account"
+      ]
+    },
+    {
+      "claimId": "claim-rai-memory",
+      "text": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security.",
+      "evidenceIds": [
+        "ev-rai-memory"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-prog-purpose",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-prog-founded",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-safe",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-privacy",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-account",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    },
+    {
+      "evidenceId": "ev-rai-memory",
+      "sourceTitle": "Microsoft Responsible AI: Principles and approach",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "retrievedAt": "2026-11-19T21:06:00.000Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "leader",
+      "title": "The leader decision",
+      "body": "One leader decision opens the pilot: name the accountable sponsor.",
+      "claimIds": [
+        "claim-prog-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "The sponsor decision is a proposal; the purpose statement is sourced."
+    },
+    {
+      "sectionId": "handoff",
+      "title": "Governance handoff",
+      "body": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "claimIds": [
+        "claim-rai-account",
+        "claim-rai-privacy",
+        "claim-rai-memory"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Handoff structure is a proposal. Accountability, privacy and memory statements are sourced from Microsoft.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n  participant L as Executive sponsor\n  participant G as Governance owner\n  participant T as Pilot team\n  L->>G: Hand off scope and stop rule\n  G->>T: Approve use cases and data scope\n  T->>G: Report incidents and review results\n  G->>L: Scale or stop recommendation",
+        "caption": "Governance handoff from sponsor to owner to pilot team, and back with a recommendation."
+      }
+    },
+    {
+      "sectionId": "scorecard",
+      "title": "Outcome scorecard",
+      "body": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "claimIds": [
+        "claim-rai-safe",
+        "claim-prog-founded"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Targets are not claimed. Microsoft's reliable-and-safe principle and the 1937 founding are sourced.",
+      "visual": {
+        "kind": "marp",
+        "source": "# Outcome scorecard\n\n| Outcome | Owner | Rule |\n| --- | --- | --- |\n| Reliable and safe | Governance owner | Human review on customer output |\n| Secure and private | Governance owner | Data scope confirmed |\n| Accountable | Sponsor | Named owner per use case |\n\nTargets set by Progressive",
+        "caption": "Scorecard of three outcomes, each with an owner and a rule; targets are set by Progressive."
+      }
+    }
+  ],
+  "voice": {
+    "style": "Calm, direct executive briefing",
+    "profileId": "am_michael",
+    "speed": 1,
+    "narration": "The leader decision, the governance handoff, and the scorecard that closes the loop.\n\nOne leader decision opens the pilot: name the accountable sponsor.\n\nThe sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.\n\nThe scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+    "externalTransfer": false
+  },
+  "distribution": "external"
+}

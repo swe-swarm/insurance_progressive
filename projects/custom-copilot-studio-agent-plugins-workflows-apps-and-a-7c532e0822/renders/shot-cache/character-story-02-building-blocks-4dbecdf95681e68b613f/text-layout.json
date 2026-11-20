@@ -1,0 +1,83 @@
+{
+  "font": {
+    "family": "A2SWE Caption Noto Sans SC",
+    "path": "template/public/fonts/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1",
+    "licensePath": "template/public/fonts/LICENSE.md"
+  },
+  "caption": {
+    "size": 32,
+    "weight": 600,
+    "safeWidth": 1690,
+    "maximumLines": 2
+  },
+  "label": {
+    "text": "2. What Copilot Studio can supply",
+    "pages": [
+      [
+        "2. What Copilot Studio can supply"
+      ]
+    ]
+  },
+  "disclosure": {
+    "text": "Original role dialogue; factual sentences retain the exact supported claim wording.",
+    "pages": [
+      [
+        "Original role dialogue; factual sentences retain the exact supported claim wording."
+      ]
+    ]
+  },
+  "evidence": {
+    "kind": "source-index",
+    "width": 1030,
+    "fullWidth": false,
+    "cards": [
+      {
+        "claimId": "c2",
+        "text": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+        "evidenceIds": [
+          "ev-connectors",
+          "ev-flows"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      },
+      {
+        "claimId": "c3",
+        "text": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+        "evidenceIds": [
+          "ev-autonomous",
+          "ev-hitl"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      },
+      {
+        "claimId": "c4",
+        "text": "The app creation experience in Copilot Studio is documented as being in preview.",
+        "evidenceIds": [
+          "ev-apps-preview"
+        ],
+        "sourceTitle": "Copilot Studio overview"
+      }
+    ],
+    "pages": [
+      {
+        "lines": [
+          "c2 · Copilot Studio overview",
+          "c3 · Copilot Studio overview",
+          "c4 · Copilot Studio overview"
+        ],
+        "claimIds": [
+          "c2",
+          "c3",
+          "c4"
+        ],
+        "text": "c2 · Copilot Studio overview\nc3 · Copilot Studio overview\nc4 · Copilot Studio overview",
+        "startFrame": 0,
+        "endFrame": 691
+      }
+    ],
+    "readingRateLimitWordsPerMinute": 300,
+    "minimumReadingSeconds": 0
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "1.0.0",
+  "audience": {
+    "schemaVersion": "1.0.0",
+    "profile": "technical-operations",
+    "label": "Technical leaders and tenant owners",
+    "context": "ebc"
+  },
+  "provenance": {
+    "contentId": "progressive-guided-rehearsal-05",
+    "contentDigest": "e7ad775574f7079b0d5f94d6fd0aa415d2e5cd062cce3549cf5f00150a5fc3cf",
+    "domainDigest": "92c7a9edbd26d6992472a10aa082f06b55ee12fa6460150dfd8480a5d88e9420",
+    "canonicalFacts": "canonical/content-ir.json",
+    "claimPolicy": "Claim wording, evidence IDs, sources and canonical content are unchanged. Perspective prompts are not new factual claims."
+  },
+  "authoringInstructions": "Target audience: Technical leaders and tenant owners. Context: Executive briefing context (EBC). Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns. Decision focus: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate. Keep research and canonical claim wording/evidence unchanged across audiences. Store perspective in agent/audience-perspective.json; use the overlay for narrative, questions and implications, never as a source of facts. EBC uses Present slides, humans use the wiki and agents use agent cards. Read release/outputs/audience/technical-operations/generation-handoff.json when adapting future video scripts, narration or presentations.",
+  "decision": {
+    "canonical": "Approve a limited pilot only after an independent operator can read back the safe stop, specific approval and nonduplicating receipt.",
+    "perspective": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate."
+  },
+  "title": "Read the Receipt: A Guided Tenant Rehearsal",
+  "summary": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.",
+  "videoScript": {
+    "narrativeGuidance": "Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns.",
+    "canonicalNarration": "Read the receipt before you expand the agent. This guided, fictional Progressive rehearsal gives technical leaders and tenant owners one request to follow, one accountable owner and three outcomes to verify.\n\nLet's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.\n\nJordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.\n\nNow separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.\n\nThe approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.\n\nFinish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion.",
+    "scenes": [
+      {
+        "sectionId": "blocked",
+        "title": "What does a safe stop look like?",
+        "sourceNarration": "Let's rehearse one fictional service request, S R seventeen. The agent is ready to update an approved application. We remove its write permission on purpose. The expected result is zero writes, with the request still available for review. Microsoft warns that event triggers use the maker's credentials and consume Copilot Credits. The tenant owner checks the actual connection identity. Before we move on, read the first receipt aloud: denied, zero writes, request preserved. This is a proposed test, not a result from Progressive's tenant.",
+        "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+        "claimIds": [
+          "claim-identity"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "What does a safe stop look like?: How do integration and security boundaries map to tenant permissions and policies?",
+            "What does a safe stop look like?: Which engineering and tenant administration owners must validate prerequisites?",
+            "What does a safe stop look like?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "owner",
+        "title": "Who owns the exception?",
+        "sourceNarration": "Jordan is our fictional service owner for this rehearsal. The exception packet says: request S R seventeen, action update record, result permission denied, safe state unchanged. Jordan receives the packet with the next decision attached. Copilot Studio can deliver through Teams and other documented channels. We propose Teams for this exercise, but the channel alone does not assign accountability. Jordan must acknowledge ownership or pass it to the named backup. Pause here and ask the room who owns the work if Jordan is unavailable.",
+        "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+        "claimIds": [
+          "claim-channels"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Who owns the exception?: How do integration and security boundaries map to tenant permissions and policies?",
+            "Who owns the exception?: Which engineering and tenant administration owners must validate prerequisites?",
+            "Who owns the exception?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "approval",
+        "title": "Which action did the person approve?",
+        "sourceNarration": "Now separate two decisions. A service owner may approve a particular retry. A tenant administrator may restore an authorized connection. The agent does neither for itself. Microsoft's live-agent handoff guidance describes an engagement-hub integration that carries conversation context; it is not automatic permission repair. In our test, Jordan approves the unchanged request after the connection is restored. A changed payload returns for a new review. Read the approval back against the request identifier and version before allowing the action.",
+        "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+        "claimIds": [
+          "claim-handoff"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Which action did the person approve?: How do integration and security boundaries map to tenant permissions and policies?",
+            "Which action did the person approve?: Which engineering and tenant administration owners must validate prerequisites?",
+            "Which action did the person approve?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "duplicate",
+        "title": "What does the second click do?",
+        "sourceNarration": "The approved retry creates one application result and receipt A C K seventeen. Send the same request again. Our proposed contract returns that existing receipt and keeps the write count at one. Three large outcomes on the screen tell the story: denied means zero, approved means one, duplicate still means one. These are synthetic acceptance criteria, not a documented product guarantee. Test the application's behavior and the integration together. If the second click creates another record, stop the pilot and repair that boundary.",
+        "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+        "claimIds": [
+          "claim-identity"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "What does the second click do?: How do integration and security boundaries map to tenant permissions and policies?",
+            "What does the second click do?: Which engineering and tenant administration owners must validate prerequisites?",
+            "What does the second click do?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      },
+      {
+        "sectionId": "decision",
+        "title": "Can the next operator explain it?",
+        "sourceNarration": "Finish with a readback, not a confidence score. Ask another operator to trace the blocked attempt, Jordan's decision, the approved retry and the final receipt. Record recovery time and human effort as proposed pilot measures. Teams delivery, application actions and human handoff each need an explicit owner and a tested contract. A limited pilot is ready only when a new operator can explain the safe state and reproduce the recovery. If ownership, approval or duplicate handling is unclear, revise the workflow before expansion.",
+        "speakerNotes": "Audience readback perspective. Concrete synthetic SR-17 receipts replace abstract packet labels and small sequence text. Public platform claims retain their evidence; all workflow outcomes are proposed test criteria.",
+        "claimIds": [
+          "claim-channels"
+        ],
+        "perspective": {
+          "decisionFocus": "Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate.",
+          "questions": [
+            "Can the next operator explain it?: How do integration and security boundaries map to tenant permissions and policies?",
+            "Can the next operator explain it?: Which engineering and tenant administration owners must validate prerequisites?",
+            "Can the next operator explain it?: What technical acceptance, monitoring and rollback criteria govern rollout?"
+          ],
+          "implications": [
+            "Evaluate architecture and tenant governance together using the cited facts.",
+            "Resolve handoffs between technical leadership and tenant administration before expanding rollout."
+          ]
+        }
+      }
+    ]
+  },
+  "presentation": {
+    "view": "present.html",
+    "slideOrder": [
+      "blocked",
+      "owner",
+      "approval",
+      "duplicate",
+      "decision"
+    ]
+  },
+  "citations": [
+    {
+      "evidenceId": "ev-identity",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ]
+}

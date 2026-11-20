@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "cast": [
+    "rae",
+    "quinn"
+  ],
+  "beats": [
+    {
+      "beatId": "setup",
+      "shot": "character",
+      "pose": "neutral",
+      "evidenceRefs": [],
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "beatId": "friction",
+      "shot": "character",
+      "pose": "think",
+      "evidenceRefs": [],
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "beatId": "intervention",
+      "shot": "hybrid",
+      "pose": "point",
+      "evidenceRefs": [],
+      "disclosure": "Illustrated scenario — not product UI"
+    },
+    {
+      "beatId": "outcome",
+      "shot": "character",
+      "pose": "present",
+      "evidenceRefs": [],
+      "disclosure": "Illustrated scenario — not product UI"
+    }
+  ],
+  "instruction": "Populate only from validated SceneIR/PerformanceIR. Real source footage keeps its hash, original URI and frame mapping."
+}

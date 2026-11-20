@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-ebc-a049952d2a-content",
+  "contentDigest": "c41e7b471e5d76804f18c053cb41d7fa7e2104d2d4ac2c76577f32548c1de004",
+  "text": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.\n\nThe recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.\n\nStage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.\n\nMicrosoft documents that Copilot memory retains information across conversations. Confirm what is retained first.\n\nName the sponsor, choose the pilot team, and agree the stop rule.",
+  "segments": [
+    {
+      "text": "Approve a three-stage, governed Microsoft Copilot pilot, and name its owner today.",
+      "sceneId": "title"
+    },
+    {
+      "text": "The recommendation is yes. Progressive says at its heart is a dedication to helping customers make progress.",
+      "sceneId": "decision"
+    },
+    {
+      "text": "Stage one confirms data scope. Stage two runs one team with human review. Stage three is a scale or stop decision.",
+      "sceneId": "stages"
+    },
+    {
+      "text": "Microsoft documents that Copilot memory retains information across conversations. Confirm what is retained first.",
+      "sceneId": "risk"
+    },
+    {
+      "text": "Name the sponsor, choose the pilot team, and agree the stop rule.",
+      "sceneId": "next"
+    }
+  ],
+  "narrationSha256": "31471030b608cd4a5758a4d46b1575bd25591f75f2d8e9a98c7e934c50157916",
+  "language": "en",
+  "externalTransfer": false,
+  "voiceProfile": {
+    "id": "am_michael",
+    "name": "Michael",
+    "language": "a",
+    "speed": 1,
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  },
+  "outputWav": "public/assets/progressive-ebc-a049952d2a-content/audio.wav",
+  "metadataPath": "audio/narration-metadata.json",
+  "sampleRate": 48000,
+  "channels": 2,
+  "expectedDurationSeconds": 100,
+  "maxDurationDriftSeconds": 0.06666666666666667,
+  "allowedEngines": [
+    "kokoro",
+    "kokoro_onnx"
+  ],
+  "modelPathContract": {
+    "kokoro": [
+      "A2SWE_KOKORO_CONFIG",
+      "A2SWE_KOKORO_WEIGHTS",
+      "KOKORO_ONNX_VOICES"
+    ],
+    "kokoro_onnx": [
+      "KOKORO_ONNX_MODEL",
+      "KOKORO_ONNX_VOICES"
+    ]
+  }
+}

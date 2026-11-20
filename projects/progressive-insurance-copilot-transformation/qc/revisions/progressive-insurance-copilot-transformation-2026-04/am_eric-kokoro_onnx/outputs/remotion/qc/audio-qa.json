@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0.0",
+  "adapter": "a2swe-remotion-mp4-adapter-14",
+  "contentDigest": "7ffbb578213d46deb4a0c6b06007467060a222ac0d8353d076533e4db42ca613",
+  "input": "dist/render.mp4",
+  "inputSha256": "0fa077ec0d8b9ed933a11f698f7a1ab94b0d923effa21cad1ba8fa80f1ad4582",
+  "sourceAudioSha256": "5f7d76fc860f0c7902340ab496fb49b6bfc86e1390ea19af2902913e67d0043d",
+  "sampleRate": 48000,
+  "durationSeconds": 124.650667,
+  "producer": "scripts/synthesize-audio.py",
+  "engine": "kokoro_onnx",
+  "voice": {
+    "lang": "a",
+    "phonemeSegments": [
+      [
+        "ɹəmˈuv ɐ pəɹmˈɪʃən ˌɔn pˈɜɹpəs. ðˌɪs pɹəpˈOzd pɹəɡɹˈɛsɪv ɹəhˈɜɹsᵊl ˈæsks tˈɛknəkᵊl lˈidəɹz ænd tˈɛnənt ˈOnəɹz tə pɹˈuv ðæt ɐn ˈAʤᵊnt kæn stˈɑp sˈAfli, hˈænd ˈɔf ɐ jˈusfᵊl ɪksˈɛpʃən ænd ɹəkˈʌvəɹ wɪðˈWt dˈupləkˌATɪŋ wˈɜɹk."
+      ],
+      [
+        "ðə dˌɛmənstɹˈAʃən bəɡˈɪnz æt ðə pˈYnt ʌv kˈɑnsəkwəns. ɐ pɹəpˈOzd pɹəɡɹˈɛsɪv sˈɜɹvəs ˈAʤᵊnt hæz pɹipˈɛɹd ɐn ˈʌpdˌAt. bəfˈɔɹ ɪt ɹˈIts, wi dəlˈɪbəɹətli ɹəmˈuv ðə ɹəkwˈIəɹd pəɹmˈɪʃən. ðˌɪs ɪz ɐ kəntɹˈOld ɹəhˈɜɹsᵊl wɪð tˈɛst dˈATə. mˈIkɹəsˌɑft wˈɔɹnz ðæt stˈændəɹdhˌɑɹnəs əvˈɛnt tɹˈɪɡəɹz jˈuz ðə mˈAkəɹz kɹədˈɛnʧᵊlz. ðə tˈɛnənt ˈOnəɹ ðˈɛɹfˌɔɹ tˈɛsts ði ˈækʧəwəl kənˈɛkʃən IdˈɛntəTi. səksˈɛs mˈinz ðə ɹˈIt ɪz dᵻnˈId, ðə ɹəkwˈɛst ɪz pɹəzˈɜɹvd ænd ði ˈɑpəɹˌATəɹ kæn ɪksplˈAn wˌI.",
+        "ɐn ˈɛləkwənt ˈænsəɹ ɪz nˌɑt ðə pˈæs kəndˈɪʃən."
+      ],
+      [
+        "nˈW ɪnspˈɛkt ði ˈɛvədᵊns. ˌWəɹ pɹəpˈOzd fˈAljəɹ pˈækət kəntˈAnz ðə ɹəkwˈɛst IdˈɛntəfˌIəɹ, ətˈɛmptᵻd ˈækʃən, kənˈɛkʃən IdˈɛntəTi, pˈɑləsi ɹəzˈʌlt ænd ðə lˈATᵻst sˈAf stˈAt. ˌɪt kəntˈAnz nˈO sˈikɹəts ænd nˈO ˌɔTəmˈæTɪk ɹitɹˈI ðæt ʧˈAnʤᵻz kɹədˈɛnʧᵊlz. kˈOpˌIlət stˈudiO səpˈɔɹts mˈʌltəpᵊl dəlˈɪvəɹi ʧˈænᵊlz; ɐ ʧˈænᵊl dˈʌz nˌɑt kɹiˈAt ɐn ˈɑpəɹˌATɪŋ pɹəsˈiʤəɹ. ɹˈut ðə pˈækət tə ɐ nˈAmd sˈɜɹvəs ˈOnəɹ ɪn ɐn əpɹˈuvd kəlˌæbəɹˈAʃən sˈɜɹfəs.",
+        "ði ˈOnəɹ nˈidz ɪnˈʌf kˈɑntɛkst tə ɹəkˈʌvəɹ ðə wˈɜɹk wɪðˈWt ˈæskɪŋ ðə ɹəkwˈɛstəɹ tə ɹəpˈit ði əntˈIəɹ stˈɔɹi."
+      ],
+      [
+        "ɐ pˈɜɹsᵊn nˈW ˈOnz ði ɪksˈɛpʃən. mˈIkɹəsˌɑft dˈɑkjəmənts lˌIvˈAʤᵊnt hˈændɔf θɹu ɐn ɪnɡˈAʤmᵊnt hˈʌb, wɪð ˌɪntəɡɹˈAʃən wˈɜɹk ɹəkwˈIəɹd. ðˈæt ɪz ɐ sˈɛpəɹət kənsˈɜɹn fɹʌm ɹᵻpˈɛɹɪŋ ɐn ˌæpləkˈAʃən pəɹmˈɪʃən. ðə sˈɜɹvəs ˈOnəɹ dəsˈIdz wˈɛðəɹ tə kˈænsᵊl, ɹəstˈɔɹ ɐn əpɹˈuvd kənˈɛkʃən ɔɹ ɹətˈɜɹn ðə tˈæsk fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən. ði ˈAʤᵊnt dˈʌz nˌɑt ɡɹˈænt ɪtsˈɛlf ˈæksˌɛs. tˈɛst ði ˌɛskəlˈAʃən ɹˈut wˌɛn ðə jˈuʒəwəl əpɹˈuvəɹ ɪz ˈæbsənt.",
+        "ɐ kjˈu wɪð nˈO əkˈWntəbəl ˈOnəɹ ɪz ɐn ˌʌnfˈɪnɪʃt hˈændɔf, ˈivən ɪf ðə kˌɑnvəɹsˈAʃən sˈWndz kəmplˈit."
+      ],
+      [
+        "ɹəstˈɔɹ ˈOnli ði əpɹˈuvd pəɹmˈɪʃən. ɹiplˈA ðə sˈAm ɹəkwˈɛst, ðˈɛn ɹiplˈA ɪt əɡˈɛn. ˌWəɹ pɹəpˈOzd əksˈɛptᵊns kɹItˈɪɹiə ɹəkwˈIəɹ wˈʌn ˌæpləkˈAʃən ɹəzˈʌlt, ɐ dˈʊɹəbᵊl ɹəsˈit ænd ɐ klˈɪɹ dˈupləkət ɹəspˈɑns. ʧˈAnʤ ðə pˈAlˌOd ænd pɹˈuv ðæt ɐn ˈOld əpɹˈuvᵊl kənˈɑt ˈɔθəɹˌIz ðə nˈu ˈækʃən. mˈIkɹəsˌɑft səpˈɔɹts ɹəvjˈud skˈɪlz ænd ˌɛskəlˈAʃən dəzˈIn ɪz ɐn ˈɑpəɹˌATɪŋ lˈɛsən: ɹijˈuzəbᵊl nˈɑləʤ nˈidz ɹəvjˈu ænd ɐn ˈɛɡzət pˈæθ. ˌɪt ɪz nˌɑt ɐ fˈɔɹkˌæst ʌv pɹəɡɹˈɛsɪv ɹəzˈʌlts.",
+        "ðə tˈɛst fˈɪnəʃᵻz wˌɛn ði ˈɑpəɹˌATəɹ kæn tɹˈAs ði ətˈɛmptᵻd ɹˈIt tʊ ɪts fˈInᵊl əksˈɛptᵻd ɔɹ kˈænsəld stˈAt."
+      ],
+      [
+        "bɹˈɪŋ fˈɔɹ pˈisᵻz ʌv ˈɛvədᵊns tə ðə ɹəvjˈu: ðə blˈɑkt ˈækʃən, ði ɪksˈɛpʃən ˈOnəɹ, ðə kəntɹˈOld ɹitɹˈI ænd ðə fˈInᵊl ɹəsˈit. ɪnklˈud ðə tˈIm ænd hjˈumən ˈɛfəɹt ɹəkwˈIəɹd tə ɹəkˈʌvəɹ. ɪɡnˈIts ˈAʤᵊnt θɹˈi hˈʌndɹəd sˈɪksti fˈIv ɹˈɪsk ænd ˌænəlˈɪTɪks ədˈɪʃənz ɹətˈAn ðɛɹ dˈɑkjəmˌɛntᵻd pɹˈivjˌu ɔɹ fɹˌʌntˈɪɹ stˈATəs; ðA dˈu nˌɑt ɹəplˈAs ðɪs ɹəhˈɜɹsᵊl. ˌɛnʤənˈɪɹɪŋ ænd tˈɛnənt ədmˌɪnəstɹˈAʃən ʃˌʊd ʤˈYntli dəsˈId wˈɛðəɹ ði əbzˈɜɹvd bˈWndəɹi ɪz ɹˈɛdi fɔɹ ɐ lˈɪməTᵻd pˈIlət.",
+        "ˌɪf ðə ɹˈIt əskˈApt, ði ˈOnəɹ wʌz mˈɪsɪŋ ɔɹ ɹəkˈʌvəɹi dˈupləkˌATᵻd wˈɜɹk, ɹˌidəzˈIn ðə wˈɜɹkflˌO bəfˈɔɹ ɪkspˈænʃən."
+      ]
+    ],
+    "phonemesSha256": "bdc94a37ac657b989766df4d5b801a759f904b44ee7b3b2537bbb5f711e09936",
+    "phonemizer": "misaki",
+    "profileId": "am_eric",
+    "recipe": [
+      {
+        "voiceId": "am_eric",
+        "weight": 1
+      }
+    ],
+    "speed": 1.32,
+    "spokenSegments": [
+      "Remove a permission on purpose. This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.",
+      "The demonstration begins at the point of consequence. A proposed Progressive service agent has prepared an update. Before it writes, we deliberately remove the required permission. This is a controlled rehearsal with test data. Microsoft warns that standard-harness event triggers use the maker’s credentials. The tenant owner therefore tests the actual connection identity. Success means the write is denied, the request is preserved and the operator can explain why. An eloquent answer is not the pass condition.",
+      "Now inspect the evidence. Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state. It contains no secrets and no automatic retry that changes credentials. Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure. Route the packet to a named service owner in an approved collaboration surface. The owner needs enough context to recover the work without asking the requester to repeat the entire story.",
+      "A person now owns the exception. Microsoft documents live-agent handoff through an engagement hub, with integration work required. That is a separate concern from repairing an application permission. The service owner decides whether to cancel, restore an approved connection or return the task for more information. The agent does not grant itself access. Test the escalation route when the usual approver is absent. A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.",
+      "Restore only the approved permission. Replay the same request, then replay it again. Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response. Change the payload and prove that an old approval cannot authorize the new action. Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path. It is not a forecast of Progressive results. The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.",
+      "Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt. Include the time and human effort required to recover. Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal. Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot. If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion."
+    ],
+    "voiceTensorSha256": "e8b5be17edd1e3636901ce7598baafe2dc8dd8ff707a0c23bf9e461add7e2832"
+  },
+  "metrics": {
+    "overall": {
+      "label": "overall",
+      "durationSeconds": 124.650667,
+      "rmsDbfs": -18.893996,
+      "peakDbfs": -1.514664,
+      "highFrequencyRatio8k": 0.000559,
+      "spectralFlatness": 0
+    },
+    "speech": {
+      "label": "speech",
+      "durationSeconds": 121.1,
+      "rmsDbfs": -18.768491,
+      "peakDbfs": -1.514664,
+      "highFrequencyRatio8k": 0.00061,
+      "spectralFlatness": 0
+    },
+    "silence": {
+      "label": "nonSpeechGaps",
+      "durationSeconds": 3.550667,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "interiorSilence": {
+      "label": "nonSpeechGapInteriors",
+      "durationSeconds": 2.150667,
+      "rmsDbfs": -240,
+      "peakDbfs": -240,
+      "highFrequencyRatio8k": 0,
+      "spectralFlatness": 0
+    },
+    "sourceBoundaries": {
+      "label": "sourceSpeechBoundaries",
+      "segmentsChecked": 6,
+      "edgeWindowSeconds": 0.01,
+      "maxOnsetRmsDbfs": -240,
+      "maxTailRmsDbfs": -240,
+      "maxJumpDbfs": -240
+    },
+    "snrSpeechVsSilenceDb": 221.231509,
+    "loudness": {
+      "integratedLufs": -16,
+      "loudnessRangeLu": 2.5,
+      "truePeakDbtp": -1.5
+    }
+  },
+  "mastering": {
+    "gainDb": 6.51,
+    "inputLufs": -22.51,
+    "limitedSampleRatio": 0.00243,
+    "maxLimiterReductionDb": 1.2,
+    "outputLufs": -16.01,
+    "outputTruePeakDbtp": -1.5,
+    "standard": "ITU-R BS.1770-4 gated integrated loudness; 4x oversampled true peak",
+    "targetLufs": -16,
+    "truePeakCeilingDbtp": -1.5
+  },
+  "thresholds": {
+    "gapBoundaryGuardSeconds": 0.1,
+    "maxSourceBoundaryJumpDbfs": -55,
+    "maxSourceEdgeRmsDbfs": -60,
+    "maxSilenceRmsDbfs": -55,
+    "maxSpeechHighFrequencyRatio8k": 0.03,
+    "minSpeechVsSilenceSnrDb": 45,
+    "targetLufs": -16,
+    "maxLoudnessDeviationLu": 1,
+    "maxTruePeakDbtp": -1
+  },
+  "findings": [],
+  "valid": true,
+  "spectrogram": "qc/audio-spectrogram.svg"
+}

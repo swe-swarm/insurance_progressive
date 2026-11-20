@@ -1,0 +1,12 @@
+{
+  "name": "a2swe-executive",
+  "background": "#0F172A",
+  "foreground": "#F8FAFC",
+  "accent": "#5EEAD4",
+  "fontFamily": "'Segoe UI', Arial, sans-serif",
+  "source": {
+    "kind": "manual",
+    "reference": "a2swe default executive theme",
+    "basis": "Neutral default until a kit, site or manual brand theme is installed with brand-theme."
+  }
+}

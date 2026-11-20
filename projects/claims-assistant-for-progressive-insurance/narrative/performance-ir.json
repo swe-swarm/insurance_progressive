@@ -1,0 +1,876 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentDigest": "7a55e6a67bb20eeafe23f34a0043ec8ccd505e478447766711c9e43fc707fc6b",
+  "performances": [
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-01-narration-utterance",
+      "sceneId": "classic-source-01-narration",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "A fictional auto claim, DEMO-A17, follows seven stages with a human-owned decision at each step. Versioned approval, receipts and proposed pilot measures are shown; no savings, private-tenant or deployment claim is made.",
+      "startFrame": 0,
+      "durationFrames": 475,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-02-stage-1-report-utterance",
+      "sceneId": "classic-source-02-stage-1-report",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Meet DEMO-A17, a fictional auto claim. Maya reports it. Progressive documents that customers can file online, in the mobile app or by phone. Our demonstration starts there. The assistant opens a case record and a checklist, and it states one rule up front: it organizes evidence and work, while qualified people own decisions. This workspace is original, synthetic and not Progressive product UI.",
+      "startFrame": 475,
+      "durationFrames": 934,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-purpose",
+        "ev-report"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-03-stage-2-assign-utterance",
+      "sceneId": "classic-source-03-stage-2-assign",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Next, the case needs a named owner. Jordan, a fictional claims representative, is assigned and accepts. The assistant can ask humans for missing information by pausing a flow. Microsoft documents a request-information action that collects input from designated reviewers before the flow continues. Here that is a proposed pattern, not a Progressive deployment.",
+      "startFrame": 1409,
+      "durationFrames": 786,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-rfi"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-04-stage-3-evidence-utterance",
+      "sceneId": "classic-source-04-stage-3-evidence",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Maya shares photos. Progressive describes Guided Photo as a quick way to upload photos and videos of damage to its app for the representative. The assistant lists what arrived and what is missing, then asks Maya for it. It does not judge damage. Progressive also publishes a video about next steps after an estimate; we reviewed only its public title, not its footage or speech.",
+      "startFrame": 2195,
+      "durationFrames": 963,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-photo",
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-05-stage-4-routes-utterance",
+      "sceneId": "classic-source-05-stage-4-routes",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Jordan inspects and talks through routes. Progressive documents that a representative asks whether the customer wants repairs completed or payment. Total loss is handled separately, generally when repair cost exceeds the vehicle value. Some states use a percentage threshold, so we apply none. Payment and total loss are alternative discussions. In this story, Maya follows the repair path.",
+      "startFrame": 3158,
+      "durationFrames": 860,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-pct",
+        "ev-route",
+        "ev-total"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-06-stage-5-authorize-utterance",
+      "sceneId": "classic-source-06-stage-5-authorize",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "Jordan authorizes repair packet version one, a synthetic estimate of four thousand two hundred dollars. The approval names that version. A duplicate command returns the original receipt, and a denied permission or unavailable application changes nothing. Power Automate documents human approvals through a start-and-wait approval action, shown here as a proposed pattern. Progressive says its representative schedules the repairs.",
+      "startFrame": 4018,
+      "durationFrames": 874,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-schedule"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-07-stage-6-supplement-utterance",
+      "sceneId": "classic-source-07-stage-6-supplement",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "During repair, extra damage appears. Progressive says this is sometimes found and the estimate is updated. A nine hundred dollar supplement creates version two at fifty one hundred dollars. The version one approval does not carry over, so the work pauses. Microsoft documents multistage and AI approvals as a preview, so the important decision stays with Jordan.",
+      "startFrame": 4892,
+      "durationFrames": 845,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-multi",
+        "ev-supp"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "classic",
+      "utteranceId": "classic-source-08-stage-7-close-utterance",
+      "sceneId": "classic-source-08-stage-7-close",
+      "speakerId": "narrator",
+      "voiceProfileId": "am_michael",
+      "text": "We close with receipts for every action. Proposed pilot measures are completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Baselines and targets are still to be agreed, and there is no savings forecast. Style follows Progressive public brand guidance. Decision for owners: name engineering and administration owners and agree one validation gate.",
+      "startFrame": 5737,
+      "durationFrames": 863,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-setup-utterance",
+      "sceneId": "character-story-setup",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "An illustrated conversation for Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.. Maya has a question.",
+      "startFrame": 0,
+      "durationFrames": 405,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-friction-utterance",
+      "sceneId": "character-story-friction",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Before we decide, let me ask: How do integration and security boundaries map to tenant permissions and policies?",
+      "startFrame": 405,
+      "durationFrames": 270,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "rest"
+        }
+      ],
+      "evidenceRefs": []
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-01-stage-1-report-utterance",
+      "sceneId": "character-story-01-stage-1-report",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps. Progressive states a purpose of helping people move forward and live fully. What should we check next?",
+      "startFrame": 675,
+      "durationFrames": 749,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-purpose",
+        "ev-report"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-02-stage-2-assign-utterance",
+      "sceneId": "character-story-02-stage-2-assign",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment. Let us connect that to our decision.",
+      "startFrame": 1424,
+      "durationFrames": 600,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-rfi"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-03-stage-3-evidence-utterance",
+      "sceneId": "character-story-03-stage-3-evidence",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech. What should we check next?",
+      "startFrame": 2024,
+      "durationFrames": 899,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-photo",
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-04-stage-4-routes-utterance",
+      "sceneId": "character-story-04-stage-4-routes",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage. Let us connect that to our decision.",
+      "startFrame": 2923,
+      "durationFrames": 1124,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-pct",
+        "ev-route",
+        "ev-total"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-05-stage-5-authorize-utterance",
+      "sceneId": "character-story-05-stage-5-authorize",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive documents that its representative schedules repairs through a network shop or another shop. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment. What should we check next?",
+      "startFrame": 4047,
+      "durationFrames": 749,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-schedule"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-06-stage-6-supplement-utterance",
+      "sceneId": "character-story-06-stage-6-supplement",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Here is the documented point. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned. Let us connect that to our decision.",
+      "startFrame": 4796,
+      "durationFrames": 899,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-multi",
+        "ev-supp"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-07-stage-7-close-utterance",
+      "sceneId": "character-story-07-stage-7-close",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "I want to understand this first. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only. What should we check next?",
+      "startFrame": 5695,
+      "durationFrames": 480,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.98,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "character",
+      "utteranceId": "character-story-outcome-utterance",
+      "sceneId": "character-story-outcome",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "Then here is the proposal to evaluate: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot.",
+      "startFrame": 6175,
+      "durationFrames": 425,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 1.03,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-decision-opener-utterance",
+      "sceneId": "hybrid-hybrid-decision-opener",
+      "speakerId": "rae",
+      "voiceProfileId": "af_sarah",
+      "text": "Decision under review: Agree architectural fit and tenant readiness, name engineering and administration owners, and define a shared validation gate for a proposed pilot. First, let us examine the evidence.",
+      "startFrame": 0,
+      "durationFrames": 532,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-01-claim-report-utterance",
+      "sceneId": "hybrid-hybrid-card-01-claim-report",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 1. Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+      "startFrame": 532,
+      "durationFrames": 514,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-report"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-02-claim-route-utterance",
+      "sceneId": "hybrid-hybrid-card-02-claim-route",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 2. Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+      "startFrame": 1046,
+      "durationFrames": 408,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-route"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-03-claim-schedule-utterance",
+      "sceneId": "hybrid-hybrid-card-03-claim-schedule",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 3. Progressive documents that its representative schedules repairs through a network shop or another shop.",
+      "startFrame": 1454,
+      "durationFrames": 284,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-schedule"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-04-claim-photo-utterance",
+      "sceneId": "hybrid-hybrid-card-04-claim-photo",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 4. Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+      "startFrame": 1738,
+      "durationFrames": 461,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-photo"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-05-claim-supplement-utterance",
+      "sceneId": "hybrid-hybrid-card-05-claim-supplement",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 5. Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+      "startFrame": 2199,
+      "durationFrames": 496,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-supp"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-06-claim-total-loss-utterance",
+      "sceneId": "hybrid-hybrid-card-06-claim-total-loss",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 6. Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+      "startFrame": 2695,
+      "durationFrames": 425,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-total"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-07-claim-pct-utterance",
+      "sceneId": "hybrid-hybrid-card-07-claim-pct",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 7. Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+      "startFrame": 3120,
+      "durationFrames": 390,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-pct"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-08-claim-yt-utterance",
+      "sceneId": "hybrid-hybrid-card-08-claim-yt",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 8. Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+      "startFrame": 3510,
+      "durationFrames": 478,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-yt"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-09-claim-rfi-utterance",
+      "sceneId": "hybrid-hybrid-card-09-claim-rfi",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 9. Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+      "startFrame": 3988,
+      "durationFrames": 532,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-rfi"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-10-claim-approvals-utterance",
+      "sceneId": "hybrid-hybrid-card-10-claim-approvals",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 10. Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+      "startFrame": 4520,
+      "durationFrames": 478,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-11-claim-multistage-utterance",
+      "sceneId": "hybrid-hybrid-card-11-claim-multistage",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 11. Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+      "startFrame": 4998,
+      "durationFrames": 425,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-multi"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-12-claim-brand-utterance",
+      "sceneId": "hybrid-hybrid-card-12-claim-brand",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 12. Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+      "startFrame": 5423,
+      "durationFrames": 408,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-color",
+        "ev-voice"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-card-13-claim-purpose-utterance",
+      "sceneId": "hybrid-hybrid-card-13-claim-purpose",
+      "speakerId": "narrator",
+      "voiceProfileId": "af_heart",
+      "text": "Evidence 13. Progressive states a purpose of helping people move forward and live fully.",
+      "startFrame": 5831,
+      "durationFrames": 248,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-purpose"
+      ]
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "variantId": "hybrid",
+      "utteranceId": "hybrid-hybrid-cast-payoff-utterance",
+      "sceneId": "hybrid-hybrid-cast-payoff",
+      "speakerId": "quinn",
+      "voiceProfileId": "am_eric",
+      "text": "The evidence is on the table. A question for this audience: Evaluate architecture and tenant governance together using the cited facts. We are reviewing a proposal, not promising results.",
+      "startFrame": 6079,
+      "durationFrames": 521,
+      "phonemeTimingRef": null,
+      "emotionHint": "dry",
+      "pace": 0.94,
+      "pitchSemitones": 0,
+      "gestureCues": [
+        {
+          "frame": 0,
+          "gesture": "present"
+        }
+      ],
+      "evidenceRefs": [
+        "ev-appr",
+        "ev-color",
+        "ev-multi",
+        "ev-pct",
+        "ev-photo",
+        "ev-purpose",
+        "ev-report",
+        "ev-rfi",
+        "ev-route",
+        "ev-schedule",
+        "ev-supp",
+        "ev-total",
+        "ev-voice",
+        "ev-yt"
+      ]
+    }
+  ]
+}

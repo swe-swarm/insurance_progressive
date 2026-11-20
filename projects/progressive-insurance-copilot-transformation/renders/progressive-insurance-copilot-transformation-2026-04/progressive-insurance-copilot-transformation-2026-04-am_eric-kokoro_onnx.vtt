@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.267 --> 00:00:01.667
+Remove a permission on purpose.
+
+00:00:01.667 --> 00:00:10.000
+This proposed Progressive rehearsal asks technical leaders and tenant owners to prove that an agent can stop safely, hand off a useful exception and recover without duplicating work.
+
+00:00:10.567 --> 00:00:12.700
+The demonstration begins at the point of consequence.
+
+00:00:12.700 --> 00:00:15.100
+A proposed Progressive service agent has prepared an update.
+
+00:00:15.100 --> 00:00:17.700
+Before it writes, we deliberately remove the required permission.
+
+00:00:17.700 --> 00:00:19.533
+This is a controlled rehearsal with test data.
+
+00:00:19.533 --> 00:00:22.767
+Microsoft warns that standard-harness event triggers use the maker’s credentials.
+
+00:00:22.767 --> 00:00:25.333
+The tenant owner therefore tests the actual connection identity.
+
+00:00:25.333 --> 00:00:29.067
+Success means the write is denied, the request is preserved and the operator can explain why.
+
+00:00:29.067 --> 00:00:30.867
+An eloquent answer is not the pass condition.
+
+00:00:31.400 --> 00:00:32.467
+Now inspect the evidence.
+
+00:00:32.467 --> 00:00:38.467
+Our proposed failure packet contains the request identifier, attempted action, connection identity, policy result and the latest safe state.
+
+00:00:38.467 --> 00:00:41.500
+It contains no secrets and no automatic retry that changes credentials.
+
+00:00:41.500 --> 00:00:45.833
+Copilot Studio supports multiple delivery channels; a channel does not create an operating procedure.
+
+00:00:45.833 --> 00:00:49.233
+Route the packet to a named service owner in an approved collaboration surface.
+
+00:00:49.233 --> 00:00:53.867
+The owner needs enough context to recover the work without asking the requester to repeat the entire story.
+
+00:00:54.433 --> 00:00:55.767
+A person now owns the exception.
+
+00:00:55.767 --> 00:00:59.833
+Microsoft documents live-agent handoff through an engagement hub, with integration work required.
+
+00:00:59.833 --> 00:01:02.700
+That is a separate concern from repairing an application permission.
+
+00:01:02.700 --> 00:01:07.567
+The service owner decides whether to cancel, restore an approved connection or return the task for more information.
+
+00:01:07.567 --> 00:01:09.200
+The agent does not grant itself access.
+
+00:01:09.200 --> 00:01:11.733
+Test the escalation route when the usual approver is absent.
+
+00:01:11.733 --> 00:01:16.000
+A queue with no accountable owner is an unfinished handoff, even if the conversation sounds complete.
+
+00:01:16.567 --> 00:01:18.133
+Restore only the approved permission.
+
+00:01:18.133 --> 00:01:20.067
+Replay the same request, then replay it again.
+
+00:01:20.067 --> 00:01:24.833
+Our proposed acceptance criteria require one application result, a durable receipt and a clear duplicate response.
+
+00:01:24.833 --> 00:01:28.267
+Change the payload and prove that an old approval cannot authorize the new action.
+
+00:01:28.267 --> 00:01:33.767
+Microsoft Support’s reviewed skills and escalation design is an operating lesson: reusable knowledge needs review and an exit path.
+
+00:01:33.767 --> 00:01:35.600
+It is not a forecast of Progressive results.
+
+00:01:35.600 --> 00:01:40.100
+The test finishes when the operator can trace the attempted write to its final accepted or cancelled state.
+
+00:01:40.667 --> 00:01:46.167
+Bring four pieces of evidence to the review: the blocked action, the exception owner, the controlled retry and the final receipt.
+
+00:01:46.167 --> 00:01:48.467
+Include the time and human effort required to recover.
+
+00:01:48.467 --> 00:01:54.233
+Ignite’s Agent 365 risk and analytics additions retain their documented preview or Frontier status; they do not replace this rehearsal.
+
+00:01:54.233 --> 00:01:59.300
+Engineering and tenant administration should jointly decide whether the observed boundary is ready for a limited pilot.
+
+00:01:59.300 --> 00:02:04.100
+If the write escaped, the owner was missing or recovery duplicated work, redesign the workflow before expansion.

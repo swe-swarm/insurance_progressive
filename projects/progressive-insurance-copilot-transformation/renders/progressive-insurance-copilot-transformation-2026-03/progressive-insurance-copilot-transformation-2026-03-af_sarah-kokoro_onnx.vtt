@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.267 --> 00:00:07.167
+Progressive's next Copilot investment should buy a repeatable ability to finish work.
+
+00:00:07.167 --> 00:00:22.767
+As your Microsoft briefing team, we propose an Agent Factory decision: which capability deserves funding, which team will own its outcomes, and what evidence would justify a second deployment?
+
+00:00:23.333 --> 00:00:25.833
+Start with the operating model.
+
+00:00:25.833 --> 00:00:34.533
+Microsoft's Agent Factory white paper brings together builder platforms, context, governance and enablement.
+
+00:00:34.533 --> 00:00:49.200
+Our proposed Progressive model is federated: the platform team supplies trusted connections, reusable evaluation and a release path; domain teams own the workflow and its usefulness.
+
+00:00:49.200 --> 00:00:56.767
+Begin with employee service, then consider a document-review or operations-assistance journey.
+
+00:00:56.767 --> 00:01:04.300
+Reuse a proven boundary only after the next team has tested its own data and exception cases.
+
+00:01:04.833 --> 00:01:09.267
+The number of agents is an architectural consequence.
+
+00:01:09.267 --> 00:01:18.600
+Ask Microsoft specialized its agents by product and task, connected to Foundry and introduced fallback controls.
+
+00:01:18.600 --> 00:01:25.533
+Its Microsoft three sixty-five site tests reported sixty-one percent lower latency.
+
+00:01:25.533 --> 00:01:32.867
+Microsoft Support faced a different problem: too many topic-specific agents to maintain.
+
+00:01:32.867 --> 00:01:37.800
+It consolidated reasoning while retrieving reviewed skills.
+
+00:01:37.800 --> 00:01:49.300
+These examples point to a practical rule: compare task completion and change cost before rewarding either specialization or consolidation.
+
+00:01:49.867 --> 00:01:53.467
+Consider a proposed service-review workflow.
+
+00:01:53.467 --> 00:02:05.700
+Microsoft three sixty-five provides the collaboration surface: Teams for the discussion, a document for evidence and a decision record for the owner.
+
+00:02:05.700 --> 00:02:15.633
+Copilot Studio coordinates an approved flow and application action; Foundry engineering can extend retrieval when needed.
+
+00:02:15.633 --> 00:02:25.800
+Ignite also introduced Salesforce in Copilot in preview, using existing Salesforce permissions through authenticated access.
+
+00:02:25.800 --> 00:02:36.133
+That example demonstrates cross-platform direction; it does not establish which CRM, licenses or connections Progressive uses.
+
+00:02:36.667 --> 00:02:49.333
+At Ignite, Foundry's multi-turn evaluation, production insights and agent optimizer were generally available; human annotation and training additions were previews.
+
+00:02:49.333 --> 00:02:55.267
+Our recommendation is to invest in the evaluation set alongside the workflow.
+
+00:02:55.267 --> 00:03:01.367
+Capture examples that domain owners judge correct, incomplete and unacceptable.
+
+00:03:01.367 --> 00:03:05.533
+Include multi-step failures and permission boundaries.
+
+00:03:05.533 --> 00:03:12.267
+Candidate changes should beat the current baseline on the same tasks before deployment.
+
+00:03:12.267 --> 00:03:20.167
+That creates reusable knowledge about the work, rather than a collection of impressive demonstrations.
+
+00:03:20.733 --> 00:03:23.933
+The investment case needs a denominator.
+
+00:03:23.933 --> 00:03:33.900
+We propose cost per successfully completed request, alongside correction rate, elapsed handling time and escalation quality.
+
+00:03:33.900 --> 00:03:38.067
+Include maintenance work and the cost of exceptions.
+
+00:03:38.067 --> 00:03:44.733
+ABN AMRO's reported cost improvements came with monitoring and delivery discipline.
+
+00:03:44.733 --> 00:03:57.767
+Ignite's Agent three sixty-five Business Analytics is in Frontier preview; treat its estimates as decision support and compare them with operational measurements.
+
+00:03:57.767 --> 00:04:03.833
+No customer result in this briefing is a forecast of Progressive's savings.
+
+00:04:04.367 --> 00:04:09.000
+Fund one workflow and the capabilities needed to operate it.
+
+00:04:09.000 --> 00:04:13.833
+Name a business owner, an engineering owner and a tenant owner.
+
+00:04:13.833 --> 00:04:20.133
+Require a demonstrated identity boundary, application receipt and tested rollback.
+
+00:04:20.133 --> 00:04:25.300
+Separate generally available production capabilities from previews.
+
+00:04:25.300 --> 00:04:32.600
+At the next review, bring the baseline, completed-work evidence, incident record and full cost.
+
+00:04:32.600 --> 00:04:40.600
+Continue when the workflow is useful and repeatable; redesign or stop when those conditions are not met.
+
+00:04:40.600 --> 00:04:45.700
+That is an Agent Factory decision grounded in progress for people.
