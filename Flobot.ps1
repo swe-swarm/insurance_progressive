@@ -17,8 +17,20 @@ if ($NativeOnly) { $env:A2SWE_NATIVE_ONLY = '1' }
 
 $toolbox = Join-Path $PSScriptRoot 'scripts/toolbox.ps1'
 if ($Step -eq 'Setup') {
-    & $toolbox -Step Deps,RenderDeps -NoUprev
-    exit $LASTEXITCODE
+    & $toolbox -Step Deps -NoUprev
+    if ($LASTEXITCODE) { exit $LASTEXITCODE }
+    if (!$NativeOnly) {
+        Push-Location -LiteralPath $PSScriptRoot
+        try {
+            & npm.cmd ci --ignore-scripts
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+            & npm.cmd --prefix library/integrations/copilot ci --ignore-scripts
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+        } finally {
+            Pop-Location
+        }
+    }
+    exit 0
 }
 if ($Step -eq 'Build') {
     $options = @{ Step = 'NativeBuild'; NoUprev = $true }
