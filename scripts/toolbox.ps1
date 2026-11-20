@@ -994,6 +994,22 @@ function Invoke-MsixPack([string]$Ver) {
     Remove-IfExists $layout
     Add-Artifact 'msix' $out
 }
+function Protect-NuGetPackage([string]$PackagePath) {
+    if (!$CertificateThumbprint) { return }
+    $dotnet = Get-Tool @('dotnet.exe')
+    if (!$dotnet) { Fail 'dotnet is required to sign the NuGet package.' 4 }
+    $store = 'CurrentUser'
+    $signingCertificate = Get-Item -LiteralPath "Cert:/CurrentUser/My/$CertificateThumbprint" -ErrorAction SilentlyContinue
+    if (!$signingCertificate) {
+        $store = 'LocalMachine'
+        $signingCertificate = Get-Item -LiteralPath "Cert:/LocalMachine/My/$CertificateThumbprint" -ErrorAction SilentlyContinue
+    }
+    if (!$signingCertificate) { Fail 'NuGet signing certificate not found.' 4 }
+    $fingerprint = $signingCertificate.GetCertHashString([Security.Cryptography.HashAlgorithmName]::SHA256)
+    Invoke-Logged $dotnet @('nuget', 'sign', $PackagePath, '--certificate-fingerprint', $fingerprint,
+        '--certificate-store-location', $store, '--timestamper', $TimestampUrl, '--overwrite') -FailCode 4 | Out-Null
+}
+
 function Invoke-NuGetPackage {
     Write-Log 'STEP' '== Native NuGet client package =='
     if (-not (Get-Tool @('dotnet.exe'))) { Fail '.NET 10 SDK is required to package A2swe.Agent.Client.' 2 }
@@ -1012,7 +1028,11 @@ function Invoke-NuGetPackage {
         '-RepoRoot', $RepoRoot, '-DesktopExe', $exe.FullName, '-OutDirectory', $out, '-CompanionManifest', $companionPath,
         '-NativePayloadDirectory', $script:NativePayloadDirectory) -FailCode 4 | Out-Null
     $version = Get-RepoVersion
-    Add-Artifact 'nuget' (Join-Path $out "A2swe.Agent.Client.$version.nupkg")
+    $package = Join-Path $out "A2swe.Agent.Client.$version.nupkg"
+    Protect-NuGetPackage $package
+    $hash = (Get-Sha256 $package).ToLowerInvariant()
+    [IO.File]::WriteAllText("$package.sha256", "$hash  $([IO.Path]::GetFileName($package))`n")
+    Add-Artifact 'nuget' $package
     Add-Artifact 'nuget-manifest' (Join-Path $out "A2swe.Agent.Client.$version.release-manifest.json")
 }
 function Invoke-NugetPack([string]$Ver) {
@@ -1021,9 +1041,9 @@ function Invoke-NugetPack([string]$Ver) {
     $exe = Get-ReleaseExe
     $id = 'A2swe.Desktop'
     $dir = Join-Path $script:BundleDir 'nuget'
-    Remove-IfExists $dir
     New-Item -ItemType Directory -Force -Path $dir | Out-Null
     $out = Join-Path $dir "$id.$Ver.nupkg"
+    if (Test-Path -LiteralPath $out) { Remove-Item -LiteralPath $out }
     $esc = { param($s) [Security.SecurityElement]::Escape([string]$s) }
     $nuspec = @"
 <?xml version="1.0" encoding="utf-8"?>
@@ -1081,9 +1101,7 @@ function Invoke-NugetPack([string]$Ver) {
 "@
     } finally { $zip.Dispose() }
     if ($CertificateThumbprint) {
-        $dotnet = Get-Tool @('dotnet.exe')
-        if (-not $dotnet) { Fail 'dotnet is required to sign the NuGet package.' 4 }
-        Invoke-Logged $dotnet @('nuget', 'sign', $out, '--certificate-fingerprint', $CertificateThumbprint, '--timestamper', $TimestampUrl, '--overwrite') -FailCode 4 | Out-Null
+        Protect-NuGetPackage $out
     } else {
         Write-Log 'WARN' 'NuGet package left unsigned (no -CertificateThumbprint).'
     }
