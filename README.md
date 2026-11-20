@@ -29,7 +29,9 @@ git lfs pull
 The launcher opens a2swe with this checkout as its workspace. Use
 `-Profile flobot-analyst`, `flobot-flashcard`, `flobot-swe`, or `flobot-claims`
 to choose an agent. Analyst is the default. The selected role stays active for
-that app process and applies to chat and project authoring. Use the full setup
+that app process and applies to chat and project authoring. Each profile keeps
+its own chat history. SDK clients can connect using the selected profile's
+`.a2swe/protocol/<profile>.json` descriptor. Use the full setup
 for Remotion and narrative variants. `-NativeOnly` selects the Rust and .NET
 runtime for standard project production.
 

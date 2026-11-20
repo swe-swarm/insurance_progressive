@@ -391,10 +391,17 @@ impl BridgeManager {
         }
         if self.native_only() {
             if let Some(result) = self.native.request(&root, method, params.clone()) {
-                let mut value=result?;
-                if matches!(method,"context"|"context.refresh") {
-                    let service=self.media.lock().map_err(|_|"Native media state unavailable")?.clone().ok_or("Native framework library is initializing")?;
-                    value["library"]=service.dispatch("library",&json!({})).ok_or("Native library method unavailable")??;
+                let mut value = result?;
+                if matches!(method, "context" | "context.refresh") {
+                    let service = self
+                        .media
+                        .lock()
+                        .map_err(|_| "Native media state unavailable")?
+                        .clone()
+                        .ok_or("Native framework library is initializing")?;
+                    value["library"] = service
+                        .dispatch("library", &json!({}))
+                        .ok_or("Native library method unavailable")??;
                 }
                 return Ok(value);
             }
@@ -1018,11 +1025,25 @@ pub fn run() {
 }
 
 #[tauri::command]
-fn flobot_profile() -> String {
-    std::env::var("FLOBOT_PROFILE").unwrap_or_else(|_| "flobot-analyst".into())
+fn flobot_profile() -> Result<String, String> {
+    let profile = std::env::var("FLOBOT_PROFILE").unwrap_or_else(|_| "flobot-analyst".into());
+    if !matches!(
+        profile.as_str(),
+        "flobot-analyst" | "flobot-flashcard" | "flobot-swe" | "flobot-claims"
+    ) {
+        return Err("Unknown Flobot profile".into());
+    }
+    Ok(profile)
 }
 
 fn connection_file() -> Result<PathBuf, String> {
+    if let Some(root) = std::env::var_os("A2SWE_WORKSPACE")
+        .and_then(|value| workspace::verified_workspace(&PathBuf::from(value)))
+    {
+        return Ok(root
+            .join(".a2swe/protocol")
+            .join(format!("{}.json", flobot_profile()?)));
+    }
     std::env::var_os("LOCALAPPDATA")
         .map(|p| PathBuf::from(p).join("a2swe/protocol/connection.json"))
         .ok_or_else(|| "Windows local application data directory unavailable".to_owned())

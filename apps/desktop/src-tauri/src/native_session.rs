@@ -1079,7 +1079,12 @@ impl NativeSession {
             permissions: "ask".into(),
             ..State::default()
         };
-        if let Ok(path) = safe(root, ".a2swe/desktop/native-session.json", true) {
+        let profile = super::flobot_profile()?;
+        if let Ok(path) = safe(
+            root,
+            &format!(".a2swe/desktop/native-session-{profile}.json"),
+            true,
+        ) {
             if let Ok(v) = read(&path) {
                 s.saved = v["sessionId"].as_str().map(str::to_owned);
                 s.project = v["activeProjectId"].as_str().map(str::to_owned);
@@ -1096,7 +1101,7 @@ impl NativeSession {
         let dir = safe(root, ".a2swe/desktop", false)?;
         fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
         atomic(
-            &dir.join("native-session.json"),
+            &dir.join(format!("native-session-{}.json", super::flobot_profile()?)),
             &json!({"sessionId":s.session.as_ref().or(s.saved.as_ref()),"activeProjectId":s.project,"projectSessions":s.sessions,"transcript":s.transcript,"generations":s.generations,"updatedAt":now()}),
         )
     }
@@ -1324,17 +1329,18 @@ impl NativeSession {
     }
     async fn send(&self, root: &Path, p: &Value) -> Result<Value, String> {
         let prompt = text(p, "prompt")?.to_owned();
-        let role = std::env::var("FLOBOT_PROFILE").unwrap_or_else(|_| "flobot-analyst".into());
-        if !matches!(role.as_str(), "flobot-analyst" | "flobot-flashcard" | "flobot-swe" | "flobot-claims") {
-            return Err("Unknown Flobot profile".into());
-        }
+        let role = super::flobot_profile()?;
         let context = [
             "agent/account-context.md".to_owned(),
             format!("agent/profiles/{role}.md"),
             "agent/workflows/claims.md".to_owned(),
-        ].iter().map(|file| std::fs::read_to_string(root.join(file)).map_err(|error| error.to_string()))
-          .collect::<Result<Vec<_>, _>>()?.join("\n\n");
-        let account_prompt = format!("Selected Flobot profile: {role}\n\n{context}\n\nOperator request:\n{prompt}");
+        ]
+        .iter()
+        .map(|file| std::fs::read_to_string(root.join(file)).map_err(|error| error.to_string()))
+        .collect::<Result<Vec<_>, _>>()?
+        .join("\n\n");
+        let account_prompt =
+            format!("Selected Flobot profile: {role}\n\n{context}\n\nOperator request:\n{prompt}");
         if prompt.len() > 128 * 1024 {
             return Err("Native prompt exceeds128KiB".into());
         }
