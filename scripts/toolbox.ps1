@@ -57,7 +57,7 @@ Steps (run in this order when -Step All, the default):
   Launch   Starts the installed app.
   Workspace Registers this verified source workspace for installed Start-menu launches.
            Also runs automatically after a successful Install. No downloads or app restart.
-  Verify   Process alive, main window "a2swe native console" visible and
+  Verify   Process alive, main window "Progressive Insurance | Flobot" visible and
            responding, installed exe ProductVersion and registry/Appx version
            equal the repo version, artifacts SHA256 written to the log.
 
@@ -125,8 +125,8 @@ if ($Help) { Get-Help $PSCommandPath -Detailed; return }
 
 # ---------------------------------------------------------------- constants
 function Initialize-RepositoryPaths {
-    $script:ProductName   = 'a2swe'
-    $script:WindowTitle   = 'a2swe native console'
+    $script:ProductName   = 'Progressive Flobot'
+    $script:WindowTitle   = 'Progressive Insurance | Flobot'
     $script:DesktopDir    = Join-Path $RepoRoot 'apps\desktop'
     $script:TauriDir      = Join-Path $script:DesktopDir 'src-tauri'
     $script:TargetDir     = Join-Path $script:TauriDir 'target'
@@ -827,7 +827,7 @@ function Get-VersionSources {
         @{ File = 'library\integrations\copilot\package-lock.json'; Pattern = '("": \{\s*\r?\n\s*"name": "[^"]+",\s*\r?\n\s*"version": ")' + $v + '"'; Count = 1 },
         @{ File = 'apps\desktop\src-tauri\Cargo.toml'; Pattern = '(name = "a2swe-desktop"\r?\nversion = ")' + $v + '"'; Count = 1 },
         @{ File = 'apps\desktop\src-tauri\Cargo.lock'; Pattern = '(name = "a2swe-desktop"\r?\nversion = ")' + $v + '"'; Count = 1 },
-        @{ File = 'apps\desktop\src-tauri\tauri.conf.json'; Pattern = '("productName": "a2swe",\s*\r?\n\s*"version": ")' + $v + '"'; Count = 1 },
+        @{ File = 'apps\desktop\src-tauri\tauri.conf.json'; Pattern = '("productName": "[^"]+",\s*\r?\n\s*"version": ")' + $v + '"'; Count = 1 },
         @{ File = 'apps\native\A2swe.Agent.Client\A2swe.Agent.Client.csproj'; Pattern = '(<Version>)' + $v + '</Version>'; Count = 1 },
         @{ File = 'apps\native\A2swe.Production\A2swe.Production.csproj'; Pattern = '(<Version>)' + $v + '</Version>'; Count = 1 },
         @{ File = 'library\plugins\a2swe\plugin.json'; Pattern = '^(\{\s*\r?\n\s*"name": "[^"]+",\s*\r?\n\s*"version": ")' + $v + '"'; Count = 1 },
@@ -961,8 +961,8 @@ function Invoke-MsixPack([string]$Ver) {
          IgnorableNamespaces="uap rescap">
   <Identity Name="$($script:MsixName)" Publisher="$pubXml" Version="$Ver.$MsixRevision" ProcessorArchitecture="x64" />
   <Properties>
-    <DisplayName>a2swe</DisplayName>
-    <PublisherDisplayName>a2swe</PublisherDisplayName>
+    <DisplayName>Progressive Flobot</DisplayName>
+    <PublisherDisplayName>Progressive Insurance</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
   <Dependencies>
@@ -973,7 +973,7 @@ function Invoke-MsixPack([string]$Ver) {
   </Resources>
   <Applications>
     <Application Id="a2swe" Executable="$($exe.Name)" EntryPoint="Windows.FullTrustApplication">
-      <uap:VisualElements DisplayName="a2swe" Description="Native a2swe agent console" BackgroundColor="transparent"
+      <uap:VisualElements DisplayName="Progressive Flobot" Description="Progressive Insurance Flobot workspace" BackgroundColor="#0077B3"
                           Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" />
     </Application>
   </Applications>
@@ -1051,10 +1051,10 @@ function Invoke-NugetPack([string]$Ver) {
   <metadata>
     <id>$id</id>
     <version>$Ver</version>
-    <title>a2swe</title>
+    <title>Progressive Insurance Flobot</title>
     <authors>a2swe</authors>
-    <description>$(& $esc 'Native a2swe agent console for Windows x64 (tools/ holds the release executable; the same binary ships in the NSIS, MSI and MSIX packages).')</description>
-    <projectUrl>https://github.com/DarbotLM/a2swe</projectUrl>
+    <description>$(& $esc 'Progressive Insurance Flobot for Windows x64 (tools/ holds the release executable; the same binary ships in the NSIS, MSI and MSIX packages).')</description>
+    <projectUrl>https://github.com/swe-swarm/insurance_progressive</projectUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <tags>a2swe tauri desktop agent windows</tags>
   </metadata>
@@ -1082,8 +1082,8 @@ function Invoke-NugetPack([string]$Ver) {
         & $write $coreProps @"
 <?xml version="1.0" encoding="utf-8"?>
 <coreProperties xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.openxmlformats.org/package/2006/metadata/core-properties">
-  <dc:creator>a2swe</dc:creator>
-  <dc:description>Native a2swe agent console</dc:description>
+  <dc:creator>Progressive Insurance Flobot</dc:creator>
+  <dc:description>Progressive Insurance project workspace</dc:description>
   <dc:identifier>$id</dc:identifier>
   <version>$Ver</version>
   <keywords>a2swe tauri desktop agent windows</keywords>

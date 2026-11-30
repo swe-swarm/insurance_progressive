@@ -1,7 +1,7 @@
 [package]
 name = "a2swe-desktop"
 version = "0.5.1"
-description = "Native a2swe agent console"
+description = "Progressive Insurance Flobot desktop workspace"
 authors = ["a2swe"]
 edition = "2021"
 

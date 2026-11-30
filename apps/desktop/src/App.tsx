@@ -1,6 +1,6 @@
 import {Fragment, useCallback, useEffect, useState} from 'react';
 import {VideoContextCards} from './VideoContextCards';
-import {ArrowUpRight, BookOpen, Bot, CircleAlert, Film, FolderOpen, FolderPlus, Library, MessageSquare, Search, Send, Settings2, ShieldCheck, Sparkles, Square, Waves, Wrench, X} from 'lucide-react';
+import {ArrowUpRight, BookOpen, Bot, CircleAlert, Film, FolderOpen, FolderPlus, Library, MessageSquare, Search, Send, Settings2, ShieldCheck, Square, Waves, Wrench, X} from 'lucide-react';
 import {invoke} from '@tauri-apps/api/core';
 import {listen} from '@tauri-apps/api/event';
 import {getCurrentWindow} from '@tauri-apps/api/window';
@@ -40,9 +40,9 @@ function Conversation({agent, compact = false, disabled = false}: {agent: Agent;
   const [sending, setSending] = useState(false);
   return <>
     <div className={compact ? 'widget-messages' : 'chat-messages'} role="log" aria-live="polite">
-      {!agent.messages.length && <p className="empty-state">Choose a project and start a session. Your agent can research, edit, generate, and review using a2swe tools.</p>}
+      {!agent.messages.length && <p className="empty-state">Choose a Progressive Insurance project and start a session. Flobot can research, edit, generate, and review your project materials.</p>}
       {agent.messages.map(message => <div key={message.id} className={`chat-message ${message.role}`}>
-        <div><div className="message-meta">{message.role === 'agent' ? 'a2swe agent' : 'You'}{message.streaming ? ' · writing' : ''}</div><p>{message.text}</p></div>
+        <div><div className="message-meta">{message.role === 'agent' ? 'Flobot' : 'You'}{message.streaming ? ' · writing' : ''}</div><p>{message.text}</p></div>
       </div>)}
       {compact && <Requests agent={agent} />}
     </div>
@@ -51,7 +51,7 @@ function Conversation({agent, compact = false, disabled = false}: {agent: Agent;
       setSending(true);
       void agent.send(prompt.trim()).then(() => setPrompt('')).catch(agent.reportError).finally(() => setSending(false));
     }}>
-      <textarea aria-label="Agent prompt" rows={compact ? 2 : 3} value={prompt} onChange={event => setPrompt(event.target.value)} placeholder="Ask a2swe to research, generate, or refine..." />
+      <textarea aria-label="Agent prompt" rows={compact ? 2 : 3} value={prompt} onChange={event => setPrompt(event.target.value)} placeholder="Ask Flobot to research, generate, or refine..." />
       <button className="send-button" type="submit" aria-label="Send prompt" disabled={!isNative || sending || disabled || !prompt.trim()}><Send size={17}/></button>
     </form>
   </>;
@@ -69,7 +69,7 @@ function Widget() {
       event.preventDefault();
       void getCurrentWindow().startDragging().catch(agent.reportError);
     }}>
-      <div className="brand-mark small"><Sparkles size={14}/></div><div className="widget-title"><strong>Flobot</strong><span>{agent.state}{agent.activeProjectId ? ` · ${agent.activeProjectId}` : ''}</span>
+      <div className="brand-mark small"><ShieldCheck size={14}/></div><div className="widget-title"><strong>Progressive Flobot</strong><span>{agent.state}{agent.activeProjectId ? ` · ${agent.activeProjectId}` : ''}</span>
         {agent.activities[0] && <span>{agent.activities[0].name} · {agent.activities[0].status}</span>}</div>
       <button className="icon-button" title="Stop agent" onClick={() => void bridgeRequest('agent.abort', {projectId: agent.activeProjectId}).catch(agent.reportError)}><Square size={13}/></button>
       <button className="icon-button" title="Open console" onClick={() => void focusMain().catch(agent.reportError)}><ArrowUpRight size={15}/></button>
@@ -125,7 +125,7 @@ function Console() {
     if (errors.length) agent.reportError([...new Set(errors)].join('\n'));
   }
   useEffect(() => {
-    if (!isNative) { agent.reportError('Native bridge unavailable. Launch the Tauri app to operate a2swe.'); return; }
+    if (!isNative) { agent.reportError('Native bridge unavailable. Launch Progressive Flobot with Flobot.ps1.'); return; }
     void invoke<string>('flobot_profile').then(setFlobotProfile).catch(agent.reportError);
     void readSettings().then(setSettings).then(refresh).catch(agent.reportError);
   }, [agent.reportError]);
@@ -163,17 +163,17 @@ function Console() {
   const recovering = earlierFailure && agent.state === 'running' && selectedProject === agent.activeProjectId;
   const items = searchResults ?? library.filter(item => !search || `${item.title ?? item.name} ${item.description ?? ''} ${item.tags?.join(' ') ?? ''}`.toLowerCase().includes(search.toLowerCase()));
   return <div className={`app-shell ${activeTab === 'studio' ? 'studio-mode' : ''}`}>
-    <header className="topbar"><div className="brand-lockup"><div className="brand-mark"><Sparkles size={17}/></div><div><strong>Flobot</strong><span>Progressive Insurance · {flobotProfile}</span></div></div>
+    <header className="topbar"><div className="brand-lockup"><div className="brand-mark"><ShieldCheck size={17}/></div><div><strong>Progressive Insurance</strong><span>Flobot · {flobotProfile.replace(/^flobot-/, '').replace(/^./, letter => letter.toUpperCase())} workspace</span></div></div>
       <div className="topbar-center"><span className={`status-dot ${status?.connected ? '' : 'danger'}`}/>{status?.connected ? `${status.authenticated ? 'Copilot connected' : 'Sign in to Copilot'} · ${agent.state}` : 'Disconnected'}</div>
       <div className="topbar-actions"><button className="secondary-button" disabled={!isNative} onClick={() => void showWidget().catch(agent.reportError)}><Bot size={15}/> Floating agent</button>
         <button className="icon-button" title="Workspace settings" onClick={() => setSettingsOpen(true)}><Settings2 size={17}/></button></div>
     </header>
     <div className="workspace-layout"><aside className="sidebar"><div className="sidebar-section-title">Workspace</div>
-      <button className="workspace-card" onClick={() => setSettingsOpen(true)}><FolderOpen size={17}/><span className="workspace-copy">{settings?.workspace ?? 'Select checkout'}</span></button>
+      <button className="workspace-card" title={settings?.workspace} onClick={() => setSettingsOpen(true)}><FolderOpen size={17}/><span className="workspace-copy"><strong>Progressive Insurance</strong><span>{settings?.workspace ?? 'Select checkout'}</span></span></button>
       <div className="sidebar-section-title projects-heading">Projects · {projects.length}</div>
       <div className="project-list">{projects.map((project, index) => <Fragment key={project.id}>
         {project.group && project.group !== projects[index - 1]?.group ? <div className="sidebar-section-title">{project.group.split('/').at(-1)}</div> : null}
-        <button className={`project-item ${selectedProject === project.id ? 'selected' : ''}`} title={project.path} onClick={() => setSelectedProject(project.id)}><span className="project-avatar">{project.name[0]}</span><span>{project.name}</span></button>
+        <button className={`project-item ${selectedProject === project.id ? 'selected' : ''}`} title={`${project.name}\n${project.path}`} onClick={() => setSelectedProject(project.id)}><span className="project-avatar">{project.name[0]}</span><span className="project-name">{project.name}</span></button>
       </Fragment>)}</div>
       <button className="primary-button new-project-button" disabled={!isNative} onClick={() => setNewProjectOpen(true)}><FolderPlus size={15}/> New project</button>
       <button className="secondary-button" disabled={!isNative || busy} onClick={() => void action(refresh)}>Refresh context</button>
@@ -187,7 +187,7 @@ function Console() {
         </select>
         <button className="secondary-button" disabled={!isNative} onClick={() => setNewProjectOpen(true)}><FolderPlus size={15}/> New project</button>
       </div>
-      <section className="context-strip"><div><span className="eyebrow">Selected project</span><h1>{selected?.name ?? 'a2swe workspace'}</h1><p>{selectedProject === agent.activeProjectId && agent.sessionId ? `Session ${agent.sessionId}` : 'No session attached to this project'}</p>
+      <section className="context-strip"><div><span className="eyebrow">Selected project</span><h1>{selected?.name ?? 'Progressive Insurance workspace'}</h1><p>{selectedProject === agent.activeProjectId && agent.sessionId ? `Session ${agent.sessionId}` : 'No session attached to this project'}</p>
         {selectedProject !== agent.activeProjectId && <p role="status">Start / resume to apply this project before sending. The agent is currently scoped to {agent.activeProjectId ?? 'the workspace'}.</p>}</div>
         <div className="session-actions"><select aria-label="Permission mode" value={permissionMode} onChange={event => setPermissionMode(event.target.value as PermissionMode)}><option value="ask">Ask before tools</option><option value="auto">Auto approve</option><option value="deny">Deny tools</option></select>
           <button className="primary-button" disabled={!isNative || busy} onClick={() => void action(start)}>{busy ? 'Working...' : 'Start / resume'}</button>
@@ -252,7 +252,7 @@ function Console() {
           if (!args || typeof args !== 'object' || Array.isArray(args)) throw new Error('Tool arguments must be a JSON object');
           setToolOutput(await bridgeRequest('tools.call', {name: toolName, arguments: args}));
         });}}>
-          <label>a2swe tool<select aria-label="a2swe tool" value={toolName} onChange={event => setToolName(event.target.value)}><option value="">Select a tool</option>{tools.map(tool => <option key={tool.name} value={tool.name}>{tool.name}</option>)}</select></label>
+          <label>Flobot tool<select aria-label="Flobot tool" value={toolName} onChange={event => setToolName(event.target.value)}><option value="">Select a tool</option>{tools.map(tool => <option key={tool.name} value={tool.name}>{tool.name}</option>)}</select></label>
           <p>{tools.find(tool => tool.name === toolName)?.description}</p><details><summary>Argument schema</summary><pre>{JSON.stringify(tools.find(tool => tool.name === toolName)?.inputSchema, null, 2)}</pre></details>
           <label>Arguments (JSON)<textarea aria-label="Tool arguments" rows={6} value={toolArguments} onChange={event => setToolArguments(event.target.value)}/></label>
           <p>Run tool executes the selected local operation as your OS user. Review write and render arguments before running.</p>
@@ -269,7 +269,7 @@ function Console() {
       }}/>}
     {settingsOpen && <div className="settings-backdrop"><form className="settings-dialog" onSubmit={event => {event.preventDefault();if (!settings) return;void action(async () => {
       const saved = await saveSettings(settings);await invoke('restart_bridge', {settings: saved});await refresh();await agent.refresh();setSettingsOpen(false);
-    });}}><h2>Local workspace</h2><label>Checkout path<input aria-label="Workspace path" value={settings?.workspace ?? ''} onChange={event => setSettings({...settings, workspace: event.target.value})}/></label>
+    });}}><h2>Progressive Insurance workspace</h2><label>Checkout path<input aria-label="Workspace path" value={settings?.workspace ?? ''} onChange={event => setSettings({...settings, workspace: event.target.value})}/></label>
       <label>Node 26 executable (optional)<input aria-label="Node executable" value={settings?.nodePath ?? ''} onChange={event => setSettings({workspace: settings?.workspace ?? '', nodePath: event.target.value})}/></label>
       <p>Copilot uses your installed authentication. Media uses the selected checkout's shared Python environment and models.</p>
       <button className="primary-button" disabled={!isNative || busy}>Save and reconnect</button><button type="button" className="secondary-button" onClick={() => setSettingsOpen(false)}>Cancel</button>

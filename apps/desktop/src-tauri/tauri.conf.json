@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "a2swe",
+  "productName": "Progressive Flobot",
   "version": "0.5.1",
   "identifier": "com.a2swe.desktop",
   "build": {
@@ -15,7 +15,8 @@
       {
         "label": "main",
         "create": false,
-        "title": "a2swe native console",
+        "title": "Progressive Insurance | Flobot",
+        "theme": "Light",
         "url": "index.html?window=main",
         "width": 1320,
         "height": 860,
@@ -28,7 +29,8 @@
       {
         "label": "widget",
         "create": false,
-        "title": "a2swe agent",
+        "title": "Progressive Insurance | Flobot assistant",
+        "theme": "Light",
         "url": "index.html?window=widget",
         "width": 380,
         "height": 300,

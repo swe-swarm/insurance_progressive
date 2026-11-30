@@ -96,7 +96,7 @@ export function NewProject({library, profiles, selected, onClose, onLaunched, re
       setError('This runtime cannot run the requested adversarial bakeoff.'); return;
     }
     const sources = [...new Set(sourceText.split(/\r?\n/).map(value => value.trim()).filter(Boolean))];
-    if (!brief.trim()) { setError('Tell a2swe what you want to create.'); return; }
+    if (!brief.trim()) { setError('Tell Flobot what you want to create for Progressive Insurance.'); return; }
     if ((id && !/^[a-z0-9][a-z0-9-]{0,79}$/.test(id)) || !outputs.length || (voiceEdited && !voiceProfile)) {
       setError('Check the optional project ID, voice and output choices in Pro mode.'); return;
     }
@@ -157,7 +157,7 @@ export function NewProject({library, profiles, selected, onClose, onLaunched, re
       reportError(cause);
     } finally { setStarting(false); }
   }
-  return <div className="settings-backdrop"><form className={`new-project-dialog ${proMode ? '' : 'quick-project-dialog'}`} aria-label="New a2swe project" onSubmit={event => {event.preventDefault();void generate();}}>
+  return <div className="settings-backdrop"><form className={`new-project-dialog ${proMode ? '' : 'quick-project-dialog'}`} aria-label="New Progressive Insurance project" onSubmit={event => {event.preventDefault();void generate();}}>
     <header><div><span className="eyebrow">Prompt to production</span><h2><FolderPlus size={21}/> New project</h2></div><button type="button" className="icon-button" aria-label="Close new project" disabled={starting} onClick={onClose}><X size={18}/></button></header>
     <label className="quick-project-prompt">What would you like to create?<textarea autoFocus aria-label="Project brief" rows={5} maxLength={12000} value={brief} onChange={event => setBrief(event.target.value)} placeholder="Explain our product for engineering leaders... or paste a company, product or documentation URL." required/></label>
     <label>Target audience<select aria-label="Target audience for scripts and presentations" value={audience} onChange={event => {setAudience(event.target.value);setAudienceEdited(true);}}>
@@ -167,8 +167,8 @@ export function NewProject({library, profiles, selected, onClose, onLaunched, re
       {!['Executive decision-makers', 'Technical leaders', 'Tenant owners', 'Technical leaders and tenant owners', 'General audience'].includes(audience) && <option value={audience}>{audience}</option>}
     </select><small>Applies to video scripts, content and presentations. EBC means executive briefing context; specify technical audiences explicitly. You can adapt the same research later in the project Library.</small></label>
     <label className="narrative-generation-toggle"><span><input type="checkbox" aria-label="Include character story and hybrid" checked={narrativeEnabled} disabled={starting || capabilities?.narrativeVariants === false} onChange={event=>setNarrativeEnabled(event.target.checked)}/> Include character story + hybrid</span>
-      <small>{narrativeEnabled?'Generate Classic A2SWE, Character Story, and Hybrid for review. Three treatments use the same evidence; all requested formats are produced for each.':'Generate the existing Classic A2SWE package. Character and Hybrid work will not be scheduled.'}</small></label>
-    <p className="quick-project-summary"><strong>Your domain agent + {outputs.length === formats.length ? 'all presentation materials' : 'your selected materials'}.</strong> {formats.filter(format => outputs.includes(format.id)).map(format => format.name).join(', ')}. a2swe researches, builds, refines and verifies{mode === 'auto' ? ' automatically' : ' with tool approvals'}.</p>
+      <small>{narrativeEnabled?'Generate Classic, Character Story, and Hybrid for review. Three treatments use the same evidence; all requested formats are produced for each.':'Generate the Classic presentation package. Character and Hybrid work will not be scheduled.'}</small></label>
+    <p className="quick-project-summary"><strong>Your Progressive Insurance agent + {outputs.length === formats.length ? 'all presentation materials' : 'your selected materials'}.</strong> {formats.filter(format => outputs.includes(format.id)).map(format => format.name).join(', ')}. Flobot researches, builds, refines and verifies{mode === 'auto' ? ' automatically' : ' with tool approvals'}.</p>
     <div className="pro-mode-toggle">
       <fieldset className="generation-mode" aria-label="Generation mode">
         <legend>Generation mode</legend>

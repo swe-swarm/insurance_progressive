@@ -6,7 +6,7 @@ export const isNative = '__TAURI_INTERNALS__' in window;
 
 export async function bridgeRequest<T>(method: string, params: Record<string, unknown> = {}): Promise<T> {
   if (!isNative) {
-    throw new Error('Native bridge unavailable. Run the Tauri desktop app to connect to a2swe.');
+    throw new Error('Native bridge unavailable. Run Flobot.ps1 to open the Progressive Insurance desktop app.');
   }
   return invoke<T>('bridge_request', { method, params });
 }

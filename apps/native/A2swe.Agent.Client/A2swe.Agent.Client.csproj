@@ -7,6 +7,9 @@
     <Nullable>enable</Nullable>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <Description>Local streaming client for the a2swe desktop agent and its project tools.</Description>
+    <Title>Progressive Insurance Flobot Client</Title>
+    <AssemblyTitle>Progressive Insurance Flobot Client</AssemblyTitle>
+    <Product>Progressive Insurance Flobot</Product>
+    <Description>Local streaming client for the Progressive Insurance Flobot desktop agent and project tools.</Description>
   </PropertyGroup>
 </Project>

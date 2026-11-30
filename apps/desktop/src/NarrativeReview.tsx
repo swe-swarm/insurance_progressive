@@ -267,7 +267,7 @@ export function NarrativeReview({ projectId }: { projectId: string }) {
         <div>
           <h2>Three narrative treatments</h2>
           <p>
-            Classic A2SWE, Character Story and Hybrid share the same project
+            Classic, Character Story and Hybrid share the same project
             evidence. Each treatment has its own outputs, issues and approval.
           </p>
         </div>
