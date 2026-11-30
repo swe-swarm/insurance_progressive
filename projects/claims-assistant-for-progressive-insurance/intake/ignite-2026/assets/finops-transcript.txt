@@ -1,0 +1,14 @@
+Agent three sixty five logo.
+Make AI work for your entire organization with Microsoft Agent 365
+I.T. has full control over your spend
+User opens Microsoft 365 Admin Center product and sets the monthly spending limit for this policy.
+They select the models Cowork can use, clicking on Sonnet and Terra.
+New limits have been applied. Your team's limit is 30,000 credits per month.
+Employees get access with clear limits and no AI spend overruns
+The Copilot product is opened and a credit usage for Cowork is shown
+A user types in a Cowork prompt window and Cowork analyzes data but hits the user's monthly credit limit.
+The user clicks on request more.
+Business understands the value
+Agent 365 Business Analytics product is shown and user clicks on Cowork use cases. Various costs and AI value is shown, including that the Product launch strategy has a ROI of 200%.
+Turn AI investment into business outcomes with Microsoft Agent 365.
+Microsoft logo

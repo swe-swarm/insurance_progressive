@@ -1,0 +1,363 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "progressive-claims-ignite-2026",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "importedAt": "2026-11-30T21:19:08.967Z",
+  "source": {
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work",
+    "publisher": "Microsoft",
+    "author": "Jared Spataro",
+    "publishedAt": "2026-11-17",
+    "articleBodySha256": "ae67fa4911364767e580568de634a09d703d173e92fca699a547a09a917ac63c"
+  },
+  "permission": {
+    "basis": "User confirmed permission to reuse the article's images and videos; imported with Microsoft attribution.",
+    "scope": "This requested adaptation. Permission is not an editorial approval or an assertion of public-domain status.",
+    "editorialApproval": "review"
+  },
+  "editorialStatus": "review",
+  "sectionCoverage": [
+    {
+      "id": "foundation",
+      "sourceAnchor": "the-new-foundation-of-work",
+      "featureIds": [
+        "home",
+        "work-iq",
+        "auto-models",
+        "today",
+        "office",
+        "autopilot",
+        "workspaces",
+        "code-runtime",
+        "windows",
+        "customer-examples"
+      ]
+    },
+    {
+      "id": "business",
+      "sourceAnchor": "redesigning-how-the-business-works",
+      "featureIds": [
+        "plugins",
+        "sales",
+        "customer-service",
+        "salesforce",
+        "finance",
+        "legal"
+      ]
+    },
+    {
+      "id": "governance",
+      "sourceAnchor": "scale-with-confidence",
+      "featureIds": [
+        "agent-365",
+        "identity-security",
+        "finops",
+        "cost-management",
+        "economics"
+      ]
+    },
+    {
+      "id": "get-started",
+      "sourceAnchor": "get-started",
+      "featureIds": [
+        "pilot"
+      ]
+    }
+  ],
+  "selectionPolicy": "Import each distinct in-article image and highest-quality video once; inventory responsive image sizes and all video renditions rather than duplicating equivalent encodings. Preserve original captions, transcripts and audio. No navigation or related-post assets.",
+  "responsiveImageUrls": [
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-scaled.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-300x169.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-1024x576.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-768x432.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-1536x864.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-2048x1152.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-809x455.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-1024x576.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-300x169.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-768x432.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-1536x864.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-2048x1152.webp",
+    "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-809x455.webp"
+  ],
+  "files": [
+    {
+      "id": "article-hero",
+      "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27-scaled.png",
+      "path": "intake/ignite-2026/assets/article-hero.png",
+      "mediaType": "image/png",
+      "byteSize": 1159277,
+      "sha256": "e1c85335319ec7e1604578d925158fdb319c3321a7dfd7aeb8103aadf9966a05",
+      "attribution": "Microsoft",
+      "use": "Publisher reference only; not Progressive branding."
+    },
+    {
+      "id": "customer-impact",
+      "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/image-15-2048x1152.webp",
+      "path": "intake/ignite-2026/assets/customer-impact.webp",
+      "mediaType": "image/webp",
+      "byteSize": 139892,
+      "sha256": "a182679d526aa56113982db16869c0c6a9491acdca84ee08bc409e5de06ed272",
+      "attribution": "Microsoft",
+      "use": "Reference gallery only; excluded from claims outcome and ROI scenes."
+    },
+    {
+      "id": "author-portrait",
+      "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2022/06/JSpataro-Square-updated-300x300.jpg",
+      "path": "intake/ignite-2026/assets/jared-spataro.jpg",
+      "mediaType": "image/jpeg",
+      "byteSize": 35331,
+      "sha256": "e117fb3536efd27c910e3342f68d29e94c882c119e60a129bf9bea4626230a3a",
+      "attribution": "Microsoft",
+      "use": "Author attribution only; not a claims character."
+    },
+    {
+      "id": "copilot-logo",
+      "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/wp-content/mu-plugins/ms-core/dist/svg/copilot-logo.svg",
+      "path": "intake/ignite-2026/assets/copilot-logo.svg",
+      "mediaType": "image/svg+xml",
+      "byteSize": 3077,
+      "sha256": "e2f20f4c414f7849c77584a33079e2b2fad2befedfc1a3a6dacfcd151b377a44",
+      "attribution": "Microsoft",
+      "use": "Publisher attribution; not a Progressive logo."
+    },
+    {
+      "id": "workspaces",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x1080-6439k",
+      "path": "intake/ignite-2026/assets/workspaces.mp4",
+      "mediaType": "video/mp4",
+      "byteSize": 52538937,
+      "sha256": "1a2ae22a11d8b5c095567e9a1dbe475ae1dfac2093b63d34b9112d033764509a",
+      "attribution": "Microsoft",
+      "use": "Authentic Microsoft product demonstration; not Progressive systems or data."
+    },
+    {
+      "id": "workspaces-poster",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1307383-workspaces_tbmnl_en-us?wid=1280",
+      "path": "intake/ignite-2026/assets/workspaces-poster.jpg",
+      "mediaType": "image/jpeg",
+      "byteSize": 51182,
+      "sha256": "97532f9adad1806d5d4ec4ac4fda8ede5f0c810f92e82d37894cabc1d41508a9",
+      "attribution": "Microsoft",
+      "use": "Publisher demonstration poster."
+    },
+    {
+      "id": "workspaces-captions",
+      "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/wp-json/bloginabox/v1/get-captions?url=https%3A%2F%2Fwww.microsoft.com%2Fcontent%2Fdam%2Fmicrosoft%2Fbade%2Fvideos%2Fproducts-and-services%2Fen-us%2Fmicrosoft-365%2F1307383-workspaces%2F1307383-workspaces_cc_en-us.ttml",
+      "path": "intake/ignite-2026/assets/workspaces-captions.ttml",
+      "mediaType": "application/ttml+xml",
+      "byteSize": 495,
+      "sha256": "641861d7b04d5a751841ec8739ed82b28deb2a8fecd4211eed5a73d4da3d5448",
+      "attribution": "Microsoft",
+      "use": "Original publisher captions; retain original timing."
+    },
+    {
+      "id": "workspaces-transcript",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces_transcript_en-us",
+      "path": "intake/ignite-2026/assets/workspaces-transcript.txt",
+      "mediaType": "text/plain",
+      "byteSize": 1034,
+      "sha256": "3729c56677595bfaee71eb31626ddb230a6c884aa7e7ac4601707cb66673a926",
+      "attribution": "Microsoft",
+      "use": "Original publisher accessibility resource."
+    },
+    {
+      "id": "workspaces-audio",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces_audio_en-us",
+      "path": "intake/ignite-2026/assets/workspaces-audio.mp3",
+      "mediaType": "audio/mpeg",
+      "byteSize": 3255323,
+      "sha256": "b588c0a1fc7e729896d70247351a18ac1b22939522e976f49f3548dab12d364b",
+      "attribution": "Microsoft",
+      "use": "Original publisher accessibility resource."
+    },
+    {
+      "id": "finops",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x1080-6439k",
+      "path": "intake/ignite-2026/assets/finops.mp4",
+      "mediaType": "video/mp4",
+      "byteSize": 35427145,
+      "sha256": "fda15e16e4b1abf2e38675dc318185707cc04376e89d21d940a4db5131357e1f",
+      "attribution": "Microsoft",
+      "use": "Authentic Microsoft product demonstration; not Progressive systems or data."
+    },
+    {
+      "id": "finops-poster",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1307383-finopsv2_tbmnl_en-us?wid=1280",
+      "path": "intake/ignite-2026/assets/finops-poster.jpg",
+      "mediaType": "image/jpeg",
+      "byteSize": 73722,
+      "sha256": "1bfb059041f2aac3d2a86be648fc8f46a157aee3671c345e137f4db7e6186707",
+      "attribution": "Microsoft",
+      "use": "Publisher demonstration poster."
+    },
+    {
+      "id": "finops-captions",
+      "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/wp-json/bloginabox/v1/get-captions?url=https%3A%2F%2Fwww.microsoft.com%2Fcontent%2Fdam%2Fmicrosoft%2Fbade%2Fvideos%2Fproducts-and-services%2Fen-us%2Fmicrosoft-365%2F1307383-finopsv2%2F1307383-finopsv2_cc_en-us.ttml",
+      "path": "intake/ignite-2026/assets/finops-captions.ttml",
+      "mediaType": "application/ttml+xml",
+      "byteSize": 491,
+      "sha256": "b570a4a0e9088391dd8a79b1b6c8e3005de5e98e030463beb0cfbfb73a760e45",
+      "attribution": "Microsoft",
+      "use": "Original publisher captions; retain original timing."
+    },
+    {
+      "id": "finops-transcript",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2_transcript_en-us",
+      "path": "intake/ignite-2026/assets/finops-transcript.txt",
+      "mediaType": "text/plain",
+      "byteSize": 946,
+      "sha256": "16b31c9e4b2fbe00813dea432207e2cbe1f97d008672b9e68c7680208a16b00f",
+      "attribution": "Microsoft",
+      "use": "Original publisher accessibility resource."
+    },
+    {
+      "id": "finops-audio",
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2_audio_en-us",
+      "path": "intake/ignite-2026/assets/finops-audio.mp3",
+      "mediaType": "audio/mpeg",
+      "byteSize": 2262125,
+      "sha256": "d1a725e3428347d3e7455fb20acc0af0ca18315396e3ef45bb56085e65adb152",
+      "attribution": "Microsoft",
+      "use": "Original publisher accessibility resource."
+    }
+  ],
+  "portableImages": [
+    {
+      "id": "article-hero",
+      "path": "intake/ignite-2026/assets/article-hero-portable.jpg",
+      "mediaType": "image/jpeg",
+      "sha256": "4513832b44ea642f344f209323d6295fb1fb44b93ee55c7dddce8f2cf4072c8a",
+      "byteSize": 31946,
+      "derivedFrom": "e1c85335319ec7e1604578d925158fdb319c3321a7dfd7aeb8103aadf9966a05"
+    },
+    {
+      "id": "customer-impact",
+      "path": "intake/ignite-2026/assets/customer-impact-portable.jpg",
+      "mediaType": "image/jpeg",
+      "sha256": "f737864690961a2c545256415258c67750eec3419a2dd72844fb7197a747c234",
+      "byteSize": 59517,
+      "derivedFrom": "a182679d526aa56113982db16869c0c6a9491acdca84ee08bc409e5de06ed272"
+    }
+  ],
+  "videos": [
+    {
+      "id": "workspaces",
+      "title": "Microsoft Workspaces demonstration",
+      "fileId": "workspaces",
+      "posterId": "workspaces-poster",
+      "captionsId": "workspaces-captions",
+      "supplementaryIds": [
+        "workspaces-transcript",
+        "workspaces-audio"
+      ],
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x1080-6439k",
+      "durationSeconds": 80.1,
+      "excerpt": {
+        "path": "intake/ignite-2026/assets/workspaces-excerpt.mp4",
+        "sha256": "dc4a8f02f23b1a077541dd767761eaaf28bf5107176a13edf8182d800f11df4b",
+        "byteSize": 599637,
+        "mediaType": "video/mp4",
+        "startSeconds": 6,
+        "endSeconds": 18,
+        "muted": true,
+        "sourceSha256": "1a2ae22a11d8b5c095567e9a1dbe475ae1dfac2093b63d34b9112d033764509a",
+        "poster": {
+          "path": "intake/ignite-2026/assets/workspaces-excerpt-poster.jpg",
+          "sha256": "66b9414fcd31aa5b6312766c431f702a7e90fd23a6372ed2556e7bd9bef8d729",
+          "byteSize": 32632,
+          "mediaType": "image/jpeg",
+          "sourceSeconds": 12
+        }
+      },
+      "captionReview": {
+        "status": "review",
+        "maxCueSeconds": 109.566,
+        "note": "Publisher caption timing exceeds this video or is unrecognized. Original bytes are retained for provenance; do not attach these captions without correction. The full visual transcript is available below."
+      },
+      "transcript": "Copilot logo.\nCopilot goes multiplayer\nIntroducing Workspaces\nWork with people and agents\nA cursor appears, with the name Priya next to it and opens the Workspaces product screen.\nSuggested workspaces are shown.\nShe clicks on new workspace.\nThen names it Monthly Business Review.\nAnd invites people and agents to the workspace, and adds important files. Click on Q3 Finance Report.\nCreate and edit together\nVarious people collaborate inside the new workspace, \nStart drafting.\nWith the full power of Office\nA PowerPoint is edited by multiple people at the same time, adding and editing slides together. Q4 Tracker is updated, along with Product Roadmap Progress. \nDelegate tasks to agents.\nPriya's agent, EVo tracks and comments on action items for her.\nEvo scans presentations and documents and finds comments for Priya's review.\nStay connected in Teams.\nEvo shares the PowerPoint in the Leadership Team channel and Marcus' Autopilot Kit schedules a meeting for tomorrow at 10 AM.\nWork is better multiplayer.\nMicrosoft Copilot logo",
+      "renditions": [
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x1080-6439k",
+          "type": "video/mp4",
+          "quality": "HQ"
+        },
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x720-3266k",
+          "type": "video/mp4",
+          "quality": "HD"
+        },
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x540-2160k",
+          "type": "video/mp4",
+          "quality": "SD"
+        },
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x360-958k",
+          "type": "video/mp4",
+          "quality": "LO"
+        }
+      ]
+    },
+    {
+      "id": "finops",
+      "title": "Microsoft Agent 365 FinOps demonstration",
+      "fileId": "finops",
+      "posterId": "finops-poster",
+      "captionsId": "finops-captions",
+      "supplementaryIds": [
+        "finops-transcript",
+        "finops-audio"
+      ],
+      "sourceUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x1080-6439k",
+      "durationSeconds": 63.267,
+      "excerpt": {
+        "path": "intake/ignite-2026/assets/finops-excerpt.mp4",
+        "sha256": "57fb4b0809c7314045b48319f887bb247b8b0505b097bd30b57e1caa6620785d",
+        "byteSize": 581817,
+        "mediaType": "video/mp4",
+        "startSeconds": 6,
+        "endSeconds": 18,
+        "muted": true,
+        "sourceSha256": "fda15e16e4b1abf2e38675dc318185707cc04376e89d21d940a4db5131357e1f",
+        "poster": {
+          "path": "intake/ignite-2026/assets/finops-excerpt-poster.jpg",
+          "sha256": "7017b7030eabb7c12b11055ec13c6ef75a082603cf475c5b2dfa15e7a1d58da7",
+          "byteSize": 37763,
+          "mediaType": "image/jpeg",
+          "sourceSeconds": 12
+        }
+      },
+      "captionReview": {
+        "status": "source-timing-in-range",
+        "maxCueSeconds": 1.8,
+        "note": "Original publisher captions are retained, not retimed or attached to the muted excerpt. Use the visual transcript for the product actions."
+      },
+      "transcript": "Agent three sixty five logo.\nMake AI work for your entire organization with Microsoft Agent 365\nI.T. has full control over your spend\nUser opens Microsoft 365 Admin Center product and sets the monthly spending limit for this policy.\nThey select the models Cowork can use, clicking on Sonnet and Terra.\nNew limits have been applied. Your team's limit is 30,000 credits per month.\nEmployees get access with clear limits and no AI spend overruns\nThe Copilot product is opened and a credit usage for Cowork is shown\nA user types in a Cowork prompt window and Cowork analyzes data but hits the user's monthly credit limit.\nThe user clicks on request more.\nBusiness understands the value\nAgent 365 Business Analytics product is shown and user clicks on Cowork use cases. Various costs and AI value is shown, including that the Product launch strategy has a ROI of 200%.\nTurn AI investment into business outcomes with Microsoft Agent 365.\nMicrosoft logo",
+      "renditions": [
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x1080-6439k",
+          "type": "video/mp4",
+          "quality": "HQ"
+        },
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x720-3266k",
+          "type": "video/mp4",
+          "quality": "HD"
+        },
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x540-2160k",
+          "type": "video/mp4",
+          "quality": "SD"
+        },
+        {
+          "src": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x360-958k",
+          "type": "video/mp4",
+          "quality": "LO"
+        }
+      ]
+    }
+  ],
+  "videoPolicy": "Bind demonstrations to their matching section and evidence. Preserve source chronology, label Microsoft footage, exclude customer metrics and author portraits from claims scenes, and require editorial review before release."
+}

@@ -1,10 +1,40 @@
-import {readFile, readdir, writeFile} from 'node:fs/promises';
+import {readFile, readdir, writeFile, realpath} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const template = await readFile(path.join(root, 'apps', 'canvas', 'workspace.html'), 'utf8');
+const claimsPack = JSON.parse(await readFile(path.join(root, 'library', 'assets', 'knowledge', 'progressive-claims-ignite.json'), 'utf8'));
+async function claimsPlaybook(projectRoot) {
+  const intake = path.join(projectRoot, 'intake', 'ignite-2026');
+  const manifest = JSON.parse(await readFile(path.join(intake, 'manifest.json'), 'utf8'));
+  if (manifest.packId !== claimsPack.id || manifest.projectId !== claimsPack.projectId) throw new Error('Claims playbook source scope mismatch.');
+  const base = await realpath(projectRoot);
+  let embeddedBytes = 0;
+  async function embed(file) {
+    if (!['image/jpeg', 'video/mp4'].includes(file.mediaType)) throw new Error('Unsupported portable playbook media.');
+    const full = await realpath(path.resolve(base, file.path));
+    const relative = path.relative(base, full);
+    if (!relative || relative.startsWith('..') || path.isAbsolute(relative)) throw new Error('Playbook asset outside its project.');
+    const bytes = await readFile(full);
+    embeddedBytes += bytes.length;
+    if (embeddedBytes > 4 * 1024 * 1024 || bytes.length !== file.byteSize ||
+      createHash('sha256').update(bytes).digest('hex') !== file.sha256) throw new Error('Playbook asset receipt or size mismatch.');
+    return `data:${file.mediaType};base64,${bytes.toString('base64')}`;
+  }
+  const media = [];
+  for (const video of manifest.videos) {
+    media.push({...video, previewDataUrl: await embed(video.excerpt),
+      posterDataUrl: await embed(video.excerpt.poster)});
+  }
+  const images = [];
+  for (const file of manifest.portableImages) {
+    images.push({...file, dataUrl: await embed(file), use: manifest.files.find(source => source.id === file.id).use});
+  }
+  return {...claimsPack, manifest, media, images,
+    videoDraft: JSON.parse(await readFile(path.join(intake, 'video-draft.json'), 'utf8'))};
+}
 const projects = [];
 for (const directory of await readdir(path.join(root, 'projects'), {withFileTypes: true})) {
   if (!directory.isDirectory() || directory.isSymbolicLink()) continue;
@@ -19,13 +49,15 @@ for (const directory of await readdir(path.join(root, 'projects'), {withFileType
   catch (error) { if (error.code !== 'ENOENT') throw error; }
   const name = [request.name, domain.canonicalName, content.title, directory.name]
     .find(value => typeof value === 'string' && value.trim()).trim();
-  projects.push({
+  const snapshot = {
     id: directory.name,
     name,
     content,
     sources: domain.sources ?? [],
     source: {path: `projects/${directory.name}/canonical/content-ir.json`, sha256: createHash('sha256').update(raw).digest('hex')},
-  });
+  };
+  if (directory.name === claimsPack.projectId) snapshot.playbook = await claimsPlaybook(path.dirname(canonical));
+  projects.push(snapshot);
 }
 projects.sort((a, b) => a.name.localeCompare(b.name));
 if (!projects.length) throw new Error('No canonical project snapshots found.');

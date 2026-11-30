@@ -1,0 +1,297 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "progressive-claims-ignite-2026",
+  "projectId": "claims-assistant-for-progressive-insurance",
+  "title": "A claims handler's day with Copilot",
+  "subtitle": "Ignite capabilities translated into proposed, human-led Progressive Insurance workflows",
+  "sourceUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+  "sourceTitle": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work",
+  "publisher": "Microsoft",
+  "author": "Jared Spataro",
+  "publishedAt": "2026-11-17",
+  "status": "Editorial draft - proposed workflows, not a Progressive deployment announcement",
+  "disclosure": "Illustrative workflows for human claims handlers. Microsoft footage shows Microsoft's own product examples, not Progressive systems or claim records. No coverage, liability, fraud, settlement, payment or legal decision is delegated to this workspace. Availability is reported as stated in the November 17, 2026 article; licensing, tenant configuration and current rollout must be verified.",
+  "mediaPermission": {
+    "basis": "User confirmed permission to reuse the article's images and videos; imported with Microsoft attribution.",
+    "scope": "This requested adaptation. Permission is not an editorial approval or an assertion of public-domain status.",
+    "editorialApproval": "review"
+  },
+  "sections": [
+    {
+      "id": "foundation",
+      "title": "Start the shift with a clear picture",
+      "sourceAnchor": "the-new-foundation-of-work",
+      "features": [
+        {
+          "id": "home",
+          "title": "Home, Chat and Cowork",
+          "task": "Review the morning queue and prepare the next claimant contact",
+          "scenario": "A claims handler asks Chat to summarize a synthetic claim's open questions, then hands a bounded preparation task to Cowork: organize a call brief and missing-document checklist. The handler decides which case needs attention first and checks the draft before contacting anyone.",
+          "prompt": "Using only the approved synthetic claim packet, prepare my next-call brief. Separate documented facts, missing evidence and suggested questions. Do not send messages or change a claim.",
+          "inputs": ["Approved claim summary and activity log", "Authorized mail and meeting context"],
+          "humanReview": "The assigned claims handler confirms priority, accuracy and the next customer contact.",
+          "availability": "Home brings Chat and Cowork together in the article; verify tenant access and rollout.",
+          "visual": "Show an original shift checklist beside a source-linked call brief. Do not invent a Progressive product screen."
+        },
+        {
+          "id": "work-iq",
+          "title": "Work IQ: find the relevant context",
+          "task": "Reconstruct a handoff without rereading every thread",
+          "scenario": "With authorized Microsoft 365 context, a handler could connect a recent repair-shop discussion, an internal handoff and a document version. The proposed output is a sourced timeline with unresolved gaps, not a model's guess about coverage or liability.",
+          "prompt": "Build a sourced handoff timeline from the records I am allowed to access. Link each event to its document or message and flag contradictions instead of resolving them by inference.",
+          "inputs": ["Permission-trimmed Microsoft 365 records", "Approved claim-system connector, if available"],
+          "humanReview": "The handler checks identities, chronology, permissions and document versions.",
+          "availability": "Work IQ grounding is described by Microsoft; access to a claims system requires a separately approved integration.",
+          "visual": "Use a timeline with source receipts and an explicit missing-evidence state."
+        },
+        {
+          "id": "auto-models",
+          "title": "Auto: effort appropriate to the task",
+          "task": "Distinguish a quick note from a careful packet comparison",
+          "scenario": "A handler could use a short draft for a routine internal note and request a more careful comparison of two synthetic repair packets. Model selection remains governed by organizational policy; deeper reasoning is not proof that the answer is correct.",
+          "prompt": "Compare these two approved packet versions. List each changed line with a source reference and leave any unsupported conclusion unresolved.",
+          "inputs": ["Two approved versions of the same synthetic packet", "Tenant-approved model policy"],
+          "humanReview": "The handler validates the comparison and never treats model effort as a claims decision.",
+          "availability": "The article describes dynamic model and effort selection subject to organizational policies.",
+          "visual": "Show version differences and evidence, not an unmeasured accuracy or savings claim."
+        },
+        {
+          "id": "today",
+          "title": "Today: a proposed morning command center",
+          "task": "Review follow-ups, changed appointments and unsent drafts",
+          "scenario": "If enabled for an approved pilot, Today could surface a changed inspection appointment, an unfinished customer update and a supervisor follow-up. The handler reviews the proposed schedule and sends only the messages they approve.",
+          "prompt": "Draft my shift checklist from authorized tasks. Distinguish overdue work from suggestions and identify the source of every appointment change.",
+          "inputs": ["Authorized calendar, tasks and draft messages"],
+          "humanReview": "The handler confirms deadlines, appointments and every outbound message.",
+          "availability": "Private preview in the source article; do not present this as generally available or enabled at Progressive.",
+          "visual": "Use an original proposed checklist labeled private-preview concept."
+        },
+        {
+          "id": "office",
+          "title": "Office in Copilot",
+          "task": "Prepare a readable handoff, comparison sheet and team briefing",
+          "scenario": "A handler could draft a Word handoff, compare synthetic estimate versions in Excel and prepare a PowerPoint exception summary from the same authorized packet. Reusing the evidence reduces inconsistent drafts, but no spreadsheet formula authorizes a payment.",
+          "prompt": "Create a draft handoff and estimate comparison from this synthetic packet. Preserve document versions, label assumptions and include links to supporting records.",
+          "inputs": ["Authorized documents and estimate versions", "Microsoft 365 retention and sensitivity policies"],
+          "humanReview": "The handler checks narrative, formulas, sensitive information and the intended recipients.",
+          "availability": "Office in Copilot is described as generally available; licensing and tenant controls still apply.",
+          "visual": "Show original document outlines and versioned comparison rows rather than a fabricated claim-system integration."
+        },
+        {
+          "id": "autopilot",
+          "title": "Autopilot: bounded follow-through",
+          "task": "Prepare a missing-document reminder for review",
+          "scenario": "In an approved pilot, a scoped agent could prepare a reminder and track whether a requested document arrives. Its identity, manager, allowed actions and activity log must be clear. A qualified person retains decisions about coverage, liability, settlement and payment.",
+          "prompt": "Prepare, but do not send, a reminder for the missing synthetic inspection document. Stop if the recipient, permission or document version is uncertain.",
+          "inputs": ["Explicit agent identity and manager", "Least-privilege access", "Approved task boundary and audit log"],
+          "humanReview": "The handler approves communications and any consequential action; denied access produces no state change.",
+          "availability": "Frontier rollout in the article; verify access before planning a pilot.",
+          "visual": "Show request, draft, human review and a receipt; do not depict autonomous settlement."
+        },
+        {
+          "id": "workspaces",
+          "title": "Workspaces: a shared handoff",
+          "task": "Bring a handler, supervisor and specialist onto the same packet version",
+          "scenario": "A proposed workspace keeps a synthetic claim summary, repair packet versions and open questions together. The handler asks for a draft handoff, a supervisor comments on missing information, and the handler reviews the update before it leaves the team.",
+          "prompt": "Draft a handoff from the documents in this approved workspace. Identify the accountable handler, current packet version, open questions and next human review.",
+          "inputs": ["Approved workspace membership", "Versioned synthetic documents", "Teams sharing policy"],
+          "humanReview": "The assigned handler controls membership, checks the handoff and approves sharing.",
+          "availability": "Workspaces is available in Frontier according to the article; tenant access is unverified.",
+          "visual": "Use the authentic Microsoft Workspaces excerpt as a product reference, then an original claims handoff diagram.",
+          "mediaIds": ["workspaces"],
+          "videoNarration": "A shared workspace could keep the handler, supervisor and specialist focused on the same packet version. Microsoft's example shows general collaboration, not a Progressive claim. For a claims pilot, keep membership controlled, link the current documents and ask the accountable handler to approve the handoff."
+        },
+        {
+          "id": "code-runtime",
+          "title": "Code and Managed Runtime",
+          "task": "Prototype a missing-information widget without granting production write access",
+          "scenario": "A handler could describe a checklist widget that highlights missing fields in synthetic records. An engineering and security team would review the generated app, its connections and its hosting policy before any production use.",
+          "prompt": "Prototype a read-only missing-information widget using synthetic data. Show the data contract, access requirements and error states. Do not connect to a production claim system.",
+          "inputs": ["Synthetic data contract", "Approved runtime and connection policy", "Engineering review"],
+          "humanReview": "Engineering, security and the claims owner approve code and integrations; the handler validates usefulness.",
+          "availability": "Code was described as generally available in the coming weeks; Managed Runtime as generally available on the article date.",
+          "visual": "Show an original read-only widget with a synthetic-data label and an unavailable-connector state."
+        },
+        {
+          "id": "windows",
+          "title": "Windows Hybrid Intelligence",
+          "task": "Prepare an allowed local document for review",
+          "scenario": "Where supported and authorized, local context and actions could help a handler organize a downloaded synthetic inspection packet. Local processing does not remove retention, device-management, privacy or access requirements.",
+          "prompt": "Summarize this explicitly selected synthetic local document. State which file was used and do not search other folders or upload customer records.",
+          "inputs": ["Explicitly selected local file", "Managed device and approved local capabilities"],
+          "humanReview": "The handler confirms file scope and policy; IT verifies device and model support.",
+          "availability": "The article describes Windows capabilities without establishing compatibility with this device or tenant.",
+          "visual": "Show a selected-file boundary and a clear local-versus-cloud processing disclosure."
+        },
+        {
+          "id": "customer-examples",
+          "title": "Learn from examples without borrowing their results",
+          "task": "Frame a measurable claims pilot",
+          "scenario": "Microsoft's customer examples can inspire questions about document review and collaboration. They are not evidence of Progressive adoption, claim outcomes or cost savings. A claims pilot needs its own baseline and measured results.",
+          "prompt": "Turn the source's customer examples into pilot questions, not Progressive performance claims. List what would need to be measured locally.",
+          "inputs": ["Published examples used only as external context", "Agreed local measurement plan"],
+          "humanReview": "The pilot sponsor checks that no other customer's metrics are presented as Progressive outcomes.",
+          "availability": "External customer examples, not claims-specific capabilities or Progressive evidence.",
+          "visual": "Keep the original Microsoft infographic in the attributed reference gallery, excluded from claims-performance scenes.",
+          "mediaIds": ["customer-impact"],
+          "excludeMediaFromVideo": true
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Move the claim forward without losing control",
+      "sourceAnchor": "redesigning-how-the-business-works",
+      "features": [
+        {
+          "id": "plugins",
+          "title": "Plugins, skills and a governed registry",
+          "task": "Find an approved tool instead of assuming a connector exists",
+          "scenario": "A handler could choose an approved read-only lookup or document-preparation skill. A registry helps administrators govern what is discoverable, but a catalog entry does not prove access to Progressive claim data or permission to write it.",
+          "prompt": "List only approved tools available in this environment for the requested task. If no claim connector is configured, stop and describe the missing integration.",
+          "inputs": ["Tenant-approved plugin catalog", "Documented scopes and connector ownership"],
+          "humanReview": "IT approves tools and scopes; the handler authorizes the specific permitted action.",
+          "availability": "Plugin and registry announcements in the article require verification of actual tenant configuration.",
+          "visual": "Show tool scope, read/write distinction, consent and a no-connector fallback."
+        },
+        {
+          "id": "sales",
+          "title": "Dynamics 365 Sales: a coordination pattern, not a claim engine",
+          "task": "Prepare a partner follow-up only where the relevant system is approved",
+          "scenario": "Sales follow-up and account-planning patterns could inform an internal partner-coordination workflow. Claims teams should not reinterpret a lead, account or opportunity skill as coverage adjudication or assume Progressive uses Dynamics 365 Sales.",
+          "prompt": "Draft a partner follow-up from the authorized records provided. Do not infer a deployed CRM, create opportunities or change any claim.",
+          "inputs": ["An approved CRM only if actually deployed", "Authorized partner contact records"],
+          "humanReview": "The responsible handler checks relevance, recipients and the limits of the selected tool.",
+          "availability": "The article describes sales skills; a claims adaptation is a proposed design, not an out-of-box insurance capability.",
+          "visual": "Use an original coordination checklist, not a CRM screenshot labeled as Progressive."
+        },
+        {
+          "id": "customer-service",
+          "title": "Dynamics 365 Customer Service",
+          "task": "Prepare a triage summary and escalation packet",
+          "scenario": "Case-history research and response drafting could help a handler summarize the reported issue, prior contacts and unresolved questions. Connecting those skills to a claims workflow requires approved systems and a review gate before any case update or closure.",
+          "prompt": "Prepare a sourced escalation summary from this synthetic contact history. Separate customer statements from verified facts. Do not update or close the case.",
+          "inputs": ["Approved service-system integration, if deployed", "Authorized case history and knowledge sources"],
+          "humanReview": "The handler reviews the response and escalation; qualified people own claims and closure decisions.",
+          "availability": "Customer-service skills are described in the article; insurance workflows and Progressive deployment are not established.",
+          "visual": "Show source-backed triage, a draft response and a human review checkpoint."
+        },
+        {
+          "id": "salesforce",
+          "title": "Salesforce plugin: verify the system first",
+          "task": "Reuse an approved account-context pattern only when relevant",
+          "scenario": "If an approved Salesforce connection exists, a team could use authorized account context when coordinating a business relationship. The article's pipeline widgets are sales examples, not native claims handling, and do not establish Progressive's technology stack.",
+          "prompt": "Confirm whether an approved Salesforce tool is available. If not, explain the prerequisite without inventing account data or a claims integration.",
+          "inputs": ["Verified deployment and approved Salesforce connection, if any"],
+          "humanReview": "The system owner approves access and the handler confirms a legitimate claims-related need.",
+          "availability": "Salesforce sales skills and widgets are described; applicability to this environment is unverified.",
+          "visual": "Show an integration prerequisite card. Never relabel a sales pipeline as a claims queue."
+        },
+        {
+          "id": "finance",
+          "title": "Finance and Operations skills",
+          "task": "Reconcile a synthetic payment-support packet",
+          "scenario": "A handler and finance colleague could compare an approved estimate, an authorized invoice and a payment-support record to identify mismatches. Reconciliation assistance does not approve coverage, establish a payable amount or release funds.",
+          "prompt": "Compare these synthetic records and list mismatched amounts, identifiers and document versions. Do not approve, book or transmit a payment.",
+          "inputs": ["Approved finance integration, if deployed", "Authorized invoice and estimate versions", "Segregation-of-duties policy"],
+          "humanReview": "Claims and finance reviewers resolve discrepancies and authorize payments through existing controls.",
+          "availability": "Finance and ERP-oriented skills are described; claims-payment integration must be separately designed and approved.",
+          "visual": "Use an original exception table with source versions and an explicit not-authorized state."
+        },
+        {
+          "id": "legal",
+          "title": "Legal skills",
+          "task": "Prepare counsel's review packet",
+          "scenario": "A handler could organize the relevant correspondence and draft questions for counsel. Legal professionals must verify obligations, jurisdiction, deadlines, privilege and advice; the assistant must not calculate a real statutory deadline or decide a legal issue.",
+          "prompt": "Organize this synthetic legal-review packet. Identify missing jurisdiction and date information, cite the supplied documents and leave legal conclusions to counsel.",
+          "inputs": ["Approved legal tools and access policy", "Counsel-approved source documents", "Privilege and retention controls"],
+          "humanReview": "Qualified counsel validates legal content and the handler follows established escalation procedures.",
+          "availability": "Legal skills are described in the article; professional review and local approvals remain prerequisites.",
+          "visual": "Show an original counsel handoff with unresolved questions, not an automated legal determination."
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "Make the pilot accountable and measurable",
+      "sourceAnchor": "scale-with-confidence",
+      "features": [
+        {
+          "id": "agent-365",
+          "title": "Agent 365: know which agent did what",
+          "task": "Trace a prepared handoff to its owner and tools",
+          "scenario": "A supervisor needs an inventory of approved agents, their accountable owners, connections and activity. Agent 365's cross-platform visibility could support that oversight only for configured, connected platforms.",
+          "prompt": "Prepare an agent-ownership review from the authorized inventory. Identify each owner, allowed tool scope, last activity and any missing audit coverage.",
+          "inputs": ["Connected agent inventory", "Named owners and audit retention policy"],
+          "humanReview": "IT and the claims supervisor resolve unknown ownership or missing audit visibility before expansion.",
+          "availability": "The article describes expanded platform and tenant visibility; actual coverage depends on connected systems.",
+          "visual": "Use an original owner/tool/activity table with unknown values left visibly unknown."
+        },
+        {
+          "id": "identity-security",
+          "title": "Entra identity and device/security controls",
+          "task": "Prevent an assistant from exceeding the handler's authority",
+          "scenario": "A proposed claims assistant needs its own governed identity, least-privilege tools and managed-device protections. If access is denied or a tool is unavailable, the workflow stops without pretending that an update succeeded.",
+          "prompt": "Describe the approved identity, permissions and device prerequisites for this read-only task. Report denied access plainly and make no claim-system changes.",
+          "inputs": ["Entra Agent ID and tool policies where configured", "Intune and Defender controls where deployed", "Audit and exception process"],
+          "humanReview": "Security and system owners approve access; the handler escalates exceptions rather than bypassing controls.",
+          "availability": "The article names multiple security and management integrations; it does not verify their deployment here.",
+          "visual": "Show allowed, denied and unavailable states with real receipts rather than simulated success."
+        },
+        {
+          "id": "finops",
+          "title": "FinOps and business analytics",
+          "task": "Measure completed work, rework and cost together",
+          "scenario": "A claims supervisor could compare completed pilot handoffs, missing-information rework, review time and total cost per completed task. Microsoft's analytics demonstration uses its own example data; its displayed ROI is not a Progressive result or forecast.",
+          "prompt": "Design a pilot scorecard for completed, human-reviewed handoffs. Include rework, exception recovery, review time, full cost and an explicit unknown baseline.",
+          "inputs": ["Agreed pilot task definitions", "Measured completions and reviewer effort", "Actual consumption and operating costs"],
+          "humanReview": "The supervisor and finance owner agree on definitions and validate measured results before making an ROI statement.",
+          "availability": "Frontier Public rollout is described for FinOps/business analytics; verify current tenant eligibility.",
+          "visual": "Use the authentic Microsoft FinOps excerpt only as a product reference; no copied dashboard value becomes a claims KPI.",
+          "mediaIds": ["finops"],
+          "videoNarration": "A claims pilot should measure completed, human-reviewed work alongside rework, review time and full cost. Microsoft's dashboard uses its own example values. Start with an agreed local baseline, leave unknowns visible and have claims and finance owners review the results before discussing return on investment."
+        },
+        {
+          "id": "cost-management",
+          "title": "Cost Management",
+          "task": "Keep an approved pilot within its consumption policy",
+          "scenario": "An administrator could set an approved pilot budget, model policy and alerts. When a limit is reached, the handler sees a clear pause and escalation path rather than an unrestricted retry loop or an undocumented model change.",
+          "prompt": "Explain the approved consumption policy for this pilot. If a limit is reached, stop and route a budget request to the owner; do not bypass the limit.",
+          "inputs": ["Approved budget and model policy", "Usage monitoring and named budget owner"],
+          "humanReview": "The budget owner approves changes and IT verifies enforcement; handlers never override limits through prompts.",
+          "availability": "Cost-management controls are described in the article; enforcement must be verified in the actual environment.",
+          "visual": "Show an original limit-reached state and an auditable budget request, not the source demo's numeric limit as a recommendation."
+        },
+        {
+          "id": "economics",
+          "title": "Subscription and consumption economics",
+          "task": "Evaluate a pilot with its full costs",
+          "scenario": "A sponsor should evaluate licensing, consumption, integration, review effort, support and exception recovery together. The article's comparative-cost figures and other customers' outcomes must not be presented as Progressive savings.",
+          "prompt": "Build a blank pilot cost model with explicit assumptions and missing inputs. Separate subscription, consumption, integration, review and support costs. Do not invent savings.",
+          "inputs": ["Actual commercial terms", "Measured task volumes and review effort", "Integration and support estimates clearly labeled as estimates"],
+          "humanReview": "Finance and the pilot sponsor validate assumptions and results before any investment or savings claim.",
+          "availability": "The article discusses commercial models and external research, not a Progressive cost or benefit estimate.",
+          "visual": "Use a blank source-linked cost model; never import external percentages as local outcomes."
+        }
+      ]
+    },
+    {
+      "id": "get-started",
+      "title": "Start small, with a human owner",
+      "sourceAnchor": "get-started",
+      "features": [
+        {
+          "id": "pilot",
+          "title": "One bounded, synthetic-data pilot",
+          "task": "Review a handoff-assistance pilot before expanding",
+          "scenario": "Begin with a synthetic missing-document checklist and handoff draft. Name the accountable claims handler, document source permissions, define success and failure states, and require review before connecting production records or enabling writes. Expand only after measured evidence and the appropriate approvals.",
+          "prompt": "Prepare a reviewable pilot brief for synthetic handoff assistance. Include scope, owner, source permissions, human gates, denied-tool behavior, baseline measures and explicit stop conditions.",
+          "inputs": ["Synthetic claim packet", "Claims, security, legal and finance stakeholders as appropriate", "Documented evaluation and approval criteria"],
+          "humanReview": "The named owners approve any real deployment, data access, tool scope or budget change.",
+          "availability": "Proposed Progressive claims workflow; no production deployment or private-preview access is asserted.",
+          "visual": "End on owner, next review, evidence needed and stop conditions, not a promised business outcome."
+        }
+      ]
+    }
+  ]
+}

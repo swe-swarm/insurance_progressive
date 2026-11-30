@@ -57,6 +57,7 @@ export interface DemoCallout {
 }
 export interface DemoClip {
   clipId: string;
+  sectionId?: string;
   assetId: string;
   sourcePath: string;
   sourceSha256: string;
@@ -419,6 +420,14 @@ export async function verifyDemoClips(
     lastFrames.set(clip.sourceSha256, clip.outFrame);
     if (!clip.evidenceRefs.length || clip.evidenceRefs.some((id) => !evidence.has(id)))
       throw new Error('unsupported_demo_evidence');
+    if (clip.sectionId) {
+      const section = content.sections.find(section => section.sectionId === clip.sectionId);
+      const sectionEvidence = content.claims.filter(claim => section?.claimIds.includes(claim.claimId))
+        .flatMap(claim => claim.evidenceIds);
+      if (!section || !clip.evidenceRefs.some(id => sectionEvidence.includes(id)) ||
+        clip.callouts.some(callout => callout.claimRefs.some(id => !section.claimIds.includes(id))))
+        throw new Error(`demo_section_evidence_mismatch: ${clip.clipId}`);
+    }
     if (
       clip.callouts.some(
         (callout) =>
@@ -532,6 +541,40 @@ function allocateFrames(beats: NarrativeBeat[], fps: number, target: number, dem
   if (last >= 0) durations[last] += delta;
   if (durations.some((n) => n <= 0)) throw new Error('invalid_narrative_frame_allocation');
   return durations;
+}
+
+function demoSectionId(clip: DemoClip, content: ContentIR): string | null {
+  if (clip.sectionId) return clip.sectionId;
+  const claims = unique(clip.callouts.flatMap(callout => callout.claimRefs));
+  const candidates = content.sections.filter(section => claims.length
+    ? claims.every(id => section.claimIds.includes(id))
+    : content.claims.some(claim => section.claimIds.includes(claim.claimId) &&
+      claim.evidenceIds.some(id => clip.evidenceRefs.includes(id))));
+  return candidates.length === 1 ? candidates[0].sectionId : null;
+}
+
+function placeDemoBeats(beats: NarrativeBeat[], demos: Map<string, DemoClip>, warnings: Set<string>) {
+  const groups = new Map<string, NarrativeBeat[]>();
+  for (const beat of beats.filter(beat => beat.kind === 'demo')) {
+    const clip = demos.get(beat.beatId)!;
+    const group = groups.get(clip.sourceSha256) ?? [];
+    group.push(beat);
+    groups.set(clip.sourceSha256, group);
+  }
+  for (const group of groups.values()) {
+    const anchors = group.map(beat => beats.findLastIndex(item =>
+      item.kind !== 'demo' && item.sourceSectionId !== null && item.sourceSectionId === beat.sourceSectionId));
+    // Keep source event order rather than silently moving a later cut ahead of an earlier one.
+    if (anchors.some((anchor, index) => anchor < 0 || (index > 0 && anchor < anchors[index - 1]))) {
+      warnings.add(`Demo placement needs editorial review: ${group.map(beat => demos.get(beat.beatId)!.clipId).join(', ')}. Evidence is ambiguous or section order conflicts with source chronology.`);
+      continue;
+    }
+    for (const beat of group) {
+      beats.splice(beats.indexOf(beat), 1);
+      const anchor = beats.findLastIndex(item => item.sourceSectionId === beat.sourceSectionId);
+      beats.splice(anchor + 1, 0, beat);
+    }
+  }
 }
 
 export function assertNarrativeScenesAllowed(settings: GenerationSpec['narrativeVariants'], scenes: Pick<SceneIR, 'sceneId'>[]) {
@@ -682,6 +725,7 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
     }
   ];
   const demos = new Map<string, DemoClip>();
+  const placementWarnings = new Set<string>();
   for (const [index, clip] of clips.entries()) {
     const beatId = `story-demo-${index + 1}`;
     demos.set(beatId, clip);
@@ -696,7 +740,7 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
       claimRefs: unique(clip.callouts.flatMap((callout) => callout.claimRefs)),
       evidenceRefs: clip.evidenceRefs,
       characterIds: [],
-      sourceSectionId: null,
+      sourceSectionId: demoSectionId(clip, content),
       disclosure:
         clip.sourceKind === 'test-footage'
           ? 'Original test footage — not product UI; source frames and timing retained.'
@@ -755,7 +799,7 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
       claimRefs: unique(clip.callouts.flatMap((callout) => callout.claimRefs)),
       evidenceRefs: clone(clip.evidenceRefs),
       characterIds: [],
-      sourceSectionId: null,
+      sourceSectionId: demoSectionId(clip, content),
       disclosure:
         clip.sourceKind === 'test-footage'
           ? 'Original test footage — not product UI; source frames and timing retained.'
@@ -789,6 +833,12 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
         if (!turn.demoClipId) return;
         const clip = clips.find(item => item.clipId === turn.demoClipId);
         if (!clip || branchClips.has(clip.clipId)) throw new Error('unknown_or_duplicate_authored_clip: ' + turn.demoClipId);
+        const section = content.sections.find(section => section.sectionId === turn.sectionId)!;
+        const sectionEvidence = evidenceFor(section.claimIds);
+        if ((clip.sectionId && clip.sectionId !== turn.sectionId) ||
+          !clip.evidenceRefs.some(id => sectionEvidence.includes(id)) ||
+          clip.callouts.some(callout => callout.claimRefs.some(id => !section.claimIds.includes(id))))
+          throw new Error('authored_demo_section_evidence_mismatch: ' + clip.clipId);
         if (clip.inFrame < (lastFrame.get(clip.sourceSha256) ?? 0)) throw new Error('authored_demo_order_changed: ' + clip.clipId);
         lastFrame.set(clip.sourceSha256, clip.outFrame);
         branchClips.add(clip.clipId);
@@ -796,7 +846,10 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
         demos.set(id + '-' + beat.beatId, clip);
         beat.evidenceRefs = unique([...beat.evidenceRefs, ...clip.evidenceRefs]);
       });
-      if (!explicitClips) branch.splice(Math.max(0, branch.length - 1), 0, ...defaults.filter(beat => beat.kind === 'demo'));
+      if (!explicitClips) {
+        branch.splice(Math.max(0, branch.length - 1), 0, ...defaults.filter(beat => beat.kind === 'demo'));
+        placeDemoBeats(branch, demos, placementWarnings);
+      }
       return branch;
     };
     beats = authored('character', beats);
@@ -808,6 +861,9 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
       setup: storyText('setup', 0), friction: storyText('friction', 0),
       intervention: storyText('intervention', 0), outcome: storyText('outcome', beats.length - 1)
     };
+  } else {
+    placeDemoBeats(beats, demos, placementWarnings);
+    placeDemoBeats(hybridBeats, demos, placementWarnings);
   }
   const scenes: SceneIR[] = [],
     performances: PerformanceIR[] = [],
@@ -1044,7 +1100,7 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
     assets,
     speech,
     warnings: clips.length
-      ? []
+      ? [...placementWarnings]
       : ['Authentic demo footage absent; all new scenes use clearly labeled illustrated framing.']
   };
   compiled.variants.character = adaptContentForVariant(content, compiled, 'character');

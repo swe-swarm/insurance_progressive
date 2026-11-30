@@ -403,6 +403,36 @@ test(
       assert.equal(compiled.narrative!.demoTrack.length, 2);
       assert.equal(compiled.narrative!.demoTrack[0].sourceSha256, hash);
       assert.equal(compiled.narrative!.demoTrack[0].durationFrames, 33);
+      assert.match(compiled.warnings.join(' '), /Evidence is ambiguous/);
+      const placed = await compileBobNarrative({...input, demoClips: [{...clip, sectionId: 'section-1'}]});
+      for (const branch of [placed.narrative!.beats, placed.narrative!.variantBeats!.hybrid]) {
+        const demo = branch.findIndex(beat => beat.kind === 'demo');
+        assert.ok(demo > 0);
+        assert.equal(branch[demo - 1].sourceSectionId, 'section-1');
+        assert.equal(branch[demo].sourceSectionId, 'section-1');
+      }
+      assert.deepEqual(placed.warnings, []);
+      assert.deepEqual(placed.variants.classic, input.content);
+      const uniqueSection = structuredClone(input);
+      uniqueSection.content.sections = [uniqueSection.content.sections[0]];
+      uniqueSection.renderSpec.contentDigest = uniqueSection.approval.contentDigest = digest(uniqueSection.content);
+      const inferred = await compileBobNarrative(uniqueSection);
+      assert.equal(inferred.narrative!.beats.find(beat => beat.kind === 'demo')!.sourceSectionId, 'section-1');
+      assert.deepEqual(inferred.warnings, []);
+      await assert.rejects(compileBobNarrative({...input, demoClips: [{...clip, sectionId: 'unknown'}]}),
+        /demo_section_evidence_mismatch/);
+      const conflict = await compileBobNarrative({...input, demoClips: [
+        {...clip, sectionId: 'section-3', outFrame: 5},
+        {...clip, clipId: 'demo-two', sectionId: 'section-1', inFrame: 5}
+      ]});
+      assert.match(conflict.warnings.join(' '), /section order conflicts with source chronology/);
+      assert.deepEqual(conflict.narrative!.demoTrack.filter(row => row.variantId === 'character').map(row => row.inFrame), [0, 5]);
+      const turn = {id: 'review', title: 'Review evidence', kind: 'evidence' as const, sectionId: 'section-2',
+        speakerId: 'rae', text: input.content.claims[0].text, claimIds: ['claim-1'],
+        disclosure: 'Original test footage.', demoClipId: clip.clipId};
+      await assert.rejects(compileBobNarrative({...input, demoClips: [{...clip, sectionId: 'section-1'}],
+        authoredStory: {schemaVersion: '1.0.0', variants: {character: [turn], hybrid: [turn]}}}),
+      /authored_demo_section_evidence_mismatch/);
       await assert.rejects(
         compileBobNarrative({ ...input, demoClips: [{ ...clip, sourceSha256: sha256('wrong') }] }),
         /demo_asset_receipt_mismatch/

@@ -1,0 +1,628 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "review",
+  "canonicalContentUnchanged": true,
+  "disclosure": "Illustrative workflows for human claims handlers. Microsoft footage shows Microsoft's own product examples, not Progressive systems or claim records. No coverage, liability, fraud, settlement, payment or legal decision is delegated to this workspace. Availability is reported as stated in the November 17, 2026 article; licensing, tenant configuration and current rollout must be verified.",
+  "contentDigest": "9fb87fc5c0eac3d2af5ab70ff284090d5b7af1e8410017ce402fde7307fbb078",
+  "content": {
+    "schemaVersion": "1.0.0",
+    "contentId": "progressive-claims-ignite-2026",
+    "domainDigest": "ae67fa4911364767e580568de634a09d703d173e92fca699a547a09a917ac63c",
+    "title": "A claims handler's day with Copilot",
+    "audience": "Human Progressive Insurance claims handlers, supervisors and approved pilot owners",
+    "decision": "Review a bounded synthetic-data handoff-assistance pilot before approving integrations or consequential actions.",
+    "language": "en",
+    "distribution": "external",
+    "summary": "Illustrative workflows for human claims handlers. Microsoft footage shows Microsoft's own product examples, not Progressive systems or claim records. No coverage, liability, fraud, settlement, payment or legal decision is delegated to this workspace. Availability is reported as stated in the November 17, 2026 article; licensing, tenant configuration and current rollout must be verified.",
+    "claims": [
+      {
+        "claimId": "home",
+        "text": "A claims handler asks Chat to summarize a synthetic claim's open questions, then hands a bounded preparation task to Cowork: organize a call brief and missing-document checklist. The handler decides which case needs attention first and checks the draft before contacting anyone.",
+        "evidenceIds": [
+          "ignite-home"
+        ]
+      },
+      {
+        "claimId": "work-iq",
+        "text": "With authorized Microsoft 365 context, a handler could connect a recent repair-shop discussion, an internal handoff and a document version. The proposed output is a sourced timeline with unresolved gaps, not a model's guess about coverage or liability.",
+        "evidenceIds": [
+          "ignite-work-iq"
+        ]
+      },
+      {
+        "claimId": "auto-models",
+        "text": "A handler could use a short draft for a routine internal note and request a more careful comparison of two synthetic repair packets. Model selection remains governed by organizational policy; deeper reasoning is not proof that the answer is correct.",
+        "evidenceIds": [
+          "ignite-auto-models"
+        ]
+      },
+      {
+        "claimId": "today",
+        "text": "If enabled for an approved pilot, Today could surface a changed inspection appointment, an unfinished customer update and a supervisor follow-up. The handler reviews the proposed schedule and sends only the messages they approve.",
+        "evidenceIds": [
+          "ignite-today"
+        ]
+      },
+      {
+        "claimId": "office",
+        "text": "A handler could draft a Word handoff, compare synthetic estimate versions in Excel and prepare a PowerPoint exception summary from the same authorized packet. Reusing the evidence reduces inconsistent drafts, but no spreadsheet formula authorizes a payment.",
+        "evidenceIds": [
+          "ignite-office"
+        ]
+      },
+      {
+        "claimId": "autopilot",
+        "text": "In an approved pilot, a scoped agent could prepare a reminder and track whether a requested document arrives. Its identity, manager, allowed actions and activity log must be clear. A qualified person retains decisions about coverage, liability, settlement and payment.",
+        "evidenceIds": [
+          "ignite-autopilot"
+        ]
+      },
+      {
+        "claimId": "workspaces",
+        "text": "A proposed workspace keeps a synthetic claim summary, repair packet versions and open questions together. The handler asks for a draft handoff, a supervisor comments on missing information, and the handler reviews the update before it leaves the team.",
+        "evidenceIds": [
+          "ignite-workspaces"
+        ]
+      },
+      {
+        "claimId": "code-runtime",
+        "text": "A handler could describe a checklist widget that highlights missing fields in synthetic records. An engineering and security team would review the generated app, its connections and its hosting policy before any production use.",
+        "evidenceIds": [
+          "ignite-code-runtime"
+        ]
+      },
+      {
+        "claimId": "windows",
+        "text": "Where supported and authorized, local context and actions could help a handler organize a downloaded synthetic inspection packet. Local processing does not remove retention, device-management, privacy or access requirements.",
+        "evidenceIds": [
+          "ignite-windows"
+        ]
+      },
+      {
+        "claimId": "customer-examples",
+        "text": "Microsoft's customer examples can inspire questions about document review and collaboration. They are not evidence of Progressive adoption, claim outcomes or cost savings. A claims pilot needs its own baseline and measured results.",
+        "evidenceIds": [
+          "ignite-customer-examples"
+        ]
+      },
+      {
+        "claimId": "plugins",
+        "text": "A handler could choose an approved read-only lookup or document-preparation skill. A registry helps administrators govern what is discoverable, but a catalog entry does not prove access to Progressive claim data or permission to write it.",
+        "evidenceIds": [
+          "ignite-plugins"
+        ]
+      },
+      {
+        "claimId": "sales",
+        "text": "Sales follow-up and account-planning patterns could inform an internal partner-coordination workflow. Claims teams should not reinterpret a lead, account or opportunity skill as coverage adjudication or assume Progressive uses Dynamics 365 Sales.",
+        "evidenceIds": [
+          "ignite-sales"
+        ]
+      },
+      {
+        "claimId": "customer-service",
+        "text": "Case-history research and response drafting could help a handler summarize the reported issue, prior contacts and unresolved questions. Connecting those skills to a claims workflow requires approved systems and a review gate before any case update or closure.",
+        "evidenceIds": [
+          "ignite-customer-service"
+        ]
+      },
+      {
+        "claimId": "salesforce",
+        "text": "If an approved Salesforce connection exists, a team could use authorized account context when coordinating a business relationship. The article's pipeline widgets are sales examples, not native claims handling, and do not establish Progressive's technology stack.",
+        "evidenceIds": [
+          "ignite-salesforce"
+        ]
+      },
+      {
+        "claimId": "finance",
+        "text": "A handler and finance colleague could compare an approved estimate, an authorized invoice and a payment-support record to identify mismatches. Reconciliation assistance does not approve coverage, establish a payable amount or release funds.",
+        "evidenceIds": [
+          "ignite-finance"
+        ]
+      },
+      {
+        "claimId": "legal",
+        "text": "A handler could organize the relevant correspondence and draft questions for counsel. Legal professionals must verify obligations, jurisdiction, deadlines, privilege and advice; the assistant must not calculate a real statutory deadline or decide a legal issue.",
+        "evidenceIds": [
+          "ignite-legal"
+        ]
+      },
+      {
+        "claimId": "agent-365",
+        "text": "A supervisor needs an inventory of approved agents, their accountable owners, connections and activity. Agent 365's cross-platform visibility could support that oversight only for configured, connected platforms.",
+        "evidenceIds": [
+          "ignite-agent-365"
+        ]
+      },
+      {
+        "claimId": "identity-security",
+        "text": "A proposed claims assistant needs its own governed identity, least-privilege tools and managed-device protections. If access is denied or a tool is unavailable, the workflow stops without pretending that an update succeeded.",
+        "evidenceIds": [
+          "ignite-identity-security"
+        ]
+      },
+      {
+        "claimId": "finops",
+        "text": "A claims supervisor could compare completed pilot handoffs, missing-information rework, review time and total cost per completed task. Microsoft's analytics demonstration uses its own example data; its displayed ROI is not a Progressive result or forecast.",
+        "evidenceIds": [
+          "ignite-finops"
+        ]
+      },
+      {
+        "claimId": "cost-management",
+        "text": "An administrator could set an approved pilot budget, model policy and alerts. When a limit is reached, the handler sees a clear pause and escalation path rather than an unrestricted retry loop or an undocumented model change.",
+        "evidenceIds": [
+          "ignite-cost-management"
+        ]
+      },
+      {
+        "claimId": "economics",
+        "text": "A sponsor should evaluate licensing, consumption, integration, review effort, support and exception recovery together. The article's comparative-cost figures and other customers' outcomes must not be presented as Progressive savings.",
+        "evidenceIds": [
+          "ignite-economics"
+        ]
+      },
+      {
+        "claimId": "pilot",
+        "text": "Begin with a synthetic missing-document checklist and handoff draft. Name the accountable claims handler, document source permissions, define success and failure states, and require review before connecting production records or enabling writes. Expand only after measured evidence and the appropriate approvals.",
+        "evidenceIds": [
+          "ignite-pilot"
+        ]
+      }
+    ],
+    "citations": [
+      {
+        "evidenceId": "ignite-home",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-work-iq",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-auto-models",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-today",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-office",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-autopilot",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-workspaces",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-code-runtime",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-windows",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-customer-examples",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#the-new-foundation-of-work",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-plugins",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#redesigning-how-the-business-works",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-sales",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#redesigning-how-the-business-works",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-customer-service",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#redesigning-how-the-business-works",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-salesforce",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#redesigning-how-the-business-works",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-finance",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#redesigning-how-the-business-works",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-legal",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#redesigning-how-the-business-works",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-agent-365",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#scale-with-confidence",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-identity-security",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#scale-with-confidence",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-finops",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#scale-with-confidence",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-cost-management",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#scale-with-confidence",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-economics",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#scale-with-confidence",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      },
+      {
+        "evidenceId": "ignite-pilot",
+        "sourceTitle": "Microsoft: Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work - proposed claims adaptation",
+        "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/#get-started",
+        "retrievedAt": "2026-11-30T21:19:08.967Z"
+      }
+    ],
+    "assets": [],
+    "sections": [
+      {
+        "sectionId": "home",
+        "title": "Home, Chat and Cowork",
+        "body": "A claims handler asks Chat to summarize a synthetic claim's open questions, then hands a bounded preparation task to Cowork: organize a call brief and missing-document checklist. The handler decides which case needs attention first and checks the draft before contacting anyone.",
+        "claimIds": [
+          "home"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Home brings Chat and Cowork together in the article; verify tenant access and rollout. Human gate: The assigned claims handler confirms priority, accuracy and the next customer contact. Visual direction: Show an original shift checklist beside a source-linked call brief. Do not invent a Progressive product screen."
+      },
+      {
+        "sectionId": "work-iq",
+        "title": "Work IQ: find the relevant context",
+        "body": "With authorized Microsoft 365 context, a handler could connect a recent repair-shop discussion, an internal handoff and a document version. The proposed output is a sourced timeline with unresolved gaps, not a model's guess about coverage or liability.",
+        "claimIds": [
+          "work-iq"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Work IQ grounding is described by Microsoft; access to a claims system requires a separately approved integration. Human gate: The handler checks identities, chronology, permissions and document versions. Visual direction: Use a timeline with source receipts and an explicit missing-evidence state."
+      },
+      {
+        "sectionId": "auto-models",
+        "title": "Auto: effort appropriate to the task",
+        "body": "A handler could use a short draft for a routine internal note and request a more careful comparison of two synthetic repair packets. Model selection remains governed by organizational policy; deeper reasoning is not proof that the answer is correct.",
+        "claimIds": [
+          "auto-models"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. The article describes dynamic model and effort selection subject to organizational policies. Human gate: The handler validates the comparison and never treats model effort as a claims decision. Visual direction: Show version differences and evidence, not an unmeasured accuracy or savings claim."
+      },
+      {
+        "sectionId": "today",
+        "title": "Today: a proposed morning command center",
+        "body": "If enabled for an approved pilot, Today could surface a changed inspection appointment, an unfinished customer update and a supervisor follow-up. The handler reviews the proposed schedule and sends only the messages they approve.",
+        "claimIds": [
+          "today"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Private preview in the source article; do not present this as generally available or enabled at Progressive. Human gate: The handler confirms deadlines, appointments and every outbound message. Visual direction: Use an original proposed checklist labeled private-preview concept."
+      },
+      {
+        "sectionId": "office",
+        "title": "Office in Copilot",
+        "body": "A handler could draft a Word handoff, compare synthetic estimate versions in Excel and prepare a PowerPoint exception summary from the same authorized packet. Reusing the evidence reduces inconsistent drafts, but no spreadsheet formula authorizes a payment.",
+        "claimIds": [
+          "office"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Office in Copilot is described as generally available; licensing and tenant controls still apply. Human gate: The handler checks narrative, formulas, sensitive information and the intended recipients. Visual direction: Show original document outlines and versioned comparison rows rather than a fabricated claim-system integration."
+      },
+      {
+        "sectionId": "autopilot",
+        "title": "Autopilot: bounded follow-through",
+        "body": "In an approved pilot, a scoped agent could prepare a reminder and track whether a requested document arrives. Its identity, manager, allowed actions and activity log must be clear. A qualified person retains decisions about coverage, liability, settlement and payment.",
+        "claimIds": [
+          "autopilot"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Frontier rollout in the article; verify access before planning a pilot. Human gate: The handler approves communications and any consequential action; denied access produces no state change. Visual direction: Show request, draft, human review and a receipt; do not depict autonomous settlement."
+      },
+      {
+        "sectionId": "workspaces",
+        "title": "Workspaces: a shared handoff",
+        "body": "A shared workspace could keep the handler, supervisor and specialist focused on the same packet version. Microsoft's example shows general collaboration, not a Progressive claim. For a claims pilot, keep membership controlled, link the current documents and ask the accountable handler to approve the handoff.",
+        "claimIds": [
+          "workspaces"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Workspaces is available in Frontier according to the article; tenant access is unverified. Human gate: The assigned handler controls membership, checks the handoff and approves sharing. Visual direction: Use the authentic Microsoft Workspaces excerpt as a product reference, then an original claims handoff diagram."
+      },
+      {
+        "sectionId": "code-runtime",
+        "title": "Code and Managed Runtime",
+        "body": "A handler could describe a checklist widget that highlights missing fields in synthetic records. An engineering and security team would review the generated app, its connections and its hosting policy before any production use.",
+        "claimIds": [
+          "code-runtime"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Code was described as generally available in the coming weeks; Managed Runtime as generally available on the article date. Human gate: Engineering, security and the claims owner approve code and integrations; the handler validates usefulness. Visual direction: Show an original read-only widget with a synthetic-data label and an unavailable-connector state."
+      },
+      {
+        "sectionId": "windows",
+        "title": "Windows Hybrid Intelligence",
+        "body": "Where supported and authorized, local context and actions could help a handler organize a downloaded synthetic inspection packet. Local processing does not remove retention, device-management, privacy or access requirements.",
+        "claimIds": [
+          "windows"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. The article describes Windows capabilities without establishing compatibility with this device or tenant. Human gate: The handler confirms file scope and policy; IT verifies device and model support. Visual direction: Show a selected-file boundary and a clear local-versus-cloud processing disclosure."
+      },
+      {
+        "sectionId": "customer-examples",
+        "title": "Learn from examples without borrowing their results",
+        "body": "Microsoft's customer examples can inspire questions about document review and collaboration. They are not evidence of Progressive adoption, claim outcomes or cost savings. A claims pilot needs its own baseline and measured results.",
+        "claimIds": [
+          "customer-examples"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. External customer examples, not claims-specific capabilities or Progressive evidence. Human gate: The pilot sponsor checks that no other customer's metrics are presented as Progressive outcomes. Visual direction: Keep the original Microsoft infographic in the attributed reference gallery, excluded from claims-performance scenes."
+      },
+      {
+        "sectionId": "plugins",
+        "title": "Plugins, skills and a governed registry",
+        "body": "A handler could choose an approved read-only lookup or document-preparation skill. A registry helps administrators govern what is discoverable, but a catalog entry does not prove access to Progressive claim data or permission to write it.",
+        "claimIds": [
+          "plugins"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Plugin and registry announcements in the article require verification of actual tenant configuration. Human gate: IT approves tools and scopes; the handler authorizes the specific permitted action. Visual direction: Show tool scope, read/write distinction, consent and a no-connector fallback."
+      },
+      {
+        "sectionId": "sales",
+        "title": "Dynamics 365 Sales: a coordination pattern, not a claim engine",
+        "body": "Sales follow-up and account-planning patterns could inform an internal partner-coordination workflow. Claims teams should not reinterpret a lead, account or opportunity skill as coverage adjudication or assume Progressive uses Dynamics 365 Sales.",
+        "claimIds": [
+          "sales"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. The article describes sales skills; a claims adaptation is a proposed design, not an out-of-box insurance capability. Human gate: The responsible handler checks relevance, recipients and the limits of the selected tool. Visual direction: Use an original coordination checklist, not a CRM screenshot labeled as Progressive."
+      },
+      {
+        "sectionId": "customer-service",
+        "title": "Dynamics 365 Customer Service",
+        "body": "Case-history research and response drafting could help a handler summarize the reported issue, prior contacts and unresolved questions. Connecting those skills to a claims workflow requires approved systems and a review gate before any case update or closure.",
+        "claimIds": [
+          "customer-service"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Customer-service skills are described in the article; insurance workflows and Progressive deployment are not established. Human gate: The handler reviews the response and escalation; qualified people own claims and closure decisions. Visual direction: Show source-backed triage, a draft response and a human review checkpoint."
+      },
+      {
+        "sectionId": "salesforce",
+        "title": "Salesforce plugin: verify the system first",
+        "body": "If an approved Salesforce connection exists, a team could use authorized account context when coordinating a business relationship. The article's pipeline widgets are sales examples, not native claims handling, and do not establish Progressive's technology stack.",
+        "claimIds": [
+          "salesforce"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Salesforce sales skills and widgets are described; applicability to this environment is unverified. Human gate: The system owner approves access and the handler confirms a legitimate claims-related need. Visual direction: Show an integration prerequisite card. Never relabel a sales pipeline as a claims queue."
+      },
+      {
+        "sectionId": "finance",
+        "title": "Finance and Operations skills",
+        "body": "A handler and finance colleague could compare an approved estimate, an authorized invoice and a payment-support record to identify mismatches. Reconciliation assistance does not approve coverage, establish a payable amount or release funds.",
+        "claimIds": [
+          "finance"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Finance and ERP-oriented skills are described; claims-payment integration must be separately designed and approved. Human gate: Claims and finance reviewers resolve discrepancies and authorize payments through existing controls. Visual direction: Use an original exception table with source versions and an explicit not-authorized state."
+      },
+      {
+        "sectionId": "legal",
+        "title": "Legal skills",
+        "body": "A handler could organize the relevant correspondence and draft questions for counsel. Legal professionals must verify obligations, jurisdiction, deadlines, privilege and advice; the assistant must not calculate a real statutory deadline or decide a legal issue.",
+        "claimIds": [
+          "legal"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Legal skills are described in the article; professional review and local approvals remain prerequisites. Human gate: Qualified counsel validates legal content and the handler follows established escalation procedures. Visual direction: Show an original counsel handoff with unresolved questions, not an automated legal determination."
+      },
+      {
+        "sectionId": "agent-365",
+        "title": "Agent 365: know which agent did what",
+        "body": "A supervisor needs an inventory of approved agents, their accountable owners, connections and activity. Agent 365's cross-platform visibility could support that oversight only for configured, connected platforms.",
+        "claimIds": [
+          "agent-365"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. The article describes expanded platform and tenant visibility; actual coverage depends on connected systems. Human gate: IT and the claims supervisor resolve unknown ownership or missing audit visibility before expansion. Visual direction: Use an original owner/tool/activity table with unknown values left visibly unknown."
+      },
+      {
+        "sectionId": "identity-security",
+        "title": "Entra identity and device/security controls",
+        "body": "A proposed claims assistant needs its own governed identity, least-privilege tools and managed-device protections. If access is denied or a tool is unavailable, the workflow stops without pretending that an update succeeded.",
+        "claimIds": [
+          "identity-security"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. The article names multiple security and management integrations; it does not verify their deployment here. Human gate: Security and system owners approve access; the handler escalates exceptions rather than bypassing controls. Visual direction: Show allowed, denied and unavailable states with real receipts rather than simulated success."
+      },
+      {
+        "sectionId": "finops",
+        "title": "FinOps and business analytics",
+        "body": "A claims pilot should measure completed, human-reviewed work alongside rework, review time and full cost. Microsoft's dashboard uses its own example values. Start with an agreed local baseline, leave unknowns visible and have claims and finance owners review the results before discussing return on investment.",
+        "claimIds": [
+          "finops"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Frontier Public rollout is described for FinOps/business analytics; verify current tenant eligibility. Human gate: The supervisor and finance owner agree on definitions and validate measured results before making an ROI statement. Visual direction: Use the authentic Microsoft FinOps excerpt only as a product reference; no copied dashboard value becomes a claims KPI."
+      },
+      {
+        "sectionId": "cost-management",
+        "title": "Cost Management",
+        "body": "An administrator could set an approved pilot budget, model policy and alerts. When a limit is reached, the handler sees a clear pause and escalation path rather than an unrestricted retry loop or an undocumented model change.",
+        "claimIds": [
+          "cost-management"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Cost-management controls are described in the article; enforcement must be verified in the actual environment. Human gate: The budget owner approves changes and IT verifies enforcement; handlers never override limits through prompts. Visual direction: Show an original limit-reached state and an auditable budget request, not the source demo's numeric limit as a recommendation."
+      },
+      {
+        "sectionId": "economics",
+        "title": "Subscription and consumption economics",
+        "body": "A sponsor should evaluate licensing, consumption, integration, review effort, support and exception recovery together. The article's comparative-cost figures and other customers' outcomes must not be presented as Progressive savings.",
+        "claimIds": [
+          "economics"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. The article discusses commercial models and external research, not a Progressive cost or benefit estimate. Human gate: Finance and the pilot sponsor validate assumptions and results before any investment or savings claim. Visual direction: Use a blank source-linked cost model; never import external percentages as local outcomes."
+      },
+      {
+        "sectionId": "pilot",
+        "title": "One bounded, synthetic-data pilot",
+        "body": "Begin with a synthetic missing-document checklist and handoff draft. Name the accountable claims handler, document source permissions, define success and failure states, and require review before connecting production records or enabling writes. Expand only after measured evidence and the appropriate approvals.",
+        "claimIds": [
+          "pilot"
+        ],
+        "assetIds": [],
+        "speakerNotes": "Proposed workflow, not deployment evidence. Proposed Progressive claims workflow; no production deployment or private-preview access is asserted. Human gate: The named owners approve any real deployment, data access, tool scope or budget change. Visual direction: End on owner, next review, evidence needed and stop conditions, not a promised business outcome."
+      }
+    ],
+    "voice": {
+      "style": "clear",
+      "narration": "A claims handler asks Chat to summarize a synthetic claim's open questions, then hands a bounded preparation task to Cowork: organize a call brief and missing-document checklist. The handler decides which case needs attention first and checks the draft before contacting anyone.\n\nWith authorized Microsoft 365 context, a handler could connect a recent repair-shop discussion, an internal handoff and a document version. The proposed output is a sourced timeline with unresolved gaps, not a model's guess about coverage or liability.\n\nA handler could use a short draft for a routine internal note and request a more careful comparison of two synthetic repair packets. Model selection remains governed by organizational policy; deeper reasoning is not proof that the answer is correct.\n\nIf enabled for an approved pilot, Today could surface a changed inspection appointment, an unfinished customer update and a supervisor follow-up. The handler reviews the proposed schedule and sends only the messages they approve.\n\nA handler could draft a Word handoff, compare synthetic estimate versions in Excel and prepare a PowerPoint exception summary from the same authorized packet. Reusing the evidence reduces inconsistent drafts, but no spreadsheet formula authorizes a payment.\n\nIn an approved pilot, a scoped agent could prepare a reminder and track whether a requested document arrives. Its identity, manager, allowed actions and activity log must be clear. A qualified person retains decisions about coverage, liability, settlement and payment.\n\nA shared workspace could keep the handler, supervisor and specialist focused on the same packet version. Microsoft's example shows general collaboration, not a Progressive claim. For a claims pilot, keep membership controlled, link the current documents and ask the accountable handler to approve the handoff.\n\nA handler could describe a checklist widget that highlights missing fields in synthetic records. An engineering and security team would review the generated app, its connections and its hosting policy before any production use.\n\nWhere supported and authorized, local context and actions could help a handler organize a downloaded synthetic inspection packet. Local processing does not remove retention, device-management, privacy or access requirements.\n\nMicrosoft's customer examples can inspire questions about document review and collaboration. They are not evidence of Progressive adoption, claim outcomes or cost savings. A claims pilot needs its own baseline and measured results.\n\nA handler could choose an approved read-only lookup or document-preparation skill. A registry helps administrators govern what is discoverable, but a catalog entry does not prove access to Progressive claim data or permission to write it.\n\nSales follow-up and account-planning patterns could inform an internal partner-coordination workflow. Claims teams should not reinterpret a lead, account or opportunity skill as coverage adjudication or assume Progressive uses Dynamics 365 Sales.\n\nCase-history research and response drafting could help a handler summarize the reported issue, prior contacts and unresolved questions. Connecting those skills to a claims workflow requires approved systems and a review gate before any case update or closure.\n\nIf an approved Salesforce connection exists, a team could use authorized account context when coordinating a business relationship. The article's pipeline widgets are sales examples, not native claims handling, and do not establish Progressive's technology stack.\n\nA handler and finance colleague could compare an approved estimate, an authorized invoice and a payment-support record to identify mismatches. Reconciliation assistance does not approve coverage, establish a payable amount or release funds.\n\nA handler could organize the relevant correspondence and draft questions for counsel. Legal professionals must verify obligations, jurisdiction, deadlines, privilege and advice; the assistant must not calculate a real statutory deadline or decide a legal issue.\n\nA supervisor needs an inventory of approved agents, their accountable owners, connections and activity. Agent 365's cross-platform visibility could support that oversight only for configured, connected platforms.\n\nA proposed claims assistant needs its own governed identity, least-privilege tools and managed-device protections. If access is denied or a tool is unavailable, the workflow stops without pretending that an update succeeded.\n\nA claims pilot should measure completed, human-reviewed work alongside rework, review time and full cost. Microsoft's dashboard uses its own example values. Start with an agreed local baseline, leave unknowns visible and have claims and finance owners review the results before discussing return on investment.\n\nAn administrator could set an approved pilot budget, model policy and alerts. When a limit is reached, the handler sees a clear pause and escalation path rather than an unrestricted retry loop or an undocumented model change.\n\nA sponsor should evaluate licensing, consumption, integration, review effort, support and exception recovery together. The article's comparative-cost figures and other customers' outcomes must not be presented as Progressive savings.\n\nBegin with a synthetic missing-document checklist and handoff draft. Name the accountable claims handler, document source permissions, define success and failure states, and require review before connecting production records or enabling writes. Expand only after measured evidence and the appropriate approvals.",
+      "profileId": "am_michael",
+      "speed": 1,
+      "externalTransfer": false
+    }
+  },
+  "generationSpec": {
+    "schemaVersion": "1.0.0",
+    "narrativeVariants": {
+      "enabled": true,
+      "mode": "all",
+      "stylePreset": "deadpan-corporate",
+      "reviewRequired": true,
+      "demoPolicy": "authentic-only",
+      "durationTargetSeconds": 600,
+      "characterPackId": "a2swe-original-office-v1",
+      "demoClips": [
+        {
+          "clipId": "workspaces-claims-reference",
+          "sectionId": "workspaces",
+          "assetId": "workspaces",
+          "sourcePath": "intake/ignite-2026/assets/workspaces.mp4",
+          "sourceSha256": "1a2ae22a11d8b5c095567e9a1dbe475ae1dfac2093b63d34b9112d033764509a",
+          "sourceUri": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x1080-6439k",
+          "sourceFps": 30,
+          "sourceFrameCount": 2403,
+          "inFrame": 180,
+          "outFrame": 540,
+          "playbackRate": 1,
+          "freezeHoldFrames": 0,
+          "cropKeyframes": [],
+          "callouts": [],
+          "evidenceRefs": [
+            "ignite-workspaces"
+          ],
+          "distribution": "public",
+          "approval": "review",
+          "authentic": true,
+          "sourceKind": "recorded-demo"
+        },
+        {
+          "clipId": "finops-claims-reference",
+          "sectionId": "finops",
+          "assetId": "finops",
+          "sourcePath": "intake/ignite-2026/assets/finops.mp4",
+          "sourceSha256": "fda15e16e4b1abf2e38675dc318185707cc04376e89d21d940a4db5131357e1f",
+          "sourceUri": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x1080-6439k",
+          "sourceFps": 30,
+          "sourceFrameCount": 1898,
+          "inFrame": 180,
+          "outFrame": 540,
+          "playbackRate": 1,
+          "freezeHoldFrames": 0,
+          "cropKeyframes": [],
+          "callouts": [],
+          "evidenceRefs": [
+            "ignite-finops"
+          ],
+          "distribution": "public",
+          "approval": "review",
+          "authentic": true,
+          "sourceKind": "recorded-demo"
+        }
+      ],
+      "tone": "neutral"
+    }
+  },
+  "assets": [
+    {
+      "assetId": "workspaces",
+      "kind": "demo",
+      "path": "intake/ignite-2026/assets/workspaces.mp4",
+      "sha256": "1a2ae22a11d8b5c095567e9a1dbe475ae1dfac2093b63d34b9112d033764509a",
+      "rights": "licensed",
+      "sourceUri": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-workspaces-0x1080-6439k",
+      "approval": "review",
+      "distribution": "public"
+    },
+    {
+      "assetId": "finops",
+      "kind": "demo",
+      "path": "intake/ignite-2026/assets/finops.mp4",
+      "sha256": "fda15e16e4b1abf2e38675dc318185707cc04376e89d21d940a4db5131357e1f",
+      "rights": "licensed",
+      "sourceUri": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/1307383-finopsv2-0x1080-6439k",
+      "approval": "review",
+      "distribution": "public"
+    }
+  ],
+  "requiredReviews": [
+    "Source and availability accuracy",
+    "Human decision ownership",
+    "Media reuse scope and attribution",
+    "Claims and privacy review before production use"
+  ],
+  "promotion": "Draft inputs only. No canonical approval, release manifest or production deployment is created by this import."
+}

@@ -1,5 +1,24 @@
 # Third-party notices
 
+## Microsoft Ignite reference media
+
+The images, product demonstration videos, posters, transcripts, captions and
+audio in `projects/claims-assistant-for-progressive-insurance/intake/ignite-2026/assets`
+originate from Microsoft's November 17, 2026 article by Jared Spataro:
+<https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/>.
+
+Attribution: Microsoft. Imported for this requested adaptation after the user
+confirmed permission to reuse the article's images and videos. That confirmation
+is not a public-domain designation, a blanket redistribution license or editorial
+approval. These assets are not covered by the ReelMimic MIT notice below.
+The intake manifest records source URLs, SHA-256 receipts and permitted editorial
+uses. Portable HTML includes reduced image previews and muted source-video
+excerpts; full-resolution originals and accessibility resources remain in intake.
+
+The claims-handler scenarios are original proposed workflows. Microsoft footage,
+other customers' metrics and publisher artwork do not establish Progressive
+deployment, results, access to previews or endorsement.
+
 `packages/core/src/visual-fingerprint.ts` adapts CIELAB histogram comparison,
 coarse frame descriptors, and descriptive visual metrics from ReelMimic's
 `video-clone/scripts/perception/look.py`, `perception/fingerprint.py`,
