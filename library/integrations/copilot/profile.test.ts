@@ -9,6 +9,43 @@ import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 import type { PermissionRequest } from '@microsoft/copilot-sdk';
 import { permissionMode, profileClient, profilePermissions, profileSession } from './profile.ts';
+import { flobotContext } from './flobot.ts';
+import { searchKnowledge } from './helpers.ts';
+
+test('Flobot preserves each profile and preloads the complete current platform guide', async () => {
+  const workspace = fileURLToPath(new URL('../../../', import.meta.url));
+  const guide = await readFile(path.join(workspace, 'library/skills/copilot-studio-harness-picker/references/current-platform-context.md'), 'utf8');
+  const prior = process.env.FLOBOT_PROFILE;
+  try {
+    for (const profile of ['flobot-analyst', 'flobot-flashcard', 'flobot-swe', 'flobot-claims']) {
+      process.env.FLOBOT_PROFILE = profile;
+      const context = await flobotContext(workspace);
+      assert.equal(context.profile, profile);
+      assert.ok(context.instructions.includes(await readFile(path.join(workspace, `agent/profiles/${profile}.md`), 'utf8')));
+      assert.ok(context.instructions.includes(guide));
+    }
+    process.env.FLOBOT_PROFILE = '../other';
+    await assert.rejects(flobotContext(workspace), /Unknown Flobot profile/);
+  } finally {
+    if (prior === undefined) delete process.env.FLOBOT_PROFILE;
+    else process.env.FLOBOT_PROFILE = prior;
+  }
+});
+
+test('knowledge retrieval finds source-linked modern workflow and manifest context', async () => {
+  const workspace = fileURLToPath(new URL('../../../', import.meta.url));
+  for (const [query, id, source] of [
+    ['agentConnectors', 'copilot-plugin-manifests', '/cowork/cowork-plugin-development'],
+    ['Respond to agent', 'studio-agent-tool', '/workflows-experience/flow-agent']
+  ]) {
+    const response = await searchKnowledge(workspace, query);
+    const chunk = response.results.find(result => result.id === id);
+    assert.ok(chunk);
+    assert.ok(chunk.text?.includes(source));
+    assert.equal(chunk.source, 'chunk');
+    assert.ok((await readFile(path.join(workspace, chunk.path!), 'utf8')).includes('##'));
+  }
+});
 
 test('profile mode preserves keychain auth, native catalogs and persistent sessions', () => {
   const runtime = { runtime: 'copilot' as const, cli: '/existing/copilot', args: [], baseDirectory: '/home/user/.copilot', workingDirectory: '/repo', source: 'explicit' as const };

@@ -77,6 +77,8 @@ public static class NativeAuthoring
             await Save(Path.Combine(run, "request.json"), N(request), cancellationToken);
             var voiceRegistry = JsonNode.Parse(await File.ReadAllTextAsync(Scoped(workspace, "library/assets/speech/voice-profiles.json"), cancellationToken))!;
             if (!A(voiceRegistry["profiles"]).Any(p => S(p!["id"]) == request.VoiceProfile)) throw new InvalidDataException("Unknown catalog voice profile");
+            var role = Environment.GetEnvironmentVariable("FLOBOT_PROFILE") ?? "flobot-analyst";
+            var blocks = await LoadContextAsync(workspace, role, cancellationToken);
             using var handler = new SocketsHttpHandler { AllowAutoRedirect = false, AutomaticDecompression = DecompressionMethods.All, UseProxy = false, ConnectCallback = ConnectPublicAsync };
             using var http = new HttpClient(handler) { Timeout = TimeSpan.FromSeconds(45) };
             http.DefaultRequestHeaders.UserAgent.ParseAdd("a2swe-native-source-review/1.0");
@@ -86,6 +88,7 @@ public static class NativeAuthoring
                 var discoveryDir = Path.Combine(run, "discovery"); Directory.CreateDirectory(discoveryDir);
                 var observedLinks = string.IsNullOrWhiteSpace(request.BrandUrl) ? [] : await ObserveBrandLinks(http, request, discoveryDir, cancellationToken);
                 var discoveryPrompt = "From this actual project request, propose3–6 relevant official public HTTPS source pages. Return ONLY {\"sources\":[\"https://...\"]}. No tools, files, fabricated quotation, private URLs or placeholder/example URLs. These are proposals, not assertions of current access: a separate native client will fetch every page and reject inaccessible/non-text sources. Prefer the named company's official process pages and official product documentation relevant to the brief. If observed links are supplied below, copy URLs ONLY from that actual fetched-page inventory; do not guess, rewrite or append paths. If you cannot identify appropriate URLs, return an empty list rather than inventing sources. REQUEST:\n" + JsonSerializer.Serialize(originalRequest) + "\nACTUAL OBSERVED PUBLIC LINKS:\n" + JsonSerializer.Serialize(observedLinks);
+                discoveryPrompt += "\nPLATFORM RESEARCH GUIDANCE (use only request-relevant sections; this is not captured source evidence and does not relax the observed-link restriction):\n" + blocks[^1];
                 await File.WriteAllTextAsync(Path.Combine(discoveryDir, "prompt.txt"), discoveryPrompt, cancellationToken);
                 var discoveryResponse = await NativeCopilot(options.CopilotExecutable, discoveryDir, discoveryPrompt, options.ModelTimeoutSeconds, cancellationToken);
                 await File.WriteAllTextAsync(Path.Combine(discoveryDir, "response.txt"), discoveryResponse, cancellationToken);
@@ -103,11 +106,6 @@ public static class NativeAuthoring
             var schemaFile = Scoped(workspace, "packages/core/schemas/contracts.schema.json");
             var schema = JsonNode.Parse(await File.ReadAllTextAsync(schemaFile, cancellationToken))!;
             var candidates = QuoteCandidates(request, captures); await Save(Path.Combine(run, "quote-candidates.json"), N(candidates), cancellationToken);
-            var role = Environment.GetEnvironmentVariable("FLOBOT_PROFILE") ?? "flobot-analyst";
-            if (role is not ("flobot-analyst" or "flobot-flashcard" or "flobot-swe" or "flobot-claims"))
-                throw new InvalidDataException("Unknown Flobot profile");
-            var context = new[] { "agent/account-context.md", $"agent/profiles/{role}.md", "agent/workflows/claims.md" };
-            var blocks = await Task.WhenAll(context.Select(file => File.ReadAllTextAsync(Scoped(workspace, file), cancellationToken)));
             var prompt = $"Selected Flobot profile: {role}\n\n{string.Join("\n\n", blocks)}\n\n{Prompt(request, captures, candidates)}";
             await File.WriteAllTextAsync(Path.Combine(run, "model-prompt.txt"), prompt, cancellationToken);
             await Progress("model", "Real native Copilot ACP authoring from the supplied brief and captured sources");
@@ -153,6 +151,14 @@ public static class NativeAuthoring
         }
     }
 
+    private static Task<string[]> LoadContextAsync(string workspace, string role, CancellationToken ct)
+    {
+        if (role is not ("flobot-analyst" or "flobot-flashcard" or "flobot-swe" or "flobot-claims"))
+            throw new InvalidDataException("Unknown Flobot profile");
+        var files = new[] { "agent/account-context.md", $"agent/profiles/{role}.md", "agent/workflows/claims.md",
+            "library/skills/copilot-studio-harness-picker/references/current-platform-context.md" };
+        return Task.WhenAll(files.Select(file => File.ReadAllTextAsync(Scoped(workspace, file), ct)));
+    }
     private static void TrustedExe(string file) { if (!Path.IsPathFullyQualified(file) || !File.Exists(file) || !file.EndsWith(".exe", StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("A trusted absolute existing native executable path is required"); }
     private static string Scoped(string root, string relative)
     {

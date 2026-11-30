@@ -8,6 +8,18 @@ using A2swe.Production;
 var workspace = Path.GetFullPath(args.Length > 0 ? args[0] : Path.Combine(AppContext.BaseDirectory, "../../../../../.."));
 var schema = JsonNode.Parse(File.ReadAllText(Path.Combine(workspace, "packages/core/schemas/contracts.schema.json")))!;
 var results = new List<object>();
+var loadContext = typeof(NativeAuthoring).GetMethod("LoadContextAsync", BindingFlags.NonPublic | BindingFlags.Static)!;
+string[] Context(string role) => ((Task<string[]>)loadContext.Invoke(null, [workspace, role, CancellationToken.None])!).GetAwaiter().GetResult();
+var platformGuide = File.ReadAllText(Path.Combine(workspace, "library/skills/copilot-studio-harness-picker/references/current-platform-context.md"));
+foreach (var role in new[] { "flobot-analyst", "flobot-flashcard", "flobot-swe", "flobot-claims" })
+    Test("current-platform-context-" + role, () =>
+    {
+        var blocks = Context(role);
+        if (blocks.Length != 4 || blocks[^1] != platformGuide
+            || blocks[1] != File.ReadAllText(Path.Combine(workspace, "agent/profiles/" + role + ".md")))
+            throw new Exception("Profile or complete platform context was not loaded");
+    });
+Test("context-unknown-profile-rejected", () => Context("../other"), true);
 void Test(string name, Action action, bool reject = false)
 {
     try { action(); if (reject) throw new Exception("Expected strict rejection"); results.Add(new { name, passed = true }); }

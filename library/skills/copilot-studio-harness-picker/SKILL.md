@@ -1,11 +1,17 @@
 ---
 name: copilot-studio-harness-picker
-description: "Assess business, experience, channel, identity, orchestration, governance, maturity, and cost requirements to recommend the right Microsoft Copilot Studio harness: GitHub Copilot, standard, or Copilot chat. Use when asked which harness to choose, what to build something with, agent versus workflow, classic versus new experience, whether to migrate or rebuild an existing agent, multi-channel architecture, licensing or Copilot Credit estimates, or whether a Microsoft platform outside Copilot Studio fits better. Supports Quick and Detailed modes and produces an evidence-labelled Harness Decision Brief."
+description: "Assess business, experience, channel, identity, orchestration, governance, maturity, and cost requirements to recommend the right Microsoft Copilot Studio harness: Microsoft Copilot, Customer Conversation, or standard. Use for harness selection, modern workflows and agent nodes, plugins and manifests, classic versus new experience, migration, multi-channel architecture, licensing, or platform alternatives. Supports Quick and Detailed modes and produces an evidence-labelled Harness Decision Brief."
 ---
 
 # Copilot Studio Harness Picker
 
 Recommend a harness only after testing hard constraints, runtime fit, channel and identity feasibility, and economics. Keep documented facts separate from assumptions and estimates.
+
+Read [current platform context](references/current-platform-context.md) first for
+the 2026-11-30 source selection, modern workflows, node, plugin, manifest, runtime,
+and Ignite availability guidance. It takes precedence over the explicitly dated
+August snapshots below. Historical harness labels are not current option names
+or proof of one-to-one migration compatibility.
 
 ## Start the assessment
 
@@ -67,9 +73,9 @@ Clarify ambiguous surface names. “In Teams” can mean an agent in the Microso
 
 Use qualitative evidence rather than a decorative numeric score:
 
-- **GitHub Copilot harness** for adaptive, reasoning-heavy, multistep work that benefits from recovery, files, skills, memory, sandbox execution, or connected agents.
+- **Microsoft Copilot harness** for adaptive, reasoning-heavy, multistep work; verify current tools, files, skills, memory, execution and connected-agent support for the chosen surface.
+- **Customer Conversation harness** when evaluating customer-facing conversational experiences; verify the current channel, identity, governance and lifecycle constraints.
 - **Standard harness** for predictable conversations, authored topics and paths, standard-harness agent flows, broad channel needs, or tighter control over deterministic behavior.
-- **Copilot chat harness** for internal, Microsoft 365-centered, knowledge-first assistance delivered through Microsoft 365 Copilot Chat.
 
 These are starting signals, not substitutes for hard-gate checks. Explain both supporting and conflicting evidence.
 
@@ -82,9 +88,9 @@ Do not stop at the harness label. Name how the solution should be built:
 - **Workflow with an agent node** when the overall process is deterministic but one bounded step needs judgment, knowledge, or tool selection.
 - **Agent calling a workflow** when an adaptive front end needs a governed, repeatable subprocess for writes, approvals, or integration.
 
-Treat this as a second decision, not a fourth harness. Distinguish a standard-harness **agent flow**, a GitHub-harness **workflow**, and a **Power Automate cloud flow**; their runtime, maturity, metering, and lifecycle differ. Recheck preview status and the organization's preview policy before recommending a new-experience workflow for production.
+Treat this as a second decision, not a fourth harness. Distinguish a standard-harness **agent flow**, a Microsoft Copilot-harness **workflow**, and a **Power Automate cloud flow**; their runtime, maturity, metering, and lifecycle differ. Recheck preview status and the organization's preview policy before recommending a new-experience workflow for production.
 
-For an existing classic or standard agent, diagnose the reason for change. Keep and improve it when the problem is mainly polish, instructions, knowledge, or topic design. Redesign on the GitHub Copilot harness when a confirmed capability gap requires adaptive recovery, file work, sandbox execution, skills, memory, or connected agents. Treat migration tooling as a reviewed first-draft accelerator, never as proof of equivalent behavior.
+For an existing classic or standard agent, diagnose the reason for change. Keep and improve it when the problem is mainly polish, instructions, knowledge, or topic design. Consider redesign on the Microsoft Copilot harness only when current documentation and a validated capability gap justify it. Treat migration tooling as a reviewed first-draft accelerator, never as proof of equivalent behavior.
 
 ### 5. Test whether one harness is enough
 
@@ -116,12 +122,12 @@ Estimate only when volumes are known or when clearly labelled scenarios can be u
 
 1. Separate eligible included usage from billable usage before calculating. One user question can create multiple metered activities; do not equate questions, turns, answers, actions, or flow runs without evidence.
 2. Show **Documented facts**, **Assumptions**, **Calculations**, and **Exclusions** as distinct sections.
-3. Include authoring, preview, evaluation, and production activity for the GitHub Copilot harness.
+3. Include authoring, preview, tests, evaluation, and production activity for the Microsoft Copilot harness.
 4. Use low/base/high scenarios when uncertainty is meaningful. Treat Microsoft planning ranges as ranges, not guaranteed prices. Challenge a supplied complexity band when the described sources, reasoning, or artifact count conflicts with Microsoft's band definition.
-5. Use `scripts/estimate_credits.py` for arithmetic. It reads the dated rates in `assets/credit-rates-2026-08.json` and reports gross credits before licensing adjustments.
+5. Use `scripts/estimate_credits.py` only for explicitly historical August scenarios. It reads `assets/credit-rates-2026-08.json`; it does not establish current modern-workflow pricing.
 6. Do not silently place an upper bound on an open-ended Microsoft range. If the user supplies a heavy-case upper bound, label it as a planning assumption.
-7. Distinguish Copilot Studio **agent flow actions** from **Power Automate cloud flow** actions. The 13-per-100 rate applies to the former; Power Automate cloud flows use Power Automate licensing.
-8. Do not stack standard-harness feature rates on top of GitHub Copilot harness task planning ranges unless current Microsoft guidance explicitly requires it. The task ranges already reflect runtime factors such as model, context, knowledge, and tools.
+7. Distinguish Copilot Studio **agent flow actions** from **Power Automate cloud flow** actions and modern workflows. Do not transplant the historical 13-per-100 agent-flow rate into another product or current estimate without checking its current contract.
+8. Do not stack standard-harness feature rates on top of modern harness usage or historical task planning ranges unless current Microsoft guidance explicitly requires it.
 9. List excluded costs such as external systems, Azure resources, premium connectors, telephony, custom model hosting, Microsoft 365 licenses, implementation, and support when applicable.
 10. Compare pay-as-you-go, monthly capacity packs, and annual Copilot Credit Pre-Purchase Plan (P3) only on compatible time periods. Treat P3 sizing as a procurement decision after pilot telemetry is stable, not as an automatic recommendation from a wide planning range.
 

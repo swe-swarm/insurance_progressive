@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "documents": [
+    {
+      "id": "copilot-studio-platform-context-2026-11-30",
+      "title": "Copilot Studio modern workflows, agent nodes, plugins, manifests and runtime",
+      "path": "library/skills/copilot-studio-harness-picker/references/current-platform-context.md",
+      "extractionStatus": "authored-source-linked-summary",
+      "chunks": [
+        {
+          "id": "studio-modern-workflows",
+          "text": "Modern Copilot Studio workflows use the Microsoft Copilot harness, not the standard agent-flow contract. Separate trigger, inputs, actions, output bindings, branches and failure paths. Use feature-specific primary sources rather than repeated generic overview or customer investor-relations citations. Explicit branches do not make AI output deterministic. Checked 2026-11-30. Primary source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview"
+        },
+        {
+          "id": "studio-node-catalog",
+          "text": "The reviewed workflow designer exposes Agent, Classify, Extract, Copilot, Human review, Connector, Function, Variable, If/Else, Loop and Note. Palette visibility does not prove configured bindings or runtime success. Historical Coral Switch/Scope/Parallel examples are not a current public workflow schema. A Note is not executable. Source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer"
+        },
+        {
+          "id": "studio-agent-node",
+          "text": "Agent nodes distinguish inline agents from existing published agents. Inline Instructions supply the per-run prompt; existing agents use Message. Verify tools, MCP, knowledge, Work IQ, human assistance and structured outputs separately. Evaluation has successful-test prerequisites and inline-agent limitations. Source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/agent-node-workflow"
+        },
+        {
+          "id": "studio-agent-tool",
+          "text": "An agent calling a workflow is not a workflow calling an Agent node. The documented tool path requires publication, an agent-call trigger and Respond to agent, with a synchronous 100-second action limit. Add through Tools > Add tool > Workflows. Discovery is not attachment or execution. Source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-agent"
+        },
+        {
+          "id": "studio-live-tests",
+          "text": "Workflow and node tests can execute live connector calls. Whole-workflow Test can save/publish and establish connections; review does not authorize execution. Published status can coexist with invalid drafts. No runs and 0% displayed errors are empty-state evidence, not reliability. Missing credits are not zero cost. Source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flow-designer"
+        },
+        {
+          "id": "studio-success-criteria",
+          "text": "Preview agent success criteria and evaluations are separate from workflow runtime completion and human approvals. Passed, Failed and Not measurable differ; no evaluated runs is not measured zero-percent quality. AI evaluation is not definitive proof. Source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/agent-success-criteria"
+        },
+        {
+          "id": "copilot-plugin-manifests",
+          "text": "Plugins package skills, connectors and supported agents; SKILL.md instructions, MCP tools, app manifests and declarative-agent manifests have different contracts. Cowork examples use app manifest 1.28 while WIQD scaffolds 1.29; tool-description requirements differ. Inspect agentSkills, agentConnectors, toolSource.remoteMcpServer, URL, authorization references and ZIP contents against the chosen schema. Never embed secrets. Source: https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugin-development"
+        },
+        {
+          "id": "copilot-wiqd-compatibility",
+          "text": "WIQD offline plugin validate checks declarative-agent artifacts, not full skills-only package correctness. Deep validation checks the built M365 app package. Import/provision/package/share are distinct and version-limited. Agent Plugins top-level plugin.json/mcp.json differs from some converters' dot-prefixed layout. Cowork API-key auth and automatic DCR support must not be inferred from schema values or Chat support. Source: https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugin-development"
+        },
+        {
+          "id": "copilot-plugin-governance",
+          "text": "Registry publication, admin approval, assignment, installation and service sign-in are separate. Package approval does not grant downstream credentials. MCP-server governance can affect multiple dependents; blocking a governed path is not global endpoint shutdown. Source: https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+        },
+        {
+          "id": "copilot-harness-runtime",
+          "text": "Current Studio harness labels are Microsoft Copilot, Customer Conversation and standard. Harness reasoning/orchestration is distinct from model inference, channel delivery and Managed Runtime hosting. Copilot Code and Cowork are authoring experiences; not every project is supported on the managed host. Sources: https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview and https://www.microsoft.com/en-us/copilot/products/copilot-managed-runtime"
+        },
+        {
+          "id": "studio-credits",
+          "text": "Modern Microsoft Copilot harness consumption can include authoring, preview, tests, evaluations and runtime. Count tokens/tools/harness work, not merely runs. Classic flow rates and historical planning ranges are not current modern-workflow prices. Source: https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-credit-overview"
+        },
+        {
+          "id": "copilot-ignite-availability",
+          "text": "Dated November 17, 2026 announcement: Home, Office in Copilot and Managed Runtime GA; Code GA in coming weeks; Autopilot Frontier rollout; Today private preview; Workspaces Frontier; Agent 365 Business Analytics Frontier Public. These are announced statuses, not proof of tenant availability. Attribute Work IQ, Auto, plugins, Entra Agent ID and FinOps claims; never invent customer ROI. Source: https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/"
+        }
+      ]
+    }
+  ],
+  "assets": []
+}

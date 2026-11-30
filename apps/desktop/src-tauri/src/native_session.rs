@@ -1334,6 +1334,8 @@ impl NativeSession {
             "agent/account-context.md".to_owned(),
             format!("agent/profiles/{role}.md"),
             "agent/workflows/claims.md".to_owned(),
+            "library/skills/copilot-studio-harness-picker/references/current-platform-context.md"
+                .to_owned(),
         ]
         .iter()
         .map(|file| std::fs::read_to_string(root.join(file)).map_err(|error| error.to_string()))
