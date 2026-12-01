@@ -83,7 +83,7 @@ const server = http.createServer(async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('Referrer-Policy', 'no-referrer');
   res.setHeader('X-Content-Type-Options', 'nosniff');
-  res.setHeader('Content-Security-Policy', "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data: blob:; connect-src http://127.0.0.1:*; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
+  res.setHeader('Content-Security-Policy', "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; frame-src 'self'; connect-src http://127.0.0.1:*; frame-ancestors 'none'; base-uri 'none'; form-action 'none'");
   if (req.headers.host !== authority) return json(res, 403, {error: 'Local host mismatch.'});
   const origin = req.headers.origin;
   if (origin && origin !== `http://${authority}` && origin !== 'null') return json(res, 403, {error: 'Origin not allowed.'});

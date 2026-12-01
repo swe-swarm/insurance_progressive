@@ -20,6 +20,9 @@ try {
     Copy-Item -LiteralPath (Join-Path $desktop 'src') -Destination $web -Recurse
     Copy-Item -LiteralPath (Join-Path $desktop 'tsconfig.json') -Destination $web
     Copy-Item -LiteralPath (Join-Path $root 'packages/core/src/audience-types.ts'),(Join-Path $root 'packages/core/src/project-output-card.ts') -Destination $core
+    $browser = Join-Path $stage 'library/integrations/browser'
+    New-Item -ItemType Directory -Path $browser -Force | Out-Null
+    Copy-Item -LiteralPath (Join-Path $root 'library/integrations/browser/capture.mjs'),(Join-Path $root 'library/integrations/browser/capture.css') -Destination $browser
     foreach ($pin in $pins) {
         $entry = $lock['node_modules/' + $pin.name]
         if ($pin.name -eq '@esbuild/win32-x64') {
@@ -57,6 +60,7 @@ try {
     $html = $entryHtml.Replace($old, ('<link rel="stylesheet" href="/assets/'+$css[0].Name+'"/><script type="module" src="/assets/'+$js[0].Name+'"></script>'))
     New-Item -ItemType Directory -Path (Join-Path $dist 'assets') -Force | Out-Null
     Copy-Item -LiteralPath $js[0].FullName,$css[0].FullName -Destination (Join-Path $dist 'assets') -Force
+    Copy-Item -LiteralPath (Join-Path $stage 'node_modules/html2canvas/LICENSE') -Destination (Join-Path $dist 'html2canvas-LICENSE.txt') -Force
     [IO.File]::WriteAllText((Join-Path $dist 'index.html'),$html,[Text.UTF8Encoding]::new($false))
     Write-Output "Native WebView built from source using esbuild $(& $compiler --version). JS SHA-256 $((Get-FileHash -LiteralPath $js[0].FullName).Hash)."
 } finally {

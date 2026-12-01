@@ -2,9 +2,18 @@ import {readFile, readdir, writeFile, realpath} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
+import {createRequire} from 'node:module';
+import {createCaptureTools} from '../library/integrations/browser/capture.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const template = await readFile(path.join(root, 'apps', 'canvas', 'workspace.html'), 'utf8');
+const desktopRequire = createRequire(new URL('../apps/desktop/package.json', import.meta.url));
+const captureRenderer = await readFile(desktopRequire.resolve('html2canvas/dist/html2canvas.min.js'), 'utf8');
+const captureLicense = await readFile(desktopRequire.resolve('html2canvas/LICENSE'), 'utf8');
+const captureStyles = await readFile(path.join(root, 'library', 'integrations', 'browser', 'capture.css'), 'utf8');
+const captureRuntime = `/* html2canvas 1.4.1 MIT license\n${captureLicense}*/\n${captureRenderer}\nwindow.ProgressiveCapture=(${createCaptureTools.toString()})(window.html2canvas);`;
+const template = (await readFile(path.join(root, 'apps', 'canvas', 'workspace.html'), 'utf8'))
+  .replace('/* CAPTURE_STYLES */', () => captureStyles)
+  .replace('/* CAPTURE_RUNTIME */', () => captureRuntime.replaceAll('</script', '<\\/script'));
 const claimsPack = JSON.parse(await readFile(path.join(root, 'library', 'assets', 'knowledge', 'progressive-claims-ignite.json'), 'utf8'));
 async function claimsPlaybook(projectRoot) {
   const intake = path.join(projectRoot, 'intake', 'ignite-2026');

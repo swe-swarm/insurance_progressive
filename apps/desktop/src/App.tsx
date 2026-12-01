@@ -1,5 +1,6 @@
 import {Fragment, useCallback, useEffect, useState} from 'react';
 import {VideoContextCards} from './VideoContextCards';
+import {CaptureButton} from './CaptureButton';
 import {ArrowUpRight, BookOpen, Bot, CircleAlert, Film, FolderOpen, FolderPlus, Library, MessageSquare, Search, Send, Settings2, ShieldCheck, Square, Waves, Wrench, X} from 'lucide-react';
 import {invoke} from '@tauri-apps/api/core';
 import {listen} from '@tauri-apps/api/event';
@@ -166,6 +167,7 @@ function Console() {
     <header className="topbar"><div className="brand-lockup"><div className="brand-mark"><ShieldCheck size={17}/></div><div><strong>Progressive Insurance</strong><span>Flobot · {flobotProfile.replace(/^flobot-/, '').replace(/^./, letter => letter.toUpperCase())} workspace</span></div></div>
       <div className="topbar-center"><span className={`status-dot ${status?.connected ? '' : 'danger'}`}/>{status?.connected ? `${status.authenticated ? 'Copilot connected' : 'Sign in to Copilot'} · ${agent.state}` : 'Disconnected'}</div>
       <div className="topbar-actions"><button className="secondary-button" disabled={!isNative} onClick={() => void showWidget().catch(agent.reportError)}><Bot size={15}/> Floating agent</button>
+        <CaptureButton onError={agent.reportError}/>
         <button className="icon-button" title="Workspace settings" onClick={() => setSettingsOpen(true)}><Settings2 size={17}/></button></div>
     </header>
     <div className="workspace-layout"><aside className="sidebar"><div className="sidebar-section-title">Workspace</div>
