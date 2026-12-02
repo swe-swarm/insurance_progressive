@@ -161,6 +161,20 @@
       "dateEvidence": "No page publication date relied on.",
       "contentHash": "009a6cf8d2e561548a37815a1e4296a0443d2317ef90c9ce64a9ab3e313c3406",
       "distribution": "public"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-ignite-book",
+      "domainId": "claims-assistant-for-progressive-insurance",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "publisher": "Microsoft",
+      "title": "Microsoft Ignite 2026 Book of News",
+      "publicationDate": "2026-11-17",
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T22:47:26.385Z",
+      "dateEvidence": "Event announcement collection opened November 17. Source capture retained in progressive-insurance-copilot-transformation/intake/2026-11-19T22-47-26-385Z-progressive-insurance-copilot-transformation.json.",
+      "contentHash": "fe565e75a6cf9cdacf043ecd16de381fc7b6295e6657a1ea197099e40b024dd5",
+      "distribution": "public"
     }
   ],
   "evidence": [
@@ -275,6 +289,38 @@
       "locator": "Hero",
       "quote": "We exist to help people move forward and live fully",
       "quoteDigest": "f35145eaad2e7a305983d59af5f267427ff020a67d7003502d2f572e8693776e"
+    },
+    {
+      "evidenceId": "ev-agent-identity",
+      "sourceId": "src-ignite-book",
+      "sourceDigest": "fe565e75a6cf9cdacf043ecd16de381fc7b6295e6657a1ea197099e40b024dd5",
+      "locator": "Autopilot is rolling out to Frontier customers",
+      "quote": "its own identity, memory and access to tools",
+      "quoteDigest": "74dd65c96dbc4dbb453c267eea18e0d0b5c1d236115c2cb16f42acdbe82bb179"
+    },
+    {
+      "evidenceId": "ev-agent-frontier",
+      "sourceId": "src-ignite-book",
+      "sourceDigest": "fe565e75a6cf9cdacf043ecd16de381fc7b6295e6657a1ea197099e40b024dd5",
+      "locator": "Autopilot is rolling out to Frontier customers",
+      "quote": "Autopilot is rolling out through the Frontier program.",
+      "quoteDigest": "079d5dedb75e33765097eaea13542f5e9037622d176827d589108038c957663a"
+    },
+    {
+      "evidenceId": "ev-plugin-scope",
+      "sourceId": "src-ignite-book",
+      "sourceDigest": "fe565e75a6cf9cdacf043ecd16de381fc7b6295e6657a1ea197099e40b024dd5",
+      "locator": "Plugins and skills governance for Copilot and Cowork",
+      "quote": "centrally manage plugin and skill availability and assign access to specific users and groups",
+      "quoteDigest": "6ea08e1586e63dcf33cd8f886b79c913522b13cf9da1db960570546124cc8fee"
+    },
+    {
+      "evidenceId": "ev-runtime-host",
+      "sourceId": "src-ignite-book",
+      "sourceDigest": "fe565e75a6cf9cdacf043ecd16de381fc7b6295e6657a1ea197099e40b024dd5",
+      "locator": "Copilot Managed Runtime is now generally available, with new capabilities",
+      "quote": "Microsoft-managed hosting and execution for applications",
+      "quoteDigest": "8b3ed95d8c4fa20b26c8f3299890dfcf79bdd3727dc987f5afb79d2d2b31ff9a"
     }
   ],
   "claims": [
@@ -382,6 +428,24 @@
         "ev-purpose"
       ],
       "disposition": "supported"
+    },
+    {
+      "claimId": "claim-agent-identity",
+      "wording": "At Ignite 2026 Microsoft described Autopilot as an agent with its own identity and tool access, rolling out through Frontier. Preparing a call brief with a scoped agent is a proposed claims use, not evidence of availability at Progressive.",
+      "evidenceIds": ["ev-agent-identity", "ev-agent-frontier"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-plugin-scope",
+      "wording": "Microsoft describes administrator assignment of Copilot plugins and skills to users and groups. A read-only shop-document lookup would also need a separately approved connection and data scope.",
+      "evidenceIds": ["ev-plugin-scope"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-runtime-host",
+      "wording": "Microsoft describes Copilot Managed Runtime as hosting and execution for applications. A read-only repair-packet comparison app is a proposed use of that host, not a claims decision system.",
+      "evidenceIds": ["ev-runtime-host"],
+      "disposition": "supported"
     }
   ],
   "knownGaps": [
@@ -390,6 +454,7 @@
     "Copilot Studio multistage and AI approvals are documented as a preview; production readiness is unconfirmed.",
     "Pilot baselines and targets are still to be agreed; no savings forecast is made.",
     "The YouTube reference was not watched; only public metadata was used. No actor identity, voice or footage is reused.",
-    "No real coverage, deductible, valuation, settlement or statutory deadline is calculated."
+    "No real coverage, deductible, valuation, settlement or statutory deadline is calculated.",
+    "The shift compresses case milestones and does not imply a turnaround time. Ignite announcements and the local claims adaptation do not establish Progressive adoption, agent or plugin access, app compatibility, current rollout, licensing or connector authorization. The Ignite video draft remains under review; no footage or audio is selected."
   ]
 }

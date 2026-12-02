@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "profile": "technical-operations",
-  "label": "Progressive claims leaders, technical leaders and tenant owners, with a Microsoft presenter in an executive briefing and demonstration context.",
+  "profile": "practitioner",
+  "label": "Frontline claims representatives and their supervisors in a Progressive executive briefing, with claims, engineering and tenant owners deciding whether to test one synthetic handoff.",
   "context": "ebc"
 }

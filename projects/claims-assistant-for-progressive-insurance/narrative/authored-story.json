@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "variants": {
+    "character": [
+      {
+        "id": "c-report", "title": "Maya leaves a message", "kind": "setup", "sectionId": "stage-1-report", "speakerId": "rae",
+        "text": "Hi. I reported the damage in the app before work. I've got the number right here. Do I call my repair shop now, or is someone going to call them for me?",
+        "claimIds": ["claim-report"], "disclosure": "Maya, Jordan and DEMO-A17 are fictional. Progressive lists app, online and phone reporting; this original message is not a customer recording.", "emotionHint": "curious"
+      },
+      {
+        "id": "c-callback", "title": "The question behind the report", "kind": "setup", "sectionId": "stage-1-report", "speakerId": "quinn",
+        "text": "She's already given us the number. If I ask her to start over, she still won't know who to call. Let me pick up the file first.",
+        "claimIds": ["claim-purpose"], "disclosure": "Jordan's morning at the desk illustrates Progressive's stated purpose of helping people move forward; it is not evidence of an internal claims process.", "emotionHint": "warm", "pace": 0.98
+      },
+      {
+        "id": "c-brief", "title": "The blank on the call brief", "kind": "evidence", "sectionId": "stage-2-assign", "speakerId": "quinn",
+        "text": "I'd ask the Copilot agent for two things before I call: what Maya's already told me, and what I still need to ask. There's a shop name here, but no contact. Leave that blank.",
+        "claimIds": ["claim-agent-identity"], "disclosure": "Proposed scoped drafting task, informed by the local Ignite adaptation. Microsoft described Autopilot's own identity and a Frontier rollout, not Progressive tenant access.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "c-takes-call", "title": "A name to call back", "kind": "intervention", "sectionId": "stage-2-assign", "speakerId": "quinn",
+        "text": "Maya? This is Jordan. I'll handle the call to the shop. I've paused the request because there are two numbers on the note. Which one did they give you?",
+        "claimIds": ["claim-rfi"], "disclosure": "Jordan accepts ownership and contacts Maya personally. A Copilot Studio request-information step could wait for Jordan's verified input; it does not contact the claimant itself.", "emotionHint": "warm", "pace": 0.98
+      },
+      {
+        "id": "c-shop-line", "title": "Maya fills the gap", "kind": "outcome", "sectionId": "stage-2-assign", "speakerId": "rae",
+        "text": "The one marked service desk. Thanks for asking. It's the same shop I take the car to every winter.",
+        "claimIds": [], "disclosure": "Invented contact detail in the synthetic teaching case; no real phone number or customer is used.", "emotionHint": "warm"
+      },
+      {
+        "id": "c-pictures", "title": "Pictures or paperwork?", "kind": "friction", "sectionId": "stage-3-evidence", "speakerId": "rae",
+        "text": "I sent the pictures through Guided Photo. I also found a video about what to do after an estimate. Am I meant to have an estimate already?",
+        "claimIds": ["claim-photo", "claim-yt"], "disclosure": "Progressive describes app photo and video uploads. The next-steps video is identified by public title metadata only; no footage, speech or instruction from it is used.", "emotionHint": "curious"
+      },
+      {
+        "id": "c-shop-sheet", "title": "Jordan follows up", "kind": "intervention", "sectionId": "stage-3-evidence", "speakerId": "quinn",
+        "text": "No, your pictures came through. It's the shop's inspection sheet I'm missing. My lookup can't reach their folder. I'll ring the service desk. Please don't send the pictures again.",
+        "claimIds": ["claim-plugin-scope"], "disclosure": "Fictional exception in the proposed read-only plugin. Microsoft describes admin assignment, not downstream access. No connector or permission means no file change; Jordan follows up.", "emotionHint": "warm", "pace": 0.98
+      },
+      {
+        "id": "c-route-question", "title": "What the estimate means", "kind": "friction", "sectionId": "stage-4-routes", "speakerId": "rae",
+        "text": "The shop says you've got the sheet now. My neighbor got a payment for his car. Does getting an estimate mean I'm doing that too?",
+        "claimIds": ["claim-route"], "disclosure": "Maya's neighbor is invented dialogue. Progressive's public process distinguishes completing repairs from receiving payment.", "emotionHint": "curious"
+      },
+      {
+        "id": "c-route-answer", "title": "One route, not three outcomes", "kind": "evidence", "sectionId": "stage-4-routes", "speakerId": "quinn",
+        "text": "No. We can talk about repairs or payment. Total loss is a separate assessment, usually about whether restoring the car would cost more than it's worth. Some states use a threshold; there's no one percentage I can give you. Which route would you like to discuss?",
+        "claimIds": ["claim-route", "claim-total-loss", "claim-pct"], "disclosure": "Public Progressive route and total-loss guidance; no actual coverage or value is assessed. Qualified people retain the consequential decisions.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "c-choose-shop", "title": "Maya picks repairs", "kind": "outcome", "sectionId": "stage-4-routes", "speakerId": "rae",
+        "text": "Repairs, please. If we can use my shop, I'd like to stick with the people who know the car.",
+        "claimIds": ["claim-route"], "disclosure": "Synthetic choice: only the repair route occurs in this story.", "emotionHint": "warm"
+      },
+      {
+        "id": "c-one-signature", "title": "One estimate, one receipt", "kind": "intervention", "sectionId": "stage-5-authorize", "speakerId": "quinn",
+        "text": "I've checked the first packet. Four thousand two hundred dollars, for the work listed there. I've approved that version and scheduled it with your shop. They sent the same request twice; I gave them the first receipt, not a second approval.",
+        "claimIds": ["claim-approvals", "claim-schedule"], "disclosure": "Progressive describes rep scheduling with a network or other shop. Power Automate Start and wait for an approval is a proposed human gate; v1, amount, duplicate and receipt are fictional.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "c-bracket", "title": "A call from the repair bay", "kind": "friction", "sectionId": "stage-6-supplement", "speakerId": "rae",
+        "text": "Jordan, the shop called about a bent bracket they couldn't see before. They said another nine hundred dollars. Is that already approved because you signed the estimate?",
+        "claimIds": ["claim-supplement"], "disclosure": "Additional damage during repair can change an estimate. The bracket and $900 supplement are invented for this version-control example.", "emotionHint": "curious"
+      },
+      {
+        "id": "c-compare", "title": "The line that changed", "kind": "evidence", "sectionId": "stage-6-supplement", "speakerId": "quinn",
+        "text": "No. My signature was for the first packet. A comparison app could point me to that new line, but I need the shop's sheet before I can say yes. I'll call you back after I've checked it.",
+        "claimIds": ["claim-runtime-host"], "disclosure": "Local Ignite adaptation: a proposed read-only app on Copilot Managed Runtime. Hosting is documented; no app, connection, Progressive deployment or production access is demonstrated.", "emotionHint": "warm", "pace": 0.98
+      },
+      {
+        "id": "c-separate-decision", "title": "Jordan calls back", "kind": "outcome", "sectionId": "stage-6-supplement", "speakerId": "quinn",
+        "text": "Maya, I've checked the sheet against the new packet. They added the bracket work. I've approved the second estimate at five thousand one hundred dollars. You'll see two receipts because I made two different decisions.",
+        "claimIds": ["claim-supplement", "claim-multistage"], "disclosure": "Fresh fictional human approval for v2. Microsoft's multistage and AI approvals in agent flows are documented as preview; no AI authorizes coverage, repairs or payment.", "emotionHint": "warm", "pace": 0.98
+      },
+      {
+        "id": "c-keys", "title": "Keys back in hand", "kind": "outcome", "sectionId": "stage-7-close", "speakerId": "rae",
+        "text": "I've got my keys back. And I can tell which receipt goes with the bracket now. That's what I wanted to know.",
+        "claimIds": [], "disclosure": "Fictional outcome after repair confirmation; one teaching shift compresses case milestones and implies no service deadline.", "emotionHint": "warm"
+      },
+      {
+        "id": "c-end-shift", "title": "A file someone else can read", "kind": "outcome", "sectionId": "stage-7-close", "speakerId": "quinn",
+        "text": "Good. I've matched both receipts to the estimates and there's nothing left waiting on the shop. I'll close the file. If you have a question about either one, you've still got my name.",
+        "claimIds": ["claim-brand"], "disclosure": "Original dialogue and visuals use Progressive's public voice and color guidance for style only. Closure belongs to Jordan; pilot measures require baselines, not promised savings.", "emotionHint": "warm", "pace": 0.98
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "h-intake", "title": "Morning queue: intake receipt", "kind": "setup", "sectionId": "stage-1-report", "speakerId": "narrator",
+        "text": "Find Maya's question on the intake card: who calls the shop? The report came through the app; phone and online reporting were options too. The receipt is filled in. The box for the person who owes her a callback is empty.",
+        "claimIds": ["claim-report", "claim-purpose"], "disclosure": "Original demonstration workspace · synthetic data · not Progressive product UI. The fictional callback puts Progressive's stated purpose of helping people move forward in practical terms.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h-wait", "title": "Owner accepted; contact unconfirmed", "kind": "intervention", "sectionId": "stage-2-assign", "speakerId": "quinn",
+        "text": "Put my name on the callback. I'd give the Copilot agent permission to draft from this packet, not to send anything. Its call brief has a gap: which shop number? A request for information waits on me. I'll confirm the number with Maya.",
+        "claimIds": ["claim-rfi", "claim-agent-identity"], "disclosure": "Proposed scoped agent and Copilot Studio request-information step; Autopilot identity and Frontier rollout were described at Ignite. No tenant access, tool execution or outbound communication is shown.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "h-received", "title": "Evidence list: received versus missing", "kind": "evidence", "sectionId": "stage-3-evidence", "speakerId": "narrator",
+        "text": "Two rows matter. Damage photos: received through Guided Photo. Shop inspection sheet: missing. The link about next steps after an estimate is a reference for the driver. It isn't the missing document.",
+        "claimIds": ["claim-photo", "claim-yt"], "disclosure": "Guided Photo supports photos/video in the app. Next-steps video title metadata only; neither its footage nor Ignite footage is used.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h-lookup", "title": "Lookup unavailable: leave the file alone", "kind": "friction", "sectionId": "stage-3-evidence", "speakerId": "quinn",
+        "text": "Here's the limit on the plugin I'd ask for: read the approved folder, nothing else. The connection's unavailable. The row still says missing. I'll call the shop and check the sheet myself.",
+        "claimIds": ["claim-plugin-scope"], "disclosure": "Illustrated unavailable connector; the same no-change rule applies to denied access. Admin assignment of a plugin does not establish access to a claims system. No live lookup.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "h-route-choice", "title": "Route card: repairs selected", "kind": "outcome", "sectionId": "stage-4-routes", "speakerId": "rae",
+        "text": "I've talked it through with Jordan. I'd rather have the car repaired at my shop than take a payment. Can we put that on the file so I don't have to explain it again?",
+        "claimIds": ["claim-route"], "disclosure": "Maya's repair preference is fictional. Progressive's public process distinguishes repairs and payment.", "emotionHint": "warm"
+      },
+      {
+        "id": "h-alternatives", "title": "An unselected route isn't an outcome", "kind": "evidence", "sectionId": "stage-4-routes", "speakerId": "narrator",
+        "text": "Only repairs are selected. Payment stays unselected. Total loss is a separate assessment of repair cost against vehicle value; a state may have its own threshold. There's no percentage calculator on this card.",
+        "claimIds": ["claim-total-loss", "claim-pct"], "disclosure": "Public Progressive total-loss guidance; no live appraisal, threshold, deductible, policy or statutory calculation.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h-v-one", "title": "Approval receipt: v1 only", "kind": "intervention", "sectionId": "stage-5-authorize", "speakerId": "quinn",
+        "text": "Read the packet version beside the amount. Version one, four thousand two hundred dollars. I'd have Power Automate wait for my decision here. I've checked and authorized this packet. Now I can schedule with Maya's shop.",
+        "claimIds": ["claim-approvals", "claim-schedule"], "disclosure": "Proposed Power Automate Start and wait for an approval. Scheduling is a representative's responsibility. The amount, human approval and receipt are synthetic.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "h-retry", "title": "Same packet, same receipt", "kind": "evidence", "sectionId": "stage-5-authorize", "speakerId": "narrator",
+        "text": "Set the identical request beside the first one. Same packet, same decision, same receipt. A retry isn't permission to authorize another repair.",
+        "claimIds": [], "disclosure": "Proposed duplicate-handling control for identical payloads; not a claim about a deployed approval service.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h-diff", "title": "Compare v1 with the shop's supplement", "kind": "friction", "sectionId": "stage-6-supplement", "speakerId": "narrator",
+        "text": "Now put the shop's new sheet alongside version one. The bracket wasn't visible during inspection. New work: nine hundred dollars. Revised estimate: five thousand one hundred. A read-only app on Copilot Managed Runtime could highlight that row. The approval column for version two is empty.",
+        "claimIds": ["claim-supplement", "claim-runtime-host"], "disclosure": "Microsoft documents managed application hosting, not this comparison app. The bracket, UI and amounts are illustrative. Engineering, security and claims owners must approve the app and data contract.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h-v-two", "title": "Fresh review before work proceeds", "kind": "intervention", "sectionId": "stage-6-supplement", "speakerId": "quinn",
+        "text": "That empty space is deliberate. Even with AI-assisted approvals in preview, the first receipt can't sign for me. I've checked the changed work against the shop's sheet. I'll record my decision on version two and tell Maya what changed.",
+        "claimIds": ["claim-multistage"], "disclosure": "Copilot Studio multistage and AI approvals in agent flows were documented as preview. Jordan authorizes the changed version; neither the app nor an agent decides.", "emotionHint": "neutral", "pace": 0.98
+      },
+      {
+        "id": "h-handoff", "title": "Closure receipt and the pilot question", "kind": "outcome", "sectionId": "stage-7-close", "speakerId": "narrator",
+        "text": "Jordan checks the shop's completion note, Maya's update and both approvals before recording closure. For the pilot, hand that record to a second representative. Can they tell what changed, who approved it and what happened when the lookup failed? Measure the rework before calling this an improvement.",
+        "claimIds": ["claim-brand"], "disclosure": "Public Progressive palette and customer-commitment voice are style references only. Synthetic closure and proposed pilot; no output approval, savings result or production readiness is asserted.", "emotionHint": "warm"
+      }
+    ]
+  }
+}
