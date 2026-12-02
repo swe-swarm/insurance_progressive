@@ -11,6 +11,7 @@ import { renderFiles } from '../../packages/core/src/adapters.ts';
 import { createAsset, writeAssetBundle } from '../../packages/core/src/assets.ts';
 import { createReleasePlan, verifyRelease, writeRelease } from '../../packages/core/src/release.ts';
 import { verifyEncodedMp4 } from '../../packages/core/src/media-remotion.ts';
+import { gradeRelease } from '../../packages/core/src/grading.ts';
 import { validate } from '../../packages/core/src/contracts.ts';
 
 const cli = fileURLToPath(new URL('../../packages/core/src/cli.ts', import.meta.url));
@@ -223,7 +224,7 @@ test('adapters deterministically produce editable/searchable/self-contained foun
   assert.deepEqual(files.map((file) => file.path), ['outputs/index.html', 'outputs/deck.deck.json', 'outputs/deck.pptx',
     'outputs/document.docx', 'outputs/document.pdf', 'outputs/remotion/render-plan.json', 'outputs/remotion/package.json',
     'outputs/remotion/requirements.lock.txt', 'outputs/remotion/timeline.json', 'outputs/remotion/asset-manifest.json',
-    'outputs/remotion/speech/narration-manifest.json', 'outputs/remotion/tsconfig.json', 'outputs/remotion/remotion.config.ts',
+    'outputs/remotion/speech/narration-manifest.json', 'outputs/remotion/speech/transcript.txt', 'outputs/remotion/tsconfig.json', 'outputs/remotion/remotion.config.ts',
     'outputs/remotion/scripts/synthesize-audio.mjs', 'outputs/remotion/scripts/synthesize-audio.py',
     'outputs/remotion/scripts/speech_runtime.py', 'outputs/remotion/speech-sources.json',
     'outputs/remotion/scripts/audio-qa.mjs',
@@ -233,6 +234,19 @@ test('adapters deterministically produce editable/searchable/self-contained foun
   assert.match(files.find((file) => file.format === 'html')!.bytes.toString('utf8'), /<meta name="viewport"/);
   assert.match(files.find((file) => file.format === 'pdf')!.bytes.toString('utf8'), /Every format is generated/);
   assert.match(files.find((file) => file.path.endsWith('render-plan.json'))!.bytes.toString('utf8'), /"encodedMp4": "core-managed-on-render"/);
+});
+
+test('matching stream durations alone do not earn a passing audio grade', () => {
+  const project = mkdtempSync(path.join(os.tmpdir(), 'a2swe-grade-'));
+  try {
+    const qc = path.join(project, 'release', 'outputs', 'remotion', 'qc');
+    mkdirSync(qc, { recursive: true });
+    writeFileSync(path.join(qc, 'mp4-qc.json'), JSON.stringify({ audio: { duration: '30' }, video: { duration: '30' } }));
+    const { audio } = gradeRelease(project);
+    assert.equal(audio.subScores.durationSync.score, 100);
+    assert.equal(audio.grade, 'not measured');
+    assert.equal(audio.score, null);
+  } finally { rmSync(project, { recursive: true, force: true }); }
 });
 
 test('production output adapters meet canonical schema, OOXML, PDF, accessibility and neutral Remotion gates', () => {

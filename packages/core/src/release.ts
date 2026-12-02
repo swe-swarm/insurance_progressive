@@ -10,6 +10,7 @@ import { readRasterFile, verifyAssetBundle } from './assets.ts';
 import { renderEncodedMp4, renderVisualStills, verifyEncodedMp4, visualStem } from './media-remotion.ts';
 import { applyRenderProfile, projectGenerationProfile } from './generation-profile.ts';
 import { materializeAudienceViews } from './audience-perspective.ts';
+import { assertSpokenTranscript } from './spoken-transcript.ts';
 
 function styleDigest(spec: RenderSpec): string {
   return digest(spec.theme);
@@ -38,7 +39,6 @@ export async function bindCanonicalInputs(directory: string) {
   const domain = validate('DomainPack', await read('domain-pack.json'));
   const content = await read('content-ir.json');
   content.domainDigest = digest(domain);
-  content.voice.narration = [content.summary, ...content.sections.map((section: { body: string }) => section.body)].join('\n\n');
   // An undeclared audience becomes explicit: anything citing internal-only evidence is internal (and marked), otherwise external.
   if (!content.distribution) {
     const spans = new Map(domain.evidence.map((span) => [span.evidenceId, span]));
@@ -61,6 +61,7 @@ export async function bindCanonicalInputs(directory: string) {
     formats: ['html', 'adaptiveDeck', 'pptx', 'docx', 'pdf', 'png', 'jpeg', 'remotion'], theme,
     viewport: { width: 1280, height: 720 }, video: { width: 1920, height: 1080, fps: 30, durationSeconds: Math.max(20, Math.round(words / 2.4)), sampleRate: 48000 }
   }, quality));
+  if (renderSpec.formats.includes('remotion')) assertSpokenTranscript(content.voice.narration);
   const existingApproval = existsSync(path.join(canonical, 'approval-manifest.json')) ? await read('approval-manifest.json') : null;
   const approval = validate('ApprovalManifest', { schemaVersion: '1.0.0', manifestId: existingApproval?.manifestId ?? `${domain.domainId}-assets`,
     domainDigest: digest(domain), contentDigest, reviewedAt: new Date().toISOString(), selectedAssets: existingApproval?.selectedAssets ?? [] });
@@ -68,6 +69,7 @@ export async function bindCanonicalInputs(directory: string) {
   for (const [name, value] of [['content-ir.json', content], ['render-spec.json', renderSpec], ['approval-manifest.json', approval]] as const) {
     await writeFile(path.join(canonical, name), `${JSON.stringify(value, null, 2)}\n`);
   }
+  if (renderSpec.formats.includes('remotion')) await writeFile(path.join(canonical, 'spoken-transcript.txt'), content.voice.narration);
   return { projectId: domain.domainId, domainDigest: digest(domain), contentDigest, releaseDigest: plan.releaseDigest, narrationWords: words, renderProfile: quality };
 }
 
@@ -281,7 +283,8 @@ export async function verifyRelease(directory: string, options: { probeMedia?: b
   }
   if (digest(inventory) !== digest(assetInventory(content, embeds, stills))
     || inventory.entries.length !== embeds.length + stills.length) throw new Error('release_asset_inventory_mismatch');
-  const expectedFiles = renderFiles(content, renderSpec, { assetEmbeds: embeds, strictAssetEmbeds: true, visualImages });
+  const expectedFiles = renderFiles(content, renderSpec, { assetEmbeds: embeds, strictAssetEmbeds: true, visualImages,
+    verifyRemotionV14: parity.outputs.find(file => file.format === 'remotion')?.adapter === 'a2swe-remotion-mp4-adapter-14' });
   const mutableMediaPaths = new Set(MUTABLE_MEDIA_PATHS);
   const producedMedia = renderSpec.formats.includes('remotion') ? [
     ...visualPaths.map((visualPath) => ({ path: visualPath, mediaType: 'image/png' })),

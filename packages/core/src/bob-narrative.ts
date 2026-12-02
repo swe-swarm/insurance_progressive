@@ -11,6 +11,7 @@ import { probeMedia } from './media-analysis.ts';
 import type { ProjectAudienceSettings } from './audience-types.ts';
 import { audiencePerspectiveLens, resolveAudienceSettings } from './audience-perspective.ts';
 import { bindAuthoredTurns } from './authored-story.ts';
+import { spokenSegments } from './spoken-transcript.ts';
 import type { AuthoredStory, AuthoredTurn } from './authored-story.ts';
 
 export type NarrativeVariantId = 'classic' | 'character' | 'hybrid';
@@ -820,9 +821,8 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
   const directions = new Map<string, AuthoredTurn>();
   if (input.authoredStory !== undefined) {
     const story = validateBobContract('AuthoredStory', input.authoredStory);
-    const explicitClips = Object.values(story.variants).some(turns => turns.some(turn => turn.demoClipId));
     const usedClips = new Set<string>();
-    const authored = (id: 'character' | 'hybrid', defaults: NarrativeBeat[]) => {
+    const authored = (id: 'character' | 'hybrid') => {
       const turns = story.variants[id];
       const branch = bindAuthoredTurns(turns, content, cast, id);
       const branchClips = new Set<string>();
@@ -846,15 +846,11 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
         demos.set(id + '-' + beat.beatId, clip);
         beat.evidenceRefs = unique([...beat.evidenceRefs, ...clip.evidenceRefs]);
       });
-      if (!explicitClips) {
-        branch.splice(Math.max(0, branch.length - 1), 0, ...defaults.filter(beat => beat.kind === 'demo'));
-        placeDemoBeats(branch, demos, placementWarnings);
-      }
       return branch;
     };
-    beats = authored('character', beats);
-    hybridBeats = authored('hybrid', hybridBeats);
-    if (explicitClips && usedClips.size !== clips.length) throw new Error('authored_story_has_unassigned_demo_clips');
+    beats = authored('character');
+    hybridBeats = authored('hybrid');
+    if (usedClips.size !== clips.length) throw new Error('authored_story_has_unassigned_demo_clips: assign each selected clip to an authored turn with demoClipId');
     const storyText = (kind: NarrativeBeat['kind'], position: number) =>
       (beats.find(beat => beat.kind === kind) ?? beats[position]).text;
     storyArc = {
@@ -999,14 +995,9 @@ export async function compileBobNarrative(input: BobCompileInput): Promise<Narra
       startFrame += durationFrames;
     }
   };
-  const classicBeats = content.voice.narration
-    .split(/\r?\n\s*\r?\n/)
-    .map((text) => text.trim())
-    .filter(Boolean)
-    .map((text, i): NarrativeBeat => {
-      const section = content.sections.find(
-        (section) => section.body.replace(/\s+/g, ' ').trim() === text.replace(/\s+/g, ' ').trim()
-      );
+  const classicBeats = spokenSegments(content)
+    .map(({ text, sceneId }, i): NarrativeBeat => {
+      const section = content.sections.find(section => section.sectionId === sceneId);
       return {
         beatId: `source-${String(i + 1).padStart(2, '0')}-${slug(section?.sectionId ?? 'narration')}`,
         kind: 'evidence',

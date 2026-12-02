@@ -24,6 +24,8 @@ export interface AdapterVisualImage {
 export interface AdapterRenderOptions {
   assetEmbeds?: AdapterAssetEmbed[];
   strictAssetEmbeds?: boolean;
+  /** Reconstruct the original package bytes when verifying an archived release. */
+  verifyRemotionV14?: boolean;
   // Settled PNG renders of section visuals (mermaid, excalidraw, marp), embedded as diagrams by every document format.
   visualImages?: AdapterVisualImage[];
   /** Optional derived-treatment records; omitted for byte-identical Classic output. */

@@ -8,6 +8,7 @@ import type { ContentIR, DomainPack } from './contracts.ts';
 import { bindCanonicalInputs, indexProjectQc, projectIdOf } from './release.ts';
 import { cosine, embedTexts, semanticModel } from './semantic.ts';
 import { clean, sentences } from './text.ts';
+import { spokenSegments } from './spoken-transcript.ts';
 
 // Semantic alignment ranking for internal and external audiences. Every claim, section, narration sentence, diagram label and
 // evidence quote is embedded with the pinned local sentence model; claims and sections are ranked per audience profile by
@@ -128,21 +129,23 @@ async function analyzeAlignment(project: string, domain: DomainPack, content: Co
   surface('title', 'title', content.title);
   surface('summary', 'summary', content.summary);
   surface('decision', 'decision', content.decision);
+  const transcript = spokenSegments(content);
+  for (const [index, segment] of transcript.entries()) surface('narration', segment.sceneId ?? `paragraph-${index + 1}`, segment.text);
   for (const section of content.sections) {
     add(sectionText(section));
     surface('section-title', section.sectionId, section.title);
-    surface('narration', section.sectionId, section.body);
+    surface('section-body', section.sectionId, section.body);
     surface('speaker-notes', section.sectionId, section.speakerNotes);
     if (section.visual) {
       surface('visual', section.sectionId, section.visual.caption);
       for (const label of visualText(section.visual).split(/\.\s+/)) if (label.trim().length >= 3) surfaces.push({ kind: 'visual', location: section.sectionId, text: add(label) });
     }
   }
-  const scenes = (timeline?.scenes ?? []).map((scene) => {
+  const scenes = (timeline?.scenes ?? []).filter(scene => scene.narration.trim()).map((scene) => {
     // The title scene shows the headline and the decision callout; other scenes show their visual, or their evidence cards.
     const shown = scene.visual ? clean(`${scene.visual.caption}. ${visualText(scene.visual)}`)
       : scene.kind === 'title' ? clean(`${scene.title}. ${scene.decision}`) : clean([scene.title, ...scene.claims].join('. '));
-    return { id: scene.id, kind: scene.kind, spoken: add(scene.narration || scene.title), shown: add(shown), visual: scene.visual?.kind ?? null };
+    return { id: scene.id, kind: scene.kind, spoken: add(scene.narration), shown: add(shown), visual: scene.visual?.kind ?? null };
   });
   const vectors = await embedTexts(texts);
   const vector = (text: string) => vectors[indexOf.get(clean(text))!];
@@ -228,10 +231,11 @@ async function analyzeAlignment(project: string, domain: DomainPack, content: Co
         weakSentences: weak.map((item) => ({ text: item.sentence, grounding: round(item.value) })) };
     }).sort((a, b) => b.score - a.score || a.sectionId.localeCompare(b.sectionId)).map((item, index) => ({ ...item, rank: index + 1 }));
 
-    const narrationWords = content.sections.reduce((sum, section) => sum + section.body.split(/\s+/).filter(Boolean).length, 0);
+    const narrationWords = content.voice.narration.split(/\s+/).filter(Boolean).length;
     const leakedWords = leakage.filter((item) => item.kind === 'narration').reduce((sum, item) => sum + item.text.split(/\s+/).length, 0);
-    const ineligibleWords = content.sections.filter((section) => section.claimIds.some((id) => !claimScore.get(id)?.eligible))
-      .reduce((sum, section) => sum + section.body.split(/\s+/).filter(Boolean).length, 0);
+    const ineligibleSections = new Set(content.sections.filter(section => section.claimIds.some(id => !claimScore.get(id)?.eligible)).map(section => section.sectionId));
+    const ineligibleWords = transcript.filter(segment => segment.sceneId && ineligibleSections.has(segment.sceneId))
+      .reduce((sum, segment) => sum + segment.text.split(/\s+/).filter(Boolean).length, 0);
     const readiness = narrationWords ? clamp01(1 - Math.max(leakedWords, ineligibleWords) / narrationWords) : 1;
     return {
       audience, label: profile.label, ready: blockers.length === 0, readiness: round(readiness), blockers, warnings,
@@ -329,6 +333,11 @@ export async function applyAlignment(projectDirectory: string, audience: Audienc
     if (!claims.length || !sections.length) throw new Error('alignment_external_no_shareable_content: no claims cite only public or customer evidence; author a separate external briefing from shareable sources');
     const evidenceIds = new Set(claims.flatMap((claim) => claim.evidenceIds));
     next = { ...next, claims: claims as ContentIR['claims'], sections: sections as ContentIR['sections'], citations: content.citations.filter((citation) => evidenceIds.has(citation.evidenceId)) as ContentIR['citations'] };
+    if (removed.sections.length) {
+      const transcript = spokenSegments(content);
+      if (transcript.some(segment => !segment.sceneId)) throw new Error('alignment_external_transcript_unmapped: adapt the spoken transcript to the retained sections before binding');
+      next.voice = { ...content.voice, narration: transcript.filter(segment => !removed.sections.includes(segment.sceneId!)).map(segment => segment.text).join('\n\n') };
+    }
   }
   validateContentAgainstDomain({ ...next, domainDigest: digest(domain) }, domain);
   if (audience === 'external') {

@@ -13,6 +13,7 @@ import { validate } from './contracts.ts';
 import type { AdapterFile, AdapterRenderOptions } from './adapters.ts';
 import { normalizeRaster } from './assets.ts';
 import { QUICK_RENDER_PROFILE } from './generation-profile.ts';
+import { assertSpokenTranscript, spokenSegments } from './spoken-transcript.ts';
 
 type SupportedImageMediaType = 'image/png' | 'image/jpeg';
 
@@ -23,8 +24,7 @@ interface ResolvedAsset {
   filename?: string;
 }
 
-const REMOTION_MP4_ADAPTER = 'a2swe-remotion-mp4-adapter-14';
-export const MP4_ADAPTER = REMOTION_MP4_ADAPTER;
+export const MP4_ADAPTER = 'a2swe-remotion-mp4-adapter-15';
 const REPOSITORY_ROOT = fileURLToPath(new URL('../../../', import.meta.url));
 interface VoiceProfile {
   id: string; name: string; language: 'a' | 'b'; speed: number;
@@ -158,13 +158,13 @@ function narrationSegments(content: ContentIR, timeline: ReturnType<typeof remot
   });
 }
 
-function digestBoundNarration(content: ContentIR, spec: RenderSpec, timeline: ReturnType<typeof remotionTimeline>): unknown {
+function digestBoundNarration(content: ContentIR, spec: RenderSpec, timeline: ReturnType<typeof remotionTimeline>, legacy: boolean): unknown {
   return {
     schemaVersion: '1.0.0',
     contentId: content.contentId,
     contentDigest: digest(content),
     text: content.voice.narration,
-    segments: narrationSegments(content, timeline),
+    segments: legacy ? narrationSegments(content, timeline) : spokenSegments(content),
     narrationSha256: sha256(Buffer.from(content.voice.narration, 'utf8')),
     language: content.language,
     externalTransfer: content.voice.externalTransfer,
@@ -218,15 +218,19 @@ function remotionAssetManifest(content: ContentIR, spec: RenderSpec, assetMap: M
   };
 }
 
-function remotionTimeline(content: ContentIR, spec: RenderSpec): { schemaVersion: string; profile?: 'quick'; fps: number; width: number; height: number; sampleRate: number; durationInFrames: number; scenes: { id: string; kind: string; title: string; body: string; narration: string; speechStartFrame: number; speechEndFrame: number; decision: string; claims: string[]; claimSources: string[]; citations: { evidenceId: string; sourceTitle: string; canonicalUrl: string }[]; assetIds: string[]; visual: SectionVisual | null; visualId: string | null; startFrame: number; durationInFrames: number; endFrame: number }[] } {
+function remotionTimeline(content: ContentIR, spec: RenderSpec, legacy: boolean): { schemaVersion: string; profile?: 'quick'; fps: number; width: number; height: number; sampleRate: number; durationInFrames: number; scenes: { id: string; kind: string; title: string; body: string; narration: string; speechStartFrame: number; speechEndFrame: number; decision: string; claims: string[]; claimSources: string[]; citations: { evidenceId: string; sourceTitle: string; canonicalUrl: string }[]; assetIds: string[]; visual: SectionVisual | null; visualId: string | null; startFrame: number; durationInFrames: number; endFrame: number }[] } {
   const durationInFrames = Math.max(1, Math.ceil(spec.video.durationSeconds * spec.video.fps));
+  const spoken = new Map<string, string>();
+  for (const { sceneId, text } of spokenSegments(content)) {
+    if (sceneId) spoken.set(sceneId, spoken.has(sceneId) ? `${spoken.get(sceneId)}\n\n${text}` : text);
+  }
   const sceneInputs = [
     {
       id: 'title',
       kind: 'title',
       title: content.title,
       body: content.summary,
-      narration: content.summary,
+      narration: legacy ? content.summary : spoken.get('title') ?? '',
       claims: content.claims.map((claim) => claim.text),
       claimSources: content.claims.map((claim) => citationLabel(content, claim.evidenceIds[0])),
       citations: content.citations,
@@ -242,7 +246,7 @@ function remotionTimeline(content: ContentIR, spec: RenderSpec): { schemaVersion
         kind: 'section',
         title: section.title,
         body: section.body,
-        narration: section.body,
+        narration: legacy ? section.body : spoken.get(section.sectionId) ?? '',
         claims: claims.map((claim) => claim.text),
         claimSources: claims.map((claim) => citationLabel(content, claim.evidenceIds[0])),
         citations: evidenceIds.map((id) => citationFor(content, id)),
@@ -317,7 +321,7 @@ process.exit(result.status ?? 1);
 `;
 }
 
-function synthesizeAudioPython(): string {
+function synthesizeAudioPython(legacy = false): string {
   return `#!/usr/bin/env python3
 """Core-managed local Kokoro/Kokoro-ONNX narration for the generated MP4 adapter."""
 from __future__ import annotations
@@ -860,7 +864,9 @@ def main() -> None:
     root = Path(__file__).resolve().parents[1]
     manifest_path = root / (sys.argv[1] if len(sys.argv) > 1 else 'speech/narration-manifest.json')
     payload = json.loads(manifest_path.read_text(encoding='utf-8'))
-    text = validate_narration(payload)
+    text = validate_narration(payload)${legacy ? '' : `
+    if (manifest_path.parent / 'transcript.txt').read_bytes() != text.encode('utf-8'):
+        fail('spoken transcript does not match digest-bound narration')`}
     if int(payload.get('sampleRate', 0)) != 48000:
         fail('narration sampleRate must be 48000')
     if int(payload.get('channels', 0)) != 2:
@@ -929,7 +935,7 @@ if __name__ == '__main__':
 `;
 }
 
-function audioQaScript(): string {
+function audioQaScript(adapter: string): string {
   return `import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -1275,7 +1281,7 @@ if (speech.highFrequencyRatio8k > thresholds.maxSpeechHighFrequencyRatio8k && sp
 const valid = findings.length === 0;
 const report = {
   schemaVersion: '1.0.0',
-  adapter: '${REMOTION_MP4_ADAPTER}',
+  adapter: '${adapter}',
   contentDigest: plan.contentDigest,
   input,
   inputSha256: sha256File(input),
@@ -1311,7 +1317,7 @@ console.log(JSON.stringify({ valid, input, qa: reportPath, spectrogram: spectrog
 `;
 }
 
-function renderScript(): string {
+function renderScript(adapter: string): string {
   return `import { createHash } from 'node:crypto';
 import { closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -1535,7 +1541,8 @@ timeline.scenes.forEach((scene, index) => {
   if (index === 0) return;
   const previousRange = sceneSpeechRanges.get(timeline.scenes[index - 1].id);
   const currentRange = sceneSpeechRanges.get(scene.id);
-  const seconds = previousRange && currentRange ? (previousRange.endFrame + currentRange.startFrame) / (2 * timeline.fps)
+  const seconds = previousRange && currentRange ? (previousRange.endFrame + currentRange.startFrame) / (2 * timeline.fps)${adapter === MP4_ADAPTER ? `
+    : currentRange ? currentRange.startFrame / timeline.fps` : ''}
     : audioProbe.duration * weights.slice(0, index).reduce((sum, weight) => sum + weight, 0) / totalWeight;
   cuts.push(Math.min(frames - (timeline.scenes.length - index), Math.max(cuts[index - 1] + 1, Math.round(seconds * timeline.fps))));
 });
@@ -1584,7 +1591,7 @@ const outputHash = sha256File(output);
 mkdirSync(path.join(root, 'qc'), { recursive: true });
 writeFileSync(path.join(root, 'qc', 'render-receipt.json'), JSON.stringify({
   schemaVersion: '1.0.0',
-  adapter: '${REMOTION_MP4_ADAPTER}',
+  adapter: '${adapter}',
   contentDigest: plan.contentDigest,
   output: plan.encodedMp4Path,
   outputSha256: outputHash,
@@ -1597,12 +1604,12 @@ writeFileSync(path.join(root, 'qc', 'render-receipt.json'), JSON.stringify({
 }, null, 2) + '\\n');
 run(process.execPath, ['scripts/audio-qa.mjs', plan.encodedMp4Path, 'qc/audio-qa.json', 'qc/audio-spectrogram.svg'], 'encoded audio spectrogram QA');
 run(process.execPath, ['scripts/verify-mp4.mjs'], 'encoded MP4 QC');
-console.log(JSON.stringify({ output: plan.encodedMp4Path, sha256: outputHash, adapter: '${REMOTION_MP4_ADAPTER}',
+console.log(JSON.stringify({ output: plan.encodedMp4Path, sha256: outputHash, adapter: '${adapter}',
   qc: 'qc/mp4-qc.json', audioQa: 'qc/audio-qa.json', audioSpectrogram: 'qc/audio-spectrogram.svg', narrationDurationSeconds: audioProbe.duration }));
 `;
 }
 
-function verifyScript(): string {
+function verifyScript(adapter: string): string {
   return `import { createHash } from 'node:crypto';
 import { closeSync, existsSync, mkdirSync, openSync, readFileSync, readSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -1677,7 +1684,7 @@ if (!Number.isFinite(duration) || duration < expectedDuration - durationToleranc
   fail(\`expected narration duration \${expectedDuration}s through video duration \${videoDuration}s plus AAC padding \${aacPadding}s, got \${duration}s\`);
 }
 run(process.execPath, ['scripts/audio-qa.mjs', plan.encodedMp4Path, 'qc/audio-qa.json', 'qc/audio-spectrogram.svg', '--verify-only'], 'encoded audio spectrogram QA');
-const report = { schemaVersion: '1.0.0', adapter: '${REMOTION_MP4_ADAPTER}', file: plan.encodedMp4Path,
+const report = { schemaVersion: '1.0.0', adapter: '${adapter}', file: plan.encodedMp4Path,
   contentDigest: plan.contentDigest, outputSha256, video, audio, container: { ...probe.format, filename: plan.encodedMp4Path } };
 const qcPath = path.join(root, 'qc', 'mp4-qc.json');
 if (process.argv.includes('--verify-only')) {
@@ -1693,15 +1700,18 @@ if (process.argv.includes('--verify-only')) {
   mkdirSync(path.join(root, 'qc'), { recursive: true });
   writeFileSync(qcPath, JSON.stringify(report, null, 2) + '\\n');
 }
-console.log(JSON.stringify({ valid: true, output: plan.encodedMp4Path, adapter: '${REMOTION_MP4_ADAPTER}' }));
+console.log(JSON.stringify({ valid: true, output: plan.encodedMp4Path, adapter: '${adapter}' }));
 `;
 }
 
 export function remotion(content: ContentIR, spec: RenderSpec, options: AdapterRenderOptions): AdapterFile[] {
-  const timeline = remotionTimeline(content, spec);
+  const legacy = options.verifyRemotionV14 === true;
+  const REMOTION_MP4_ADAPTER = legacy ? 'a2swe-remotion-mp4-adapter-14' : MP4_ADAPTER;
+  if (!legacy) assertSpokenTranscript(content.voice.narration);
+  const timeline = remotionTimeline(content, spec, legacy);
   const renderOutput = 'dist/render.mp4';
   const assetMap = resolveAssetEmbeds(content, options);
-  const narrationManifest = digestBoundNarration(content, spec, timeline);
+  const narrationManifest = digestBoundNarration(content, spec, timeline, legacy);
   const assetManifest = remotionAssetManifest(content, spec, assetMap, timeline);
   const plan = {
     schemaVersion: '1.0.0',
@@ -1720,6 +1730,7 @@ export function remotion(content: ContentIR, spec: RenderSpec, options: AdapterR
       assetManifest: 'asset-manifest.json',
       audio: `public/assets/${content.contentId}/audio.wav`,
       narrationManifest: 'speech/narration-manifest.json',
+      ...(!legacy && { spokenTranscript: 'speech/transcript.txt' }),
       narrationMetadata: 'audio/narration-metadata.json',
       audioQaScript: 'scripts/audio-qa.mjs',
       audioQaReport: 'qc/audio-qa.json',
@@ -1793,17 +1804,18 @@ ${usesVisuals ? `Config.overrideWebpackConfig((config) => ({
     { format: 'remotion', path: 'outputs/remotion/timeline.json', mediaType: 'application/json', bytes: stableJson(timeline), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/asset-manifest.json', mediaType: 'application/json', bytes: stableJson(assetManifest), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/speech/narration-manifest.json', mediaType: 'application/json', bytes: stableJson(narrationManifest), adapter: REMOTION_MP4_ADAPTER },
+    ...(!legacy ? [{ format: 'remotion' as const, path: 'outputs/remotion/speech/transcript.txt', mediaType: 'text/plain', bytes: Buffer.from(content.voice.narration), adapter: REMOTION_MP4_ADAPTER }] : []),
     ...Array.from(assetMap.values()).filter((asset): asset is ResolvedAsset & { bytes: Buffer; filename: string; mediaType: SupportedImageMediaType } => Boolean(asset.bytes && asset.filename && asset.mediaType))
       .map((asset) => ({ format: 'remotion' as const, path: `outputs/remotion/public/assets/${content.contentId}/${asset.filename}`, mediaType: asset.mediaType, bytes: asset.bytes, adapter: REMOTION_MP4_ADAPTER })),
     { format: 'remotion', path: 'outputs/remotion/tsconfig.json', mediaType: 'application/json', bytes: stableJson(tsconfig), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/remotion.config.ts', mediaType: 'text/typescript', bytes: Buffer.from(remotionConfig), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/scripts/synthesize-audio.mjs', mediaType: 'text/javascript', bytes: Buffer.from(synthesizeAudioWrapperScript()), adapter: REMOTION_MP4_ADAPTER },
-    { format: 'remotion', path: 'outputs/remotion/scripts/synthesize-audio.py', mediaType: 'text/x-python', bytes: Buffer.from(synthesizeAudioPython()), adapter: REMOTION_MP4_ADAPTER },
+    { format: 'remotion', path: 'outputs/remotion/scripts/synthesize-audio.py', mediaType: 'text/x-python', bytes: Buffer.from(synthesizeAudioPython(legacy)), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/scripts/speech_runtime.py', mediaType: 'text/x-python', bytes: SPEECH_RUNTIME, adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/speech-sources.json', mediaType: 'application/json', bytes: SPEECH_SOURCES, adapter: REMOTION_MP4_ADAPTER },
-    { format: 'remotion', path: 'outputs/remotion/scripts/audio-qa.mjs', mediaType: 'text/javascript', bytes: Buffer.from(audioQaScript()), adapter: REMOTION_MP4_ADAPTER },
-    { format: 'remotion', path: 'outputs/remotion/scripts/render-mp4.mjs', mediaType: 'text/javascript', bytes: Buffer.from(renderScript()), adapter: REMOTION_MP4_ADAPTER },
-    { format: 'remotion', path: 'outputs/remotion/scripts/verify-mp4.mjs', mediaType: 'text/javascript', bytes: Buffer.from(verifyScript()), adapter: REMOTION_MP4_ADAPTER },
+    { format: 'remotion', path: 'outputs/remotion/scripts/audio-qa.mjs', mediaType: 'text/javascript', bytes: Buffer.from(audioQaScript(REMOTION_MP4_ADAPTER)), adapter: REMOTION_MP4_ADAPTER },
+    { format: 'remotion', path: 'outputs/remotion/scripts/render-mp4.mjs', mediaType: 'text/javascript', bytes: Buffer.from(renderScript(REMOTION_MP4_ADAPTER)), adapter: REMOTION_MP4_ADAPTER },
+    { format: 'remotion', path: 'outputs/remotion/scripts/verify-mp4.mjs', mediaType: 'text/javascript', bytes: Buffer.from(verifyScript(REMOTION_MP4_ADAPTER)), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/src/content.json', mediaType: 'application/json', bytes: stableJson(content), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/src/index.tsx', mediaType: 'text/typescript', bytes: Buffer.from(remotionIndex), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/src/Root.tsx', mediaType: 'text/typescript', bytes: Buffer.from(root), adapter: REMOTION_MP4_ADAPTER },
@@ -1979,7 +1991,7 @@ export async function renderVisualStills(releaseRoot: string, content: ContentIR
       throw new Error(`visual_render_invalid_png: ${section.sectionId}: ${error instanceof Error ? error.message : String(error)}`);
     });
     await writeFile(filename, normalized);
-    files.push({ format: 'remotion', path: `outputs/remotion/${relative}`, mediaType: 'image/png', bytes: normalized, adapter: REMOTION_MP4_ADAPTER });
+    files.push({ format: 'remotion', path: `outputs/remotion/${relative}`, mediaType: 'image/png', bytes: normalized, adapter: MP4_ADAPTER });
   }
   return files;
 }
@@ -2025,7 +2037,7 @@ export async function renderProjectAudio(projectDirectory: string, engine: strin
   const content = existsSync(contentFile) ? validate('ContentIR', JSON.parse(await readFile(contentFile, 'utf8'))) : null;
   const narration = performance?.narration ?? content?.voice.narration ?? (await readFile(path.join(project, 'script', 'narration.txt'), 'utf8'))
     .split(/\r?\n/).filter((line) => !line.startsWith('#')).join('\n').replaceAll('|', ' ').trim();
-  if (!narration.trim()) throw new Error('empty_narration');
+  assertSpokenTranscript(narration);
   const profile = speechProfile({ ...(content?.voice ?? { style: 'clear', narration, externalTransfer: false }),
     ...performance, ...(profileId ? { profileId } : {}) });
   const qc = path.join(project, 'qc');
@@ -2034,6 +2046,7 @@ export async function renderProjectAudio(projectDirectory: string, engine: strin
   try {
     await mkdir(path.join(staging, 'scripts'));
     await writeFile(path.join(staging, 'scripts', 'synthesize-audio.py'), synthesizeAudioPython());
+    await writeFile(path.join(staging, 'transcript.txt'), narration);
     await writeFile(path.join(staging, 'scripts', 'speech_runtime.py'), SPEECH_RUNTIME);
     await writeFile(path.join(staging, 'speech-sources.json'), SPEECH_SOURCES);
     await writeFile(path.join(staging, 'requirements.lock.txt'), GENERATED_REQUIREMENTS_LOCK);
@@ -2069,6 +2082,7 @@ export async function renderProjectAudio(projectDirectory: string, engine: strin
     }
     const target = path.join(qc, 'audio', profile.id);
     await mkdir(target, { recursive: true });
+    await copyFile(path.join(staging, 'transcript.txt'), path.join(target, 'transcript.txt'));
     for (const output of outputs) {
       await copyFile(path.join(staging, output.audio), path.join(target, output.audio));
       const metadata = JSON.parse(await readFile(path.join(staging, output.metadata), 'utf8'));
@@ -2129,7 +2143,7 @@ export async function renderEncodedMp4(releaseRoot: string, content: ContentIR):
   for (const [relative, mediaType] of outputs) {
     const bytes = await readFile(path.join(root, ...relative.split('/')));
     if (!bytes.length) throw new Error(`mp4_render_empty_output: ${relative}`);
-    files.push({ format: 'remotion', path: `outputs/remotion/${relative}`, mediaType, bytes, adapter: REMOTION_MP4_ADAPTER });
+    files.push({ format: 'remotion', path: `outputs/remotion/${relative}`, mediaType, bytes, adapter: MP4_ADAPTER });
   }
   return files;
 }

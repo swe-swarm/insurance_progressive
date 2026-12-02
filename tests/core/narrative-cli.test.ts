@@ -7,7 +7,9 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import test from 'node:test';
 import {digest,sha256,windowStart} from '../../packages/core/src/canonical.ts';
-import {produceNarrativeVariants} from '../../packages/core/src/narrative-workflow.ts';
+import {planNarrative, produceNarrativeVariants} from '../../packages/core/src/narrative-workflow.ts';
+import {bindCanonicalInputs} from '../../packages/core/src/release.ts';
+import {renderFiles} from '../../packages/core/src/adapters.ts';
 
 const cli=fileURLToPath(new URL('../../packages/core/src/cli.ts',import.meta.url));
 const run=(...args:string[])=>spawnSync(process.execPath,[cli,...args],{encoding:'utf8',windowsHide:true,timeout:30000});
@@ -72,6 +74,43 @@ test('Classic-only jobs verify the current approval and styling before reusing a
   } finally {
     await rm(project, {recursive: true, force: true});
   }
+});
+
+test('binding keeps editorial copy off the speech track and production refuses unauthored dialogue', async () => {
+  const project = await mkdtemp(path.join(tmpdir(), 'a2swe-transcript-'));
+  try {
+    const dir = path.join(project, 'canonical');
+    await mkdir(dir);
+    await populate(project);
+    const file = path.join(dir, 'content-ir.json');
+    const content = JSON.parse(await readFile(file, 'utf8'));
+    const paragraphs = ['Jordan opens the repair packet.', 'She checks the estimate before calling Maya.'];
+    content.summary = 'DEMO-A17. No savings, private-tenant or deployment claim is made.';
+    content.voice.narration = paragraphs.join('\n\n');
+    await writeFile(file, JSON.stringify(content));
+    await bindCanonicalInputs(project);
+    const bound = JSON.parse(await readFile(file, 'utf8'));
+    assert.equal(bound.voice.narration, content.voice.narration);
+    const transcript = await readFile(path.join(dir, 'spoken-transcript.txt'), 'utf8');
+    assert.equal(transcript, content.voice.narration);
+    const spec = JSON.parse(await readFile(path.join(dir, 'render-spec.json'), 'utf8'));
+    const files = renderFiles(bound, { ...spec, formats: ['remotion'] });
+    const bytes = (suffix: string) => files.find(f => f.path.endsWith(suffix))!.bytes;
+    assert.equal(bytes('/transcript.txt').toString(), transcript);
+    const manifest = JSON.parse(bytes('/narration-manifest.json').toString());
+    assert.equal(manifest.narrationSha256, sha256(transcript));
+    assert.deepEqual(manifest.segments, paragraphs.map((text, i) => ({text, sceneId: ['title', 'scope'][i]})));
+    const scenes = JSON.parse(bytes('/timeline.json').toString()).scenes;
+    assert.deepEqual(scenes.map((s: { narration: string }) => s.narration), paragraphs);
+    assert.equal(scenes[0].body, content.summary);
+    await assert.rejects(planNarrative(project, {mode: 'all'}), /authored_story_required/);
+    for (const line of ['Demo A seventeen.', 'No savings, private tenant or deployment claim is made.']) {
+      content.voice.narration = line;
+      await writeFile(file, JSON.stringify(content));
+      await assert.rejects(bindCanonicalInputs(project), /spoken_transcript_editorial_copy/);
+      assert.equal(await readFile(path.join(dir, 'spoken-transcript.txt'), 'utf8'), transcript);
+    }
+  } finally { await rm(project, { recursive: true, force: true }); }
 });
 
 test('CLI GenerationRequest schema accepts the additive settings and rejects undeclared speech secrets',async()=>{

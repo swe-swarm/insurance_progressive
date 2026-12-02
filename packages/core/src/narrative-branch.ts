@@ -14,6 +14,7 @@ import { probeMedia } from './media-analysis.ts';
 import { branchPrefix, containedFile, jsonFile, optionalJson, primaryFormats, receipt } from './narrative-review.ts';
 import type { VariantResult } from './narrative-review.ts';
 import { runMedia, scoreNarration } from './narrative-speech.ts';
+import { assertSpokenTranscript } from './spoken-transcript.ts';
 import { verifyRelease, writeRelease } from './release.ts';
 import { packageDetails } from './revisions.ts';
 import type { ProjectAudienceSettings } from './audience-types.ts';
@@ -81,6 +82,7 @@ export async function produceBranch(project: string, run: string, id: NarrativeV
   project = path.resolve(project);
   const snapshot = path.join(project, 'narrative', 'runs', run);
   const inputs = await jsonFile<NarrativeInputs>(path.join(snapshot, 'inputs.json'));
+  if (id === 'classic' && inputs.renderSpec.formats.includes('remotion')) assertSpokenTranscript(inputs.content.voice.narration);
   const prefix = branchPrefix(id, run);
   const target = path.join(project, prefix),
     parent = path.dirname(target);

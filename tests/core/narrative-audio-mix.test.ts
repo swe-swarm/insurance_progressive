@@ -56,7 +56,11 @@ test('Azure returned PCM receives the same local tempo and pitch processing with
     globalThis.fetch=async()=>{calls++;return new Response(mono,{status:200});};
     const scene:SceneIR={schemaVersion:'1.0.0',variantId:'character',sceneId:'azure-scene',beatId:'azure-beat',startFrame:0,durationFrames:60,shotType:'character',characterStates:[],props:[],backgroundRef:'office',demoClipRef:null,evidenceRefs:[],overlayRefs:[],transition:'cut',label:'Mock Azure PCM fixture',disclosure:'Mock service only'};
     const performance:PerformanceIR={schemaVersion:'1.0.0',variantId:'character',utteranceId:'azure-utterance',sceneId:scene.sceneId,speakerId:'rae',voiceProfileId:'af_sarah',text:'An original mock tone fixture.',startFrame:0,durationFrames:60,phonemeTimingRef:null,emotionHint:'neutral',pace:1.25,pitchSemitones:6,gestureCues:[],evidenceRefs:[]};
-    const directory=path.join(root,'renders/test'),result=await scoreNarration(root,directory,[scene],[performance],30,speech,{style:'fixture',narration:performance.text,externalTransfer:false});
+    const directory=path.join(root,'renders/test');
+    await assert.rejects(scoreNarration(root,directory,[scene],[performance,{...performance,utteranceId:'second',text:'Meet DEMO-A17.'}],30,speech,{style:'fixture',narration:performance.text,externalTransfer:false}),/spoken_transcript_editorial_copy.*second/);
+    assert.equal(calls,0);
+    const result=await scoreNarration(root,directory,[scene],[performance],30,speech,{style:'fixture',narration:performance.text,externalTransfer:false});
+    assert.equal(await readFile(path.join(directory,'speech/transcript.txt'),'utf8'),performance.text);
     assert.equal(calls,1);assert.equal(result.performances[0].durationFrames,48);assert.ok(Math.abs(frequency(samples(result.audio),.4,1)-440*Math.sqrt(2))<4);
     const receipt=JSON.parse(await readFile(path.join(directory,'audio/performance-receipt.json'),'utf8'));assert.equal(receipt.utterances[0].appliedTempo.pace,1.25);assert.equal(receipt.utterances[0].appliedPitch.pitchSemitones,6);assert.equal(receipt.utterances[0].appliedPitch.durationSeconds,1.6);
     const transfer=JSON.parse(await readFile(path.join(directory,'speech/azure-utterance.wav.receipt.json'),'utf8'));assert.equal(transfer.transfer,'text-only');assert.equal(transfer.durationSeconds,2);

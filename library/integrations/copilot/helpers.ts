@@ -11,6 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { extractPdfText, videoMetadataDocument, videoMetadataUrl } from './intake-documents.ts';
 import type {VideoAnalysisOptions,VideoRights} from './video-context.types.ts';
+import { audienceProfiles } from '../../../packages/core/src/audience-types.ts';
 
 export type JsonObject = Record<string, unknown>;
 
@@ -494,7 +495,7 @@ export const BRIDGE_METHOD_SCHEMAS: Array<{ name: string; description: string; i
   { name: 'narrative.review', description: 'Read three independently reviewable narrative variants with guarded artifact URLs, captions and evidence.', inputSchema: { type:'object',properties:{projectId:{type:'string'}},required:['projectId'],additionalProperties:false } },
   { name: 'narrative.produce', description: 'Explicit one-shot production or selective retry. mode=all opts a legacy project into this run without changing its persisted defaults.', inputSchema: { type:'object',properties:{projectId:{type:'string'},variant:{type:'string',enum:['classic','character','hybrid']},mode:{type:'string',enum:['all','classic']}},required:['projectId'],additionalProperties:false } },
   { name: 'narrative.decide', description: 'Record an independent annotation, approval, rejection or promotion bound to a variant evidence digest.', inputSchema: { type:'object',properties:{projectId:{type:'string'},variantId:{type:'string',enum:['classic','character','hybrid']},reviewer:{type:'string'},scope:{type:'string'},decision:{type:'string',enum:['annotate','approve','reject','promote']},notes:{type:'string'},evidenceDigest:{type:'string'}},required:['projectId','variantId','reviewer','scope','decision','evidenceDigest'],additionalProperties:false } },
-  { name: 'project.audience.set', description: 'Save a project audience overlay and derive complete Present slides, human wiki, agent cards and generation handoff without rewriting canonical facts or hashes.', inputSchema: { type: 'object', properties: { projectId: { type: 'string' }, profile: { type: 'string', enum: ['executive', 'technical-leader', 'tenant-owner', 'technical-operations', 'general'] }, label: { type: 'string' }, context: { type: 'string', enum: ['ebc', 'general'] } }, required: ['projectId', 'profile'], additionalProperties: false } },
+  { name: 'project.audience.set', description: 'Save a project audience overlay and derive complete Present slides, human wiki, agent cards and generation handoff without rewriting canonical facts or hashes.', inputSchema: { type: 'object', properties: { projectId: { type: 'string' }, profile: { type: 'string', enum: [...audienceProfiles] }, label: { type: 'string' }, context: { type: 'string', enum: ['ebc', 'general'] } }, required: ['projectId', 'profile'], additionalProperties: false } },
   { name: 'review.*', description: 'JSONL bridge Studio/media review methods. Some review methods are also directly exposed as MCP tools.', inputSchema: { type: 'object', properties: {}, additionalProperties: true } }
 ];
 

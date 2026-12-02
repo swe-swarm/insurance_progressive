@@ -8,6 +8,7 @@ import type { PerformanceIR, SceneIR, SpeechConfig } from './bob-narrative.ts';
 import type {NarrativeAsset} from './bob-narrative.ts';
 import {applyNarrativePitch,applyNarrativeTempo,mixNarrativeMusic} from './narrative-audio-mix.ts';
 import {conversationalSpeechWindow,energyMouthCues,conversationalGapFrames} from './narrative-performance.ts';
+import { assertSpokenTranscript } from './spoken-transcript.ts';
 
 export function runMedia(command: string, args: string[]) {
   const result = spawnSync(command, args, {
@@ -41,12 +42,22 @@ export async function scoreNarration(
 ) {
   const sessions = new Map<string, PerformanceIR[]>();
   const takes = new Map<string, Take>();
-  for (const item of inputPerformances) {
+  const ordered = inputScenes.flatMap(scene => {
+    const lines = inputPerformances.filter(item => item.sceneId === scene.sceneId);
+    if (!lines.length) throw new Error('scene_has_no_performance: ' + scene.sceneId);
+    return lines;
+  });
+  const transcript = ordered.map(item => item.text).join('\n\n');
+  for (const item of ordered) {
+    assertSpokenTranscript(item.text, item.utteranceId);
     const id = digest([item.voiceProfileId, item.pace, item.speakerId]);
     const group = sessions.get(id) ?? [];
     group.push(item);
     sessions.set(id, group);
   }
+  assertSpokenTranscript(transcript);
+  await mkdir(path.join(directory, 'speech'), { recursive: true });
+  await writeFile(path.join(directory, 'speech', 'transcript.txt'), transcript);
   for (const [key, group] of sessions) {
     if (speech.provider === 'azure-speech') {
       const { synthesizeAzureUtterance } = await import('./azure-narrative-speech.ts');
@@ -112,7 +123,6 @@ export async function scoreNarration(
   for (const [n, scene] of inputScenes.entries()) {
     const sceneStart = cursor;
     const utterances = inputPerformances.filter((item) => item.sceneId === scene.sceneId);
-    if (!utterances.length) throw new Error('scene_has_no_performance: ' + scene.sceneId);
     for (const [j, item] of utterances.entries()) {
       const take = takes.get(item.utteranceId)!;
       let takeWav=take.wav,takeStart=take.start,takeEnd=take.end;

@@ -67,6 +67,8 @@ test('EBC defaults to executives; technical and combined audiences require an ex
   );
   assert.equal(resolveAudienceSettings({ audience: 'Tenant administrators', brief: 'EBC' }).profile, 'tenant-owner');
   assert.equal(resolveAudienceSettings({ audience: 'Engineering leaders' }).profile, 'technical-leader');
+  assert.equal(resolveAudienceSettings({ brief: 'A day in the life of a claims processing agent' }).profile, 'practitioner');
+  assert.equal(resolveAudienceSettings({ audience: 'Claims handlers', brief: 'EBC' }).profile, 'practitioner');
   assert.equal(resolveAudienceSettings({ audience: 'Teachers and students' }).label, 'Teachers and students');
   assert.equal(resolveAudienceSettings({ brief: 'EBC' }).context, 'ebc');
   assert.match(

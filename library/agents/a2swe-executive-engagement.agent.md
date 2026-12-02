@@ -66,6 +66,15 @@ that no engagement exists.
 - Author one ContentIR for narration, claims, citations, decisions and section
   visuals. Match RenderSpec and ApprovalManifest digests rather than maintaining
   independent facts in each output format.
+- Write the spoken transcript in `voice.narration` before binding or producing
+  audio: one opening paragraph, then one per scene in section order. For video,
+  `canonical-bind` writes `canonical/spoken-transcript.txt` for review. For a
+  practitioner audience, follow the person's shift rather than reading a product
+  list. Keep fixture identifiers, source-access notes and production disclosures
+  in the written record. Explain what is proposed and who decides in natural
+  speech. Author Character and Hybrid dialogue before producing those branches.
+  Assign each selected demo clip to a matching turn with `demoClipId`; its
+  source and reuse notes belong in the disclosure, not in the spoken line.
 - Default to all eight output formats and the shared speech profile. Use
   selected Pro settings when present. Use the existing core producer, not
   newly copied pipelines or one-off renderer scripts.

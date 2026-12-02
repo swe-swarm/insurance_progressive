@@ -79,6 +79,19 @@ const profiles: Record<
     narration:
       'Address technical leaders and tenant owners together. Connect architecture, integration and security boundaries to tenant prerequisites, policy, rollout, monitoring and rollback; preserve the evidence and flag unknowns.'
   },
+  practitioner: {
+    decision: 'Identify the next task, who can act, and when a colleague must review or take over.',
+    questions: [
+      'What is waiting for me at the start of the shift?',
+      'What can the assistant prepare, and what decision stays with me?',
+      'What does the next person need from my handoff?'
+    ],
+    implications: [
+      'Connect each cited capability to a specific task and its inputs.',
+      'Show the human decision and what changes for the next person in the workflow.'
+    ],
+    narration: 'Follow one person through a working day. Start with a concrete task, introduce each tool when it helps, and show the human decision and handoff. Frame illustrative workflows as proposals, not customer deployments.'
+  },
   general: {
     decision: 'Establish the relevant outcome, understand the evidence and agree the next informed action.',
     questions: [
@@ -100,12 +113,13 @@ export function resolveAudienceSettings(input: AudienceInput = {}): ProjectAudie
   const brief = input.brief ?? '';
   const context = input.context ?? (/\bEBC\b|executive briefing/i.test(brief) ? 'ebc' : 'general');
   const explicitlyFor = brief.match(/(?:\bfor|\baudience\s*[:=])\s+([^.!?\n]{1,180})/i)?.[1] ?? '';
+  const practitioner = /\b(?:front[- ]?line|practitioners?|claims?\s+(?:(?:processing|handling)\s+)?(?:agents?|handlers?|representatives?|adjusters?))\b/i;
   const inferredAudience =
-    /\b(?:owners?|admins?|administrators?|leaders?|leadership|teams?|executives?|c-suite|board|architects?|engineers?|developers?|teachers?|students?|users?|customers?|audience)\b/i.test(
+    practitioner.test(explicitlyFor) || /\b(?:owners?|admins?|administrators?|leaders?|leadership|teams?|executives?|c-suite|board|architects?|engineers?|developers?|teachers?|students?|users?|customers?|audience)\b/i.test(
       explicitlyFor
     )
       ? explicitlyFor
-      : '';
+      : context !== 'ebc' && /\bday[- ]in[- ]the[- ]life\b/i.test(brief) ? brief.match(practitioner)?.[0] ?? '' : '';
   const audience = (input.audience ?? input.label ?? inferredAudience).trim();
   const technical =
     input.audience || input.label
@@ -124,7 +138,7 @@ export function resolveAudienceSettings(input: AudienceInput = {}): ProjectAudie
           ? 'technical-leader'
           : !audience || /executive|c-suite|board|leadership/i.test(audience)
             ? 'executive'
-            : 'general');
+            : practitioner.test(audience) ? 'practitioner' : 'general');
   if (!audienceProfiles.includes(profile)) throw new Error('invalid_audience_profile');
   if (!['ebc', 'general'].includes(context)) throw new Error('invalid_audience_context');
   const label = input.label ?? (input.profile ? audienceLabels[profile] : audience || audienceLabels[profile]);

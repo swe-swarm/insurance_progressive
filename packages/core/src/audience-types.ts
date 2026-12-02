@@ -4,6 +4,7 @@ export const audienceProfiles = [
   'technical-leader',
   'tenant-owner',
   'technical-operations',
+  'practitioner',
   'general'
 ] as const;
 export type AudienceProfile = (typeof audienceProfiles)[number];
@@ -12,6 +13,7 @@ export const audienceLabels: Record<AudienceProfile, string> = {
   'technical-leader': 'Technical leaders',
   'tenant-owner': 'Tenant owners',
   'technical-operations': 'Technical leaders and tenant owners',
+  practitioner: 'Frontline practitioners',
   general: 'General audience'
 };
 export interface ProjectAudienceSettings {

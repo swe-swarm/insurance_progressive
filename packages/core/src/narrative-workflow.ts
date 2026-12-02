@@ -30,6 +30,7 @@ import {
 import type { NarrativeReview, VariantResult } from './narrative-review.ts';
 import { createReleasePlan, verifyRelease, writeRelease } from './release.ts';
 import { readExplicitProjectAudience } from './audience-perspective.ts';
+import { assertSpokenTranscript } from './spoken-transcript.ts';
 export {
   readNarrativeReview,
   decideNarrativeVariant,
@@ -82,12 +83,17 @@ async function readStoryText(project: string) {
     throw error;
   }
 }
-async function compilation(project: string, inputs: NarrativeInputs, frozenAssets?: NarrativeAsset[], frozenStory?: string | null) {
+async function compilation(project: string, inputs: NarrativeInputs, frozenAssets?: NarrativeAsset[], frozenStory?: string | null, preview = false) {
   const assets = frozenAssets ?? await optionalJson<NarrativeAsset[]>(path.join(project, 'narrative', 'assets.json'));
   const raw = inputs.generationSpec.narrativeVariants.enabled
     ? (frozenStory === undefined ? await readStoryText(project) : frozenStory) : null;
+  const missingStory = raw === null && inputs.generationSpec.narrativeVariants.enabled;
+  const instruction = 'authored_story_required: author narrative/authored-story.json before producing Character or Hybrid';
+  if (missingStory && !preview) throw new Error(instruction);
   const authoredStory = raw === null ? undefined : validateBobContract<AuthoredStory>('AuthoredStory', JSON.parse(raw));
-  return compileBobNarrative({ ...inputs, assets, authoredStory, projectRoot: project });
+  const compiled = await compileBobNarrative({ ...inputs, assets, authoredStory, projectRoot: project });
+  if (missingStory) compiled.warnings.push(instruction);
+  return compiled;
 }
 export async function importAuthoredStory(project: string, value: unknown) {
   const raw = JSON.stringify(value);
@@ -100,7 +106,7 @@ export async function importAuthoredStory(project: string, value: unknown) {
 }
 export async function planNarrative(project: string, options: Options = {}) {
   const inputs = await loadInputs(project, options.mode),
-    compiled = await compilation(project, inputs);
+    compiled = await compilation(project, inputs, undefined, undefined, options.dryRun);
   if (!options.dryRun) await writeNarrativeSidecars(project, compiled);
   return compiled;
 }
@@ -127,7 +133,7 @@ export async function buildNarrativeKit(project: string, options: Options = {}) 
 }
 export async function renderNarrativeScene(project: string, sceneId: string, options: Options = {}) {
   const inputs = await loadInputs(project, options.mode);
-  const compiled = await compilation(project, inputs);
+  const compiled = await compilation(project, inputs, undefined, undefined, options.dryRun);
   const scene = compiled.scenes.find((s) => s.sceneId === sceneId);
   if (!scene || scene.variantId === 'classic') throw new Error('unknown_character_scene');
   assertNarrativeScenesAllowed(compiled.generationSpec.narrativeVariants, [scene]);
@@ -230,6 +236,7 @@ export async function produceNarrativeVariants(root: string, options: Options = 
   }
   if (!enabled) {
     // Old or explicitly Classic projects retain the standard release layout with no narrative sidecars.
+    if (inputs.renderSpec.formats.includes('remotion')) assertSpokenTranscript(inputs.content.voice.narration);
     const dir = path.join(project, 'release');
     const p = await optionalJson<{ contentDigest: string }>(path.join(dir, 'parity-manifest.json'));
     if (!p)
@@ -270,6 +277,7 @@ export async function produceNarrativeVariants(root: string, options: Options = 
         'narrative-performance.ts',
         'bob-narrative.ts',
         'authored-story.ts',
+        'spoken-transcript.ts',
         'audience-perspective.ts',
         'narrative-branch.ts',
         'narrative-speech.ts',

@@ -4,7 +4,7 @@ import path from 'node:path';
 /**
  * Audio-quality and narration-tone grades for a project's shipped release, computed only from evidence the pipeline already
  * produces (media-analysis analysis.json, encoded-MP4 QC, the Remotion timeline and canonical narration). Anything the repository
- * cannot measure is reported as "not measured" and excluded from the weighted score instead of being estimated.
+ * cannot measure is reported as "not measured" instead of being estimated. A passing audio grade requires decoded measurements.
  * Grades are advisory: they feed the review bonus but never change gates or thresholds.
  */
 export type Letter = 'A' | 'B' | 'C' | 'D' | 'F';
@@ -146,7 +146,12 @@ export function gradeRelease(projectDirectory: string, options: { narrationWpm?:
       `review-lens rubric grade${options.toneFit?.rubric ? `: ${options.toneFit.rubric.slice(0, 200)}` : ''}`)
       : unmeasured(30, 'rubric grade 0-100', 'requires a toneFit grade in the review round record')
   };
+  // Matching stream durations alone says nothing about the sound. Retain the individual measurements.
   const audioGrade = combine(audioScores);
+  if (audioGrade.grade !== 'F' && ![lufs, peak, clipped].every(value => typeof value === 'number' && Number.isFinite(value))) {
+    audioGrade.score = null;
+    audioGrade.grade = 'not measured';
+  }
   const toneGrade = combine(toneScores);
   const notMeasured = [...Object.entries(audioScores).map(([name, item]) => [`audio.${name}`, item] as const),
     ...Object.entries(toneScores).map(([name, item]) => [`tone.${name}`, item] as const)].filter(([, item]) => item.status === 'not measured').map(([name]) => name);

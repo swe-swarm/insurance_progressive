@@ -15,7 +15,7 @@ import { MediaReviewService } from './media-review.ts';
 import { projectAudience,projectRoot } from './project-audience.ts';
 import {resolveGenerationSpec,writeGenerationSpec} from '../../../packages/core/src/bob-narrative.ts';
 import {ensureNarrativeVariants} from './narrative-orchestration.ts';
-import { audienceAuthoringInstructions, resolveAudienceSettings, saveProjectAudience } from '../../../packages/core/src/audience-perspective.ts';
+import { audienceAuthoringInstructions, readProjectAudience, resolveAudienceSettings, saveProjectAudience } from '../../../packages/core/src/audience-perspective.ts';
 import { deadline, permissionMode, profileClient, profilePermissions, profileSession } from './profile.ts';
 import { flobotContext } from './flobot.ts';
 import { inspectRuntime, resolveRuntime, sdkRuntimeCapabilities } from './runtime.ts';
@@ -563,7 +563,7 @@ export class DesktopBridge {
       }
       if (this.activeRun?.stateFile === stateFile) this.activeRun.budget.sessionId = start.sessionId;
       this.enterRunModule('research');
-      const prompt = this.generationPrompt(request, toRepoRelative(this.workspace, requestPath), intakeResults, brandReceipt, profile);
+      const prompt = this.generationPrompt(request, toRepoRelative(this.workspace, requestPath), intakeResults, brandReceipt, profile, await readProjectAudience(projectPath));
       this.agentBusy = true;
       await this.persistState({sessionId: start.sessionId, activeProjectId: request.id, lastState: 'running'});
       event('agent.status', {state: 'running', sessionId: start.sessionId, activeProjectId: request.id});
@@ -1277,7 +1277,7 @@ export class DesktopBridge {
     return undefined;
   }
 
-  private generationPrompt(request: GenerationRequest, requestPath: string, intakeResults: unknown[], brandReceipt: Record<string, unknown>, profile: EffectiveGenerationProfile) {
+  private generationPrompt(request: GenerationRequest, requestPath: string, intakeResults: unknown[], brandReceipt: Record<string, unknown>, profile: EffectiveGenerationProfile, audience = resolveAudienceSettings(request)) {
     const snapshot = this.budgetSnapshot();
     const allocation = this.activeRun?.budget.modules.map((entry) => `${entry.id} ${clock(entry.budgetMs)} (${Math.round(entry.share * 100)}%)`).join(', ') ?? '';
     return [
@@ -1298,12 +1298,13 @@ export class DesktopBridge {
       profile.quality === 'quick'
         ? 'Quick pass requested: run the complete pipeline (intake, search, semantic analysis, authoring, production, QC, release verification) and pass all seven runbook gates. canonical-bind applies the quick video profile (15 fps, shared scene entrances, reduced render concurrency) automatically; do not hand-edit fps or animation settings, and keep narration audio unchanged.'
         : '',
-      audienceAuthoringInstructions(resolveAudienceSettings(request)),
+      audienceAuthoringInstructions(audience),
+      'Before canonical-bind or any audio generation, author the spoken transcript in ContentIR.voice.narration for that audience. Write an opening paragraph followed by one paragraph per section in scene order. Tell the story from the requested role, using the project evidence and the decisions people make. Keep test IDs, research limitations and disclosure boilerplate in written notes, citations or visible labels; communicate real uncertainty and human checkpoints naturally in the dialogue. Never assemble speech by copying the summary and slide bodies.',
       request.narrativeVariants?.enabled===true||request.narrativeVariants?.mode==='all'
         ? 'Triple narrative production is enabled in canonical/generation-spec.json. Keep the regular Classic A2SWE release path unchanged. After the evidence-bound Classic release exists, run core.command variant-produce for this project, then variants-verify. Produce Classic, Character Story and Hybrid for every requested output format. They share one evidence snapshot and their own isolated outputs/QC. Record partial branch failures honestly and preserve Classic. Use the original or explicitly licensed cast, authentic demo media only, and configured speech consent/budget. Do not auto-approve editorial decisions or promote a variant; the in-app Narrative review records those independently.'
         : 'The character story/hybrid workflow is OFF for this request. Preserve the existing Classic production path and do not schedule character or hybrid branches.',
       'Read the current agent/audience-perspective.json before authoring or adapting any script, narration, slides, wiki or agent cards; the persisted overlay takes precedence over a historical GenerationRequest audience. Canonical claims and their evidence stay invariant. The target audience changes narrative framing, decision focus, questions, implications and level of explanation. Preserve customer/company identity, company kind, brand URL and source URLs from this project only. release-produce also materializes the full Present, human wiki and machine agent-card views from the same shared content.',
-      ...(request.narrativeVariants?.enabled ? ['Before variant-produce, author narrative/authored-story.json in the project. See the AuthoredStory definition in packages/core/schemas/a2swe_bob.schema.json. Write each Character conversation turn in the voice of the original cast and each Hybrid turn for a different viewpoint, using this project’s research and audience. Use exact section and claim IDs from ContentIR, keep fictional characters and proposed workflow clearly identified, and cover every approved claim in each treatment. Preserve an existing authored story during refinement.'] : []),
+      ...(request.narrativeVariants?.enabled || request.narrativeVariants?.mode === 'all' ? ['Before variant-produce, author narrative/authored-story.json in the project. See the AuthoredStory definition in packages/core/schemas/a2swe_bob.schema.json. Write each Character conversation turn in the voice of the original cast and each Hybrid turn for a different viewpoint, using this project’s research and audience. Use exact section and claim IDs from ContentIR, keep fictional characters and proposed workflow clearly identified, and cover every approved claim in each treatment. Preserve an existing authored story during refinement.'] : []),
       'Apply library/agents/a2swe-executive-engagement.agent.md. Use its identity, source-access, record-attribution and coverage rules when gathering customer, product, market or industry evidence.',
       'Prefer existing authorized read-only connectors when enterprise context is requested. Inspect actual tool schemas and connection status first. Never invent connector access, record identifiers, dates, metrics or customer matches.',
       JSON.stringify({

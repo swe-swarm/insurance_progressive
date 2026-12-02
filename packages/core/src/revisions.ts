@@ -10,6 +10,7 @@ import { readImage, writeImage } from './image-io.ts';
 import { analyzeMedia, probeMedia } from './media-analysis.ts';
 import type { AnalysisScene, MediaAnalysisReport } from './media-analysis.ts';
 import { voiceProfiles } from './media-remotion.ts';
+import { assertSpokenTranscript } from './spoken-transcript.ts';
 import { createReleasePlan, indexProjectQc, projectIdOf, verifyRelease, writeRelease } from './release.ts';
 import { projectRunbook } from './runbook.ts';
 
@@ -463,11 +464,12 @@ export function parseVariants(value: string | undefined): RevisionVariant[] {
 export async function produceRevision(projectDirectory: string, options: { variants?: RevisionVariant[]; promote?: boolean; regenerate?: boolean; notes?: string[] }) {
   const project = path.resolve(projectDirectory);
   const projectId = projectIdOf(project);
+  const canonical = path.join(project, 'canonical');
+  const base = await json<ContentIR>(path.join(canonical, 'content-ir.json'));
+  assertSpokenTranscript(base.voice.narration);
   if (options.promote !== false) await assertMovable(path.join(project, 'release'), project);
   await organizeRevisions(project);
-  const canonical = path.join(project, 'canonical');
   const domain = await json(path.join(canonical, 'domain-pack.json'));
-  const base = await json<ContentIR>(path.join(canonical, 'content-ir.json'));
   const registry = voiceProfiles();
   const variants = options.variants ?? [{ voice: base.voice.profileId ?? registry.defaultProfileId, engine: 'kokoro_onnx' as const }];
   if (!variants.length) throw new Error('revision_requires_variants');

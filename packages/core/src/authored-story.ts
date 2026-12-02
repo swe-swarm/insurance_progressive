@@ -1,5 +1,6 @@
 import type { ContentIR } from './contracts.ts';
 import type { CharacterDefinition, NarrativeBeat, PerformanceIR } from './bob-narrative.ts';
+import { assertSpokenTranscript } from './spoken-transcript.ts';
 
 export interface AuthoredTurn {
   id: string;
@@ -28,6 +29,7 @@ export function bindAuthoredTurns(turns: AuthoredTurn[], content: ContentIR, cas
   const claims = new Map(content.claims.map(claim => [claim.claimId, claim]));
   const characters = cast.filter(character => character.role !== 'narrator').map(character => character.characterId);
   const beats = turns.map((turn): NarrativeBeat => {
+    assertSpokenTranscript(turn.text, `${variant}/${turn.id}`);
     if (seen.has(turn.id)) throw new Error(`duplicate_authored_turn: ${variant}/${turn.id}`);
     seen.add(turn.id);
     const section = sections.get(turn.sectionId);
