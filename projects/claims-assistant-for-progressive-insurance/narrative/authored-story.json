@@ -5,7 +5,7 @@
       {
         "id": "c-report", "title": "Maya leaves a message", "kind": "setup", "sectionId": "stage-1-report", "speakerId": "rae",
         "text": "Hi. I reported the damage in the app before work. I've got the number right here. Do I call my repair shop now, or is someone going to call them for me?",
-        "claimIds": ["claim-report"], "disclosure": "Maya, Jordan and DEMO-A17 are fictional. Progressive lists app, online and phone reporting; this original message is not a customer recording.", "emotionHint": "curious"
+        "claimIds": ["claim-report"], "disclosure": "Illustrated claim with fictional people. Maya's message is not a customer recording.", "emotionHint": "curious"
       },
       {
         "id": "c-callback", "title": "The question behind the report", "kind": "setup", "sectionId": "stage-1-report", "speakerId": "quinn",
@@ -14,7 +14,7 @@
       },
       {
         "id": "c-brief", "title": "The blank on the call brief", "kind": "evidence", "sectionId": "stage-2-assign", "speakerId": "quinn",
-        "text": "I'd ask the Copilot agent for two things before I call: what Maya's already told me, and what I still need to ask. There's a shop name here, but no contact. Leave that blank.",
+        "text": "I'd ask the Copilot agent for two things before I call: what Maya's already told me, and what I still need to ask. I see two numbers for the shop. Let's leave the contact blank until I know which one to use.",
         "claimIds": ["claim-agent-identity"], "disclosure": "Proposed scoped drafting task, informed by the local Ignite adaptation. Microsoft described Autopilot's own identity and a Frontier rollout, not Progressive tenant access.", "emotionHint": "neutral", "pace": 0.98
       },
       {
@@ -86,7 +86,7 @@
     "hybrid": [
       {
         "id": "h-intake", "title": "Morning queue: intake receipt", "kind": "setup", "sectionId": "stage-1-report", "speakerId": "narrator",
-        "text": "Find Maya's question on the intake card: who calls the shop? The report came through the app; phone and online reporting were options too. The receipt is filled in. The box for the person who owes her a callback is empty.",
+        "text": "Maya filed through the app this morning. She could have called or reported it online, too. She's got her receipt. What she hasn't got is a name. Who's going to call the shop, and who will call her back?",
         "claimIds": ["claim-report", "claim-purpose"], "disclosure": "Original demonstration workspace · synthetic data · not Progressive product UI. The fictional callback puts Progressive's stated purpose of helping people move forward in practical terms.", "emotionHint": "neutral"
       },
       {
@@ -96,7 +96,7 @@
       },
       {
         "id": "h-received", "title": "Evidence list: received versus missing", "kind": "evidence", "sectionId": "stage-3-evidence", "speakerId": "narrator",
-        "text": "Two rows matter. Damage photos: received through Guided Photo. Shop inspection sheet: missing. The link about next steps after an estimate is a reference for the driver. It isn't the missing document.",
+        "text": "Jordan has the damage photos Maya shared through Guided Photo. He still needs the shop's inspection sheet. Maya's found a video about what happens after an estimate, but that's a different question. There's no reason to ask her for the photos again.",
         "claimIds": ["claim-photo", "claim-yt"], "disclosure": "Guided Photo supports photos/video in the app. Next-steps video title metadata only; neither its footage nor Ignite footage is used.", "emotionHint": "neutral"
       },
       {
@@ -111,7 +111,7 @@
       },
       {
         "id": "h-alternatives", "title": "An unselected route isn't an outcome", "kind": "evidence", "sectionId": "stage-4-routes", "speakerId": "narrator",
-        "text": "Only repairs are selected. Payment stays unselected. Total loss is a separate assessment of repair cost against vehicle value; a state may have its own threshold. There's no percentage calculator on this card.",
+        "text": "Maya chose repairs rather than a payment. Total loss would be a different assessment altogether: how does the cost to restore the car compare with its value? Some states set thresholds. Jordan can't answer that question by applying a single percentage everywhere.",
         "claimIds": ["claim-total-loss", "claim-pct"], "disclosure": "Public Progressive total-loss guidance; no live appraisal, threshold, deductible, policy or statutory calculation.", "emotionHint": "neutral"
       },
       {
@@ -120,8 +120,8 @@
         "claimIds": ["claim-approvals", "claim-schedule"], "disclosure": "Proposed Power Automate Start and wait for an approval. Scheduling is a representative's responsibility. The amount, human approval and receipt are synthetic.", "emotionHint": "neutral", "pace": 0.98
       },
       {
-        "id": "h-retry", "title": "Same packet, same receipt", "kind": "evidence", "sectionId": "stage-5-authorize", "speakerId": "narrator",
-        "text": "Set the identical request beside the first one. Same packet, same decision, same receipt. A retry isn't permission to authorize another repair.",
+        "id": "h-retry", "title": "Same packet, same receipt", "kind": "intervention", "sectionId": "stage-5-authorize", "speakerId": "quinn",
+        "text": "The shop sent that request twice. I checked the second packet against the first. Nothing changed, so I sent back the receipt they already had. Maya still has one repair appointment.",
         "claimIds": [], "disclosure": "Proposed duplicate-handling control for identical payloads; not a claim about a deployed approval service.", "emotionHint": "neutral"
       },
       {

@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "contentId": "claims-assistant-for-progressive-insurance-demo-a17",
   "domainDigest": "aeb3ed9cf1e73c5db6850acf3439de270f6e3e2a1527ddc720b83a51b7bb3a7f",
-  "title": "Jordan's shift: one auto claim in a Progressive claims briefing",
+  "title": "Jordan's shift: who will call the shop?",
   "audience": "Frontline claims representatives and their supervisors in a Progressive executive briefing, with claims, engineering and tenant owners deciding whether to test one synthetic handoff.",
   "decision": "Name claims, engineering and tenant administration owners; agree what they must verify together before testing a synthetic-data handoff.",
   "language": "en",
-  "summary": "Maya wants to know who will call the shop. Follow Jordan, her fictional claims representative, through seven decisions on DEMO-A17. This teaching shift compresses case milestones, not turnaround times. Progressive public guidance explains the customer choices; Microsoft documentation and the local Ignite adaptation inform proposed tools. The workspace, people, amounts, receipts and outcomes are synthetic, not Progressive product UI or evidence of deployment.",
+  "summary": "Maya has reported the damage. What happens next? Follow Jordan through a fictional repair claim, from the first callback to the changed estimate. The Copilot workflows are proposals, not Progressive systems.",
   "claims": [
     {
       "claimId": "claim-report",
@@ -247,7 +247,7 @@
       "speakerNotes": "Published channels and purpose are sourced; this intake, timing, customer and representative are fictional. Do not copy a Progressive screen.",
       "visual": {
         "kind": "mermaid",
-        "source": "flowchart LR\n M[Maya reports DEMO-A17] --> C[Case record and checklist]\n C --> J[Jordan notified]",
+        "source": "flowchart LR\n M[Maya reports the damage] --> C[Intake receipt]\n C --> J[Jordan takes the callback]",
         "caption": "Stage 1 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
       }
     },
