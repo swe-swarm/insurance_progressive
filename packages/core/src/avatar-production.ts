@@ -597,15 +597,16 @@ function evidenceLayout(scene: SceneIR, options: AvatarRenderOptions) {
   const cards=(options.evidenceCards??[]).filter(card=>evidenceCardMatches(card,scene));
   const fullWidth=scene.characterStates.length===0, width=fullWidth?1660:1030;
   // Setup/payoff links the complete source index; dedicated evidence shots display exact factual sentences.
-  const index=cards.length>1&&scene.shotType!=='evidence';
+  const index=cards.length>0&&scene.shotType!=='evidence';
   if(index) {
-    const text=cards.map(card=>`${card.claimId} · ${card.sourceTitle}`).join('\n');
-    const lines=cards.flatMap(card=>avatarMeasuredPages(`${card.claimId} · ${card.sourceTitle}`,width,23,100).flat());
-    const pages=Array.from({length:Math.ceil(lines.length/14)},(_,i)=>({lines:lines.slice(i*14,(i+1)*14),claimIds:cards.map(card=>card.claimId),text}));
+    const titles=[...new Set(cards.map(card=>card.sourceTitle || 'See source notes'))];
+    const text=titles.join('\n');
+    const lines=titles.flatMap(title=>avatarMeasuredPages(title,width,28,100).flat());
+    const pages=Array.from({length:Math.ceil(lines.length/10)},(_,i)=>({lines:lines.slice(i*10,(i+1)*10),claimIds:cards.map(card=>card.claimId),text}));
     return {kind:'source-index' as const,width,fullWidth,cards,pages};
   }
   const pages=cards.flatMap(card=>{
-    const claim=avatarMeasuredPages(card.text,width,32,7),source=avatarMeasuredPages(`${card.claimId} · ${card.sourceTitle}`,width,20,3);
+    const claim=avatarMeasuredPages(card.text,width,32,7),source=avatarMeasuredPages(card.sourceTitle || 'See source notes',width,20,3);
     return Array.from({length:Math.max(claim.length,source.length)},(_,i)=>({claimId:card.claimId,claimLines:claim[Math.min(i,claim.length-1)],sourceLines:source[Math.min(i,source.length-1)],text:card.text,sourceTitle:card.sourceTitle,evidenceIds:card.evidenceIds??[]}));
   });
   return {kind:'exact-claim-pages' as const,width,fullWidth,cards,pages};
@@ -717,7 +718,7 @@ function frameSvg(
     else {
       const layout = avatarTextLayout(scene,options).evidence,cards=layout.cards;
       body += textBlock(
-        cards.length ? layout.kind==='source-index'?'EVIDENCE INDEX · EXACT CLAIMS FOLLOW':'SUPPORTED EVIDENCE' : 'ILLUSTRATED WORKFLOW',
+        cards.length ? layout.kind==='source-index'?'SOURCES FOR THIS SCENE':'SUPPORTED EVIDENCE' : 'ILLUSTRATED WORKFLOW',
         cardsOnly ? 125 : 740,
         330,
         48,
@@ -731,7 +732,7 @@ function frameSvg(
         const pageIndex=Math.max(0,schedule.findIndex(page=>frame>=page.startFrame&&frame<page.endFrame));
         const x=cardsOnly?130:745;
         const page=layout.pages[pageIndex];
-        if('lines' in page)body+=measuredSvg(page.lines,page.text,x,385,layout.width,23,ink,14);
+        if('lines' in page)body+=measuredSvg(page.lines,page.text,x,385,layout.width,28,ink,10);
         else body+=measuredSvg(page.claimLines,page.text,x,405,layout.width,32,ink,7)+measuredSvg(page.sourceLines,`${page.claimId} · ${page.sourceTitle}`,x,735,layout.width,20,theme.palette?.muted??'#536B7C',3);
         body+=measuredSvg([`${pageIndex+1} / ${layout.pages.length} · ${cards.length} supported claim${cards.length===1?'':'s'}`],'Evidence page counter',x,820,layout.width,18,blue,1);
       }
@@ -748,8 +749,10 @@ function frameSvg(
       `<rect x="180" y="255" width="1560" height="625" rx="24" fill="${panel}" stroke="${theme.palette?.line ?? '#CBDCE9'}" stroke-width="3"/><image x="195" y="268" width="1530" height="595" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,${demoPng!.toString('base64')}"/>` +
       textBlock(disclosure, 190, 918, 100, 22, blue, 1, 700);
   else body += measuredField(disclosure,78,1033,1760,21,ink,1,frame,scene.durationFrames);
-  if (!hybrid && scene.evidenceRefs.length)
-    body += measuredField(`Source refs: ${scene.evidenceRefs.join(' · ')}`,78,1058,1760,15,ink,1,frame,scene.durationFrames);
+  if (!hybrid && scene.evidenceRefs.length) {
+    const titles=[...new Set(avatarTextLayout(scene,options).evidence.cards.map(card=>card.sourceTitle).filter(Boolean))];
+    body += measuredField(titles.length ? `Sources: ${titles.join(' · ')}` : 'See source notes',78,1058,1760,15,ink,1,frame,scene.durationFrames);
+  }
   const caption = active?.text ? avatarCaptionCues(active).find(cue => globalFrame >= cue.startFrame && globalFrame < cue.endFrame)?.text ?? '' : '';
   if (caption)
     body +=

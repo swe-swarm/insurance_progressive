@@ -101,7 +101,7 @@
       },
       {
         "id": "h-lookup", "title": "Lookup unavailable: leave the file alone", "kind": "friction", "sectionId": "stage-3-evidence", "speakerId": "quinn",
-        "text": "Here's the limit on the plugin I'd ask for: read the approved folder, nothing else. The connection's unavailable. The row still says missing. I'll call the shop and check the sheet myself.",
+        "text": "I'd ask for a plugin that can read the approved folder, nothing else. But I can't reach that folder right now. I still don't have the inspection sheet. I'll call the shop myself.",
         "claimIds": ["claim-plugin-scope"], "disclosure": "Illustrated unavailable connector; the same no-change rule applies to denied access. Admin assignment of a plugin does not establish access to a claims system. No live lookup.", "emotionHint": "neutral", "pace": 0.98
       },
       {
@@ -116,7 +116,7 @@
       },
       {
         "id": "h-v-one", "title": "Approval receipt: v1 only", "kind": "intervention", "sectionId": "stage-5-authorize", "speakerId": "quinn",
-        "text": "Read the packet version beside the amount. Version one, four thousand two hundred dollars. I'd have Power Automate wait for my decision here. I've checked and authorized this packet. Now I can schedule with Maya's shop.",
+        "text": "The shop's first estimate comes to four thousand two hundred dollars. That's the version I've checked. I'd have Power Automate wait for my decision before it sends a receipt. Now that I've approved it, I'll call Maya's shop and schedule the repair.",
         "claimIds": ["claim-approvals", "claim-schedule"], "disclosure": "Proposed Power Automate Start and wait for an approval. Scheduling is a representative's responsibility. The amount, human approval and receipt are synthetic.", "emotionHint": "neutral", "pace": 0.98
       },
       {
@@ -126,12 +126,12 @@
       },
       {
         "id": "h-diff", "title": "Compare v1 with the shop's supplement", "kind": "friction", "sectionId": "stage-6-supplement", "speakerId": "narrator",
-        "text": "Now put the shop's new sheet alongside version one. The bracket wasn't visible during inspection. New work: nine hundred dollars. Revised estimate: five thousand one hundred. A read-only app on Copilot Managed Runtime could highlight that row. The approval column for version two is empty.",
+        "text": "The shop found a damaged bracket it couldn't see during the inspection. That adds nine hundred dollars, bringing the estimate to five thousand one hundred. Jordan could use a read-only app on Copilot Managed Runtime to compare the two estimates. He hasn't approved the extra work yet.",
         "claimIds": ["claim-supplement", "claim-runtime-host"], "disclosure": "Microsoft documents managed application hosting, not this comparison app. The bracket, UI and amounts are illustrative. Engineering, security and claims owners must approve the app and data contract.", "emotionHint": "neutral"
       },
       {
         "id": "h-v-two", "title": "Fresh review before work proceeds", "kind": "intervention", "sectionId": "stage-6-supplement", "speakerId": "quinn",
-        "text": "That empty space is deliberate. Even with AI-assisted approvals in preview, the first receipt can't sign for me. I've checked the changed work against the shop's sheet. I'll record my decision on version two and tell Maya what changed.",
+        "text": "My first approval was for the original estimate, not the bracket. Even with AI-assisted approvals in preview, this is my call. I've checked the extra work against the shop's sheet. I'll record my decision on version two and tell Maya what changed.",
         "claimIds": ["claim-multistage"], "disclosure": "Copilot Studio multistage and AI approvals in agent flows were documented as preview. Jordan authorizes the changed version; neither the app nor an agent decides.", "emotionHint": "neutral", "pace": 0.98
       },
       {

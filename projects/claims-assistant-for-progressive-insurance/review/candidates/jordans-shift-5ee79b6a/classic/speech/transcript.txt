@@ -1,0 +1,15 @@
+Before Jordan has taken a sip of coffee, there's a message from Maya. She's reported damage to her car. Does she need to call the shop, or will someone do that for her? Let's spend a shift at Jordan's desk and follow that question through one file.
+
+Progressive takes reports online, in its app or by phone. Maya used the app. Jordan finds the receipt and checks how she'd like to be reached. Maya doesn't need to start again. What's missing isn't another report. It's a name she can call back.
+
+Jordan takes the file. In a pilot, a Copilot agent could put the notes into a call brief. It leaves the shop contact blank rather than guessing. A Copilot Studio workflow could wait there for Jordan's answer. Jordan calls Maya, introduces himself and checks which shop she meant.
+
+Her damage photos are already in. Guided Photo lets a driver share photos or video through the Progressive app. It's the shop's inspection sheet that's missing. An approved read-only plugin could look for it, but the connection is down. Jordan calls the shop for the sheet. No need to ask Maya for those photos twice.
+
+With the sheet in front of him, Jordan talks Maya through repairs or payment. Total loss is a different question: would it cost more to restore the car than it's worth? Some states use thresholds. There's no single percentage to apply here. Maya wants the car repaired at her own shop.
+
+The first estimate is four thousand two hundred dollars. A Power Automate approval could hold that version until Jordan has checked the work it covers. He authorizes it and schedules repairs. The same request arrives twice. One receipt comes back both times. Maya has one appointment, not two approvals.
+
+Later the shop finds a bent bracket. That adds nine hundred dollars, bringing the second estimate to five thousand one hundred. A small app on Copilot Managed Runtime could put the changed line beside the original. It can't sign for Jordan. He checks the shop's sheet and approves the second version separately. The preview for AI-assisted approvals doesn't change whose decision this is.
+
+When the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file. She knows who spoke to the shop and why the amount changed. That's a useful question for a pilot: can the next representative give the same answer from the record, even when a tool lets them down?

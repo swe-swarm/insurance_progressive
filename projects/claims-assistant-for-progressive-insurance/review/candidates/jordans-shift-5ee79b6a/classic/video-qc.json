@@ -1,0 +1,741 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "eb058e7b4e8100659ec03ac001f7cf06a03930b2ede03804c55d9eac6238d060",
+  "captionSha256": "850dbdc10fbf5be1806791c4b82bc2aaa27a49805794cfc9e7e60c537f628c42",
+  "durationSeconds": 165.461,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 41,
+    "maximumLineWidthPixels": 1524.47,
+    "safeWidthPixels": 1528,
+    "maximumLines": 3,
+    "font": "700 40px '96 Sans', 'Segoe UI', Arial, sans-serif",
+    "measuredDurationSeconds": 165.461,
+    "cues": [
+      {
+        "startSeconds": 0.267,
+        "endSeconds": 4.867,
+        "text": "Before Jordan has taken a sip of coffee, there's a message from Maya.",
+        "lines": [
+          "Before Jordan has taken a sip of coffee, there's a message from Maya."
+        ],
+        "maximumWidthPixels": 1307.6801
+      },
+      {
+        "startSeconds": 4.867,
+        "endSeconds": 7.067,
+        "text": "She's reported damage to her car.",
+        "lines": [
+          "She's reported damage to her car."
+        ],
+        "maximumWidthPixels": 630.04
+      },
+      {
+        "startSeconds": 7.067,
+        "endSeconds": 11.333,
+        "text": "Does she need to call the shop, or will someone do that for her?",
+        "lines": [
+          "Does she need to call the shop, or will someone do that for her?"
+        ],
+        "maximumWidthPixels": 1196.41
+      },
+      {
+        "startSeconds": 11.333,
+        "endSeconds": 16.633,
+        "text": "Let's spend a shift at Jordan's desk and follow that question through one file.",
+        "lines": [
+          "Let's spend a shift at Jordan's desk and follow that question through one file."
+        ],
+        "maximumWidthPixels": 1448.2
+      },
+      {
+        "startSeconds": 17.167,
+        "endSeconds": 21.133,
+        "text": "Progressive takes reports online, in its app or by phone.",
+        "lines": [
+          "Progressive takes reports online, in its app or by phone."
+        ],
+        "maximumWidthPixels": 1046.8
+      },
+      {
+        "startSeconds": 21.133,
+        "endSeconds": 22.4,
+        "text": "Maya used the app.",
+        "lines": [
+          "Maya used the app."
+        ],
+        "maximumWidthPixels": 367.42
+      },
+      {
+        "startSeconds": 22.4,
+        "endSeconds": 26.933,
+        "text": "Jordan finds the receipt and checks how she'd like to be reached.",
+        "lines": [
+          "Jordan finds the receipt and checks how she'd like to be reached."
+        ],
+        "maximumWidthPixels": 1218.38
+      },
+      {
+        "startSeconds": 26.933,
+        "endSeconds": 29.233,
+        "text": "Maya doesn't need to start again.",
+        "lines": [
+          "Maya doesn't need to start again."
+        ],
+        "maximumWidthPixels": 629.22
+      },
+      {
+        "startSeconds": 29.233,
+        "endSeconds": 31.733,
+        "text": "What's missing isn't another report.",
+        "lines": [
+          "What's missing isn't another report."
+        ],
+        "maximumWidthPixels": 671.93
+      },
+      {
+        "startSeconds": 31.733,
+        "endSeconds": 33.833,
+        "text": "It's a name she can call back.",
+        "lines": [
+          "It's a name she can call back."
+        ],
+        "maximumWidthPixels": 538.95
+      },
+      {
+        "startSeconds": 34.367,
+        "endSeconds": 35.933,
+        "text": "Jordan takes the file.",
+        "lines": [
+          "Jordan takes the file."
+        ],
+        "maximumWidthPixels": 391.58
+      },
+      {
+        "startSeconds": 35.933,
+        "endSeconds": 40.6,
+        "text": "In a pilot, a Copilot agent could put the notes into a call brief.",
+        "lines": [
+          "In a pilot, a Copilot agent could put the notes into a call brief."
+        ],
+        "maximumWidthPixels": 1158.0699
+      },
+      {
+        "startSeconds": 40.6,
+        "endSeconds": 44.4,
+        "text": "It leaves the shop contact blank rather than guessing.",
+        "lines": [
+          "It leaves the shop contact blank rather than guessing."
+        ],
+        "maximumWidthPixels": 1004.77
+      },
+      {
+        "startSeconds": 44.4,
+        "endSeconds": 48.867,
+        "text": "A Copilot Studio workflow could wait there for Jordan's answer.",
+        "lines": [
+          "A Copilot Studio workflow could wait there for Jordan's answer."
+        ],
+        "maximumWidthPixels": 1196.25
+      },
+      {
+        "startSeconds": 48.867,
+        "endSeconds": 53.8,
+        "text": "Jordan calls Maya, introduces himself and checks which shop she meant.",
+        "lines": [
+          "Jordan calls Maya, introduces himself and checks which shop she meant."
+        ],
+        "maximumWidthPixels": 1360.25
+      },
+      {
+        "startSeconds": 54.367,
+        "endSeconds": 56.633,
+        "text": "Her damage photos are already in.",
+        "lines": [
+          "Her damage photos are already in."
+        ],
+        "maximumWidthPixels": 648.48
+      },
+      {
+        "startSeconds": 56.633,
+        "endSeconds": 61.9,
+        "text": "Guided Photo lets a driver share photos or video through the Progressive app.",
+        "lines": [
+          "Guided Photo lets a driver share photos or video through the Progressive app."
+        ],
+        "maximumWidthPixels": 1467.62
+      },
+      {
+        "startSeconds": 61.9,
+        "endSeconds": 65.2,
+        "text": "It's the shop's inspection sheet that's missing.",
+        "lines": [
+          "It's the shop's inspection sheet that's missing."
+        ],
+        "maximumWidthPixels": 854.69
+      },
+      {
+        "startSeconds": 65.2,
+        "endSeconds": 70.333,
+        "text": "An approved read-only plugin could look for it, but the connection is down.",
+        "lines": [
+          "An approved read-only plugin could look for it, but the connection is down."
+        ],
+        "maximumWidthPixels": 1425.45
+      },
+      {
+        "startSeconds": 70.333,
+        "endSeconds": 72.8,
+        "text": "Jordan calls the shop for the sheet.",
+        "lines": [
+          "Jordan calls the shop for the sheet."
+        ],
+        "maximumWidthPixels": 656.37
+      },
+      {
+        "startSeconds": 72.8,
+        "endSeconds": 75.733,
+        "text": "No need to ask Maya for those photos twice.",
+        "lines": [
+          "No need to ask Maya for those photos twice."
+        ],
+        "maximumWidthPixels": 841.13
+      },
+      {
+        "startSeconds": 76.267,
+        "endSeconds": 81.433,
+        "text": "With the sheet in front of him, Jordan talks Maya through repairs or payment.",
+        "lines": [
+          "With the sheet in front of him, Jordan talks Maya through repairs or payment."
+        ],
+        "maximumWidthPixels": 1467.34
+      },
+      {
+        "startSeconds": 81.433,
+        "endSeconds": 87.5,
+        "text": "Total loss is a different question: would it cost more to restore the car than it's worth?",
+        "lines": [
+          "Total loss is a different question: would it cost more to restore the car than it's",
+          "worth?"
+        ],
+        "maximumWidthPixels": 1468.4399
+      },
+      {
+        "startSeconds": 87.5,
+        "endSeconds": 89.3,
+        "text": "Some states use thresholds.",
+        "lines": [
+          "Some states use thresholds."
+        ],
+        "maximumWidthPixels": 518.79
+      },
+      {
+        "startSeconds": 89.3,
+        "endSeconds": 92.2,
+        "text": "There's no single percentage to apply here.",
+        "lines": [
+          "There's no single percentage to apply here."
+        ],
+        "maximumWidthPixels": 805.49
+      },
+      {
+        "startSeconds": 92.2,
+        "endSeconds": 95.167,
+        "text": "Maya wants the car repaired at her own shop.",
+        "lines": [
+          "Maya wants the car repaired at her own shop."
+        ],
+        "maximumWidthPixels": 857.77
+      },
+      {
+        "startSeconds": 95.7,
+        "endSeconds": 99.633,
+        "text": "The first estimate is four thousand two hundred dollars.",
+        "lines": [
+          "The first estimate is four thousand two hundred dollars."
+        ],
+        "maximumWidthPixels": 1049.3
+      },
+      {
+        "startSeconds": 99.633,
+        "endSeconds": 106.2,
+        "text": "A Power Automate approval could hold that version until Jordan has checked the work it covers.",
+        "lines": [
+          "A Power Automate approval could hold that version until Jordan has checked the",
+          "work it covers."
+        ],
+        "maximumWidthPixels": 1524.47
+      },
+      {
+        "startSeconds": 106.2,
+        "endSeconds": 108.933,
+        "text": "He authorizes it and schedules repairs.",
+        "lines": [
+          "He authorizes it and schedules repairs."
+        ],
+        "maximumWidthPixels": 721.93
+      },
+      {
+        "startSeconds": 108.933,
+        "endSeconds": 111.1,
+        "text": "The same request arrives twice.",
+        "lines": [
+          "The same request arrives twice."
+        ],
+        "maximumWidthPixels": 587.79
+      },
+      {
+        "startSeconds": 111.1,
+        "endSeconds": 113.467,
+        "text": "One receipt comes back both times.",
+        "lines": [
+          "One receipt comes back both times."
+        ],
+        "maximumWidthPixels": 670.92
+      },
+      {
+        "startSeconds": 113.467,
+        "endSeconds": 116.567,
+        "text": "Maya has one appointment, not two approvals.",
+        "lines": [
+          "Maya has one appointment, not two approvals."
+        ],
+        "maximumWidthPixels": 887.85
+      },
+      {
+        "startSeconds": 117.1,
+        "endSeconds": 119.533,
+        "text": "Later the shop finds a bent bracket.",
+        "lines": [
+          "Later the shop finds a bent bracket."
+        ],
+        "maximumWidthPixels": 665.66
+      },
+      {
+        "startSeconds": 119.533,
+        "endSeconds": 125.6,
+        "text": "That adds nine hundred dollars, bringing the second estimate to five thousand one hundred.",
+        "lines": [
+          "That adds nine hundred dollars, bringing the second estimate to five thousand",
+          "one hundred."
+        ],
+        "maximumWidthPixels": 1475.49
+      },
+      {
+        "startSeconds": 125.6,
+        "endSeconds": 131.4,
+        "text": "A small app on Copilot Managed Runtime could put the changed line beside the original.",
+        "lines": [
+          "A small app on Copilot Managed Runtime could put the changed line beside the",
+          "original."
+        ],
+        "maximumWidthPixels": 1504.96
+      },
+      {
+        "startSeconds": 131.4,
+        "endSeconds": 133.1,
+        "text": "It can't sign for Jordan.",
+        "lines": [
+          "It can't sign for Jordan."
+        ],
+        "maximumWidthPixels": 435.18
+      },
+      {
+        "startSeconds": 133.1,
+        "endSeconds": 137.833,
+        "text": "He checks the shop's sheet and approves the second version separately.",
+        "lines": [
+          "He checks the shop's sheet and approves the second version separately."
+        ],
+        "maximumWidthPixels": 1340.2
+      },
+      {
+        "startSeconds": 137.833,
+        "endSeconds": 142.967,
+        "text": "The preview for AI-assisted approvals doesn't change whose decision this is.",
+        "lines": [
+          "The preview for AI-assisted approvals doesn't change whose decision this is."
+        ],
+        "maximumWidthPixels": 1427.01
+      },
+      {
+        "startSeconds": 143.5,
+        "endSeconds": 151.767,
+        "text": "When the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file.",
+        "lines": [
+          "When the shop confirms the work is finished, Jordan matches each receipt to its",
+          "estimate, updates Maya and closes the file."
+        ],
+        "maximumWidthPixels": 1501.9301
+      },
+      {
+        "startSeconds": 151.767,
+        "endSeconds": 155.733,
+        "text": "She knows who spoke to the shop and why the amount changed.",
+        "lines": [
+          "She knows who spoke to the shop and why the amount changed."
+        ],
+        "maximumWidthPixels": 1219.73
+      },
+      {
+        "startSeconds": 155.733,
+        "endSeconds": 164.867,
+        "text": "That's a useful question for a pilot: can the next representative give the same answer from the record, even when a tool lets them down?",
+        "lines": [
+          "That's a useful question for a pilot: can the next representative give the same",
+          "answer from the record, even when a tool lets them down?"
+        ],
+        "maximumWidthPixels": 1448.13
+      }
+    ]
+  },
+  "video": {
+    "intervals": [
+      {
+        "startSeconds": 2.9,
+        "endSeconds": 7.8,
+        "durationSeconds": 4.9
+      },
+      {
+        "startSeconds": 8.3,
+        "endSeconds": 16.6,
+        "durationSeconds": 8.3
+      },
+      {
+        "startSeconds": 19.5,
+        "endSeconds": 25,
+        "durationSeconds": 5.5
+      },
+      {
+        "startSeconds": 25,
+        "endSeconds": 32.8,
+        "durationSeconds": 7.8
+      },
+      {
+        "startSeconds": 36.7,
+        "endSeconds": 41.7,
+        "durationSeconds": 5
+      },
+      {
+        "startSeconds": 41.7,
+        "endSeconds": 53.8,
+        "durationSeconds": 12.1
+      },
+      {
+        "startSeconds": 58.4,
+        "endSeconds": 75.7,
+        "durationSeconds": 17.3
+      },
+      {
+        "startSeconds": 83.4,
+        "endSeconds": 87.5,
+        "durationSeconds": 4.1
+      },
+      {
+        "startSeconds": 87.5,
+        "endSeconds": 95.1,
+        "durationSeconds": 7.6
+      },
+      {
+        "startSeconds": 101.5,
+        "endSeconds": 104.8,
+        "durationSeconds": 3.3
+      },
+      {
+        "startSeconds": 106.2,
+        "endSeconds": 108.3,
+        "durationSeconds": 2.1
+      },
+      {
+        "startSeconds": 108.3,
+        "endSeconds": 116.5,
+        "durationSeconds": 8.2
+      },
+      {
+        "startSeconds": 119.5,
+        "endSeconds": 125,
+        "durationSeconds": 5.5
+      },
+      {
+        "startSeconds": 125,
+        "endSeconds": 131.4,
+        "durationSeconds": 6.4
+      },
+      {
+        "startSeconds": 133.3,
+        "endSeconds": 137.9,
+        "durationSeconds": 4.6
+      },
+      {
+        "startSeconds": 137.9,
+        "endSeconds": 142.9,
+        "durationSeconds": 5
+      },
+      {
+        "startSeconds": 146.3,
+        "endSeconds": 150,
+        "durationSeconds": 3.7
+      },
+      {
+        "startSeconds": 151.8,
+        "endSeconds": 155.7,
+        "durationSeconds": 3.9
+      },
+      {
+        "startSeconds": 155.7,
+        "endSeconds": 158.3,
+        "durationSeconds": 2.6
+      },
+      {
+        "startSeconds": 158.4,
+        "endSeconds": 160.8,
+        "durationSeconds": 2.4
+      },
+      {
+        "startSeconds": 162.5,
+        "endSeconds": 164.9,
+        "durationSeconds": 2.4
+      }
+    ],
+    "decodedFrames": 1654,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "title",
+        "startSeconds": 0,
+        "endSeconds": 16.9,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-1-report",
+        "startSeconds": 16.9,
+        "endSeconds": 34.1,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-2-assign",
+        "startSeconds": 34.1,
+        "endSeconds": 54.1,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-3-evidence",
+        "startSeconds": 54.1,
+        "endSeconds": 76,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-4-routes",
+        "startSeconds": 76,
+        "endSeconds": 95.433,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-5-authorize",
+        "startSeconds": 95.433,
+        "endSeconds": 116.833,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-6-supplement",
+        "startSeconds": 116.833,
+        "endSeconds": 143.233,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "startSeconds": 143.233,
+        "endSeconds": 165.4,
+        "kind": "evidence",
+        "holdReason": "Classic authored presentation slide; static evidence holds are intentional"
+      }
+    ],
+    "freezes": [
+      {
+        "sceneId": "title",
+        "startSeconds": 2.9,
+        "endSeconds": 7.8,
+        "durationSeconds": 4.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "title",
+        "startSeconds": 8.3,
+        "endSeconds": 16.6,
+        "durationSeconds": 8.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-1-report",
+        "startSeconds": 19.5,
+        "endSeconds": 25,
+        "durationSeconds": 5.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-1-report",
+        "startSeconds": 25,
+        "endSeconds": 32.8,
+        "durationSeconds": 7.8,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-2-assign",
+        "startSeconds": 36.7,
+        "endSeconds": 41.7,
+        "durationSeconds": 5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-2-assign",
+        "startSeconds": 41.7,
+        "endSeconds": 53.8,
+        "durationSeconds": 12.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-3-evidence",
+        "startSeconds": 58.4,
+        "endSeconds": 75.7,
+        "durationSeconds": 17.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-4-routes",
+        "startSeconds": 83.4,
+        "endSeconds": 87.5,
+        "durationSeconds": 4.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-4-routes",
+        "startSeconds": 87.5,
+        "endSeconds": 95.1,
+        "durationSeconds": 7.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-5-authorize",
+        "startSeconds": 101.5,
+        "endSeconds": 104.8,
+        "durationSeconds": 3.3,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-5-authorize",
+        "startSeconds": 106.2,
+        "endSeconds": 108.3,
+        "durationSeconds": 2.1,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-5-authorize",
+        "startSeconds": 108.3,
+        "endSeconds": 116.5,
+        "durationSeconds": 8.2,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-6-supplement",
+        "startSeconds": 119.5,
+        "endSeconds": 125,
+        "durationSeconds": 5.5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-6-supplement",
+        "startSeconds": 125,
+        "endSeconds": 131.4,
+        "durationSeconds": 6.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-6-supplement",
+        "startSeconds": 133.3,
+        "endSeconds": 137.9,
+        "durationSeconds": 4.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-6-supplement",
+        "startSeconds": 137.9,
+        "endSeconds": 142.9,
+        "durationSeconds": 5,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "startSeconds": 146.3,
+        "endSeconds": 150,
+        "durationSeconds": 3.7,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "startSeconds": 151.8,
+        "endSeconds": 155.7,
+        "durationSeconds": 3.9,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "startSeconds": 155.7,
+        "endSeconds": 158.3,
+        "durationSeconds": 2.6,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "startSeconds": 158.4,
+        "endSeconds": 160.8,
+        "durationSeconds": 2.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      },
+      {
+        "sceneId": "stage-7-close",
+        "startSeconds": 162.5,
+        "endSeconds": 164.9,
+        "durationSeconds": 2.4,
+        "disposition": "intentional",
+        "reason": "Classic authored presentation slide; static evidence holds are intentional"
+      }
+    ]
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}

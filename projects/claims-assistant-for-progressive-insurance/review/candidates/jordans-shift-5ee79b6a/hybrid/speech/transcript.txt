@@ -1,0 +1,21 @@
+Maya filed through the app this morning. She could have called or reported it online, too. She's got her receipt. What she hasn't got is a name. Who's going to call the shop, and who will call her back?
+
+Put my name on the callback. I'd give the Copilot agent permission to draft from this packet, not to send anything. Its call brief has a gap: which shop number? A request for information waits on me. I'll confirm the number with Maya.
+
+Jordan has the damage photos Maya shared through Guided Photo. He still needs the shop's inspection sheet. Maya's found a video about what happens after an estimate, but that's a different question. There's no reason to ask her for the photos again.
+
+I'd ask for a plugin that can read the approved folder, nothing else. But I can't reach that folder right now. I still don't have the inspection sheet. I'll call the shop myself.
+
+I've talked it through with Jordan. I'd rather have the car repaired at my shop than take a payment. Can we put that on the file so I don't have to explain it again?
+
+Maya chose repairs rather than a payment. Total loss would be a different assessment altogether: how does the cost to restore the car compare with its value? Some states set thresholds. Jordan can't answer that question by applying a single percentage everywhere.
+
+The shop's first estimate comes to four thousand two hundred dollars. That's the version I've checked. I'd have Power Automate wait for my decision before it sends a receipt. Now that I've approved it, I'll call Maya's shop and schedule the repair.
+
+The shop sent that request twice. I checked the second packet against the first. Nothing changed, so I sent back the receipt they already had. Maya still has one repair appointment.
+
+The shop found a damaged bracket it couldn't see during the inspection. That adds nine hundred dollars, bringing the estimate to five thousand one hundred. Jordan could use a read-only app on Copilot Managed Runtime to compare the two estimates. He hasn't approved the extra work yet.
+
+My first approval was for the original estimate, not the bracket. Even with AI-assisted approvals in preview, this is my call. I've checked the extra work against the shop's sheet. I'll record my decision on version two and tell Maya what changed.
+
+Jordan checks the shop's completion note, Maya's update and both approvals before recording closure. For the pilot, hand that record to a second representative. Can they tell what changed, who approved it and what happened when the lookup failed? Measure the rework before calling this an improvement.
