@@ -3,7 +3,7 @@ import {renderNarrativeTextOverlay} from './narrative-caption-font.ts';
 
 export const CLAIMS_CHARACTER_PACK='claims-conversation-v1';
 export const CLAIMS_ART_VERSION='original-editorial-claims-1';
-export interface ClaimsArtState{pose?:string;expression?:string;mouth?:string;blink?:boolean;wardrobeLabel?:string;headTilt?:number;speaking?:boolean}
+export interface ClaimsArtState{pose?:string;expression?:string;mouth?:string;blink?:boolean;wardrobeLabel?:string;headTilt?:number;armBeat?:number;speaking?:boolean}
 const esc=(text:string)=>text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 
 /** Original editorial vector actors: deliberate silhouettes, restrained faces and human role labels. */
@@ -21,8 +21,8 @@ export function claimsCharacterSvg(character:AvatarCharacter,state:ClaimsArtStat
     <path d="M143 408L140 570M216 408L219 570" stroke="#304050" stroke-width="39" stroke-linecap="round"/><path d="M161 425l-4 135M201 425l5 135" stroke="#607184" stroke-opacity=".32" stroke-width="2"/>
     <path d="M122 567h37v23h-62q-9-1-4-11Z M200 567h37l26 12q6 9-4 11h-59Z" fill="#233144"/><path d="M97 590h62M201 590h59" stroke="#122133" stroke-width="4"/>
     <path d="M122 233Q91 284 101 345" fill="none" stroke="${character.costume}" stroke-width="31" stroke-linecap="round"/>
-    <path d="${right}" fill="none" stroke="${character.costume}" stroke-width="31" stroke-linecap="round"/>
-    ${hands(101,357)}${hands(hx,hy,pose==='point')}
+    ${hands(101,357)}<g${state.armBeat ? ` transform="rotate(${state.armBeat} 239 237)"` : ''}><path d="${right}" fill="none" stroke="${character.costume}" stroke-width="31" stroke-linecap="round"/>
+    ${hands(hx,hy,pose==='point')}</g>
     <path d="M127 208Q181 190 235 208L255 247L242 426Q181 443 119 426L108 247Z" fill="${character.costume}"/><path d="M127 208Q181 190 235 208L255 247L242 426Q181 443 119 426L108 247Z" fill="url(#claims-${id}-shirt)" opacity=".18"/>
     <path d="M119 415q62 13 123 0" fill="none" stroke="#142A40" stroke-opacity=".24" stroke-width="3"/>
     <rect x="161" y="177" width="40" height="42" rx="12" fill="${character.skin}"/><path d="M151 208l30 25 30-25" fill="${character.accent}" opacity=".85"/><path d="M181 233v174" stroke="${character.accent}" stroke-opacity=".45" stroke-width="2"/>

@@ -30,7 +30,10 @@ npm test
 .\.a2swe\speech315\python.exe template\scripts\test_pipeline.py -v
 ```
 
-The toolbox installs native ONNX Runtime and builds the verified speech forks.
+The toolbox installs or repairs the native CPU runtime and builds the verified speech forks.
+If micromamba reports missing files during Windows package extraction, set
+`$env:MAMBA_ROOT_PREFIX` to a short, writable, private cache path before retrying.
+This changes the package cache, not the renderer's Python prefix.
 
 ## Optional template install
 
@@ -58,6 +61,10 @@ npx playwright install chromium-headless-shell
 They use the newest completed revision in Playwright's browser cache. Without
 one, they fall back to Remotion's Chrome for Testing headless shell, which
 Remotion downloads on first use.
+
+For a visible managed render, set `$env:A2SWE_RENDER_HEADED = '1'` and
+`$env:A2SWE_BROWSER_EXECUTABLE` to the absolute path of a full Chrome or Edge
+executable. This applies to both rendered diagrams and the encoded video.
 
 ## Optional documentation site install
 

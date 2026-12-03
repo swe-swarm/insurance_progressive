@@ -186,7 +186,7 @@ function textBlock(
 /** All drawings are original normalized cutout geometry. No third-party character or product UI is used. */
 export function avatarCharacterSvg(
   character: AvatarCharacter,
-  state: { pose?: Pose; expression?: Expression; wardrobeLabel?: string; mouth?: Mouth; blink?: boolean;artStyle?:'claims';headTilt?:number;speaking?:boolean },
+  state: { pose?: Pose; expression?: Expression; wardrobeLabel?: string; mouth?: Mouth; blink?: boolean;artStyle?:'claims';headTilt?:number;armBeat?:number;speaking?:boolean },
   transform = ''
 ): string {
   if(state.artStyle==='claims')return claimsCharacterSvg(character,state,transform);
@@ -684,15 +684,17 @@ function frameSvg(
     const scale = fullDemo ? claimsStyle?.28:.34 : hybrid ? 0.78 : claimsStyle?.93:.88,
       left = fullDemo ? 15 + i * 1760 : hybrid ? 50 + i * 275 : claimsStyle?350+i*850:300 + i * 820;
     const bob = talking ? Math.sin(relative * 0.16) * 2 : 0;
+    const seconds = relative / options.fps;
+    const beats = claimsStyle && talking ? Math.sin(seconds * 3.2) * Math.sin(seconds * 1.1) : 0;
     body += avatarCharacterSvg(
       definition,
       {
-        pose: pose as Pose,
+        pose: claimsStyle && !talking && pose === 'present' ? 'listen' : pose as Pose,
         expression: avatarExpressionForState(state.expression, talking ? active?.emotionHint : undefined),
         wardrobeLabel: state.wardrobeLabel,
         mouth: localMouth,
         blink: (frame+i*61) % 137 < 3,
-        ...(claimsStyle?{artStyle:'claims' as const,speaking:talking,headTilt:cue?.gesture==='nod'&&relative-cue.frame<options.fps*.7?Math.sin((relative-cue.frame)/options.fps/.7*Math.PI*2)*3:!talking&&active&&relative<options.fps*.8?Math.sin(relative/options.fps/.8*Math.PI)*1.5:0}:{})
+        ...(claimsStyle?{artStyle:'claims' as const,speaking:talking,armBeat:beats*12,headTilt:cue?.gesture==='nod'&&relative-cue.frame<options.fps*.7?Math.sin((relative-cue.frame)/options.fps/.7*Math.PI*2)*3:!talking&&active&&relative<options.fps*.8?Math.sin(relative/options.fps/.8*Math.PI)*1.5:beats*3}:{})
       },
       `translate(${left} ${fullDemo ? 705 : hybrid ? 365 : 250 + bob}) scale(${scale})`
     );

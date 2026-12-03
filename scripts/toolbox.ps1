@@ -492,7 +492,13 @@ function Install-LockedRenderer {
     $renderVersion = (Get-Content -LiteralPath (Join-Path $template '.python-version') -Raw).Trim()
     $prefix = Join-Path $RepoRoot '.a2swe\speech315'
     $renderPython = Join-Path $prefix 'python.exe'
-    if (-not (Test-Path -LiteralPath $renderPython)) {
+    $hasPython = Test-Path -LiteralPath $renderPython -PathType Leaf
+    $nativeReady = $false
+    if ($hasPython) {
+        & $renderPython -c 'import sys; sys.path.insert(0, sys.argv[1]); from speech_runtime import configure_native_libraries; configure_native_libraries(); import numpy, scipy.signal, soundfile, onnxruntime; assert "CPUExecutionProvider" in onnxruntime.get_available_providers()' (Join-Path $template 'scripts') 2>$null
+        $nativeReady = $LASTEXITCODE -eq 0
+    }
+    if (-not $nativeReady) {
         $archive = Join-Path $script:CacheRoot 'micromamba-win-64.tar.bz2'
         $mambaSource = 'https://conda.anaconda.org/conda-forge/win-64/micromamba-2.10.0-0.tar.bz2'
         Invoke-WebRequest -Uri $mambaSource -OutFile $archive -TimeoutSec 120
@@ -504,8 +510,10 @@ function Install-LockedRenderer {
         Invoke-Logged (Get-Tool @('tar.exe')) @('-xjf', $archive, '-C', $bootstrap) -FailCode 2 | Out-Null
         $mamba = Get-ChildItem -LiteralPath $bootstrap -Filter micromamba.exe -File -Recurse | Select-Object -First 1
         if (-not $mamba) { Fail 'Micromamba did not unpack.' 2 }
-        $env:MAMBA_ROOT_PREFIX = Join-Path $env:LOCALAPPDATA 'a2swe\toolbox\mamba'
-        Invoke-Logged $mamba.FullName @('create', '--yes', '-p', $prefix, '-c', 'conda-forge', '--strict-channel-priority',
+        if (-not $env:MAMBA_ROOT_PREFIX) { $env:MAMBA_ROOT_PREFIX = Join-Path $env:LOCALAPPDATA 'a2swe\toolbox\mamba' }
+        $operation = if ($hasPython) { 'install' } else { 'create' }
+        Write-Log 'INFO' "Provisioning the native speech dependencies with micromamba $operation."
+        Invoke-Logged $mamba.FullName @($operation, '--yes', '-p', $prefix, '-c', 'conda-forge', '--strict-channel-priority',
             "python=$renderVersion", 'onnxruntime=*=*_cpu', 'numpy', 'scipy', 'pysoundfile', 'pip') -FailCode 2 | Out-Null
     }
     $actual = & $renderPython -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")'

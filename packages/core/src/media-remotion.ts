@@ -1915,6 +1915,9 @@ function playwrightHeadlessShell(): string | undefined {
 // shell, which is also the fallback when Playwright has no completed headless shell installed.
 function releaseBrowser(): string | undefined {
   const pinned = process.env.A2SWE_BROWSER_EXECUTABLE || process.env.REMOTION_BROWSER_EXECUTABLE;
+  if (process.env.A2SWE_RENDER_HEADED === '1' && (!pinned || /headless[_-]shell/i.test(pinned))) {
+    throw new Error('headed_render_requires_full_browser: set A2SWE_BROWSER_EXECUTABLE to a full Chromium browser');
+  }
   if (pinned) return pinned;
   return (process.env.REMOTION_BROWSER === 'remotion' ? undefined : playwrightHeadlessShell()) ?? sharedBrowserExecutable();
 }
@@ -1942,6 +1945,7 @@ function remotionProfile(releaseRoot: string, content: ContentIR): string {
 function remotionCli(root: string, args: string[], label: string, timeout: number, profile: string, port?: number): void {
   const browser = releaseBrowser();
   const result = spawnSync(process.execPath, [path.join('node_modules', '@remotion', 'cli', 'remotion-cli.js'), ...args,
+    ...(process.env.A2SWE_RENDER_HEADED === '1' ? ['--disable-headless'] : []),
     ...(browser ? [`--browser-executable=${browser}`] : []), ...(port ? [`--port=${port}`] : [])], {
     cwd: root, env: { ...process.env, REMOTION_USER_DATA_DIR: profile }, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024, timeout, windowsHide: true
   });
@@ -2112,7 +2116,8 @@ export async function renderEncodedMp4(releaseRoot: string, content: ContentIR):
   const cleanup = await prepareRuntime(root, content);
   try {
     // This is a staging directory owned by this render. Machine-specific limits do not enter the portable release.
-    await writeFile(config, Buffer.concat([packagedConfig, Buffer.from('\nConfig.setConcurrency(' + concurrency + ');\n')]));
+    const headed = process.env.A2SWE_RENDER_HEADED === '1' ? 'Config.setChromiumHeadlessMode(false);\n' : '';
+    await writeFile(config, Buffer.concat([packagedConfig, Buffer.from('\nConfig.setConcurrency(' + concurrency + ');\n' + headed)]));
     const env = await speechEnvironment(process.env.A2SWE_TTS_ENGINE ?? process.env.TTS_ENGINE ?? 'auto');
     const browser = releaseBrowser();
     if (browser && !env.A2SWE_BROWSER_EXECUTABLE) env.A2SWE_BROWSER_EXECUTABLE = browser;
