@@ -478,6 +478,27 @@ test('PPTX uses explicit readable run colors and bounded slide layout on dark th
   assert.match(notes2, new RegExp(longBody.slice(0, 80).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
 });
 
+test('PPTX continuation slides preserve every body word with sources and notes', () => {
+  const body = Array.from({ length: 180 }, (_, i) => `Evidence${i} requires a named owner.`).join(' ');
+  const item = { ...content(), assets: [], sections: [{ ...content().sections[0], body, assetIds: [] }] };
+  const spec = { ...renderSpec(digest(item)), formats: ['pptx', 'html'] };
+  const files = renderFiles(item, spec);
+  const entries = zipEntries(files.find(file => file.format === 'pptx')!.bytes);
+  const pages = [...entries].filter(([name, xml]) => /^ppt\/slides\/slide\d+\.xml$/.test(name) && xml.includes('name="Body"'));
+  assert.ok(pages.length > 1);
+  const visible = pages.map(([, xml]) => xml.match(/name="Body"[\s\S]*?<a:t>([\s\S]*?)<\/a:t>/)![1]).join(' ');
+  assert.equal(visible, body);
+  for (const [name, xml] of pages) {
+    assert.doesNotMatch(xml, /…|Accent rule/);
+    assert.match(xml, /Sources: Fixture source/);
+    assert.ok(entries.get(name.replace('slides/slide', 'notesSlides/notesSlide'))!.includes(body));
+  }
+  assert.doesNotMatch(files.find(file => file.format === 'html')!.bytes.toString(), /border-left:/);
+  const legacy = renderFiles(item, spec, { verifyPptxV8: true, verifyHtmlV3: true });
+  assert.match(zipEntries(legacy.find(file => file.format === 'pptx')!.bytes).get('ppt/slides/slide2.xml')!, /…|Accent rule/);
+  assert.match(legacy.find(file => file.format === 'html')!.bytes.toString(), /border-left:/);
+});
+
 test('HTML cards and long headings remain readable and responsive on dark themes', () => {
   const item = {
     ...content(),
@@ -488,6 +509,7 @@ test('HTML cards and long headings remain readable and responsive on dark themes
     formats: ['html'],
     theme: { name: 'dark-fixture', background: '#0D1B2A', foreground: '#ffffff', accent: '#66D9EF', fontFamily: 'Arial' }
   });
+
   const html = files.find((file) => file.format === 'html')!.bytes.toString('utf8');
   assert.match(html, /color-scheme:dark/);
   assert.match(html, /--bg:#0D1B2A/);

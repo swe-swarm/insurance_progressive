@@ -1,3 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
 *.aac filter=lfs diff=lfs merge=lfs -text
 *.woff2 filter=lfs diff=lfs merge=lfs -text
 *.webm filter=lfs diff=lfs merge=lfs -text

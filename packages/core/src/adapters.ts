@@ -26,6 +26,8 @@ export interface AdapterRenderOptions {
   strictAssetEmbeds?: boolean;
   /** Reconstruct the original package bytes when verifying an archived release. */
   verifyRemotionV14?: boolean;
+  verifyPptxV8?: boolean;
+  verifyHtmlV3?: boolean;
   // Settled PNG renders of section visuals (mermaid, excalidraw, marp), embedded as diagrams by every document format.
   visualImages?: AdapterVisualImage[];
   /** Optional derived-treatment records; omitted for byte-identical Classic output. */
@@ -225,8 +227,8 @@ a{color:var(--accent)}a:focus-visible,button:focus-visible,summary:focus-visible
 .masthead{background:var(--header);color:var(--on-header);border-bottom:6px solid var(--highlight);-webkit-print-color-adjust:exact;print-color-adjust:exact}.masthead div{max-width:1180px;margin:auto;padding:14px clamp(20px,4vw,64px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline}.masthead strong{font-family:var(--heading);font-size:1.15rem}.masthead span{color:var(--header-muted);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
 main{max-width:1180px;margin:auto;padding:clamp(20px,4vw,64px)}.hero,.card,.manifest{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,40px);margin:0 0 24px;background:var(--paper);box-shadow:0 10px 30px color-mix(in srgb,var(--header) 10%,transparent);max-width:100%;overflow-wrap:anywhere}
 h1,h2,h3{font-family:var(--heading);font-weight:${t.headingWeight};color:var(--fg)}h1{font-size:clamp(2.1rem,7vw,4.6rem);line-height:1;margin:.1em 0;overflow-wrap:anywhere;word-break:break-word;max-width:100%}h2{font-size:clamp(1.5rem,4vw,2.4rem);line-height:1.15;margin:0 0 .5em;overflow-wrap:anywhere;word-break:break-word;max-width:100%}h3{margin-top:1.25rem;overflow-wrap:anywhere;word-break:break-word}.kicker{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-.decision{background:var(--callout);border-left:6px solid var(--callout-line);border-radius:calc(var(--radius) / 2);padding:.75rem 1rem}
-p,li,summary,a,code{overflow-wrap:anywhere;word-break:break-word}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px}.asset-role,.digest,.embed-status{font-size:.85rem;color:var(--muted)}.assets figure{margin:1rem 0}.assets img{display:block;max-width:100%;height:auto;border-radius:calc(var(--radius) / 2);border:1px solid var(--line)}.asset-missing{border-left:4px solid var(--accent);padding-left:1rem}code{background:var(--soft);padding:.1rem .35rem;border-radius:.35rem}
+.decision{background:var(--callout);${options.verifyHtmlV3 ? 'border-left:6px solid var(--callout-line)' : 'border:1px solid var(--callout-line)'};border-radius:calc(var(--radius) / 2);padding:.75rem 1rem}
+p,li,summary,a,code{overflow-wrap:anywhere;word-break:break-word}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:24px}.asset-role,.digest,.embed-status{font-size:.85rem;color:var(--muted)}.assets figure{margin:1rem 0}.assets img{display:block;max-width:100%;height:auto;border-radius:calc(var(--radius) / 2);border:1px solid var(--line)}.asset-missing{${options.verifyHtmlV3 ? 'border-left:4px solid var(--accent);padding-left:1rem' : 'border:1px solid var(--line);padding:1rem'}}code{background:var(--soft);padding:.1rem .35rem;border-radius:.35rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 @media print{body{background:#fff;color:${t.printInk}}.hero,.card,.manifest{break-inside:avoid;background:#fff;color:${t.printInk};box-shadow:none}h1,h2,h3{color:${t.printInk}}a,.kicker{color:${t.printAccent}}}
 </style></head><body><a class="skip" href="#content">Skip to content</a>
@@ -237,7 +239,7 @@ p,li,summary,a,code{overflow-wrap:anywhere;word-break:break-word}.grid{display:g
 <section class="manifest" aria-labelledby="citation-heading"><h2 id="citation-heading">Citations</h2><ol>${citations}</ol></section>
 </main></body></html>
 `;
-  return { format: 'html', path: 'outputs/index.html', mediaType: 'text/html; charset=utf-8', bytes: Buffer.from(body), adapter: 'a2swe-html-accessible-3' };
+  return { format: 'html', path: 'outputs/index.html', mediaType: 'text/html; charset=utf-8', bytes: Buffer.from(body), adapter: options.verifyHtmlV3 ? 'a2swe-html-accessible-3' : 'a2swe-html-accessible-4' };
 }
 
 function adaptiveDeck(content: ContentIR, spec: RenderSpec, options: AdapterRenderOptions): AdapterFile {
@@ -403,7 +405,7 @@ function headlineParts(title: string): [string, string] {
   return match ? [match[1], match[2]] : [title, ''];
 }
 
-// PowerPoint applies autofit only after an edit, so pick a size that fits the box up front and truncate only at the minimum size.
+// The legacy truncation path is retained only to reconstruct archived adapter-v8 bytes.
 function pptFit(value: string, widthEmu: number, heightEmu: number, maxSize: number, minSize: number): { size: number; text: string } {
   const usableWidth = (widthEmu - 365760) / 12700;
   const usableHeight = (heightEmu - 182880) / 12700;
@@ -420,10 +422,29 @@ function pptFit(value: string, widthEmu: number, heightEmu: number, maxSize: num
   return { size: minSize, text: words(value, Math.max(8, (maxLines - 1) * charsPerLine)) };
 }
 
+function pptTextPages(value: string, width: number, height: number): string[] {
+  const pages: string[] = [];
+  let page = '';
+  for (const word of value.trim().split(/\s+/).filter(Boolean)) {
+    const candidate = page ? `${page} ${word}` : word;
+    if (pptFit(candidate, width, height, 2600, 1800).text === candidate) {
+      page = candidate;
+    } else {
+      if (!page) throw new Error('ppt_text_token_exceeds_page');
+      pages.push(page);
+      page = word;
+      if (pptFit(page, width, height, 2600, 1800).text !== page) throw new Error('ppt_text_token_exceeds_page');
+    }
+  }
+  if (page || !pages.length) pages.push(page);
+  return pages;
+}
+
 interface PptShapeStyle { fill?: string; line?: string; geometry?: 'rect' | 'roundRect'; radius?: number }
 
 const PPT_BODY_WIDTH = 10820400;
 const PPT_SOURCES_HEIGHT = 4300000;
+const PPT_SECTION_HEIGHT = 3650000;
 
 interface PptSource { title: string; url: string; retrievedAt: string }
 
@@ -476,7 +497,7 @@ function pptRect(id: number, name: string, x: number, y: number, cx: number, cy:
   return `<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="${attr(name)}"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm><a:off x="${x}" y="${y}"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:solidFill><a:srgbClr val="${fill}"/></a:solidFill><a:ln><a:noFill/></a:ln></p:spPr></p:sp>`;
 }
 
-function pptSlideXml(slide: PptSlideInput, spec: RenderSpec, index: number, total: number): string {
+function pptSlideXml(slide: PptSlideInput, spec: RenderSpec, index: number, total: number, legacy = false): string {
   const tokens = brandTokens(spec.theme);
   const accent = pptColor(tokens.accent);
   const foreground = pptColor(tokens.text);
@@ -487,8 +508,13 @@ function pptSlideXml(slide: PptSlideInput, spec: RenderSpec, index: number, tota
   // PowerPoint's roundRect adj is a share of the shorter side in 1/100000; a 1080p-scale radius maps to about 3% of a card's height.
   const radius = Math.max(2000, Math.min(16000, tokens.radius * 600));
   const [lead, tail] = headlineParts(slide.title);
+  const fitText = (value: string, width: number, height: number, max: number, min: number) => {
+    const fit = pptFit(value, width, height, max, min);
+    if (!legacy && fit.text !== value) throw new Error(`ppt_text_requires_pagination: ${value.slice(0, 80)}`);
+    return fit;
+  };
   const headline = (box: { cx: number; cy: number }, maxSize: number, minSize: number) => {
-    const fit = pptFit(slide.title, box.cx, box.cy, maxSize, minSize);
+    const fit = fitText(slide.title, box.cx, box.cy, maxSize, minSize);
     const [fitLead, fitTail] = fit.text === slide.title ? [lead, tail] : [fit.text, ''];
     return pptParagraph(pptRun(fitLead, fit.size, true, foreground, true) + (fitTail ? pptRun(` ${fitTail}`, fit.size, true, accent, true) : ''));
   };
@@ -497,11 +523,11 @@ function pptSlideXml(slide: PptSlideInput, spec: RenderSpec, index: number, tota
   const left = 685800;
   const width = 10820400;
   if (slide.kind === 'title') {
-    shapes.push(pptShape(id++, 'Title', left, 1100000, width, 2000000, [headline({ cx: width, cy: 2000000 }, 5000, 3000)], {}, 'ctr'));
-    const summary = pptFit(slide.body, 9600000, 1400000, 2400, 1400);
+    shapes.push(pptShape(id++, 'Title', left, 1100000, width, 2000000, [headline({ cx: width, cy: 2000000 }, 5000, legacy ? 3000 : 2600)], {}, 'ctr'));
+    const summary = fitText(slide.body, 9600000, 1400000, 2400, 1400);
     shapes.push(pptShape(id++, 'Summary', left, 3150000, 9600000, 1400000, [pptParagraph(pptRun(summary.text, summary.size, false, muted))]));
     if (slide.decision) {
-      const decision = pptFit(slide.decision, width, 1000000, 2000, 1400);
+      const decision = fitText(slide.decision, width, 1000000, 2000, 1400);
       shapes.push(pptShape(id++, 'Decision', left, 4650000, width, 1000000,
         [pptParagraph(pptRun('DECISION  ', 1400, true, accent) + pptRun(decision.text, decision.size, true, foreground))],
         { fill: pptColor(tokens.callout), line: pptColor(tokens.calloutLine), geometry: 'roundRect', radius }, 'ctr'));
@@ -513,24 +539,25 @@ function pptSlideXml(slide: PptSlideInput, spec: RenderSpec, index: number, tota
       + pptParagraph(pptRun(source.url, 1100, false, accent), 900));
     shapes.push(pptShape(id++, 'Sources', left, 1900000, width, PPT_SOURCES_HEIGHT, items));
   } else {
-    shapes.push(pptShape(id++, 'Title', left, 700000, width, 1150000, [headline({ cx: width, cy: 1150000 }, 4000, 2400)], {}, 'ctr'));
+    const titleHeight = legacy ? 1150000 : 1400000;
+    shapes.push(pptShape(id++, 'Title', left, 700000, width, titleHeight, [headline({ cx: width, cy: titleHeight }, 4000, legacy ? 2400 : 2000)], {}, 'ctr'));
     const picture = slide.pictures[0];
-    const top = 1950000;
-    const bodyHeight = 3900000;
-    const bodyWidth = picture ? 3900000 : 5300000;
-    const body = pptFit(slide.body, bodyWidth, bodyHeight, 2600, 1800);
+    const top = legacy ? 1950000 : 2200000;
+    const bodyHeight = legacy ? 3900000 : PPT_SECTION_HEIGHT;
+    const bodyWidth = picture ? 3900000 : legacy ? 5300000 : width;
+    const body = fitText(slide.body, bodyWidth, bodyHeight, 2600, 1800);
     shapes.push(pptShape(id++, 'Body', left, top, bodyWidth, bodyHeight, [pptParagraph(pptRun(body.text, body.size, false, foreground))]));
-    shapes.push(pptRect(id++, 'Accent rule', left - 137160, top + 50000, 45720, bodyHeight - 100000, accent));
+    if (legacy) shapes.push(pptRect(id++, 'Accent rule', left - 137160, top + 50000, 45720, bodyHeight - 100000, accent));
     if (picture) {
       const maxWidth = 6500000;
-      const maxHeight = 4200000;
+      const maxHeight = legacy ? 4200000 : PPT_SECTION_HEIGHT;
       const scale = Math.min(maxWidth / picture.width, maxHeight / picture.height);
       const height = Math.round(picture.height * scale);
       shapes.push(pptPicture(id++, `Asset ${picture.asset.assetId}`, picture.relId, picture.asset.alt, 5000000, top + Math.round((maxHeight - height) / 2),
         Math.round(picture.width * scale), Math.round(picture.height * scale)));
     }
     const cardHeight = slide.claims.length > 2 ? 1300000 : 1500000;
-    (picture ? [] : slide.claims.slice(0, 3)).forEach((claim, claimIndex) => {
+    (picture || !legacy ? [] : slide.claims.slice(0, 3)).forEach((claim, claimIndex) => {
       const fit = pptFit(claim, 5105000, cardHeight - 300000, slide.claims.length > 1 ? 1600 : 2000, 1200);
       const paragraphs = [pptParagraph(pptRun(fit.text, fit.size, false, foreground), 400)];
       if (slide.claimSources[claimIndex]) paragraphs.push(pptParagraph(pptRun(slide.claimSources[claimIndex].replace(/^\[[^\]]+\]\s*/, ''), 1100, false, muted)));
@@ -591,10 +618,17 @@ function pptx(content: ContentIR, spec: RenderSpec, options: AdapterRenderOption
   const slideModels = [
     { id: 'title', kind: 'title' as const, title: content.title, body: content.summary, decision: content.decision, notes: displayNarration(content.voice.narration),
       claims: content.claims.map((claim) => claim.text), claimSources: content.claims.map((claim) => sourceLabel(claim.evidenceIds[0])), assetIds: [] as string[] },
-    ...content.sections.map((section) => {
+    ...content.sections.flatMap((section) => {
       const claims = section.claimIds.map((id) => claimFor(content, id));
-      return { id: section.sectionId, kind: 'section' as const, title: section.title, body: section.body, decision: undefined as string | undefined, notes: section.speakerNotes,
-        claims: claims.map((claim) => claim.text), claimSources: claims.map((claim) => sourceLabel(claim.evidenceIds[0])), assetIds: section.assetIds };
+      const hasPicture = sectionAssets(content, assetMap, section.assetIds).some(item => item.bytes);
+      const pages = options.verifyPptxV8 ? [section.body] : pptTextPages(section.body, hasPicture ? 3900000 : PPT_BODY_WIDTH, PPT_SECTION_HEIGHT);
+      return pages.map((body, page) => ({
+        id: section.sectionId, kind: 'section' as const,
+        title: page ? `${section.title} (${page + 1}/${pages.length})` : section.title,
+        body, decision: undefined as string | undefined,
+        notes: options.verifyPptxV8 ? section.speakerNotes : `${section.body}\n\n${section.speakerNotes}`,
+        claims: claims.map((claim) => claim.text), claimSources: claims.map((claim) => sourceLabel(claim.evidenceIds[0])), assetIds: section.assetIds
+      }));
     }),
     ...sourcePages.map((sources, page) => ({ id: page ? `citations-${page + 1}` : 'citations', kind: 'citations' as const,
       title: page ? 'Sources. Continued.' : 'Sources. Every claim traces to one.', body: '', decision: undefined as string | undefined,
@@ -646,7 +680,7 @@ function pptx(content: ContentIR, spec: RenderSpec, options: AdapterRenderOption
       .flatMap((id) => claimFor(content, id).evidenceIds).map((evidenceId) => citationFor(content, evidenceId).sourceTitle) ?? [])] : [];
     const footer = slide.kind === 'section' ? `Sources: ${sectionSources.slice(0, 3).join('  ·  ')}${sectionSources.length > 3 ? `  ·  +${sectionSources.length - 3} more` : ''}` : spec.renderId;
     files.push({ name: `ppt/slides/slide${index + 1}.xml`, bytes: Buffer.from(pptSlideXml({ kind: slide.kind, title: slide.title, body: slide.body, claims: slide.claims,
-      claimSources: slide.claimSources, footer, kicker: distributionMarking(content) + headlineParts(content.title)[0].replace(/[:.]$/, ''), sources: 'sources' in slide ? slide.sources : [], decision: slide.decision, pictures: slidePictures,...(options.narrativeAppendix&&slide.kind==='title'?{movieRelId:'rIdNarrativeMovie'}:{}) }, spec, index + 1, slideModels.length)) });    files.push({ name: `ppt/slides/_rels/slide${index + 1}.xml.rels`, bytes: Buffer.from(rels([{ id: 'rIdLayout', type: `${OFFICE_REL}/slideLayout`, target: '../slideLayouts/slideLayout1.xml' }, { id: 'rIdNotes', type: `${OFFICE_REL}/notesSlide`, target: `../notesSlides/notesSlide${index + 1}.xml` },
+      claimSources: slide.claimSources, footer, kicker: distributionMarking(content) + headlineParts(content.title)[0].replace(/[:.]$/, ''), sources: 'sources' in slide ? slide.sources : [], decision: slide.decision, pictures: slidePictures,...(options.narrativeAppendix&&slide.kind==='title'?{movieRelId:'rIdNarrativeMovie'}:{}) }, spec, index + 1, slideModels.length, options.verifyPptxV8)) });    files.push({ name: `ppt/slides/_rels/slide${index + 1}.xml.rels`, bytes: Buffer.from(rels([{ id: 'rIdLayout', type: `${OFFICE_REL}/slideLayout`, target: '../slideLayouts/slideLayout1.xml' }, { id: 'rIdNotes', type: `${OFFICE_REL}/notesSlide`, target: `../notesSlides/notesSlide${index + 1}.xml` },
       ...(options.narrativeAppendix&&slide.kind==='title'?[{id:'rIdNarrativeMovie',type:`${OFFICE_REL}/hyperlink`,target:options.narrativeAppendix.movieHref,targetMode:'External' as const}]:[]),
       ...slidePictures.map((picture) => ({ id: picture.relId, type: `${OFFICE_REL}/image`, target: picture.target }))])) });
     const narrative=options.narrativeAppendix;
@@ -654,7 +688,7 @@ function pptx(content: ContentIR, spec: RenderSpec, options: AdapterRenderOption
     files.push({ name: `ppt/notesSlides/notesSlide${index + 1}.xml`, bytes: Buffer.from(notesXml(slide.title, slide.body || content.summary, notes, citations,Boolean(options.narrativeAppendix))) });
     files.push({ name: `ppt/notesSlides/_rels/notesSlide${index + 1}.xml.rels`, bytes: Buffer.from(rels([{ id: 'rIdSlide', type: `${OFFICE_REL}/slide`, target: `../slides/slide${index + 1}.xml` }])) });
   });
-  return { format: 'pptx', path: 'outputs/deck.pptx', mediaType: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', bytes: zip(files), adapter: 'a2swe-pptx-ooxml-8' };
+  return { format: 'pptx', path: 'outputs/deck.pptx', mediaType: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', bytes: zip(files), adapter: options.verifyPptxV8 ? 'a2swe-pptx-ooxml-8' : 'a2swe-pptx-ooxml-9' };
 }
 
 function wp(textValue: string, style?: string, keepNext = false): string {

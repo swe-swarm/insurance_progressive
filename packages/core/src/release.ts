@@ -284,6 +284,8 @@ export async function verifyRelease(directory: string, options: { probeMedia?: b
   if (digest(inventory) !== digest(assetInventory(content, embeds, stills))
     || inventory.entries.length !== embeds.length + stills.length) throw new Error('release_asset_inventory_mismatch');
   const expectedFiles = renderFiles(content, renderSpec, { assetEmbeds: embeds, strictAssetEmbeds: true, visualImages,
+    verifyPptxV8: parity.outputs.find(file => file.format === 'pptx')?.adapter === 'a2swe-pptx-ooxml-8',
+    verifyHtmlV3: parity.outputs.find(file => file.format === 'html')?.adapter === 'a2swe-html-accessible-3',
     verifyRemotionV14: parity.outputs.find(file => file.format === 'remotion')?.adapter === 'a2swe-remotion-mp4-adapter-14' });
   const mutableMediaPaths = new Set(MUTABLE_MEDIA_PATHS);
   const producedMedia = renderSpec.formats.includes('remotion') ? [
