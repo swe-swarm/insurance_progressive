@@ -2114,6 +2114,10 @@
                 48000
               ]
             },
+            "artDirection": {
+              "description": "Optional project-specific video art direction. Omit to use the standard presentation and cast.",
+              "enum": ["claims-studio-v1"]
+            },
             "profile": {
               "description": "Render profile; quick halves the frame rate and animation density. Omitted for full renders.",
               "enum": [

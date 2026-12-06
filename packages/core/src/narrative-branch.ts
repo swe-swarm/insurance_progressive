@@ -196,6 +196,7 @@ export async function produceBranch(project: string, run: string, id: NarrativeV
       motionScenes=avatarVideoQcScenes(timed.scenes,timed.performances,fps,project,settings.demoClips??[]);
       captionPerformances=timed.performances;
       const picture = await renderAvatarTimeline({
+        artDirection: inputs.renderSpec.video.artDirection,
         scenes: timed.scenes,
         performances: timed.performances,
         kit,

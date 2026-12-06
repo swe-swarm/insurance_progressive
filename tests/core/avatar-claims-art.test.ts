@@ -18,5 +18,13 @@ test('opt-in claims artwork has its own source-bound kit and real 1080p picture;
     const performance:PerformanceIR={schemaVersion:'1.0.0',variantId:'character',utteranceId:'maya-question',sceneId:scene.sceneId,speakerId:'rae',voiceProfileId:'af_sarah',text:'I sent the photos. What happens next?',startFrame:0,durationFrames:12,phonemeTimingRef:null,emotionHint:'curious',pace:1,pitchSemitones:0,gestureCues:[{frame:0,gesture:'point'}],evidenceRefs:[]};
     const options={outputDirectory:path.join(root,'picture'),cacheDirectory:path.join(root,'cache'),fps:6,width:1920,height:1080,mode:'character' as const};const result=await renderAvatarScene(scene,[performance],kit,theme,options);const source=await readFile(result.posterPath.replace(/\.png$/,'.svg'),'utf8');assert.match(source,/data-character="rae" data-pose="point"/);assert.match(source,/data-character="quinn" data-pose="listen"/);assert.match(source,/data-speaker-panel="rae"/);assert.equal((await renderAvatarScene(scene,[performance],kit,theme,options)).cacheHit,true);
     const face=claimsCharacterSvg(kit.characters[0],{headTilt:3});assert.match(face,/rotate\(3 181 185\)/);const metadata=JSON.parse(await readFile(result.metadataPath,'utf8'));assert.equal(metadata.width,1920);assert.equal(metadata.height,1080);assert.equal(await sha256File(result.clipPath),result.sha256);
+    const conceptScene={...scene,sceneId:'character-turn-c-report'};
+    const studio=await renderAvatarScene(conceptScene,[{...performance,sceneId:conceptScene.sceneId}],kit,theme,{
+      ...options,artDirection:'claims-studio-v1',outputDirectory:path.join(root,'studio')
+    });
+    const picture=await readFile(studio.posterPath.replace(/\.png$/,'.svg'),'utf8');
+    assert.match(picture,/MAYA\s+\/\s+DRIVER/);
+    assert.doesNotMatch(picture,/data-character=|illustrated|fictional|synthetic data/i);
+    assert.equal(JSON.parse(await readFile(studio.metadataPath,'utf8')).disclosure,conceptScene.disclosure);
   }finally{await rm(root,{recursive:true,force:true});}
 });

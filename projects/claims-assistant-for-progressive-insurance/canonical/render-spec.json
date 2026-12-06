@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "renderId": "claims-assistant-jordans-shift",
-  "contentDigest": "cdabfeac3d819be85b08ba16679df1468d210bdac36632e2b6c89f54dfa9a322",
+  "contentDigest": "387045b1c3a9db08ebc98b92a0c4774a34ae02b45379e2cc2a356b1d2450b035",
   "formats": [
     "html",
     "adaptiveDeck",
@@ -43,6 +43,7 @@
     "height": 720
   },
   "video": {
+    "artDirection": "claims-studio-v1",
     "width": 1920,
     "height": 1080,
     "fps": 30,

@@ -3,10 +3,10 @@
   "contentId": "claims-assistant-for-progressive-insurance-demo-a17",
   "domainDigest": "aeb3ed9cf1e73c5db6850acf3439de270f6e3e2a1527ddc720b83a51b7bb3a7f",
   "title": "Jordan's shift: who will call the shop?",
-  "audience": "Frontline claims representatives and their supervisors in a Progressive executive briefing, with claims, engineering and tenant owners deciding whether to test one synthetic handoff.",
-  "decision": "Name claims, engineering and tenant administration owners; agree what they must verify together before testing a synthetic-data handoff.",
+  "audience": "Claims representatives and supervisors exploring how Copilot could support their next customer conversation.",
+  "decision": "Choose one handoff for a pilot. Agree who checks the record and who makes the decision.",
   "language": "en",
-  "summary": "Maya has reported the damage. What happens next? Follow Jordan through a fictional repair claim, from the first callback to the changed estimate. The Copilot workflows are proposals, not Progressive systems.",
+  "summary": "Maya needs a name she can call. Follow Jordan from the first message to the keys coming home, and explore where Copilot could help along the way.",
   "claims": [
     {
       "claimId": "claim-report",
@@ -248,7 +248,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "flowchart LR\n M[Maya reports the damage] --> C[Intake receipt]\n C --> J[Jordan takes the callback]",
-        "caption": "Stage 1 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "Maya's report reaches Jordan."
       }
     },
     {
@@ -264,7 +264,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "flowchart LR\n A[Jordan accepts file] --> D[Agent drafts call brief]\n D --> R[Missing shop contact: pause]\n R --> J[Jordan confirms with Maya]",
-        "caption": "Stage 2 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "The callback has an owner."
       }
     },
     {
@@ -281,7 +281,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "flowchart LR\n P[Photos received] --> L[Shop sheet missing]\n L --> X[Lookup unavailable: no change]\n X --> J[Jordan contacts shop and checks sheet]",
-        "caption": "Stage 3 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "Photos received. Inspection sheet requested."
       }
     },
     {
@@ -298,7 +298,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "flowchart TD\n I[Inspection] --> R[Repair path: this case]\n I -.-> P[Payment: alternative discussion]\n I -.-> T[Total loss: alternative discussion]",
-        "caption": "Stage 4 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "Maya chooses repairs at her shop."
       }
     },
     {
@@ -314,7 +314,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "sequenceDiagram\n participant J as Jordan\n participant A as Assistant\n J->>A: Approve packet v1\n A-->>J: Receipt R1\n J->>A: Approve again\n A-->>J: Same receipt R1",
-        "caption": "Stage 5 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "One estimate, one authorization."
       }
     },
     {
@@ -331,7 +331,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "flowchart LR\n V1[v1 $4,200 approved] --> S[Supplement $900]\n S --> V2[v2 $5,100 review]\n V2 --> H[Jordan decides]",
-        "caption": "Stage 6 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "The supplement needs its own review."
       }
     },
     {
@@ -346,7 +346,7 @@
       "visual": {
         "kind": "mermaid",
         "source": "flowchart LR\n R[Receipts] --> M[Five pilot measures]\n M --> O[Owners and validation gate]",
-        "caption": "Stage 7 of 7. Original demonstration workspace · synthetic data · not Progressive product UI."
+        "caption": "Match the receipts before closing the file."
       }
     }
   ],

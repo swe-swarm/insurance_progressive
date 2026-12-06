@@ -10,6 +10,7 @@ import { Ajv2020 } from 'ajv/dist/2020.js';
 import { digest, sha256, sha256File } from './canonical.ts';
 import {CLAIMS_CHARACTER_PACK,CLAIMS_ART_VERSION,claimsCharacterSvg,claimsCharacterSideSvg,claimsActorPanels} from './avatar-claims-art.ts';
 import type { RenderTheme } from './contracts.ts';
+import { CLAIMS_STUDIO, claimsStudioFrame } from './claims-studio.ts';
 import type { SceneIR, PerformanceIR, DemoClip } from './bob-narrative.ts';
 
 export const AVATAR_ADAPTER_VERSION = 'a2swe-avatar-1.0.0';
@@ -79,6 +80,7 @@ export interface AvatarSceneRender {
   sha256: string;
 }
 export interface AvatarRenderOptions {
+  artDirection?: typeof CLAIMS_STUDIO;
   outputDirectory: string;
   cacheDirectory: string;
   fps: number;
@@ -641,6 +643,12 @@ function frameSvg(
     hybrid = options.mode === 'hybrid',
     fullDemo = !!demoPng && (!hybrid||kit.packId===CLAIMS_CHARACTER_PACK);
   const claimsStyle=kit.packId===CLAIMS_CHARACTER_PACK;
+  if(options.artDirection===CLAIMS_STUDIO && !demoPng){
+    const cue=active && avatarCaptionCues(active).find(item=>globalFrame>=item.startFrame&&globalFrame<item.endFrame);
+    return claimsStudioFrame({film:scene.variantId==='hybrid'?'hybrid':'character',id:scene.sceneId,
+      seconds:frame/options.fps,duration:scene.durationFrames/options.fps,speaker:performances[0]?.speakerId,
+      caption:cue?renderNarrativeCaptionOverlay(cue.text).lines.join('\n'):'',internal:options.distribution==='internal',width:options.width,height:options.height});
+  }
   const evidenceBoard = scene.shotType === 'evidence' && !demoPng;
   const cardsOnly = evidenceBoard && scene.characterStates.length === 0;
   const ink = theme.foreground,
@@ -964,6 +972,7 @@ export async function renderAvatarScene(
   const dependencyDigest = digest({
     adapter: AVATAR_ADAPTER_VERSION,
     engineSha256,
+    ...(options.artDirection===CLAIMS_STUDIO?{artDirection:CLAIMS_STUDIO,studioSha256:await sha256File(fileURLToPath(new URL('./claims-studio.ts',import.meta.url)))}:{}),
     ...(kit.packId===CLAIMS_CHARACTER_PACK?{artEngineSha256:await sha256File(fileURLToPath(new URL('./avatar-claims-art.ts',import.meta.url)))}:{}),
     textEngineSha256: sha256(readFileSync(new URL('./narrative-caption-font.ts',import.meta.url))),
     bundledTextFont: NARRATIVE_CAPTION_FONT_RECEIPT,
@@ -1111,7 +1120,10 @@ export async function renderAvatarScene(
     path.join(cache, 'frame-hashes.json'),
     json({ hashes: frameHashes, frameCount: frameHashes.length, preserved: options.preserveFrames === true })
   );
-  await writeFile(path.join(cache,'text-layout.json'),json(avatarTextLayout(scene,options)));
+  const studio=options.artDirection===CLAIMS_STUDIO&&!demo;
+  await writeFile(path.join(cache,'text-layout.json'),json(studio
+    ? {artDirection:CLAIMS_STUDIO,shot:scene.sceneId,speaker:performances[0]?.speakerId,captionTiming:'captions.vtt',editorialNotes:scene.disclosure}
+    : avatarTextLayout(scene,options)));
   const fileNames = ['scene.mkv', 'poster.png', 'poster.svg', 'contact-sheet.png', 'captions.vtt', 'frame-hashes.json', 'text-layout.json'];
   const files = await Promise.all(
     fileNames.map(async (file) => ({ path: file, sha256: await sha256File(path.join(cache, file)) }))
@@ -1130,7 +1142,7 @@ export async function renderAvatarScene(
     distribution: options.distribution ?? 'external',
     evidenceRefs: scene.evidenceRefs,
     characterStates: scene.characterStates,
-    mouthTiming: mouthTimings.size
+    mouthTiming: studio ? 'Off-camera voice performance; no face or mouth is rendered.' : mouthTimings.size
       ? `Explicit utterance-relative mouth cues, source hashes ${[...mouthTimings.values()].map((t) => t.sha256).join(', ')}; no additional phoneme-alignment claim.`
       : 'Procedural utterance envelope; no forced phoneme alignment asserted.',
     captionTiming: 'Uniform word groups within measured utterance boundaries; no word-level alignment asserted.',
@@ -1255,7 +1267,7 @@ export async function renderAvatarTimeline(
         evidenceRefs: s.evidenceRefs,
         demoClipRef: s.demoClipRef,
         disclosure: s.disclosure
-        ,textLayout: avatarTextLayout(s,input)
+        ,textLayout: input.artDirection===CLAIMS_STUDIO && !s.demoClipRef ? {artDirection:CLAIMS_STUDIO,shot:s.sceneId,disclosurePlacement:'editorial notes'} : avatarTextLayout(s,input)
       })),
       performances: performances.map((p) => ({
         utteranceId: p.utteranceId,

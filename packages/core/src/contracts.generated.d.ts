@@ -455,6 +455,10 @@ export interface RenderSpec {
     durationSeconds: number;
     sampleRate: 44100 | 48000;
     /**
+     * Optional project-specific video art direction. Omit to use the standard presentation and cast.
+     */
+    artDirection?: "claims-studio-v1";
+    /**
      * Render profile; quick halves the frame rate and animation density. Omitted for full renders.
      */
     profile?: "full" | "quick";

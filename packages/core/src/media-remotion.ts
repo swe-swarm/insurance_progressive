@@ -14,6 +14,7 @@ import type { AdapterFile, AdapterRenderOptions } from './adapters.ts';
 import { normalizeRaster } from './assets.ts';
 import { QUICK_RENDER_PROFILE } from './generation-profile.ts';
 import { assertSpokenTranscript, spokenSegments } from './spoken-transcript.ts';
+import { CLAIMS_STUDIO } from './claims-studio.ts';
 
 type SupportedImageMediaType = 'image/png' | 'image/jpeg';
 
@@ -1765,7 +1766,15 @@ export function remotion(content: ContentIR, spec: RenderSpec, options: AdapterR
     devDependencies: { '@types/react': '19.3.0', '@types/react-dom': '19.3.0', typescript: '7.0.2' }
   };
   // The marking placeholder vanishes for undeclared and external content, so their generated Root.tsx is unchanged.
-  const root = REMOTION_ROOT_TEMPLATE.replaceAll('__CONTENT_ID__', content.contentId).replaceAll('__MARKING__', content.distribution === 'internal' ? 'Internal · ' : '');
+  const studio = spec.video.artDirection === CLAIMS_STUDIO;
+  const studioRoot = studio ? `import {claimsStudioFrame} from './claims-studio';
+${REMOTION_ROOT_TEMPLATE.replace('component={WithAudio}', 'component={StudioWithAudio}').replace('export function Root() {', `function StudioWithAudio() {
+  const frame=useCurrentFrame(), scene=scenes.find(s=>frame>=s.startFrame && frame<s.endFrame) ?? scenes[scenes.length-1];
+  const svg=claimsStudioFrame({film:'classic',id:scene.id,seconds:(frame-scene.startFrame)/timeline.fps,duration:scene.durationInFrames/timeline.fps,internal:content.distribution==='internal'});
+  return <AbsoluteFill><Audio src={audioPath}/><div dangerouslySetInnerHTML={{__html:svg}}/><GlobalCaption/></AbsoluteFill>;
+}
+export function Root() {`)}` : REMOTION_ROOT_TEMPLATE;
+  const root = studioRoot.replaceAll('__CONTENT_ID__', content.contentId).replaceAll('__MARKING__', content.distribution === 'internal' ? 'Internal · ' : '');
   const remotionIndex = `import { registerRoot } from 'remotion';
 import { Root } from './Root';
 
@@ -1819,6 +1828,7 @@ ${usesVisuals ? `Config.overrideWebpackConfig((config) => ({
     { format: 'remotion', path: 'outputs/remotion/src/content.json', mediaType: 'application/json', bytes: stableJson(content), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/src/index.tsx', mediaType: 'text/typescript', bytes: Buffer.from(remotionIndex), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/src/Root.tsx', mediaType: 'text/typescript', bytes: Buffer.from(root), adapter: REMOTION_MP4_ADAPTER },
+    ...(studio ? [{format:'remotion' as const,path:'outputs/remotion/src/claims-studio.ts',mediaType:'text/typescript',bytes:Buffer.from(readTextInput('./claims-studio.ts')),adapter:REMOTION_MP4_ADAPTER}] : []),
     { format: 'remotion', path: 'outputs/remotion/src/palette.ts', mediaType: 'text/typescript', bytes: Buffer.from(REMOTION_PALETTE_TEMPLATE.replaceAll('__THEME_JSON__', JSON.stringify(spec.theme)).replaceAll('__BRAND_JSON__', JSON.stringify(brandTokens(spec.theme)))), adapter: REMOTION_MP4_ADAPTER },
     { format: 'remotion', path: 'outputs/remotion/src/Visuals.tsx', mediaType: 'text/typescript', bytes: Buffer.from(usesVisuals ? REMOTION_VISUALS_TEMPLATE : REMOTION_VISUALS_STUB), adapter: REMOTION_MP4_ADAPTER },
     ...visualSections.map((section) => ({ format: 'remotion' as const, path: `outputs/remotion/visuals/${visualStem(content, section.sectionId)}.${VISUAL_EXTENSIONS[section.visual!.kind]}`,

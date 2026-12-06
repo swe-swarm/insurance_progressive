@@ -146,6 +146,7 @@ export async function renderNarrativeScene(project: string, sceneId: string, opt
     inputs.renderSpec.theme,
     {
       mode: scene.variantId,
+      artDirection: inputs.renderSpec.video.artDirection,
       outputDirectory: path.join(project, 'renders', 'previews', sceneId),
       cacheDirectory: path.join(project, 'renders', 'shot-cache'),
       fps: inputs.renderSpec.video.fps,
@@ -274,6 +275,7 @@ export async function produceNarrativeVariants(root: string, options: Options = 
       [
         'avatar-production.ts',
         'avatar-claims-art.ts',
+        ...(inputs.renderSpec.video.artDirection ? ['claims-studio.ts', 'remotion-root.template.txt'] : []),
         'narrative-performance.ts',
         'bob-narrative.ts',
         'authored-story.ts',
