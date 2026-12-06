@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.133 --> 00:00:03.100
+Maya filed through the app this morning. She could have
+
+00:00:03.100 --> 00:00:06.100
+called or reported it online, too. She's got her receipt.
+
+00:00:06.100 --> 00:00:09.133
+What she hasn't got is a name. Who's going to
+
+00:00:09.133 --> 00:00:11.833
+call the shop, and who will call her back?
+
+00:00:12.233 --> 00:00:15.200
+Put my name on the callback. I'd give the Copilot agent
+
+00:00:15.200 --> 00:00:18.167
+permission to draft from this packet, not to send anything. Its
+
+00:00:18.167 --> 00:00:21.133
+call brief has a gap: which shop number? A request for
+
+00:00:21.133 --> 00:00:23.833
+information waits on me. I'll confirm the number with Maya.
+
+00:00:24.200 --> 00:00:28.133
+Jordan has the damage photos Maya shared through Guided Photo. He
+
+00:00:28.133 --> 00:00:32.100
+still needs the shop's inspection sheet. Maya's found a video about
+
+00:00:32.100 --> 00:00:35.700
+what happens after an estimate, but that's a different question.
+
+00:00:35.700 --> 00:00:39.300
+There's no reason to ask her for the photos again.
+
+00:00:39.667 --> 00:00:42.500
+I'd ask for a plugin that can read the approved folder,
+
+00:00:42.500 --> 00:00:45.333
+nothing else. But I can't reach that folder right now. I
+
+00:00:45.333 --> 00:00:48.200
+still don't have the inspection sheet. I'll call the shop myself.
+
+00:00:48.567 --> 00:00:51.833
+I've talked it through with Jordan. I'd rather have the car repaired
+
+00:00:51.833 --> 00:00:54.833
+at my shop than take a payment. Can we put that
+
+00:00:54.833 --> 00:00:57.833
+on the file so I don't have to explain it again?
+
+00:00:58.233 --> 00:01:02.567
+Maya chose repairs rather than a payment. Total loss would be
+
+00:01:02.567 --> 00:01:06.900
+a different assessment altogether: how does the cost to restore the
+
+00:01:06.900 --> 00:01:10.867
+car compare with its value? Some states set thresholds. Jordan
+
+00:01:10.867 --> 00:01:14.833
+can't answer that question by applying a single percentage everywhere.
+
+00:01:15.200 --> 00:01:18.233
+The shop's first estimate comes to four thousand two hundred dollars.
+
+00:01:18.233 --> 00:01:21.267
+That's the version I've checked. I'd have Power Automate wait for
+
+00:01:21.267 --> 00:01:24.033
+my decision before it sends a receipt. Now that I've
+
+00:01:24.033 --> 00:01:26.833
+approved it, I'll call Maya's shop and schedule the repair.
+
+00:01:27.200 --> 00:01:30.500
+The shop sent that request twice. I checked the second packet
+
+00:01:30.500 --> 00:01:33.500
+against the first. Nothing changed, so I sent back the
+
+00:01:33.500 --> 00:01:36.533
+receipt they already had. Maya still has one repair appointment.
+
+00:01:36.900 --> 00:01:41.367
+The shop found a damaged bracket it couldn't see during the inspection.
+
+00:01:41.367 --> 00:01:45.833
+That adds nine hundred dollars, bringing the estimate to five thousand one
+
+00:01:45.833 --> 00:01:50.300
+hundred. Jordan could use a read-only app on Copilot Managed Runtime to
+
+00:01:50.300 --> 00:01:54.433
+compare the two estimates. He hasn't approved the extra work yet.
+
+00:01:54.800 --> 00:01:58.100
+My first approval was for the original estimate, not the bracket.
+
+00:01:58.100 --> 00:02:01.400
+Even with AI-assisted approvals in preview, this is my call. I've
+
+00:02:01.400 --> 00:02:04.400
+checked the extra work against the shop's sheet. I'll record
+
+00:02:04.400 --> 00:02:07.400
+my decision on version two and tell Maya what changed.
+
+00:02:07.767 --> 00:02:12.333
+Jordan checks the shop's completion note, Maya's update and both approvals before
+
+00:02:12.333 --> 00:02:16.900
+recording closure. For the pilot, hand that record to a second representative.
+
+00:02:16.900 --> 00:02:21.500
+Can they tell what changed, who approved it and what happened when
+
+00:02:21.500 --> 00:02:25.700
+the lookup failed? Measure the rework before calling this an improvement.

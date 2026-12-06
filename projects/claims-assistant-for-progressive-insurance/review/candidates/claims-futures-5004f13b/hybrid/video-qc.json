@@ -1,0 +1,522 @@
+{
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "errors": [],
+  "movieSha256": "bd092db1cd9e11a47b78d39e743323e40352035c417d266c5b15d6410a222b09",
+  "captionSha256": "f8dbd34e526b0f2bfbebb08bb7843e06f12341188835afa911b913d930dbf8e5",
+  "durationSeconds": 145.933,
+  "captions": {
+    "passed": true,
+    "errors": [],
+    "cueCount": 41,
+    "maximumLineWidthPixels": 1187.84,
+    "safeWidthPixels": 1690,
+    "maximumLines": 2,
+    "font": {
+      "family": "A2SWE Caption Noto Sans SC",
+      "path": "template/public/fonts/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "license": "SIL Open Font License 1.1",
+      "licensePath": "template/public/fonts/LICENSE.md"
+    },
+    "measuredDurationSeconds": 145.933,
+    "cues": [
+      {
+        "startSeconds": 0.133,
+        "endSeconds": 3.1,
+        "text": "Maya filed through the app this morning. She could have",
+        "lines": [
+          "Maya filed through the app this morning. She could have"
+        ],
+        "maximumWidthPixels": 789.47
+      },
+      {
+        "startSeconds": 3.1,
+        "endSeconds": 6.1,
+        "text": "called or reported it online, too. She's got her receipt.",
+        "lines": [
+          "called or reported it online, too. She's got her receipt."
+        ],
+        "maximumWidthPixels": 740.23
+      },
+      {
+        "startSeconds": 6.1,
+        "endSeconds": 9.133,
+        "text": "What she hasn't got is a name. Who's going to",
+        "lines": [
+          "What she hasn't got is a name. Who's going to"
+        ],
+        "maximumWidthPixels": 636.39
+      },
+      {
+        "startSeconds": 9.133,
+        "endSeconds": 11.833,
+        "text": "call the shop, and who will call her back?",
+        "lines": [
+          "call the shop, and who will call her back?"
+        ],
+        "maximumWidthPixels": 568.1
+      },
+      {
+        "startSeconds": 12.233,
+        "endSeconds": 15.2,
+        "text": "Put my name on the callback. I'd give the Copilot agent",
+        "lines": [
+          "Put my name on the callback. I'd give the Copilot agent"
+        ],
+        "maximumWidthPixels": 768.87
+      },
+      {
+        "startSeconds": 15.2,
+        "endSeconds": 18.167,
+        "text": "permission to draft from this packet, not to send anything. Its",
+        "lines": [
+          "permission to draft from this packet, not to send anything. Its"
+        ],
+        "maximumWidthPixels": 850.34
+      },
+      {
+        "startSeconds": 18.167,
+        "endSeconds": 21.133,
+        "text": "call brief has a gap: which shop number? A request for",
+        "lines": [
+          "call brief has a gap: which shop number? A request for"
+        ],
+        "maximumWidthPixels": 752.42
+      },
+      {
+        "startSeconds": 21.133,
+        "endSeconds": 23.833,
+        "text": "information waits on me. I'll confirm the number with Maya.",
+        "lines": [
+          "information waits on me. I'll confirm the number with Maya."
+        ],
+        "maximumWidthPixels": 831.68
+      },
+      {
+        "startSeconds": 24.2,
+        "endSeconds": 28.133,
+        "text": "Jordan has the damage photos Maya shared through Guided Photo. He",
+        "lines": [
+          "Jordan has the damage photos Maya shared through Guided Photo. He"
+        ],
+        "maximumWidthPixels": 995.52
+      },
+      {
+        "startSeconds": 28.133,
+        "endSeconds": 32.1,
+        "text": "still needs the shop's inspection sheet. Maya's found a video about",
+        "lines": [
+          "still needs the shop's inspection sheet. Maya's found a video about"
+        ],
+        "maximumWidthPixels": 928.03
+      },
+      {
+        "startSeconds": 32.1,
+        "endSeconds": 35.7,
+        "text": "what happens after an estimate, but that's a different question.",
+        "lines": [
+          "what happens after an estimate, but that's a different question."
+        ],
+        "maximumWidthPixels": 876.42
+      },
+      {
+        "startSeconds": 35.7,
+        "endSeconds": 39.3,
+        "text": "There's no reason to ask her for the photos again.",
+        "lines": [
+          "There's no reason to ask her for the photos again."
+        ],
+        "maximumWidthPixels": 687.97
+      },
+      {
+        "startSeconds": 39.667,
+        "endSeconds": 42.5,
+        "text": "I'd ask for a plugin that can read the approved folder,",
+        "lines": [
+          "I'd ask for a plugin that can read the approved folder,"
+        ],
+        "maximumWidthPixels": 735.55
+      },
+      {
+        "startSeconds": 42.5,
+        "endSeconds": 45.333,
+        "text": "nothing else. But I can't reach that folder right now. I",
+        "lines": [
+          "nothing else. But I can't reach that folder right now. I"
+        ],
+        "maximumWidthPixels": 727.94
+      },
+      {
+        "startSeconds": 45.333,
+        "endSeconds": 48.2,
+        "text": "still don't have the inspection sheet. I'll call the shop myself.",
+        "lines": [
+          "still don't have the inspection sheet. I'll call the shop myself."
+        ],
+        "maximumWidthPixels": 833.06
+      },
+      {
+        "startSeconds": 48.567,
+        "endSeconds": 51.833,
+        "text": "I've talked it through with Jordan. I'd rather have the car repaired",
+        "lines": [
+          "I've talked it through with Jordan. I'd rather have the car repaired"
+        ],
+        "maximumWidthPixels": 901.28
+      },
+      {
+        "startSeconds": 51.833,
+        "endSeconds": 54.833,
+        "text": "at my shop than take a payment. Can we put that",
+        "lines": [
+          "at my shop than take a payment. Can we put that"
+        ],
+        "maximumWidthPixels": 687.3
+      },
+      {
+        "startSeconds": 54.833,
+        "endSeconds": 57.833,
+        "text": "on the file so I don't have to explain it again?",
+        "lines": [
+          "on the file so I don't have to explain it again?"
+        ],
+        "maximumWidthPixels": 618.47
+      },
+      {
+        "startSeconds": 58.233,
+        "endSeconds": 62.567,
+        "text": "Maya chose repairs rather than a payment. Total loss would be",
+        "lines": [
+          "Maya chose repairs rather than a payment. Total loss would be"
+        ],
+        "maximumWidthPixels": 871.2
+      },
+      {
+        "startSeconds": 62.567,
+        "endSeconds": 66.9,
+        "text": "a different assessment altogether: how does the cost to restore the",
+        "lines": [
+          "a different assessment altogether: how does the cost to restore the"
+        ],
+        "maximumWidthPixels": 929.63
+      },
+      {
+        "startSeconds": 66.9,
+        "endSeconds": 70.867,
+        "text": "car compare with its value? Some states set thresholds. Jordan",
+        "lines": [
+          "car compare with its value? Some states set thresholds. Jordan"
+        ],
+        "maximumWidthPixels": 875.3
+      },
+      {
+        "startSeconds": 70.867,
+        "endSeconds": 74.833,
+        "text": "can't answer that question by applying a single percentage everywhere.",
+        "lines": [
+          "can't answer that question by applying a single percentage everywhere."
+        ],
+        "maximumWidthPixels": 996.9
+      },
+      {
+        "startSeconds": 75.2,
+        "endSeconds": 78.233,
+        "text": "The shop's first estimate comes to four thousand two hundred dollars.",
+        "lines": [
+          "The shop's first estimate comes to four thousand two hundred dollars."
+        ],
+        "maximumWidthPixels": 978.5
+      },
+      {
+        "startSeconds": 78.233,
+        "endSeconds": 81.267,
+        "text": "That's the version I've checked. I'd have Power Automate wait for",
+        "lines": [
+          "That's the version I've checked. I'd have Power Automate wait for"
+        ],
+        "maximumWidthPixels": 900.58
+      },
+      {
+        "startSeconds": 81.267,
+        "endSeconds": 84.033,
+        "text": "my decision before it sends a receipt. Now that I've",
+        "lines": [
+          "my decision before it sends a receipt. Now that I've"
+        ],
+        "maximumWidthPixels": 707.91
+      },
+      {
+        "startSeconds": 84.033,
+        "endSeconds": 86.833,
+        "text": "approved it, I'll call Maya's shop and schedule the repair.",
+        "lines": [
+          "approved it, I'll call Maya's shop and schedule the repair."
+        ],
+        "maximumWidthPixels": 786.53
+      },
+      {
+        "startSeconds": 87.2,
+        "endSeconds": 90.5,
+        "text": "The shop sent that request twice. I checked the second packet",
+        "lines": [
+          "The shop sent that request twice. I checked the second packet"
+        ],
+        "maximumWidthPixels": 867.75
+      },
+      {
+        "startSeconds": 90.5,
+        "endSeconds": 93.5,
+        "text": "against the first. Nothing changed, so I sent back the",
+        "lines": [
+          "against the first. Nothing changed, so I sent back the"
+        ],
+        "maximumWidthPixels": 727.84
+      },
+      {
+        "startSeconds": 93.5,
+        "endSeconds": 96.533,
+        "text": "receipt they already had. Maya still has one repair appointment.",
+        "lines": [
+          "receipt they already had. Maya still has one repair appointment."
+        ],
+        "maximumWidthPixels": 887.27
+      },
+      {
+        "startSeconds": 96.9,
+        "endSeconds": 101.367,
+        "text": "The shop found a damaged bracket it couldn't see during the inspection.",
+        "lines": [
+          "The shop found a damaged bracket it couldn't see during the inspection."
+        ],
+        "maximumWidthPixels": 1016.29
+      },
+      {
+        "startSeconds": 101.367,
+        "endSeconds": 105.833,
+        "text": "That adds nine hundred dollars, bringing the estimate to five thousand one",
+        "lines": [
+          "That adds nine hundred dollars, bringing the estimate to five thousand one"
+        ],
+        "maximumWidthPixels": 1047.97
+      },
+      {
+        "startSeconds": 105.833,
+        "endSeconds": 110.3,
+        "text": "hundred. Jordan could use a read-only app on Copilot Managed Runtime to",
+        "lines": [
+          "hundred. Jordan could use a read-only app on Copilot Managed Runtime to"
+        ],
+        "maximumWidthPixels": 1059.71
+      },
+      {
+        "startSeconds": 110.3,
+        "endSeconds": 114.433,
+        "text": "compare the two estimates. He hasn't approved the extra work yet.",
+        "lines": [
+          "compare the two estimates. He hasn't approved the extra work yet."
+        ],
+        "maximumWidthPixels": 932.03
+      },
+      {
+        "startSeconds": 114.8,
+        "endSeconds": 118.1,
+        "text": "My first approval was for the original estimate, not the bracket.",
+        "lines": [
+          "My first approval was for the original estimate, not the bracket."
+        ],
+        "maximumWidthPixels": 865.76
+      },
+      {
+        "startSeconds": 118.1,
+        "endSeconds": 121.4,
+        "text": "Even with AI-assisted approvals in preview, this is my call. I've",
+        "lines": [
+          "Even with AI-assisted approvals in preview, this is my call. I've"
+        ],
+        "maximumWidthPixels": 851.17
+      },
+      {
+        "startSeconds": 121.4,
+        "endSeconds": 124.4,
+        "text": "checked the extra work against the shop's sheet. I'll record",
+        "lines": [
+          "checked the extra work against the shop's sheet. I'll record"
+        ],
+        "maximumWidthPixels": 809.25
+      },
+      {
+        "startSeconds": 124.4,
+        "endSeconds": 127.4,
+        "text": "my decision on version two and tell Maya what changed.",
+        "lines": [
+          "my decision on version two and tell Maya what changed."
+        ],
+        "maximumWidthPixels": 788.74
+      },
+      {
+        "startSeconds": 127.767,
+        "endSeconds": 132.333,
+        "text": "Jordan checks the shop's completion note, Maya's update and both approvals before",
+        "lines": [
+          "Jordan checks the shop's completion note, Maya's update and both approvals before"
+        ],
+        "maximumWidthPixels": 1187.84
+      },
+      {
+        "startSeconds": 132.333,
+        "endSeconds": 136.9,
+        "text": "recording closure. For the pilot, hand that record to a second representative.",
+        "lines": [
+          "recording closure. For the pilot, hand that record to a second representative."
+        ],
+        "maximumWidthPixels": 1062.5601
+      },
+      {
+        "startSeconds": 136.9,
+        "endSeconds": 141.5,
+        "text": "Can they tell what changed, who approved it and what happened when",
+        "lines": [
+          "Can they tell what changed, who approved it and what happened when"
+        ],
+        "maximumWidthPixels": 998.85
+      },
+      {
+        "startSeconds": 141.5,
+        "endSeconds": 145.7,
+        "text": "the lookup failed? Measure the rework before calling this an improvement.",
+        "lines": [
+          "the lookup failed? Measure the rework before calling this an improvement."
+        ],
+        "maximumWidthPixels": 1035.87
+      }
+    ]
+  },
+  "video": {
+    "intervals": [],
+    "decodedFrames": 1459,
+    "samplingFps": 10,
+    "mask": "central picture only: crop x2%-98%, y22%-80%; excludes captions/header/progress",
+    "motionThreshold": {
+      "meanAbsoluteGrayDelta": 0.015,
+      "minimumPixelsChangingByThree": 5
+    },
+    "maximumUnexpectedStillSeconds": 2,
+    "classifications": [
+      {
+        "sceneId": "hybrid-turn-h-intake",
+        "startSeconds": 0,
+        "endSeconds": 12.1,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "hybrid-turn-h-wait",
+        "startSeconds": 12.1,
+        "endSeconds": 24.066666666666666,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 12.233333333333333,
+            "endSeconds": 23.833333333333332
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-turn-h-received",
+        "startSeconds": 24.066666666666666,
+        "endSeconds": 39.53333333333333,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "hybrid-turn-h-lookup",
+        "startSeconds": 39.53333333333333,
+        "endSeconds": 48.43333333333333,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 39.666666666666664,
+            "endSeconds": 48.2
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-turn-h-route-choice",
+        "startSeconds": 48.43333333333333,
+        "endSeconds": 58.1,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 48.56666666666667,
+            "endSeconds": 57.833333333333336
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-turn-h-alternatives",
+        "startSeconds": 58.1,
+        "endSeconds": 75.06666666666666,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "hybrid-turn-h-v-one",
+        "startSeconds": 75.06666666666666,
+        "endSeconds": 87.06666666666666,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 75.2,
+            "endSeconds": 86.83333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-turn-h-retry",
+        "startSeconds": 87.06666666666666,
+        "endSeconds": 96.76666666666667,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 87.2,
+            "endSeconds": 96.53333333333333
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-turn-h-diff",
+        "startSeconds": 96.76666666666667,
+        "endSeconds": 114.66666666666667,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      },
+      {
+        "sceneId": "hybrid-turn-h-v-two",
+        "startSeconds": 114.66666666666667,
+        "endSeconds": 127.63333333333334,
+        "kind": "animated",
+        "activeWindows": [
+          {
+            "startSeconds": 114.8,
+            "endSeconds": 127.4
+          }
+        ]
+      },
+      {
+        "sceneId": "hybrid-turn-h-handoff",
+        "startSeconds": 127.63333333333334,
+        "endSeconds": 145.93333333333334,
+        "kind": "illustrated",
+        "activeWindows": [],
+        "holdReason": "Documented off-screen narration over authored illustration"
+      }
+    ],
+    "freezes": []
+  },
+  "scope": "Objective caption geometry/timing/text coverage and decoded unexpected stillness; no human editorial or lip-sync approval implied."
+}
