@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claims Futures | Screening room</title>
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#101d2c;color:#f2f6fb;font:17px/1.5 "Segoe UI",Arial,sans-serif}
+  main,footer{max-width:1180px;margin:auto;padding:clamp(18px,4vw,52px)}header{max-width:72ch}
+  h1{font-weight:550;letter-spacing:-.05em;font-size:clamp(42px,6vw,78px);line-height:1.03;margin:12px 0}
+  p{margin:.5em 0}small{letter-spacing:.16em;text-transform:uppercase}nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 12px}
+  a{color:#aee5ef;text-underline-offset:.24em}nav a{padding:8px 16px;border:1px solid #688399;border-radius:30px;text-decoration:none}
+  nav a[aria-current=true]{color:#132c40;background:#cce9ed;border-color:#cce9ed}a:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:3px}
+  video{width:100%;aspect-ratio:16/9;background:#080f18;display:block;border-radius:12px}h2{font-weight:550;margin:14px 0 0}
+  footer{padding-top:0;color:#c0d0dd}footer p{max-width:72ch}
+</style>
+<main><header><small>Claims Futures &nbsp; / &nbsp; Concept series</small><h1>Who calls the shop?</h1>
+  <p>Maya has reported the damage. Now she needs a name to call back. Follow Jordan from the first message to the keys coming home.</p></header>
+  <nav aria-label="Choose a film"><a href="#hybrid">The decision behind the receipt</a><a href="#character">On the line</a></nav>
+  <video controls playsinline preload="metadata" aria-labelledby="title"></video>
+  <h2 id="title"></h2><p id="description"></p><p><a id="movie">Open MP4</a> &nbsp; <a id="transcript">Read transcript</a></p>
+  <noscript>Open the <a href="https://github.com/swe-swarm/insurance_progressive/tree/main/projects/claims-assistant-for-progressive-insurance/review/candidates/claims-futures-5004f13b">film files and transcripts</a>.</noscript>
+</main>
+<footer><details><summary>About this concept</summary><p>Jordan and Maya are original roles. Public claims guidance informs their choices. The Copilot workflows are pilot ideas, not deployed Progressive systems or claims of Microsoft endorsement.</p></details></footer>
+<script>
+  const folder='projects/claims-assistant-for-progressive-insurance/review/candidates/claims-futures-5004f13b/';
+  const repo='swe-swarm/insurance_progressive/main/';
+  const hosted=location.hostname==='swe-swarm.github.io';
+  const assets=hosted?'https://raw.githubusercontent.com/'+repo+folder:'../../'+folder;
+  const movies=hosted?'https://media.githubusercontent.com/media/'+repo+folder:assets;
+  const films={
+    character:["On the line","Maya and Jordan work out who calls whom, which document is missing, and what changed at the shop.","review/captions.vtt"],
+    hybrid:["The decision behind the receipt","Where Copilot could prepare the work, and where Jordan needs to make the call.","review/captions.vtt"]
+  };
+  function selectFilm(){
+    const hash=location.hash.slice(1), id=Object.hasOwn(films,hash)?hash:'hybrid';
+    const [title,description,captions]=films[id], base=assets+id+'/', src=movies+id+'/'+id+'.mp4';
+    const video=document.querySelector('video'), track=document.createElement('track');
+    document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.hash==='#'+id)));
+    document.getElementById('title').textContent=title;document.getElementById('description').textContent=description;
+    document.getElementById('movie').href=src;document.getElementById('transcript').href=base+'speech/transcript.txt';
+    video.pause();if(hosted)video.crossOrigin='anonymous';video.poster=base+'poster.jpg';track.kind='captions';track.srclang='en';track.label='English';track.src=base+captions;
+    video.replaceChildren(track);video.src=src;video.load();
+  }
+  addEventListener('hashchange',selectFilm);selectFilm();
+</script>
+</html>
