@@ -166,7 +166,6 @@ function Console() {
   const items = searchResults ?? library.filter(item => !search || `${item.title ?? item.name} ${item.description ?? ''} ${item.tags?.join(' ') ?? ''}`.toLowerCase().includes(search.toLowerCase()));
   return <div className={`app-shell ${activeTab === 'studio' ? 'studio-mode' : ''}`}>
     <header className="topbar"><div className="brand-lockup"><ProgressiveLogo className="brand-logo"/><span className="brand-divider" aria-hidden="true"/><span className="brand-workspace">Flobot · {flobotProfile.replace(/^flobot-/, '').replace(/^./, letter => letter.toUpperCase())}</span></div>
-      <div className="topbar-center"><span className={`status-dot ${status?.connected ? 'connected' : status?.nativeOnly ? 'ready' : 'danger'}`}/>{status?.connected ? `${status.authenticated ? 'Copilot connected' : 'Sign in to Copilot'} · ${agent.state}` : status?.nativeOnly ? `Ready · ${agent.state}` : 'Disconnected'}</div>
       <div className="topbar-actions"><button className="secondary-button" disabled={!isNative} onClick={() => void showWidget().catch(agent.reportError)}><Bot size={15}/> Floating agent</button>
         <CaptureButton onError={agent.reportError}/>
         <button className="icon-button" title="Workspace settings" onClick={() => setSettingsOpen(true)}><Settings2 size={17}/></button></div>

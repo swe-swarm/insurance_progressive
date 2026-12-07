@@ -1,13 +1,23 @@
 {
   "schemaVersion": "1.0.0",
+  "id": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
   "name": "Progressive Insurance Copilot Workshop",
   "kind": "topic",
-  "brief": "Progressive Insurance Copilot Workshop",
-  "audience": "Executive decision-makers",
-  "sources": [],
+  "brief": "Microsoft-presented visionary Progressive Insurance Copilot Workshop mapping all five Microsoft Copilot layers and surfaces (Home/Chat/Cowork/Office, Work IQ, Workspaces/Teams, Copilot Studio/Autopilot, Agent 365/Managed Runtime) to Progressive brand, personas, and real jobs to be done.",
+  "audience": "Progressive Insurance executive sponsors, claims operations leaders, and tenant owners; Microsoft presenter in a hands-on workshop context",
+  "sources": [
+    "https://www.progressive.com/about/",
+    "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+    "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+    "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+    "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+    "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf"
+  ],
   "libraryPaths": [],
-  "voiceProfile": "am_michael",
-  "speed": 1,
+  "voiceProfile": "flo_voice",
+  "speed": 1.08,
   "formats": [
     "html",
     "adaptiveDeck",
@@ -18,6 +28,5 @@
     "jpeg",
     "remotion"
   ],
-  "mode": "auto",
-  "id": "progressive-insurance-copilot-workshop-1cc1c8dbc4"
+  "mode": "auto"
 }
