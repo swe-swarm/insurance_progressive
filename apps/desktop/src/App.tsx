@@ -1,6 +1,7 @@
 import {Fragment, useCallback, useEffect, useState} from 'react';
 import {VideoContextCards} from './VideoContextCards';
 import {CaptureButton} from './CaptureButton';
+import {ProgressiveLogo} from './ProgressiveLogo';
 import {ArrowUpRight, BookOpen, Bot, CircleAlert, Film, FolderOpen, FolderPlus, Library, MessageSquare, Search, Send, Settings2, ShieldCheck, Square, Waves, Wrench, X} from 'lucide-react';
 import {invoke} from '@tauri-apps/api/core';
 import {listen} from '@tauri-apps/api/event';
@@ -70,7 +71,7 @@ function Widget() {
       event.preventDefault();
       void getCurrentWindow().startDragging().catch(agent.reportError);
     }}>
-      <div className="brand-mark small"><ShieldCheck size={14}/></div><div className="widget-title"><strong>Progressive Flobot</strong><span>{agent.state}{agent.activeProjectId ? ` · ${agent.activeProjectId}` : ''}</span>
+      <div className="widget-title"><ProgressiveLogo className="brand-logo small"/><span>Flobot · {agent.state}{agent.activeProjectId ? ` · ${agent.activeProjectId}` : ''}</span>
         {agent.activities[0] && <span>{agent.activities[0].name} · {agent.activities[0].status}</span>}</div>
       <button className="icon-button" title="Stop agent" onClick={() => void bridgeRequest('agent.abort', {projectId: agent.activeProjectId}).catch(agent.reportError)}><Square size={13}/></button>
       <button className="icon-button" title="Open console" onClick={() => void focusMain().catch(agent.reportError)}><ArrowUpRight size={15}/></button>
@@ -164,8 +165,8 @@ function Console() {
   const recovering = earlierFailure && agent.state === 'running' && selectedProject === agent.activeProjectId;
   const items = searchResults ?? library.filter(item => !search || `${item.title ?? item.name} ${item.description ?? ''} ${item.tags?.join(' ') ?? ''}`.toLowerCase().includes(search.toLowerCase()));
   return <div className={`app-shell ${activeTab === 'studio' ? 'studio-mode' : ''}`}>
-    <header className="topbar"><div className="brand-lockup"><div className="brand-mark"><ShieldCheck size={17}/></div><div><strong>Progressive Insurance</strong><span>Flobot · {flobotProfile.replace(/^flobot-/, '').replace(/^./, letter => letter.toUpperCase())} workspace</span></div></div>
-      <div className="topbar-center"><span className={`status-dot ${status?.connected ? '' : 'danger'}`}/>{status?.connected ? `${status.authenticated ? 'Copilot connected' : 'Sign in to Copilot'} · ${agent.state}` : 'Disconnected'}</div>
+    <header className="topbar"><div className="brand-lockup"><ProgressiveLogo className="brand-logo"/><span className="brand-divider" aria-hidden="true"/><span className="brand-workspace">Flobot · {flobotProfile.replace(/^flobot-/, '').replace(/^./, letter => letter.toUpperCase())}</span></div>
+      <div className="topbar-center"><span className={`status-dot ${status?.connected ? 'connected' : status?.nativeOnly ? 'ready' : 'danger'}`}/>{status?.connected ? `${status.authenticated ? 'Copilot connected' : 'Sign in to Copilot'} · ${agent.state}` : status?.nativeOnly ? `Ready · ${agent.state}` : 'Disconnected'}</div>
       <div className="topbar-actions"><button className="secondary-button" disabled={!isNative} onClick={() => void showWidget().catch(agent.reportError)}><Bot size={15}/> Floating agent</button>
         <CaptureButton onError={agent.reportError}/>
         <button className="icon-button" title="Workspace settings" onClick={() => setSettingsOpen(true)}><Settings2 size={17}/></button></div>
@@ -175,7 +176,7 @@ function Console() {
       <div className="sidebar-section-title projects-heading">Projects · {projects.length}</div>
       <div className="project-list">{projects.map((project, index) => <Fragment key={project.id}>
         {project.group && project.group !== projects[index - 1]?.group ? <div className="sidebar-section-title">{project.group.split('/').at(-1)}</div> : null}
-        <button className={`project-item ${selectedProject === project.id ? 'selected' : ''}`} title={`${project.name}\n${project.path}`} onClick={() => setSelectedProject(project.id)}><span className="project-avatar">{project.name[0]}</span><span className="project-name">{project.name}</span></button>
+        <button className={`project-item ${selectedProject === project.id ? 'selected' : ''}`} title={`${project.name}\n${project.path}`} onClick={() => setSelectedProject(project.id)}><span className="project-avatar">{project.name[0]?.toUpperCase()}</span><span className="project-name">{project.name}</span></button>
       </Fragment>)}</div>
       <button className="primary-button new-project-button" disabled={!isNative} onClick={() => setNewProjectOpen(true)}><FolderPlus size={15}/> New project</button>
       <button className="secondary-button" disabled={!isNative || busy} onClick={() => void action(refresh)}>Refresh context</button>
