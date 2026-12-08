@@ -1,0 +1,7 @@
+The leader decision, the governance handoff, and the scorecard that closes the loop.
+
+One leader decision opens the pilot: name the accountable sponsor.
+
+The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.
+
+The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.
