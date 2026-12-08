@@ -1,1 +1,461 @@
-{}
+{
+  "projects/claims-assistant-for-progressive-insurance/renders/claims-assistant-for-progressive-insurance-2026-01/claims-assistant-for-progressive-insurance-2026-01-am_michael-kokoro_onnx.mp4": {
+    "digest": "7dc2bb6b54707b3ac29d552233a6d5e42299cfc00cc9b6903ddf14d510ed1c7d",
+    "bytes": 25175910,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 209.4,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/release/outputs/remotion/dist/render.mp4": {
+    "digest": "7dc2bb6b54707b3ac29d552233a6d5e42299cfc00cc9b6903ddf14d510ed1c7d",
+    "bytes": 25175910,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 209.4,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/release/variants/character/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/mp4/character.mp4": {
+    "digest": "512a93689b7fa2d7fe54365a076b06737aa155498539bffdc1a7723d7e4ec8dd",
+    "bytes": 9713992,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 158,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/release/variants/classic/10dd55a7d20482249dc63d98a6b59edef90afb3ae359db9eaba2de562c89b76b/mp4/render.mp4": {
+    "digest": "3431f3d261949d4ff7ebfadc948091007d7086fcfff2ff053e8761c623f7fdce",
+    "bytes": 25175845,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 209.4,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/renders/character/10dd55a7d2048224/picture/silent.mp4": {
+    "digest": "69f9367ce8edb51a96527cec876721699203a03ee87b9ad2c82fc41fefa44174",
+    "bytes": 5871765,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 158,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/renders/classic/10dd55a7d2048224/package/outputs/remotion/dist/render.mp4": {
+    "digest": "3431f3d261949d4ff7ebfadc948091007d7086fcfff2ff053e8761c623f7fdce",
+    "bytes": 25175845,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 209.4,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/renders/hybrid/10dd55a7d2048224/picture/silent.mp4": {
+    "digest": "a970ebc61e35adc16a3e521553a8f10156973c44809eafba09c57fa2fcd967e9",
+    "bytes": 2969788,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 166.5,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-futures-5004f13b/character/character.mp4": {
+    "digest": "535af8d0952a7f93a67256dcca342ded83f5fe32dd6ebe5c41418cf6095ad783",
+    "bytes": 15348804,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 139.066667,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-futures-5004f13b/hybrid/hybrid.mp4": {
+    "digest": "bd092db1cd9e11a47b78d39e743323e40352035c417d266c5b15d6410a222b09",
+    "bytes": 14540499,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 145.933333,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings/human/film.mp4": {
+    "digest": "9128f046210b694881424e3859c8ae85aa2907c29b4e4d4985c67de6676cc486",
+    "bytes": 58799252,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.00000380517552,
+    "duration": 87.599989,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings/product/film.mp4": {
+    "digest": "0e589f251522b02c925d642810af3e21f1b853ca906f0c27e556524c73b57e47",
+    "bytes": 35336905,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration": 70.875,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings/repair/film.mp4": {
+    "digest": "cdfa31970b8b00dcac703fdb85c2b62d3a2ef32011153407ac2827d47b3dd168",
+    "bytes": 34931824,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration": 74.416667,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/jordans-shift-5ee79b6a/character/character.mp4": {
+    "digest": "5db5792061c78b480d2c65470903fddc2dd1b1d9b56752ca6aa262567c216917",
+    "bytes": 10029704,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 139.033333,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/jordans-shift-5ee79b6a/classic/classic.mp4": {
+    "digest": "eb058e7b4e8100659ec03ac001f7cf06a03930b2ede03804c55d9eac6238d060",
+    "bytes": 20458095,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 165.4,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/jordans-shift-5ee79b6a/hybrid/hybrid.mp4": {
+    "digest": "256ab90331733c6c7d1b8044210e72450db12cd95e59f3286ba4fbb6a27d2917",
+    "bytes": 7139924,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 145.933333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-2026-01.mp4": {
+    "digest": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+    "bytes": 14604974,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 118.333333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/release/outputs/remotion/dist/render.mp4": {
+    "digest": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+    "bytes": 14604974,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 118.333333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/release/variants/character/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/mp4/character.mp4": {
+    "digest": "f06ddca950e51b19b9be22f0840caffeda623b618013c84b9cfcd88635ff1e05",
+    "bytes": 7155893,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 122.533333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/release/variants/classic/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/mp4/render.mp4": {
+    "digest": "42ee21a06f5f26bcc53b338c16815688a43b961e0e06ff5e67259ec262ca24bd",
+    "bytes": 14604974,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 118.333333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/release/variants/hybrid/f6b25e3f3463f69e76f0ec6f503644299c830658c84707e7e4a7c87f403d35b1/mp4/hybrid.mp4": {
+    "digest": "18db869b980c846a79f1529f36c7171c666ef3b936eae5981bd29336ca9e3652",
+    "bytes": 3765033,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 93.633333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/character/f6b25e3f3463f69e/picture/silent.mp4": {
+    "digest": "475554fe22c49678126599ccb1b10024541149a687932232a3a6c5af4219fc22",
+    "bytes": 4233066,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 122.533333,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/renders/hybrid/f6b25e3f3463f69e/picture/silent.mp4": {
+    "digest": "e459243889ce0509f66957ad29e69fc149fa2c20674f272208b5c54b6f5d0b40",
+    "bytes": 1567360,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 93.633333,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/renders/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx.mp4": {
+    "digest": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+    "bytes": 5542575,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 44.033333,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/renders/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-1.mp4": {
+    "digest": "74ff7cf988515a95358d3ebadefd804f7c60d4a45d731176561fb12266abe382",
+    "bytes": 3502138,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 44.033333,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/renders/progressive-ebc-a049952d2a-2026-03/progressive-ebc-a049952d2a-2026-03-am_michael-kokoro_onnx-regen-2.mp4": {
+    "digest": "afb0abaf711023ce7b58b67fcac72fc4be81ab4eb7ee3176429fd97e7722e984",
+    "bytes": 3196203,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 44.033333,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/renders/progressive-ebc-a049952d2a-2026-02/progressive-ebc-a049952d2a-2026-02-am_michael-kokoro_onnx.mp4": {
+    "digest": "b94f0a1ad389f6a92222e45d93bdfced833d102780f7f26c2dcd935974e256bb",
+    "bytes": 5539275,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 40.6,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/renders/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01.mp4": {
+    "digest": "62d5963cae3003f55aab028bd436b2daa9dd5ba75941f4c54d9fdfb6f9156645",
+    "bytes": 14490882,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 111.8,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/qc/revisions/progressive-ebc-a049952d2a-2026-01/outputs/remotion/dist/render.mp4": {
+    "digest": "62d5963cae3003f55aab028bd436b2daa9dd5ba75941f4c54d9fdfb6f9156645",
+    "bytes": 14490882,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 111.8,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/qc/revisions/progressive-ebc-a049952d2a-2026-02/am_michael-kokoro_onnx/outputs/remotion/dist/render.mp4": {
+    "digest": "b94f0a1ad389f6a92222e45d93bdfced833d102780f7f26c2dcd935974e256bb",
+    "bytes": 5539275,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 40.6,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/release/outputs/remotion/dist/render.mp4": {
+    "digest": "95d5f0f12a873848aa31c89d2382b85f674c0952fc5dbf59e880e29b2c4db25a",
+    "bytes": 5542575,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 44.033333,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/renders/progressive-ebc-a049952d2a-2026-01/progressive-ebc-a049952d2a-2026-01-am_michael-kokoro_onnx.mp4": {
+    "digest": "62d5963cae3003f55aab028bd436b2daa9dd5ba75941f4c54d9fdfb6f9156645",
+    "bytes": 14490882,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 111.8,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/progressive-insurance-copilot-transformation-2026-05/progressive-insurance-copilot-transformation-2026-05-am_eric-kokoro_onnx.mp4": {
+    "digest": "0d016eb9eaf4f64600ce54e87833516844bb476bac84c35848809875ecadcded",
+    "bytes": 20580533,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 165.233333,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/progressive-insurance-copilot-transformation-2026-04/progressive-insurance-copilot-transformation-2026-04-am_eric-kokoro_onnx.mp4": {
+    "digest": "0fa077ec0d8b9ed933a11f698f7a1ab94b0d923effa21cad1ba8fa80f1ad4582",
+    "bytes": 16629451,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 124.6,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/progressive-insurance-copilot-transformation-2026-03/progressive-insurance-copilot-transformation-2026-03-af_sarah-kokoro_onnx.mp4": {
+    "digest": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+    "bytes": 35723784,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 286.2,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/progressive-insurance-copilot-transformation-2026-02/progressive-insurance-copilot-transformation-2026-02-flo_voice-kokoro_onnx.mp4": {
+    "digest": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+    "bytes": 24981854,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 197.6,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/progressive-insurance-copilot-transformation-2026-01/progressive-insurance-copilot-transformation-2026-01-am_michael-kokoro_onnx.mp4": {
+    "digest": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+    "bytes": 24042658,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 189.066667,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/qc/revisions/progressive-insurance-copilot-transformation-2026-01/am_michael-kokoro_onnx/outputs/remotion/dist/render.mp4": {
+    "digest": "8474a993cda2f6a43d0e1bdf0ce26f450f2c0046e10fb62da128cd3d9e4a71d6",
+    "bytes": 24042658,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 189.066667,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/qc/revisions/progressive-insurance-copilot-transformation-2026-03/af_sarah-kokoro_onnx/outputs/remotion/dist/render.mp4": {
+    "digest": "e46293d0e4980589779d4e5e6d99da3415fbc287c61dc86ee9464a690a5204ee",
+    "bytes": 35723784,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 286.2,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/qc/revisions/progressive-insurance-copilot-transformation-2026-04/am_eric-kokoro_onnx/outputs/remotion/dist/render.mp4": {
+    "digest": "0fa077ec0d8b9ed933a11f698f7a1ab94b0d923effa21cad1ba8fa80f1ad4582",
+    "bytes": 16629451,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 124.6,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/qc/revisions/progressive-insurance-copilot-transformation-2026-05/am_eric-kokoro_onnx/outputs/remotion/dist/render.mp4": {
+    "digest": "0d016eb9eaf4f64600ce54e87833516844bb476bac84c35848809875ecadcded",
+    "bytes": 20580533,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 165.233333,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/release/outputs/remotion/dist/render.mp4": {
+    "digest": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+    "bytes": 24981854,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 197.6,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/release/variants/character/15e7b5099919dfeffc41103eb11a70b12c6d9afdb3b1b870ba55037355d10712/mp4/character.mp4": {
+    "digest": "2b175146be75cc21132e26940990f7793e83d68179e31568fe19abe9f5d7101d",
+    "bytes": 7248973,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 131.1,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/release/variants/character/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/mp4/character.mp4": {
+    "digest": "5ac163220fc5c81ff4b784deccfa7beb5a3d7a33253346e77c5011688814c863",
+    "bytes": 7158287,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 131.1,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/release/variants/classic/15e7b5099919dfeffc41103eb11a70b12c6d9afdb3b1b870ba55037355d10712/mp4/render.mp4": {
+    "digest": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+    "bytes": 24981854,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 197.6,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/release/variants/classic/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/mp4/render.mp4": {
+    "digest": "664e739cb21178bda0c1def155a4795aa7bb9b0998a895b35e65b7cd7b0458c3",
+    "bytes": 24981854,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 197.6,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/release/variants/hybrid/89942a1c07b9d790d1de7e64c7bf9df07ca207b74f93dcfde90697e0788a4408/mp4/hybrid.mp4": {
+    "digest": "8f4a48dbd27054c0958490ae62221f292870d48021de24f36b8e04063680bf81",
+    "bytes": 6153843,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 141,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/avatar/progressive-operator-06-529b5f7b7d35-aa02d0cb/avatar.mp4": {
+    "digest": "c5fb8f78f64727cf9516b92da51bc16896b93496dae88d5ea1cdec2b1f79d3b7",
+    "bytes": 6137218,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 124.933333,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/avatar/progressive-operator-06-529b5f7b7d35-aa02d0cb/picture/silent.mp4": {
+    "digest": "bb98edee0811ae46cdae4ea414625a2f55923d472296e760b7d625577430e3c3",
+    "bytes": 3165248,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 124.933333,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/character/15e7b5099919dfef/picture/silent.mp4": {
+    "digest": "8f82dbf845d20715f6a3fbceeba06f08782fbcc282b4efaee497e0208ec3786b",
+    "bytes": 4148068,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 131.1,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/character/89942a1c07b9d790/picture/silent.mp4": {
+    "digest": "6a6468288d34d5d792778190d6282957a0dd8f5bfdac0088ba26c000d2b950d0",
+    "bytes": 4059272,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 131.1,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/renders/hybrid/89942a1c07b9d790/picture/silent.mp4": {
+    "digest": "9ad3f51469c3265b56af60a479aec0b5acdcd1068b0bc72439c95e088d8460b2",
+    "bytes": 2851734,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 141,
+    "codec": "h264"
+  }
+}

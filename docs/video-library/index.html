@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revision Library | insurance_progressive</title>
+<style>
+  :root{color-scheme:dark;--bg:#0b1524;--surface:#13243a;--soft:#1a3048;--ink:#f3f7fb;--muted:#adc0cf;--line:#3b5267;--accent:#8fd8f2;--warn:#f3c26b}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit}
+  header,main,footer{width:min(1480px,100%);margin:auto;padding:32px clamp(18px,4vw,56px)}header{padding-bottom:12px}footer{color:var(--muted);padding-top:0}
+  .eyebrow,small{letter-spacing:.14em;text-transform:uppercase;font-weight:650;color:var(--accent)}h1{font-size:clamp(42px,6vw,78px);line-height:1.04;letter-spacing:-.055em;margin:.2em 0}
+  p{max-width:75ch}.lead{font-size:1.15rem;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+  a{color:var(--accent);text-underline-offset:.22em}nav a,.chip{padding:8px 14px;border:1px solid var(--line);border-radius:22px;text-decoration:none}
+  nav a[aria-current=page]{background:var(--accent);color:#092033;border-color:var(--accent)}
+  .stats{display:flex;gap:36px;flex-wrap:wrap;margin:24px 0}.stats div{display:flex;flex-direction:column}.stats strong{font-size:2rem}.stats span{color:var(--muted);font-size:.85rem}
+  .notice{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:14px 18px;color:var(--muted)}
+  .toolbar{display:flex;align-items:end;gap:14px;flex-wrap:wrap;margin:24px 0}.field{display:flex;flex-direction:column;gap:6px;font-size:.82rem;font-weight:650}.search{flex:1;min-width:260px}
+  input:not([type=checkbox]),select,textarea{background:#0c1a29;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px 12px;min-width:180px}input[type=checkbox]{accent-color:var(--accent)}
+  button{cursor:pointer;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);padding:9px 12px;min-height:40px}button:hover{border-color:var(--accent)}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#092033;font-weight:700}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  article{background:var(--surface);border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0}.poster{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#07111e}
+  .body{padding:18px}.body h2{font-size:1.2rem;margin:12px 0}.body p{color:var(--muted);font-size:.93rem}.meta{display:flex;gap:7px;align-items:center;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:.76rem}
+  .badge{background:var(--soft);border-radius:4px;padding:4px 7px;color:var(--ink)}.badge.warn{background:#624d24;color:#fff}.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}.actions a,.actions button{font-size:.86rem}
+  .play{padding:0;border:0;width:100%;position:relative;display:block}.play:after{content:"▶";position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-items:center;width:52px;height:52px;background:#0b1524e8;border:1px solid var(--accent);border-radius:50%;color:var(--accent)}
+  .back h2{margin-top:0}.tabs{display:flex;gap:5px;flex-wrap:wrap}.tabs button[aria-selected=true]{background:var(--accent);color:#092033}.panel{margin-top:14px}.panel[hidden]{display:none}.panel code,.panel pre{overflow-wrap:anywhere;word-break:break-all}
+  .panel pre{white-space:pre-wrap;max-height:22rem;overflow:auto;background:#0a1724;padding:14px}.panel ul{padding-left:20px}.panel textarea{width:100%}
+  dialog{width:min(1180px,calc(100vw - 30px));max-height:calc(100dvh - 38px);border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:22px}
+  dialog::backdrop{background:#050a11d9}dialog>header{padding:0;display:flex;justify-content:space-between;align-items:start;gap:16px}dialog h2{font-size:1.35rem}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:18px}video{width:100%;aspect-ratio:16/9;background:#030811;border-radius:7px}
+  .empty{padding:30px;border:1px dashed var(--line);color:var(--muted)}.error{color:#ffb3b3}.vote{display:flex;gap:8px}.digest{font-family:ui-monospace,Consolas,monospace;font-size:.75rem;color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.grid,.comparison{grid-template-columns:1fr}.toolbar{align-items:stretch}.field{width:100%}}
+</style>
+<header><span class="eyebrow">Progressive Insurance / Production history</span><h1>Revision Library</h1>
+  <p class="lead">Watch every committed revision, release variant, candidate and generated intermediate. Compare exact artifact identities and inspect the matching evidence.</p>
+  <nav aria-label="Workspace"><a href="../claims-futures/">Screening room</a><a href="./" aria-current="page">Revision Library</a><a href="../claims-futures/#human">Current films</a></nav>
+</header>
+<main>
+  <section class="stats" id="stats" aria-label="Library totals"></section>
+  <p class="notice">Source footage is excluded. Playback streams committed files from GitHub Media. A catalog entry is not a release approval. Flipcard downloads use the <a href="https://microsoft.github.io/flipcard/schema/v0.1.json">Microsoft Flipcard v0.1 schema</a>; ranking and notes stay in this browser.</p>
+  <div class="toolbar">
+    <label class="field search">Search revisions<input id="search" type="search" placeholder="Claims, candidate, workshop, $900..."></label>
+    <label class="field">Project<select id="project"></select></label>
+    <label class="field">Collection<select id="collection"></select></label>
+    <label class="field">Visual version<select id="visual"><option value="">All visuals</option><option>Original</option><option>Editorial</option><option>Studio</option></select></label>
+    <label class="field">Sort<select id="sort"><option value="catalog">Catalog</option><option value="ranking">My ranking</option><option value="newest">Longest to shortest</option></select></label>
+    <label class="field"><span>&nbsp;</span><span><input id="all" type="checkbox"> Show every render</span></label>
+  </div>
+  <p id="status" role="status"></p><section class="grid" id="cards"></section>
+</main>
+<footer>Media SHA-256 and committed path are retained for every entry. <a href="https://github.com/swe-swarm/insurance_progressive/tree/main">Open the source repository</a>.</footer>
+<dialog id="viewer"></dialog>
+<script>
+const sourceBase='https://github.com/swe-swarm/insurance_progressive/blob/main/';
+const schemaUrl='https://microsoft.github.io/flipcard/schema/v0.1.json';
+const storageKey='insurance-progressive.flipcard-reviews.v1';
+const tabs=[['overview','Overview'],['evidence','Evidence'],['ranking','Ranking'],['comments','Comments'],['schema','Schema']];
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>s.replace(/[^a-z0-9._-]+/gi,'-');
+const poster=v=>'posters/'+v.poster.split('/').at(-1);
+const source=v=>sourceBase+v.source.split('/').map(encodeURIComponent).join('/');
+const duration=s=>`${Math.floor(s/60)}:${String(Math.round(s%60)).padStart(2,'0')}`;
+let catalog, projects=[], reviews={};
+function reviewFor(v){return v?(reviews[JSON.stringify([v.id,v.digest])]||{vote:0,comment:''}):{vote:0,comment:''}}
+function loadReviews(){try{const p=JSON.parse(localStorage.getItem(storageKey)||'null');if(p&&p.version===1&&p.reviews&&typeof p.reviews==='object')reviews=p.reviews;else if(p)throw Error('invalid version');}catch(e){$('#status').textContent='Local Flipcard reviews could not be loaded.';reviews={}}}
+function saveReview(v,patch){const key=JSON.stringify([v.id,v.digest]),next={...reviewFor(v),...patch};if(next.vote||next.comment)reviews[key]=next;else delete reviews[key];try{localStorage.setItem(storageKey,JSON.stringify({version:1,reviews}));render();return true}catch(e){return false}}
+function flipcard(project,v){
+ const title=v?.title||project.title,assets=[];if(v){assets.push({type:'image',url:new URL(poster(v),location.href).href,alt:title},{type:'video',url:v.movie})}
+ return {$schema:schemaUrl,version:'0.1',id:v?.id||project.id,title,design:{front:{title,description:project.description,assets},back:{tabs:tabs.map(([id,label])=>({id,label}))}},workflow:{onFlip:'overview',actions:v?[{id:'source',type:'openUrl',data:{url:source(v)}}]:[]},metadata:{projectId:project.id,revision:v?.revision||null,collection:v?.collection||null,state:v?.state||'Not rendered',mediaDigest:v?.digest||null,matchingQc:v?.qc||null,evidence:project.evidence,localFeedbackIncluded:false,ranking:{scope:'browser-local',scores:{up:1,unranked:0,down:-1}}}};
+}
+function download(name,value){const url=URL.createObjectURL(new Blob([value],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function evidence(project,v){
+ return `<ul>${v?`<li><a href="${source(v)}">Source movie</a></li>`:''}${v?.qc?`<li><a href="${sourceBase}${esc(v.qc)}">Matching media analysis</a></li>`:''}${project.evidence.map(x=>`<li><a href="${sourceBase}${x}">${esc(x.split('/').at(-1))}</a></li>`).join('')}</ul>`;
+}
+function flip(project,v,container){
+ const manifest=flipcard(project,v),r=reviewFor(v);
+ container.innerHTML=`<div class="body back"><div class="actions" style="justify-content:space-between;margin-top:0"><h2>${esc(v?.title||project.title)}</h2><button data-front>Back to front</button></div><div class="tabs" role="tablist">${tabs.map(([id,label],i)=>`<button role="tab" data-tab="${id}" aria-selected="${i===0}">${label}</button>`).join('')}</div>
+ ${tabs.map(([id])=>`<section class="panel" role="tabpanel" data-panel="${id}" ${id==='overview'?'':'hidden'}>
+ ${id==='overview'?`${v?`<img class="poster" src="${poster(v)}" alt="">`:''}<p>${esc(project.description)}</p><p>${esc(v?.state||'Not rendered')} · ${esc(v?.collection||'project')}</p><p>${esc(project.note)}</p>`:''}
+ ${id==='evidence'?`${v?`<p>Media SHA-256</p><code class="digest">${v.digest}</code>`:''}${evidence(project,v)}`:''}
+ ${id==='ranking'?`<p>Rank this exact render in this browser.</p><div class="vote"><button ${r.vote===1?'class="primary"':''} data-vote="1">👍 Thumbs up</button><button ${r.vote===-1?'class="primary"':''} data-vote="-1">👎 Thumbs down</button></div><p>${r.vote===1?'Thumbs up':r.vote===-1?'Thumbs down':'Unranked'}</p>`:''}
+ ${id==='comments'?`<form data-comment><label class="field">Revision note<textarea rows="4" maxlength="2000">${esc(r.comment)}</textarea></label><button type="submit">Save local note</button><p role="status"></p></form>`:''}
+ ${id==='schema'?`<p><a href="${schemaUrl}">Flipcard v0.1 schema</a>. Local votes and notes are excluded.</p><button data-download>Download Flipcard JSON</button><details><summary>Preview JSON</summary><pre>${esc(JSON.stringify(manifest,null,2))}</pre></details>`:''}
+ </section>`).join('')}</div>`;
+ container.querySelector('[data-front]').onclick=()=>render();
+ container.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{container.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));container.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
+ container.querySelectorAll('[data-vote]').forEach(b=>b.onclick=()=>{saveReview(v,{vote:r.vote===Number(b.dataset.vote)?0:Number(b.dataset.vote)});});
+ container.querySelector('[data-download]')?.addEventListener('click',()=>download(slug(manifest.id)+'.flipcard.json',JSON.stringify(manifest,null,2)));
+ container.querySelector('[data-comment]')?.addEventListener('submit',e=>{e.preventDefault();saveReview(v,{comment:e.currentTarget.querySelector('textarea').value.trim()});e.currentTarget.querySelector('[role=status]').textContent='Saved in this browser.'});
+}
+function player(v){return `<video controls playsinline preload="metadata" poster="${poster(v)}"><source src="${v.movie}" type="video/mp4">${v.captions?`<track kind="captions" srclang="en" label="English" src="${v.captions}">`:''}</video><p class="meta"><span>${v.width} × ${v.height} / ${v.fps} fps / ${duration(v.duration)}</span><a href="${v.movie}" download>Download ${(v.bytes/1e6).toFixed(1)} MB</a></p><p class="digest">${v.digest}</p>`}
+function open(v,project){const d=$('#viewer');d.innerHTML=`<header><h2>${esc(v.title)}</h2><button data-close>Close</button></header><p>${esc(project.note)}</p>${player(v)}<label class="field">Compare another render<select data-compare><option value="">No comparison</option>${project.revisions.filter(x=>x.id!==v.id).map(x=>`<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('')}</select></label><div class="comparison" hidden></div><details><summary>Evidence and source path</summary>${evidence(project,v)}</details>`;d.querySelector('[data-close]').onclick=()=>d.close();d.querySelector('[data-compare]').onchange=e=>{const other=project.revisions.find(x=>x.id===e.target.value),wrap=d.querySelector('.comparison');wrap.hidden=!other;wrap.innerHTML=other?`<section><h2>${esc(other.title)}</h2>${player(other)}</section>`:''};d.showModal()}
+function filtered(){
+ const q=$('#search').value.toLowerCase(),pid=$('#project').value,col=$('#collection').value,visual=$('#visual').value,all=$('#all').checked||$('#sort').value==='ranking';
+ let cards=projects.filter(p=>!pid||p.id===pid).flatMap(p=>{let vs=p.revisions.filter(v=>(!col||v.collection===col)&&(!visual||(v.visualLabel||'Original')===visual)&&(`${p.title} ${p.description} ${v.title}`.toLowerCase().includes(q)));return all?(vs.length?vs.map(v=>({p,v})):(!col&&!visual&&(`${p.title} ${p.description}`.toLowerCase().includes(q))?[{p}]:[])):[{p,v:vs[0]}].filter(x=>vs.length||!col&&!visual&&(`${p.title} ${p.description}`.toLowerCase().includes(q)))} );
+ if($('#sort').value==='ranking')cards.sort((a,b)=>(reviewFor(b.v).vote-reviewFor(a.v).vote));
+ if($('#sort').value==='newest')cards.sort((a,b)=>(b.v?.duration||0)-(a.v?.duration||0));
+ return cards;
+}
+function render(){
+ const cards=filtered();$('#cards').innerHTML='';$('#status').textContent=`${cards.length} ${$('#all').checked?'items':'projects'} shown`;
+ for(const {p,v} of cards){const article=document.createElement('article'),r=reviewFor(v);article.innerHTML=v?`<button class="play" aria-label="Play ${esc(v.title)}"><img class="poster" src="${poster(v)}" alt="${esc(v.title)}"></button><div class="body"><div class="meta"><span class="badge">${esc(v.state)}</span><span class="badge">${esc(v.visualLabel||'Original')}</span><span>${p.revisions.length} renders</span></div><h2>${esc(v.title)}</h2><p>${esc(p.description)}</p><div class="actions"><button class="primary" data-play>Watch & compare</button><button data-flip>Flipcard details</button></div></div>`:`<div class="poster" style="display:grid;place-items:center;color:var(--muted)">No video rendered</div><div class="body"><h2>${esc(p.title)}</h2><p>${esc(p.description)}</p><p>${esc(p.note)}</p><button data-flip>Flipcard details</button></div>`;$('#cards').append(article);article.querySelector('.play')?.addEventListener('click',()=>open(v,p));article.querySelector('[data-play]')?.addEventListener('click',()=>open(v,p));article.querySelector('[data-flip]').onclick=()=>flip(p,v,article)}
+ if(!cards.length)$('#cards').innerHTML='<p class="empty">No revisions match. Change the search or filters.</p>';
+}
+async function init(){
+ loadReviews();catalog=await fetch('catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()});projects=catalog.projects;
+ const videos=projects.flatMap(p=>p.revisions);$('#stats').innerHTML=`<div><span>Playable videos</span><strong>${videos.length}</strong></div><div><span>Projects</span><strong>${projects.length}</strong></div><div><span>Revision records</span><strong>${videos.filter(v=>v.collection==='revision').length}</strong></div>`;
+ $('#project').innerHTML='<option value="">All projects</option>'+projects.map(p=>`<option value="${esc(p.id)}">${esc(p.title)}</option>`).join('');
+ const collections=[...new Set(videos.map(v=>v.collection))].sort();$('#collection').innerHTML='<option value="">All collections</option>'+collections.map(x=>`<option>${x}</option>`).join('');
+ for(const id of ['search','project','collection','visual','sort','all'])$('#'+id).addEventListener(id==='search'?'input':'change',()=>{$('#all').disabled=$('#sort').value==='ranking';render()});
+ render();
+}
+init().catch(e=>{$('#status').className='error';$('#status').textContent=`Library could not load: ${e.message}`});
+</script>
+</html>

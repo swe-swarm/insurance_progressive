@@ -6,6 +6,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import test from 'node:test';
 import {parseAnnotations, validateAnnotation} from '../src/components/library/feedback.ts';
+import {makeFlipcard, schemaUrl} from '../src/components/library/flipcards.mjs';
 
 const docs = fileURLToPath(new URL('../', import.meta.url));
 const root = path.resolve(docs, '..');
@@ -38,39 +39,54 @@ test('every repository project appears and local projects stay out of the public
     assert.ok(project.evidence.every((p) => existsSync(path.join(root, p))));
   }
 });
-test('every revision render is indexed and the current and previous revisions are copied byte-for-byte for GitHub Pages', () => {
+test('every committed generated video is indexed and revision manifests are a subset', () => {
   const manifests = catalog.projects.flatMap((p) => {
     const dir = path.join(root, 'projects', p.id, 'renders');
     return existsSync(dir) ? readdirSync(dir, {withFileTypes: true}).filter((entry) => entry.isDirectory() && existsSync(path.join(dir, entry.name, 'revision.json')))
       .map((entry) => ({project: p.id, folder: entry.name, manifest: JSON.parse(readFileSync(path.join(dir, entry.name, 'revision.json'), 'utf8'))})) : [];
   });
-  const sources = manifests.flatMap(({project, folder, manifest}) => manifest.outputs.filter((output) => output.role === 'video')
+  const revisionSources = manifests.flatMap(({project, folder, manifest}) => manifest.outputs.filter((output) => output.role === 'video')
     .map((output) => `projects/${project}/renders/${folder}/${output.path}`));
   if (catalog.projects.length) assert.ok(videos.length > 0);
   else {
     assert.equal(videos.length, 0, 'a source distribution with no public projects must publish no movies');
     assert.equal(manifests.length, 0);
   }
-  assert.deepEqual(videos.map((v) => v.source).sort(), sources.sort());
+  const trackedMedia = spawnSync('git', ['ls-files', '-z', '--', 'projects/'], {cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024})
+    .stdout.split('\0').filter((file) => /\.(mp4|webm|mov|m4v)$/i.test(file) && !/(^|\/)(intake|source|footage|incoming)\//.test(file)
+      && !/\/video-context\/[^/]+\/source\.mp4$/.test(file) && !/\/qc\/continuous-rehearsals\/[^/]+\/source\//.test(file));
+  assert.deepEqual(videos.map((v) => v.source).sort(), trackedMedia.sort());
+  assert.ok(revisionSources.every((source) => videos.some((video) => video.source === source)));
   for (const project of catalog.projects) {
-    const published = new Set(project.revisions.filter((video) => video.movie).map((video) => video.revisionTitle));
-    assert.ok(published.size <= 2, `${project.id} publishes more than the current and previous revisions`);
-    if (project.revisions.length) assert.ok(project.revisions.some((video) => video.latest && video.movie));
+    if (project.revisions.length) assert.ok(project.revisions.some((video) => video.movie));
   }
-  const publishedMovies = path.join(docs, 'static', 'library', 'videos');
-  assert.deepEqual(existsSync(publishedMovies) ? walk(publishedMovies).sort() : [],
-    videos.filter((v) => v.movie).map((v) => path.join(docs, 'static', v.movie)).sort());
   assert.equal(new Set(videos.map((v) => v.id)).size, videos.length);
   for (const video of videos) {
     const source = readFileSync(path.join(root, video.source));
     assert.equal(sha(source), video.digest);
-    if (video.movie) assert.equal(sha(readFileSync(path.join(docs, 'static', video.movie))), video.digest);
+    assert.match(video.movie, /^https:\/\/media\.githubusercontent\.com\/media\/swe-swarm\/insurance_progressive\/main\//);
     assert.equal(source.length, video.bytes);
     assert.ok(video.duration > 0 && video.fps > 0 && video.width > 0 && video.height > 0);
     assert.ok(existsSync(path.join(docs, 'static', video.poster)));
     assert.notEqual(video.state, 'approved');
-    if (video.qc) assert.equal(JSON.parse(readFileSync(path.join(root, video.qc), 'utf8')).input.sha256, video.digest);
-    if (video.captions) assert.match(readFileSync(path.join(docs, 'static', video.captions), 'utf8'), /^WEBVTT\r?\n\r?\n\d{2}:\d{2}:\d{2}\.\d{3} -->/);
+    if (video.qc) {
+      const report = JSON.parse(readFileSync(path.join(root, video.qc), 'utf8'));
+      assert.equal(report.input?.sha256 ?? report.movieSha256, video.digest);
+    }
+    if (video.captions) assert.match(video.captions, /^https:\/\/raw\.githubusercontent\.com\/swe-swarm\/insurance_progressive\/main\/.+\.vtt$/);
+  }
+});
+
+test('Flipcard v0.1 manifests include evidence and exact media identity without private reviews', () => {
+  for (const project of catalog.projects) {
+    const video = project.revisions[0];
+    const manifest = makeFlipcard(project, video, {movie: video?.movie, poster: video?.poster, source: video?.source});
+    assert.equal(manifest.$schema, schemaUrl);
+    assert.equal(manifest.version, '0.1');
+    assert.equal(manifest.id, video?.id ?? project.id);
+    assert.equal(manifest.metadata.mediaDigest, video?.digest ?? null);
+    assert.equal(manifest.metadata.localFeedbackIncluded, false);
+    assert.deepEqual(manifest.design.back.tabs.map((tab) => tab.id), ['overview', 'evidence', 'ranking', 'comments', 'schema']);
   }
 });
 test('all skills, including nested Office skills, have source-backed template entries', () => {

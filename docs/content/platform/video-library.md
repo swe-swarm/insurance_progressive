@@ -5,8 +5,9 @@ description: Catalog and evidence model for retained repository video outputs.
 
 ## Purpose
 
-[Open the interactive Video Library](/video-library) to browse retained repository
-movies, revisions, QC links, and source evidence.
+[Open the interactive Revision Library](/video-library) to browse every committed
+insurance_progressive movie, revision, release variant, review candidate, generated
+intermediate, QC link, and source-evidence record.
 
 The library is a catalog layer. It is not a publication or rights-clearance
 system.
@@ -17,6 +18,8 @@ Repository projects can be works in progress. A media file or gallery card does 
 prove that a project is complete or cleared for sharing.
 
 Matching QC is shown only when the report digest matches the selected media file.
+Source footage under `intake/`, captured source media, and original workspace
+recordings are intentionally excluded.
 
 ## Visual comparisons
 
@@ -31,10 +34,10 @@ the original narration. They are not historical release-package rebuilds. Older
 revisions often retain the movie without the authoring package needed for an
 exact rebuild. Visual comparisons do not inherit a package or release digest.
 
-The catalog indexes all recorded videos. The site copies only the current and
-previous superseded revisions for playback; other revisions link to retained
-repository sources. Comparing a playable variation opens its original alongside
-it when that original is also available for playback.
+The catalog indexes every generated, tracked video. Playback streams from the
+commit-pinned GitHub Media URL so Pages does not duplicate large LFS movies. The
+catalog still retains each repository path, byte count, dimensions, duration,
+frame rate, codec and SHA-256.
 
 Visual-variation posters are derived from the retained MP4 during a clean build,
 so documentation builds need FFmpeg. The media catalog, movie digests and review
@@ -58,3 +61,17 @@ contact sheets remain versioned; generated variation thumbnails stay local.
 4. Record limitations and unresolved gaps.
 
 Sharing or publication decisions remain external to the library.
+
+## Flipcard manifest
+
+Flipcard details expose Overview, Evidence, Ranking, Comments, and Schema tabs.
+Downloads use Microsoft Flipcard `v0.1`:
+
+- Schema: `https://microsoft.github.io/flipcard/schema/v0.1.json`
+- Manifest version: `0.1`
+- Media identity: the catalog entry's ID and SHA-256
+- Evidence: repository paths and matching QC when available
+- Privacy: browser-local votes and comments are excluded from the manifest
+
+Votes and notes are keyed by video ID plus movie SHA-256, so a replaced render
+does not inherit a review from older bytes.

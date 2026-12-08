@@ -16,24 +16,26 @@ export type Video = CatalogProject['revisions'][number] & {
   } | null;
 };
 export type Project = Omit<CatalogProject, 'revisions'> & {revisions: Video[]};
-export const catalog: Omit<typeof generatedCatalog, 'projects'> & {projects: Project[]} = generatedCatalog;
+export const catalog = generatedCatalog as unknown as Omit<typeof generatedCatalog, 'projects'> & {projects: Project[]};
 export type Template = Omit<(typeof catalog.templates)[number], 'image'> & {
   image?: {path: string; width: number; height: number; source: string; page: number} | null;
 };
 export const videos = catalog.projects.flatMap((project) => project.revisions).filter((video) => video.movie);
 export const sourceUrl = (source: string) =>
-  `https://github.com/DarbotLM/a2swe/blob/main/${source.split('/').map(encodeURIComponent).join('/')}`;
+  `https://github.com/swe-swarm/insurance_progressive/blob/main/${source.split('/').map(encodeURIComponent).join('/')}`;
+export const mediaUrl = (source?: string) => !source ? '' : /^https?:/.test(source)
+  ? source : `https://swe-swarm.github.io/insurance_progressive/static/${source.replace(/^\/+/, '')}`;
 export const minutes = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.round(seconds % 60)).padStart(2, '0')}`;
 
 export function LibraryShell({title, description, children}: {title: string; description: string; children: ReactNode}) {
   return <Layout title={title} description={description}>
     <main className="library">
       <header className="library-header">
-        <p className="library-eyebrow">a2swe / Production workspace</p>
+        <p className="library-eyebrow">Progressive Insurance / Revision workspace</p>
         <h1>{title}</h1><p>{description}</p>
       </header>
       <nav className="library-tabs" aria-label="Production workspace">
-        <Link isNavLink activeClassName="library-active" to="/video-library">Video Library</Link>
+        <Link isNavLink activeClassName="library-active" to="/video-library">Revision Library</Link>
         <Link isNavLink activeClassName="library-active" to="/templates">Templates</Link>
         <Link isNavLink activeClassName="library-active" to="/tagging">Tagging</Link>
       </nav>
@@ -67,9 +69,11 @@ export function AssetPreview({item}: {item: Template}) {
 
 export function Player({video}: {video: Video}) {
   const [failed, setFailed] = useState(false);
-  const movie = useBaseUrl(`/${video.movie ?? ''}`);
+  const localMovie = useBaseUrl(`/${video.movie ?? ''}`);
+  const movie = /^https?:/.test(video.movie ?? '') ? video.movie : localMovie;
   const poster = useBaseUrl(`/${video.poster}`);
-  const captions = useBaseUrl(`/${video.captions ?? ''}`);
+  const localCaptions = useBaseUrl(`/${video.captions ?? ''}`);
+  const captions = /^https?:/.test(video.captions ?? '') ? video.captions : localCaptions;
   if (!video.movie) {
     return <div className="library-player">
       <Poster video={video} />

@@ -1,6 +1,6 @@
 import {createHash} from 'node:crypto';
 import {execFileSync, spawnSync} from 'node:child_process';
-import {copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, unlinkSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, readFileSync, readdirSync, statSync, unlinkSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {validateSlideRecipe} from '../../template/scripts/brand-plan.ts';
@@ -10,6 +10,8 @@ const docs = fileURLToPath(new URL('../', import.meta.url));
 const root = path.resolve(docs, '..');
 const refresh = process.argv.includes('--refresh-media');
 const localKnowledge = process.env.A2SWE_INCLUDE_LOCAL_KNOWLEDGE === '1';
+const repository = 'swe-swarm/insurance_progressive';
+const branch = 'main';
 const relative = (file) => path.relative(root, file).split(path.sep).join('/');
 const absolute = (file) => path.join(root, ...file.split('/'));
 const text = (file) => readFileSync(absolute(file), 'utf8');
@@ -24,6 +26,13 @@ const walk = (dir) => readdirSync(dir, {withFileTypes: true}).flatMap((entry) =>
   const file = path.join(dir, entry.name);
   return entry.isDirectory() ? walk(file) : [file];
 });
+const mediaExtensions = new Set(['.mp4', '.webm', '.mov', '.m4v']);
+const isSourceMedia = (file) => /(^|\/)(intake|source|footage|incoming)\//.test(file)
+  || /\/video-context\/[^/]+\/source\.mp4$/.test(file)
+  || /\/qc\/continuous-rehearsals\/[^/]+\/source\//.test(file);
+const publicMediaUrl = (file) => `https://media.githubusercontent.com/media/${repository}/${branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
+const publicRawUrl = (file) => `https://raw.githubusercontent.com/${repository}/${branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
+const digestName = (file) => hash(Buffer.from(file)).slice(0, 14);
 const title = (name) => name.replace(/[-_]/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 const projectNotes = json(path.join(docs, 'catalog', 'projects.json'));
 const metadataPath = path.join(docs, 'catalog', 'media.json');
@@ -54,32 +63,54 @@ const isProject = (dir) => ['canonical', 'agent', 'renders', 'release'].some((na
 // A locally generated project can be untracked and still contain private customer media.
 // Source archives have no Git index, so use their explicitly curated catalog entries.
 const tracked = spawnSync('git', ['ls-files', '-z', '--', 'projects/'], {cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024});
+const trackedFiles = tracked.status === 0 ? tracked.stdout.split('\0').filter(Boolean) : [];
 const publicProjects = tracked.status === 0
-  ? new Set(tracked.stdout.split('\0').filter(Boolean).map((file) => file.split('/')[1]))
+  ? new Set(trackedFiles.map((file) => file.split('/')[1]))
   : new Set([...Object.keys(projectNotes), ...Object.keys(metadata).map((file) => file.split('/')[1])]);
+const generatedMedia = trackedFiles.filter((file) => mediaExtensions.has(path.extname(file).toLowerCase()) && !isSourceMedia(file));
 for (const dir of readdirSync(path.join(root, 'projects'), {withFileTypes: true})
   .filter((d) => d.isDirectory() && publicProjects.has(d.name) && isProject(path.join(root, 'projects', d.name))).sort((a, b) => a.name.localeCompare(b.name))) {
   const id = dir.name;
   const prefix = `projects/${id}`;
-  const notes = projectNotes[id] ?? {title: title(id), description: 'Repository project.', note: 'No curated completion record.', blockers: [], evidence: []};
+  const contentFile = path.join(root, prefix, 'canonical', 'content-ir.json');
+  const content = existsSync(contentFile) ? json(contentFile) : null;
+  const notes = projectNotes[id] ?? {
+    title: content?.title ?? title(id),
+    description: content?.summary ?? 'Repository production project.',
+    note: 'Retained production history. A recorded render or candidate is not an approval or publication clearance.',
+    blockers: [],
+    evidence: [
+      'canonical/content-ir.json', 'canonical/domain-pack.json', 'agent/runbook.json'
+    ].filter((file) => existsSync(path.join(root, prefix, file)))
+  };
   const renderDir = absolute(`${prefix}/renders`);
-  // Revision manifests are the render history; the site deploys the current and previous accepted revisions to stay within Pages limits.
+  // Revision manifests are authoritative for release-style entries; other tracked generated videos remain catalog-only records.
   const manifests = existsSync(renderDir) ? readdirSync(renderDir, {withFileTypes: true})
     .filter((entry) => entry.isDirectory() && existsSync(path.join(renderDir, entry.name, 'revision.json')))
     .map((entry) => json(path.join(renderDir, entry.name, 'revision.json'))).sort((a, b) => b.year - a.year || b.number - a.number) : [];
   const current = manifests.find((revision) => revision.status === 'current');
-  const previous = manifests.find((revision) => revision !== current && revision.status === 'superseded');
-  const entries = manifests.flatMap((revision) => revision.outputs.filter((output) => output.role === 'video').map((output) => ({revision, output})));
-  const revisions = entries.map(({revision: manifest, output}) => {
-    const file = path.join(renderDir, manifest.title, output.path);
-    const source = relative(file);
+  const manifestEntries = new Map(manifests.flatMap((revision) => revision.outputs.filter((output) => output.role === 'video')
+    .map((output) => [`${prefix}/renders/${revision.title}/${output.path}`, {revision, output}])));
+  const projectMedia = generatedMedia.filter((file) => file.startsWith(`${prefix}/`));
+  const catalogMedia = [...manifestEntries.keys(), ...projectMedia.filter((file) => !manifestEntries.has(file))].sort((a, b) => {
+    const aManifest = manifestEntries.get(a), bManifest = manifestEntries.get(b);
+    if (aManifest || bManifest) {
+      if (aManifest && bManifest) return bManifest.revision.year - aManifest.revision.year || bManifest.revision.number - aManifest.revision.number;
+      return aManifest ? -1 : 1;
+    }
+    return a.localeCompare(b);
+  });
+  const revisions = catalogMedia.map((source) => {
+    const bound = manifestEntries.get(source), manifest = bound?.revision, output = bound?.output;
+    const file = absolute(source);
     discoveredMovies.add(source);
-    const name = output.path;
-    const revisionId = `${id}/${name}`;
+    const name = path.basename(source);
+    const revisionId = `${id}/${source.slice(prefix.length + 1)}`;
     const digest = hash(readFileSync(file));
     const bytes = statSync(file).size;
-    if (digest !== output.digest) throw new Error(`Revision manifest digest mismatch: ${source}`);
-    const poster = `library/posters/${id}-${name}.jpg`;
+    if (output && digest !== output.digest) throw new Error(`Revision manifest digest mismatch: ${source}`);
+    const posterName = `${id}-${digestName(source)}.jpg`;
+    const poster = `library/posters/${posterName}`;
     const posterFile = path.join(docs, 'static', poster);
     if (refresh && (metadata[source]?.digest !== digest || metadata[source]?.bytes !== bytes
       || !existsSync(path.join(docs, 'static', poster)))) {
@@ -90,45 +121,58 @@ for (const dir of readdirSync(path.join(root, 'projects'), {withFileTypes: true}
       metadata[source] = {digest, bytes, width: stream.width, height: stream.height,
         fps: n / d, duration: Number(stream.duration ?? probe.format.duration), codec: stream.codec_name};
       mkdirSync(path.dirname(posterFile), {recursive: true});
-      execFileSync(ffmpeg, ['-y', '-v', 'error', '-ss', String(Math.min(2, (metadata[source]?.duration ?? output.durationSeconds ?? 4) / 2)), '-i', file, '-frames:v', '1', '-vf', 'scale=640:-2', '-update', '1', posterFile]);
+      execFileSync(ffmpeg, ['-y', '-v', 'error', '-ss', String(Math.min(2, (metadata[source]?.duration ?? output?.durationSeconds ?? 4) / 2)), '-i', file, '-frames:v', '1', '-vf', 'scale=640:-2', '-update', '1', posterFile]);
     }
     // Regeneration thumbnails are derived from the retained movie; rebuild them on a clean checkout.
-    if (output.visualRegeneration && !existsSync(posterFile)) {
+    if (output?.visualRegeneration && !existsSync(posterFile)) {
       mkdirSync(path.dirname(posterFile), {recursive: true});
-      execFileSync(ffmpeg, ['-y', '-v', 'error', '-ss', String(Math.min(2, (metadata[source]?.duration ?? output.durationSeconds ?? 4) / 2)), '-i', file, '-frames:v', '1', '-vf', 'scale=640:-2', '-update', '1', posterFile]);
+      execFileSync(ffmpeg, ['-y', '-v', 'error', '-ss', String(Math.min(2, (metadata[source]?.duration ?? output?.durationSeconds ?? 4) / 2)), '-i', file, '-frames:v', '1', '-vf', 'scale=640:-2', '-update', '1', posterFile]);
     }
     const data = metadata[source];
     if (!data || data.digest !== digest || data.bytes !== bytes) {
       throw new Error(`Unindexed or changed movie: ${source}. Run npm --prefix docs run library:refresh with FFMPEG and FFPROBE configured.`);
     }
     if (!existsSync(path.join(docs, 'static', poster))) throw new Error(`Missing poster: ${poster}`);
-    const published = manifest === current || manifest === previous;
-    let movie = null;
-    if (published) {
-      movie = `library/videos/${id}/${name}`;
-      const destination = path.join(docs, 'static', movie);
-      mkdirSync(path.dirname(destination), {recursive: true});
-      copyFileSync(file, destination);
-    }
-    const voice = output.voice ? [output.voice.voiceName ?? output.voice.profileId, output.voice.engine].filter(Boolean).join(' / ') : null;
-    const visual = visualCatalogFields(id, manifest, output);
-    const revision = name.slice(0, -path.extname(name).length);
+    const voice = output?.voice ? [output.voice.voiceName ?? output.voice.profileId, output.voice.engine].filter(Boolean).join(' / ') : null;
+    const visual = manifest && output ? visualCatalogFields(id, manifest, output) : {
+      visualLabel: source.includes('/review/candidates/claims-screenings/repair/') ? 'Studio'
+        : source.includes('/review/candidates/') ? 'Editorial' : 'Original'
+    };
+    const revision = manifest?.title ?? path.basename(path.dirname(source));
     const stem = revision;
-    const reportPath = `${prefix}/qc/analysis/${manifest.title}/${stem}/analysis.json`;
-    const report = existsSync(absolute(reportPath)) ? json(absolute(reportPath)) : null;
-    const reportMatches = report?.input?.sha256 === digest;
+    const reportPath = manifest ? `${prefix}/qc/analysis/${manifest.title}/${stem}/analysis.json` : [
+      `${path.posix.dirname(source)}/media-report.json`,
+      `${path.posix.dirname(source)}/video-qc.json`,
+      `${path.posix.dirname(source)}/qc.json`
+    ].find((candidate) => existsSync(absolute(candidate))) ?? '';
+    const report = reportPath && existsSync(absolute(reportPath)) ? json(absolute(reportPath)) : null;
+    const reportMatches = report?.input?.sha256 === digest || report?.movieSha256 === digest;
     let captions = null;
-    if (published && output.captions) {
-      captions = `library/captions/${id}/${output.captions}`;
-      write(path.join(docs, 'static', captions), readFileSync(path.join(renderDir, manifest.title, output.captions), 'utf8'));
-    }
-    return {id: revisionId, projectId: id, title: `${notes.title} ${manifest.title}${voice ? ` (${voice})` : ''} / ${visual.visualLabel}`, revision, revisionTitle: manifest.title,
-      voice, source, movie, poster, captions, ...data, ...visual, latest: manifest === current, qc: reportMatches ? reportPath : null,
-      state: manifest === current ? 'Current revision' : manifest.status === 'rejected' ? 'Rejected candidate' : 'Historical revision'};
+    const captionPaths = [
+      output?.captions && manifest ? `${prefix}/renders/${manifest.title}/${output.captions}` : null,
+      `${path.posix.dirname(source)}/captions.vtt`,
+      `${path.posix.dirname(source)}/review/captions.vtt`,
+      `${path.posix.dirname(path.posix.dirname(source))}/captions.vtt`
+    ].filter(Boolean);
+    const captionPath = captionPaths.find((candidate) => existsSync(absolute(candidate)));
+    if (captionPath) captions = publicRawUrl(captionPath);
+    const collection = manifest ? 'revision' : source.includes('/review/candidates/') ? 'candidate'
+      : source.includes('/release/variants/') ? 'release-variant' : source.includes('/release/') ? 'release'
+      : source.includes('/qc/revisions/') ? 'archived-qc' : source.includes('/renders/previews/') ? 'preview'
+      : source.includes('/picture/silent') ? 'picture-intermediate' : 'render';
+    const state = manifest ? (manifest === current ? 'Current revision' : manifest.status === 'rejected' ? 'Rejected candidate' : 'Historical revision')
+      : collection === 'candidate' ? 'Candidate'
+      : collection === 'release' || collection === 'release-variant' ? 'Release artifact'
+      : collection === 'preview' || collection === 'picture-intermediate' ? 'Intermediate' : 'Recorded render';
+    const titlePrefix = manifest ? manifest.title : collection.replaceAll('-', ' ');
+    const movie = publicMediaUrl(source);
+    return {id: revisionId, projectId: id, title: `${notes.title} / ${titlePrefix} / ${name}${voice ? ` (${voice})` : ''} / ${visual.visualLabel}`, revision, revisionTitle: manifest?.title ?? titlePrefix,
+      voice, source, movie, poster, captions, ...data, ...visual, latest: manifest ? manifest === current : source.includes('/claims-screenings/'),
+      qc: reportMatches ? reportPath : null, state, collection, externalMedia: true};
   });
   const evidence = notes.evidence.map((p) => `${prefix}/${p}`);
   for (const source of evidence) if (!existsSync(absolute(source))) throw new Error(`Missing project evidence: ${source}`);
-  projects.push({id, ...notes, evidence, revisions, state: revisions.length ? 'Generated' : 'Not rendered'});
+  projects.push({id, title: notes.title, description: notes.description, note: notes.note, blockers: notes.blockers, evidence, revisions, state: revisions.length ? 'Generated' : 'Not rendered'});
   const storyboard = [`${prefix}/canonical/content-ir.json`, `${prefix}/brief.md`].find((p) => existsSync(absolute(p)));
   if (storyboard) add(storyboard, 'Storylines', `${notes.title} storyline`, 'Adapt the scene sequence and narrative structure. Re-research claims before reuse.', 'storyline', null, [id]);
   const agent = `${prefix}/agent/SWE_AGENT.md`;
@@ -138,7 +182,13 @@ if (refresh) {
   for (const source of Object.keys(metadata)) if (!discoveredMovies.has(source)) delete metadata[source];
   write(metadataPath, metadata);
 }
-const expectedMovies = new Set(projects.flatMap((project) => project.revisions.filter((video) => video.movie).map((video) => path.join(docs, 'static', video.movie))));
+const rawPosters = path.join(docs, 'video-library', 'posters');
+mkdirSync(rawPosters, {recursive: true});
+for (const poster of projects.flatMap((project) => project.revisions.map((video) => video.poster))) {
+  writeFileSync(path.join(rawPosters, path.basename(poster)), readFileSync(path.join(docs, 'static', poster)));
+}
+const expectedMovies = new Set(projects.flatMap((project) => project.revisions.filter((video) => video.movie && !/^https?:/.test(video.movie))
+  .map((video) => path.join(docs, 'static', video.movie))));
 const generatedMovies = path.join(mediaOut, 'videos');
 if (existsSync(generatedMovies)) {
   for (const file of walk(generatedMovies)) {
@@ -146,7 +196,7 @@ if (existsSync(generatedMovies)) {
   }
   for (const [folder, field] of [['posters', 'poster'], ['captions', 'captions']]) {
     const expected = new Set(projects.flatMap((project) => project.revisions.map((video) => video[field])
-      .filter(Boolean).map((file) => path.join(docs, 'static', file))));
+      .filter((file) => file && !/^https?:/.test(file)).map((file) => path.join(docs, 'static', file))));
     const directory = path.join(mediaOut, folder);
     if (existsSync(directory)) for (const file of walk(directory)) if (!expected.has(file)) unlinkSync(file);
   }
@@ -219,5 +269,7 @@ for (const [source, category] of [
 }
 templates.sort((a, b) => a.category.localeCompare(b.category) || a.title.localeCompare(b.title));
 if (new Set(templates.map((t) => t.id)).size !== templates.length) throw new Error('Duplicate template catalog ID');
-write(path.join(docs, 'src', 'data', 'library.json'), {schemaVersion: 1, projects, templates});
+const library = {schemaVersion: 1, projects, templates};
+write(path.join(docs, 'src', 'data', 'library.json'), library);
+write(path.join(docs, 'video-library', 'catalog.json'), library);
 console.log(`Library: ${projects.length} projects, ${projects.flatMap((p) => p.revisions).length} videos, ${templates.length} reusable entries.`);
