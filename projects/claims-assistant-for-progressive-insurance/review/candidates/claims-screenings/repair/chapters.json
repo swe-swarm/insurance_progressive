@@ -1,0 +1,32 @@
+[
+  {
+    "startSeconds": 0.0,
+    "title": "The scrape",
+    "summary": "Maya reports damage and asks who will contact the shop."
+  },
+  {
+    "startSeconds": 11.583,
+    "title": "The inspection sheet",
+    "summary": "Jordan confirms the shop and calls for the missing inspection sheet."
+  },
+  {
+    "startSeconds": 26.125,
+    "title": "The first estimate",
+    "summary": "Jordan reviews the $4,200 scope and schedules the work."
+  },
+  {
+    "startSeconds": 38.5,
+    "title": "Behind the bumper",
+    "summary": "A bent mounting bracket adds $900 to the repair."
+  },
+  {
+    "startSeconds": 47.292,
+    "title": "A second signature",
+    "summary": "The two estimates can be compared, but Jordan makes a separate approval."
+  },
+  {
+    "startSeconds": 60.0,
+    "title": "Keys back",
+    "summary": "Jordan matches receipts to estimates and gives Maya the reason for the change."
+  }
+]

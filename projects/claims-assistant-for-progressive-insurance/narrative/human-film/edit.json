@@ -1,0 +1,47 @@
+{
+  "title": "The number on the note",
+  "fps": 30,
+  "totalFrames": 2628,
+  "posterFrame": 196,
+  "acceptedRun": "5004f13b42fb9813dc39accb6b093b3b72bcbc4fa8227f4db481784dc07dbe19",
+  "voiceCuts": [
+    {"turn":0, "speaker":"Maya", "sourceFrames":[0,264], "at":27},
+    {"turn":2, "speaker":"Jordan", "sourceFrames":[466,803], "at":299},
+    {"turn":3, "speaker":"Jordan", "sourceFrames":[803,1027], "at":643},
+    {"turn":4, "speaker":"Maya", "sourceFrames":[1027,1219], "at":871},
+    {"turn":10, "speaker":"Jordan", "sourceFrames":[2511,2841], "at":1090},
+    {"turn":11, "speaker":"Maya", "sourceFrames":[2841,3130], "at":1428},
+    {"turn":12, "speaker":"Jordan", "sourceFrames":[3130,3408], "at":1726},
+    {"turn":13, "speaker":"Jordan", "sourceFrames":[3408,3724], "at":2033},
+    {"turn":14, "speaker":"Maya", "sourceFrames":[3724,3913], "at":2364}
+  ],
+  "shots": [
+    {"end":93, "source":"4053004", "in":0.36, "crop":[940,896,2240,1260], "look":"home", "intent":"Before work: coffee, fingertips, daylight."},
+    {"end":275, "source":"4053221", "in":0.44, "crop":[632,302,1920,1080], "look":"home", "intent":"Maya has one practical question. The apartment, not an interface, leads."},
+    {"end":456, "source":"5280031", "in":0.47, "crop":[86,64,2432,1368], "look":"desk", "intent":"A voice crosses a cut to the desk; another person takes up the problem."},
+    {"end":575, "source":"6597520", "in":1.03, "crop":[0,0,1920,1080], "look":"desk", "intent":"Shallow-focus evidence insert: which number belongs on the note?"},
+    {"end":765, "source":"5280029", "in":5.32, "crop":[476,142,3296,1854], "look":"desk", "intent":"Hold on the reader, not on a graphic of an agent."},
+    {"end":950, "source":"4053225", "in":4.49, "crop":[1380,318,2368,1332], "look":"home", "intent":"A return to the same actor and apartment, now closer."},
+    {"end":1082, "source":"6870343", "in":0.52, "crop":[318,184,3104,1746], "look":"bay", "intent":"While Maya describes the service desk, meet the people doing the work."},
+    {"end":1218, "source":"5280029", "in":14.43, "crop":[1040,984,2048,1152], "look":"desk", "note":"shop-contact", "intent":"Beside Jordan's writing hand, a callback slip identifies Maya's service desk and the owner of the call."},
+    {"end":1326, "source":"8135727", "in":1.12, "crop":[480,492,2944,1656], "look":"paper", "intent":"One folder for the work already approved."},
+    {"end":1440, "source":"7565185", "in":15.9, "crop":[408,224,3296,1854], "look":"bay", "intent":"A wrench breaks the rhythm of the file work."},
+    {"end":1619, "source":"6870343", "in":10.67, "crop":[542,26,2176,1224], "look":"bay", "intent":"The inspector reaches farther: additional work, not a demonstration of a particular bracket."},
+    {"end":1758, "source":"7966845", "in":2.03, "crop":[1000,448,2688,1512], "look":"street", "intent":"Time has passed. A waiting hand taps a phone outside."},
+    {"end":1888, "source":"6597520", "in":7.43, "crop":[0,0,1920,1080], "look":"desk", "intent":"A later page, not a repeat of the first approval."},
+    {"end":2033, "source":"4053004", "in":4.03, "crop":[1086,944,2112,1188], "look":"home", "intent":"Give the wait a real room and a cup instead of a progress indicator."},
+    {"end":2188, "source":"5280029", "in":0.05, "crop":[888,218,2848,1602], "look":"desk", "intent":"The same reviewer personally checks the new packet."},
+    {"end":2314, "source":"8135727", "in":28.24, "crop":[416,536,2816,1584], "look":"paper", "intent":"The new papers have a place of their own."},
+    {"end":2427, "source":"4513068", "in":0.08, "crop":[224,34,3712,2088], "look":"end", "intent":"The hand enters after the cut; the key leaves the counter on Maya's line."},
+    {"end":2628, "source":"5951269", "in":2.01, "crop":[128,0,3840,2160], "look":"end", "intent":"Return to a window, but now the world is moving. Leave room after the last word."}
+  ],
+  "chapters": [
+    {"frame":0,"title":"Before work","summary":"Maya has reported the damage. She has the shop's number, but not a clear next step."},
+    {"frame":275,"title":"Two numbers","summary":"Jordan wants a read-only brief on what Maya has said and what still needs a human answer."},
+    {"frame":643,"title":"The service desk","summary":"Jordan makes the call rather than guessing. Maya recognizes the number for the people who know her car."},
+    {"frame":1090,"title":"The first receipt","summary":"Jordan approves the listed $4,200 in work. A duplicate request does not create a second approval."},
+    {"frame":1428,"title":"What they couldn't see","summary":"An additional $900 for bracket work prompts a new question. The original signature does not cover the change."},
+    {"frame":2033,"title":"Another decision","summary":"Jordan checks the shop's new sheet and approves a revised $5,100 estimate. Two decisions now have two receipts."},
+    {"frame":2314,"title":"Keys in hand","summary":"The car is back. Maya can identify the receipt for the bracket, and the question that mattered to her is answered."}
+  ]
+}

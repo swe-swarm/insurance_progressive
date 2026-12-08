@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.133 --> 00:00:03.166
+The shop's first estimate comes to four thousand two hundred dollars.
+
+00:00:03.166 --> 00:00:06.200
+That's the version I've checked. I'd have Power Automate wait for
+
+00:00:06.200 --> 00:00:08.966
+my decision before it sends a receipt. Now that I've
+
+00:00:08.966 --> 00:00:11.766
+approved it, I'll call Maya's shop and schedule the repair.
+
+00:00:12.133 --> 00:00:15.433
+The shop sent that request twice. I checked the second packet
+
+00:00:15.433 --> 00:00:18.433
+against the first. Nothing changed, so I sent back the
+
+00:00:18.433 --> 00:00:21.466
+receipt they already had. Maya still has one repair appointment.
+
+00:00:21.833 --> 00:00:26.300
+The shop found a damaged bracket it couldn't see during the inspection.
+
+00:00:26.300 --> 00:00:30.766
+That adds nine hundred dollars, bringing the estimate to five thousand one
+
+00:00:30.766 --> 00:00:35.233
+hundred. Jordan could use a read-only app on Copilot Managed Runtime to
+
+00:00:35.233 --> 00:00:39.366
+compare the two estimates. He hasn't approved the extra work yet.
+
+00:00:39.733 --> 00:00:43.033
+My first approval was for the original estimate, not the bracket.
+
+00:00:43.033 --> 00:00:46.333
+Even with AI-assisted approvals in preview, this is my call. I've
+
+00:00:46.333 --> 00:00:49.333
+checked the extra work against the shop's sheet. I'll record
+
+00:00:49.333 --> 00:00:52.333
+my decision on version two and tell Maya what changed.
+
+00:00:52.700 --> 00:00:57.266
+Jordan checks the shop's completion note, Maya's update and both approvals before
+
+00:00:57.266 --> 00:01:01.833
+recording closure. For the pilot, hand that record to a second representative.
+
+00:01:01.833 --> 00:01:06.433
+Can they tell what changed, who approved it and what happened when
+
+00:01:06.433 --> 00:01:10.633
+the lookup failed? Measure the rework before calling this an improvement.

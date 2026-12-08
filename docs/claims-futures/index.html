@@ -13,32 +13,36 @@
   video{width:100%;aspect-ratio:16/9;background:#080f18;display:block;border-radius:12px}h2{font-weight:550;margin:14px 0 0}
   footer{padding-top:0;color:#c0d0dd}footer p{max-width:72ch}
 </style>
-<main><header><small>Claims Futures &nbsp; / &nbsp; Concept series</small><h1>Who calls the shop?</h1>
-  <p>Maya has reported the damage. Now she needs a name to call back. Follow Jordan from the first message to the keys coming home.</p></header>
-  <nav aria-label="Choose a film"><a href="#hybrid">The decision behind the receipt</a><a href="#character">On the line</a></nav>
+<main><header><small>Claims Futures &nbsp; / &nbsp; Screening room</small><h1>One repair. Three films.</h1>
+  <p>Maya has a question for the shop. Jordan has a decision to make. Choose the conversation, the working prototype, or the repair itself.</p></header>
+  <nav aria-label="Choose a film"><a href="#human">Live action</a><a href="#product">Product walkthrough</a><a href="#repair">Cinematic repair</a></nav>
   <video controls playsinline preload="metadata" aria-labelledby="title"></video>
-  <h2 id="title"></h2><p id="description"></p><p><a id="movie">Open MP4</a> &nbsp; <a id="transcript">Read transcript</a></p>
-  <noscript>Open the <a href="https://github.com/swe-swarm/insurance_progressive/tree/main/projects/claims-assistant-for-progressive-insurance/review/candidates/claims-futures-5004f13b">film files and transcripts</a>.</noscript>
+  <h2 id="title"></h2><p id="description"></p>
+  <nav id="downloads" aria-label="Presentation assets"></nav>
+  <noscript>Open the <a href="https://github.com/swe-swarm/insurance_progressive/tree/main/projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings">films and presentation files</a>.</noscript>
 </main>
 <footer><details><summary>About this concept</summary><p>Jordan and Maya are original roles. Public claims guidance informs their choices. The Copilot workflows are pilot ideas, not deployed Progressive systems or claims of Microsoft endorsement.</p></details></footer>
 <script>
-  const folder='projects/claims-assistant-for-progressive-insurance/review/candidates/claims-futures-5004f13b/';
+  const folder='projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings/';
   const repo='swe-swarm/insurance_progressive/main/';
   const hosted=location.hostname==='swe-swarm.github.io';
   const assets=hosted?'https://raw.githubusercontent.com/'+repo+folder:'../../'+folder;
   const movies=hosted?'https://media.githubusercontent.com/media/'+repo+folder:assets;
   const films={
-    character:["On the line","Maya and Jordan work out who calls whom, which document is missing, and what changed at the shop.","review/captions.vtt"],
-    hybrid:["The decision behind the receipt","Where Copilot could prepare the work, and where Jordan needs to make the call.","review/captions.vtt"]
+    human:["The number on the note","A phone call, an inspection and a callback. Maya and Jordan’s conversation plays over live-action footage and an original score."],
+    product:["Repair desk: The $900 difference","Watch Jordan compare two versions of an estimate in a working prototype. Open the workspace to repeat the decisions yourself."],
+    repair:["The second signature","An original 3D short follows the scraped bumper, the added bracket, the shop paperwork and the return of the keys."]
   };
   function selectFilm(){
-    const hash=location.hash.slice(1), id=Object.hasOwn(films,hash)?hash:'hybrid';
-    const [title,description,captions]=films[id], base=assets+id+'/', src=movies+id+'/'+id+'.mp4';
+    const hash=location.hash.slice(1), id=Object.hasOwn(films,hash)?hash:hash==='hybrid'?'product':'human';
+    const [title,description]=films[id], base=assets+id+'/', src=movies+id+'/film.mp4';
     const video=document.querySelector('video'), track=document.createElement('track');
-    document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.hash==='#'+id)));
+    document.querySelectorAll('nav[aria-label="Choose a film"] a').forEach(a=>a.setAttribute('aria-current',String(a.hash==='#'+id)));
     document.getElementById('title').textContent=title;document.getElementById('description').textContent=description;
-    document.getElementById('movie').href=src;document.getElementById('transcript').href=base+'speech/transcript.txt';
-    video.pause();if(hosted)video.crossOrigin='anonymous';video.poster=base+'poster.jpg';track.kind='captions';track.srclang='en';track.label='English';track.src=base+captions;
+    const files=[['MP4',src],['PowerPoint',base+'presentation/deck.pptx'],['PDF',base+'presentation/document.pdf'],['Audio',movies+id+'/soundtrack.m4a'],['Speaker document',base+'presentation/document.docx'],['Transcript',base+'transcript.txt'],['Captions',base+'captions.vtt'],['Sources & credits',base+'sources.json'],['Conker’s review',base+'conker-review.json']];
+    if(id==='product')files.unshift(['Try the workspace',hosted?'workspace.html':base+'workspace.html']);
+    document.getElementById('downloads').replaceChildren(...files.map(([label,href])=>{const a=document.createElement('a');a.textContent=label;a.href=href;return a}));
+    video.pause();if(hosted)video.crossOrigin='anonymous';video.poster=base+'poster.jpg';track.kind='captions';track.srclang='en';track.label='English';track.src=base+'captions.vtt';
     video.replaceChildren(track);video.src=src;video.load();
   }
   addEventListener('hashchange',selectFilm);selectFilm();

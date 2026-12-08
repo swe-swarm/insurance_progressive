@@ -1,0 +1,49 @@
+{
+  "scope": "sampled-frame editorial feedback (not a full watch or listening review)",
+  "reviewer": "agentconker",
+  "version": "0.9.8",
+  "original": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "human",
+    "sourceMovieSha256": "37e96788dc0890bc734a206631fbe24dda0d19ba52e760b14c610ca0698ea508",
+    "oldFrameSha256": "56f1d54c8542967acfd62cbbd6091e86ca72ce35504114d717eca4bd3e5147b3",
+    "contactSheetSha256": "65cd806de66211c6d4313f3f3dac5a79576db0e731018995e2148bbcf7865a3f",
+    "sampleSeconds": [
+      1.5,
+      10.667,
+      22.933,
+      37.833,
+      49.1,
+      69.267
+    ],
+    "feedback": "The rejected Remotion frame is a concept card built around a rendered phone. The six new stills read as the separate live-action human story, but the connection between the desk paperwork and the repair shop isn’t clear from the images alone.\n\n**One fix:** At 37.8s, replace the unreadable paperwork close-up with a legible insert showing the claim’s repair-shop contact status. That would give the 49.1s mechanic shot a clear connection to the desk scene without a reshoot."
+  },
+  "intermediate": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "human",
+    "sourceMovieSha256": "2fc19c1686113dc973bcb7920c77ce58f35ef6e9e6dd9464c31f1446d1ca6be0",
+    "oldFrameSha256": "65cd806de66211c6d4313f3f3dac5a79576db0e731018995e2148bbcf7865a3f",
+    "contactSheetSha256": "faeb72529f98f398629e183902c1d19ff8acc85f9b6beb5b7f3e65c3f258d993",
+    "sampleSeconds": [
+      37.8
+    ],
+    "feedback": "At 37.8s, a legible overlay on the desk shot reads “CALLBACK NOTE / JORDAN” and “Maya confirmed the service desk number.” That only partly addresses the note: the paperwork is still unreadable, and the overlay doesn’t say whether the repair shop was contacted about the claim."
+  },
+  "revision": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "human",
+    "sourceMovieSha256": "9128f046210b694881424e3859c8ae85aa2907c29b4e4d4985c67de6676cc486",
+    "oldFrameSha256": "65cd806de66211c6d4313f3f3dac5a79576db0e731018995e2148bbcf7865a3f",
+    "contactSheetSha256": "0fd3349a0d068ec134962f448c2a2e226091cd613ed99d1cb6f3d2a98877410d",
+    "sampleSeconds": [
+      37.8
+    ],
+    "feedback": "Yes—the 37.8s frame addresses the note with a legible overlay on the desk scene labeled “CALLBACK NOTE / JORDAN” that reads “Repair shop contacted,” “Service desk number confirmed,” and “First repair appointment scheduled.” The underlying paperwork is still unreadable, but nothing essential to the repair-shop contact status remains illegible."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "picture": "Original interactive Repair desk prototype, captured from full Chrome. Decisions are local to this example; not a deployed insurance system.",
+  "workspaceSha256": "e355ebd61aa3583a2f63844ef010500bfe18818a9fc7071d2c4a941ecdc26a3a",
+  "audio": {
+    "source": "Claims Futures Hybrid narration",
+    "sourceMovieSha256": "bd092db1cd9e11a47b78d39e743323e40352035c417d266c5b15d6410a222b09",
+    "firstFrame": 2252,
+    "lastFrameExclusive": 4378,
+    "sourceFps": 30
+  },
+  "evidence": "../../../../canonical/domain-pack.json"
+}
