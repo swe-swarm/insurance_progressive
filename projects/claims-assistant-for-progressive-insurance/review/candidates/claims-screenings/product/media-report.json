@@ -1,0 +1,27 @@
+{
+  "movieSha256": "0e589f251522b02c925d642810af3e21f1b853ca906f0c27e556524c73b57e47",
+  "captionSha256": "463be9ff91d061cd7423831ac81fa33c2015e066f6e35d6039ad48ec5204addc",
+  "durationSeconds": 70.875,
+  "video": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "frames": 1701
+  },
+  "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "channels": 2,
+    "integratedLufs": -16.03,
+    "truePeakDbtp": -1.49
+  },
+  "captions": {
+    "count": 19,
+    "passed": true
+  },
+  "freezeStarts": [
+    34.833333
+  ],
+  "chapters": 6
+}

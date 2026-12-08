@@ -1,0 +1,36 @@
+{
+  "scope": "sampled-frame editorial feedback (not a full watch or listening review)",
+  "reviewer": "agentconker",
+  "version": "0.9.8",
+  "original": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "repair",
+    "sourceMovieSha256": "5150db7d49f83ee62a13e744bac8e680bf89e5b27e9a2e85fe3d7d49292d72c5",
+    "oldFrameSha256": "56f1d54c8542967acfd62cbbd6091e86ca72ce35504114d717eca4bd3e5147b3",
+    "contactSheetSha256": "33024f7e9aa2b8528f23d025b80e19e93078c7c22550be7d90160f32e652f5b2",
+    "sampleSeconds": [
+      1.5,
+      13.083,
+      27.625,
+      40,
+      48.792,
+      61.5
+    ],
+    "feedback": "The rejected localhost frame reads as a concept slide: a headline beside a floating phone. The new samples read as a distinct cinematic 3D repair film, grounded in the damaged bumper, shop paperwork, and hardware.\n\n**One fix:** Reframe the 48.8s estimate shot as a tight insert on the revised estimate. The $5,100 total is visible, but the $900 mounting-bracket line is easy to miss at contact-sheet scale. Put both in the same close-up so the bracket shown at 40.0s clearly explains the increase."
+  },
+  "revision": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "repair",
+    "sourceMovieSha256": "cdfa31970b8b00dcac703fdb85c2b62d3a2ef32011153407ac2827d47b3dd168",
+    "oldFrameSha256": "33024f7e9aa2b8528f23d025b80e19e93078c7c22550be7d90160f32e652f5b2",
+    "contactSheetSha256": "691ba17a07933d93fc6c45df6cc6401fd6c9d44a6a9761f8d1486ea509a244ea",
+    "sampleSeconds": [
+      48.8
+    ],
+    "feedback": "Yes—the revised 48.8s close-up clearly shows “Previous estimate” at $4,200.00, “Mounting bracket” at +$900.00, and “Revised total” at $5,100.00 together. Nothing essential is illegible: the bracket charge clearly accounts for the increase."
+  }
+}

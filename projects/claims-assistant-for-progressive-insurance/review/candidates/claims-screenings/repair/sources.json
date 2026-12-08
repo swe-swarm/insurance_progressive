@@ -1,0 +1,34 @@
+{
+  "title": "The second signature | Claims Assistant",
+  "medium": "Original, purpose-built 3D animation; not live-action footage.",
+  "picture": {
+    "origin": "Original geometry, surface design, light, lenses, print props, editing and animation authored in the repair-film source. No imported models, photos, footage, or brand logos."
+  },
+  "sound": {
+    "narration": "Complete recorded sentences edited from the project-produced Classic narration. Kokoro-82M, am_michael, American English. No impersonation or live recorded speaker.",
+    "originalRecordingSeconds": 165.375,
+    "sourceAudioSha256": "4b31ee2f05cf385af3c0cb4e2b26aea5b81e0f0fbc6f69a8fc5cd9751c4b28e4",
+    "model": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "implementation": "https://github.com/hexgrad/kokoro",
+    "effects": "Procedurally synthesized shop air, metal contacts, paper and key sounds; no stock audio or music."
+  },
+  "context": [
+    {
+      "title": "Progressive: auto claims process",
+      "url": "https://www.progressive.com/claims/auto-process/"
+    },
+    {
+      "title": "Progressive: updated estimates during repairs",
+      "url": "https://www.progressive.com/claims/faq/repair-estimates/"
+    },
+    {
+      "title": "Microsoft: approval workflows",
+      "url": "https://learn.microsoft.com/en-us/power-automate/modern-approvals"
+    },
+    {
+      "title": "Microsoft Ignite Book of News",
+      "url": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+    }
+  ],
+  "scope": "Scenario amounts and paperwork are illustrative. Software-assisted steps are proposed concepts, not evidence of a deployed Progressive system."
+}

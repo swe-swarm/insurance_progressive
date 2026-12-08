@@ -1,0 +1,5 @@
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.vtt -text whitespace=cr-at-eol
+transcript.txt -text whitespace=cr-at-eol

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repair desk | Maya's estimate</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172b36;background:#f0f1ed;font:clamp(16px,1.23vw,24px)/1.45 "Segoe UI",Arial,sans-serif;overflow-x:hidden}
+header{height:3.9em;background:#1b3136;color:#f6f5ef;display:flex;align-items:center;justify-content:space-between;padding:0 4vw}header strong{font-weight:600;letter-spacing:-.03em}header span{font-size:.76em;color:#c0d6d4}header b{font-weight:500}
+main{width:91%;max-width:1800px;margin:0 auto;padding:1.25em 0 2em}.crumb,.eyebrow{font-size:.72em;color:#4a6468;font-weight:650;letter-spacing:.09em;text-transform:uppercase}
+.heading{display:flex;align-items:end;justify-content:space-between;margin:.55em 0 1em}.heading h1{margin:0;font-size:2.4em;font-weight:560;letter-spacing:-.065em;line-height:1.15}.heading p{margin:.25em 0 0;color:#516168}.badge{border:1px solid #b3c4ba;border-radius:2em;color:#234d40;background:#e6eee6;padding:.27em .77em;font-size:.74em;font-weight:600;white-space:nowrap}
+.grid{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(0,1fr);gap:1.15em;align-items:start}.surface{background:#fff;border:1px solid #d6dcd7;border-radius:1em}.document{padding:1.42em 1.65em}.ledger{padding:1.4em 1.2em;background:#fafbf8}
+h2{font-size:1.55em;line-height:1.18;letter-spacing:-.045em;font-weight:560;margin:.3em 0}h3{margin:0;font-size:1em;font-weight:600}
+.lead{margin:0;color:#566970;font-size:.9em}.amounts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7em;margin:1.15em 0}
+.amounts>div{padding:.65em 1em;border-radius:.65em;background:#f1f4ef}.amounts>div:last-child{background:#e8eff0}.label{display:block;font-size:.73em;color:#4a6368}
+.amount{font-size:1.98em;letter-spacing:-.06em;font-weight:550;font-variant-numeric:tabular-nums}.amount small{font-size:.41em;letter-spacing:0;color:#356661}
+table{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.62em .15em;border-bottom:1px solid #dfe4df}th{font-size:.84em;color:#53646b;font-weight:550}td:last-child,th:last-child{text-align:right}.change{font-weight:600;color:#75471c}
+.decision{background:#f6f4ee;border-radius:.55em;padding:.65em .85em;margin:1em 0 .8em;font-size:.83em}.decision strong{display:block}.decision p{margin:.15em 0 0}
+button{font:inherit;font-size:.84em;cursor:pointer;border-radius:.4em;border:1px solid #214e50;padding:.63em 1.06em;background:#214e50;color:white;font-weight:600}button:focus-visible{outline:.18em solid #c98740;outline-offset:3px}
+.ghost{border-color:#c8d2cd;background:white;color:#344c50}.actions{display:flex;align-items:center;gap:.65em}
+.ledger ol{list-style:none;margin:1em 0;padding:0}.ledger li{padding:.67em 0;border-top:1px solid #dce3da}.ledger li strong{display:block;font-size:.84em}.ledger li span{display:block;font-size:.73em;color:#52646c}.counts{display:flex;gap:1.5em;border-top:1px solid #ccd5cd;padding:.7em 0}.counts b{font-weight:600;font-size:1.46em}.counts span{display:block;font-size:.69em;color:#52646c}
+#pointer{display:none;pointer-events:none;position:fixed;z-index:5;width:30px;height:40px;filter:drop-shadow(0 2px 3px #0005)}
+.compare-view main{max-width:1550px}.compare-view .heading,.compare-view .ledger{display:none}.compare-view .grid{display:block;margin-top:.7em}
+.compare-view .document{font-size:1.15em;padding:1em 1.45em}.compare-view .amounts{margin:.65em 0}.compare-view .amount{font-size:2.5em}
+.compare-view .document tr:last-child .change{font-size:1.35em}.compare-view .document tbody tr:last-child{background:#fff3dd}.compare-view td{padding:.48em .5em}
+@media(max-width:780px){.grid{grid-template-columns:1fr}.heading{display:block}.heading .badge{display:inline-block;margin-top:.5em}header{padding:0 3vw}.document{padding:1em}main{width:94%}}
+</style>
+<div id="screen"><header><strong>Repair desk</strong><span>Workflow prototype &nbsp; / &nbsp; <b>Jordan · Claims representative</b></span></header>
+<main><div class="crumb">Assigned work &nbsp; / &nbsp; Repairs &nbsp; / &nbsp; Maya</div>
+<div class="heading"><div><h1>Maya's repair</h1><p>Customer-selected shop &nbsp; · &nbsp; Jordan owns the callback</p></div><span class="badge" id="status"></span></div>
+<div class="grid"><section class="document surface" id="document"></section><aside class="ledger surface" aria-label="Claim activity"><div class="eyebrow">Case activity</div><h2>Decision record</h2><ol id="events"></ol><div class="counts"><div><b id="receipt-count"></b><span>Approval receipts</span></div><div><b id="appointments"></b><span>Shop appointments</span></div></div></aside></div>
+</main></div>
+<svg id="pointer" viewBox="0 0 32 42" aria-hidden="true"><path d="M3 2 28 25 16 26 22 37 16 40 10 28 3 34Z" fill="#152e36" stroke="#fff" stroke-width="2.4"/></svg>
+<script>
+const versions=[[['Original repair scope',4200]],[['Original repair scope',4200],['Damaged bracket',900]]];
+const total=v=>versions[v-1].reduce((sum,item)=>sum+item[1],0),money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+let state;
+function reset(){state={step:0,receipts:new Map(),appointments:0,events:[['Inspection sheet received',"Jordan followed up with the shop after the folder lookup failed."],['Repair route confirmed',"Maya chose her own shop."]]};draw()}
+function approve(version){if(!state.receipts.has(version)){state.receipts.set(version,`Receipt 0${version}`);state.events.unshift([`Receipt 0${version} · Jordan`, `Version 0${version} approved for ${money(total(version))}.`]);if(version===1)state.appointments=1}}
+const steps=[
+  ['Version 01','Shop estimate','The estimate is ready. No authorization has been sent.','Review required','Check the submitted scope before authorizing work.','Review estimate'],
+  ['Version 01','Review the original scope','Customer route and shop sheet are on file.','Jordan’s decision','Approval applies to this version only. The shop does not receive a second appointment for the same work.','Approve $4,200'],
+  ['Version 01 · approved','Receipt issued','The first estimate is approved. The repair can be scheduled.','Receipt 01','Jordan owns the callback. One appointment is on the file.','Open repeat request'],
+  ['Incoming request','Same version received again','Compare the incoming request with the decision already on file.','Same scope · same total','The existing receipt can be returned. Another approval is not required.','Return existing receipt'],
+  ['Request resolved','Receipt reused','The duplicate did not create another approval or appointment.','No change to the decision','Receipt 01 still belongs to the original estimate.','Open shop supplement'],
+  ['Version 02 · submitted','A supplement from the shop','The inspection missed a damaged bracket. The shop has revised its estimate.','Supplement pending','Receipt 01 cannot authorize work added later.','Compare versions'],
+  ['Read-only comparison','What changed?','Compare the submitted scope with the version Jordan approved.','One changed line','The comparison identifies the difference. It cannot approve the extra work.','Inspect shop sheet'],
+  ['Shop sheet · reviewed','Check the added work','Shop finding: damaged bracket identified during repair.','Jordan’s decision','The inspection sheet supports the added line. Record a new decision against version 02.','Approve $5,100'],
+  ['Version 02 · approved','Second decision recorded','The earlier receipt stays attached to the earlier estimate.','Receipt 02','The new receipt belongs to version 02. Jordan can explain the change to Maya.','Open handoff'],
+  ['Handoff','What the next rep needs','Two decisions remain independently traceable. One appointment remains on the file.','Completion check','Shop completion note and customer update reviewed. The original estimate, the supplement and both receipts stay in the record.','Complete handoff'],
+  ['Handoff complete','One repair, two decisions','The next representative can see what changed and who made each decision.','Ready for review','The read-only comparison prepared the work. Jordan made the approvals.','Restart walkthrough']
+];
+function advance(){
+  if(state.step===10){reset();return}
+  if(state.step===1)approve(1);
+  if(state.step===3){approve(1);state.events.unshift(['Repeat request resolved','Returned receipt 01. No new appointment.'])}
+  if(state.step===4)state.events.unshift(['Version 02 received','Shop added a damaged bracket.']);
+  if(state.step===7)approve(2);
+  if(state.step===9)state.events.unshift(['Handoff recorded','Completion note and customer update checked.']);
+  state.step++;draw()
+}
+function draw(){const i=state.step,[tag,title,lead,decision,detail,action]=steps[i],revised=i>=5,delta=total(2)-total(1);
+  document.getElementById('screen').classList.toggle('compare-view',i===6);
+  document.getElementById('status').textContent=i===10?'Handoff complete':i>=8?'Supplement approved':revised?'Supplement review':i>=2?'Repair authorized':'Awaiting decision';
+  const rows=versions[revised?1:0].map(([label,value],idx)=>`<tr><td>${label}</td><td>${idx?'Added in v02':'On file'}</td>${revised?`<td>${idx?'—':money(value)}</td>`:''}<td class="${idx?'change':''}">${money(value)}</td></tr>`).join('');
+  document.getElementById('document').innerHTML=`<div class="eyebrow">${tag}</div><h2>${title}</h2><p class="lead">${lead}</p><div class="amounts"><div><span class="label">${revised?'Approved · version 01':'Submitted · version 01'}</span><span class="amount">${money(total(1))}</span></div><div><span class="label">${revised?'Revised · version 02':'Authorization'}</span><span class="amount">${revised?`${money(total(2))} <small>+${money(delta)}</small>`:i>=2?'Approved':'Pending'}</span></div></div><table><thead><tr><th>Repair scope</th><th>Source</th>${revised?'<th>v01</th>':''}<th>${revised?'v02':'Estimate'}</th></tr></thead><tbody>${rows}</tbody></table><div class="decision"><strong>${decision}</strong><p>${detail}</p></div><div class="actions"><button id="next">${action}</button>${i>0&&i<10?'<button id="restart" class="ghost">Start over</button>':''}</div>`;
+  document.getElementById('next').onclick=advance;const restart=document.getElementById('restart');if(restart)restart.onclick=reset;
+  document.getElementById('events').innerHTML=state.events.slice(0,4).map(([a,b])=>`<li><strong>${a}</strong><span>${b}</span></li>`).join('');
+  document.getElementById('receipt-count').textContent=state.receipts.size;document.getElementById('appointments').textContent=state.appointments;
+}reset();
+</script></html>
