@@ -89,6 +89,14 @@ test('Flipcard v0.1 manifests include evidence and exact media identity without 
     assert.deepEqual(manifest.design.back.tabs.map((tab) => tab.id), ['overview', 'evidence', 'ranking', 'comments', 'schema']);
   }
 });
+
+test('revision library defaults to all 51 recorded renders', () => {
+  const page = readFileSync(path.join(docs, 'src', 'pages', 'video-library.tsx'), 'utf8');
+  const staticPage = readFileSync(path.join(docs, 'video-library', 'index.html'), 'utf8');
+  assert.match(page, /useState\(true\)/);
+  assert.match(staticPage, /id="all" type="checkbox" checked/);
+  assert.equal(catalog.projects.flatMap((project) => project.revisions).length, 51);
+});
 test('all skills, including nested Office skills, have source-backed template entries', () => {
   const entries = walk(path.join(root, 'library', 'skills')).filter((f) => /^skill\.md$/i.test(path.basename(f)));
   const actual = catalog.templates.filter((t) => t.category === 'Skills').map((t) => t.source).sort();

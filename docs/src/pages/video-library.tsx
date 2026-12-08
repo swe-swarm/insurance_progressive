@@ -77,7 +77,7 @@ export default function VideoLibrary() {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
   const [visualFilter, setVisualFilter] = useState('all');
-  const [allRevisions, setAllRevisions] = useState(false);
+  const [allRevisions, setAllRevisions] = useState(true);
   const [selected, setSelected] = useState<Video | null>(null);
   const [order, setOrder] = useState('catalog');
   const [reviews, setReviews] = useState<Reviews>({});
