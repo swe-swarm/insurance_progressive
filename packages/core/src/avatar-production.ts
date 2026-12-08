@@ -692,7 +692,9 @@ function frameSvg(
         : mouthOrder[Math.floor(relative / Math.max(2, Math.round(options.fps / 8))) % mouthOrder.length];
     const scale = fullDemo ? claimsStyle?.28:.34 : hybrid ? 0.78 : claimsStyle?.93:.88,
       left = fullDemo ? 15 + i * 1760 : hybrid ? 50 + i * 275 : claimsStyle?350+i*850:300 + i * 820;
-    const bob = talking ? Math.sin(relative * 0.16) * 2 : 0;
+    // Keep the sole baseline fixed. Speech animation belongs to the face/rig,
+    // not a vertical translation of the entire character and its contact shadow.
+    const bob = 0;
     const seconds = relative / options.fps;
     const beats = claimsStyle && talking ? Math.sin(seconds * 3.2) * Math.sin(seconds * 1.1) : 0;
     body += avatarCharacterSvg(
