@@ -1,0 +1,6 @@
+{
+  "schemaVersion": "1.0.0",
+  "profile": "tenant-owner",
+  "label": "Tenant owners",
+  "context": "general"
+}

@@ -1,0 +1,11 @@
+Microsoft documents agent flows in Copilot Studio as deterministic, capacity-metered automations that agents can call as tools. Tenant owners decide readiness, owners, access boundaries and a rollout or rollback gate; tenant-specific settings remain open questions.
+
+Start with what you would be enabling. Microsoft documents agent flows as deterministic, following a rule-based path. Every flow has a trigger and at least one action. That predictability is the case for treating flows as the controlled part of an agent.
+
+Agents reach flows as tools. Microsoft documents that the agent's orchestrator can call the flow at runtime. Flows live in solutions, which give drafts and versioning, export, import and customization. Open question for you: which environments and solutions will hold them, and who owns each one?
+
+Capacity is the operational risk. Each action a flow executes consumes Copilot Studio capacity. Microsoft documents that when an environment has no Copilot Credits, new flow runs are blocked until credits return. So someone must own capacity monitoring. Open question: is capacity allocated to each target environment today?
+
+One change is irreversible. Microsoft documents that converting a Power Automate cloud flow to an agent flow is one-way. Treat each conversion as an approved change with a named approver, not a casual edit.
+
+Your decision has four parts: tenant readiness, accountable administrators, access boundaries, and a rollout or rollback gate. Proposed gate: pilot in one environment, confirm capacity, and keep conversion off until approved. Policies, roles and permissions in your tenant are unverified, so confirm them before rollout.

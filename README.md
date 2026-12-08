@@ -9,10 +9,18 @@ context, research, QC evidence, release artifacts, and production variants.
 - `projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822`
 - `projects/progressive-ebc-a049952d2a`
 - `projects/progressive-insurance-copilot-transformation`
+- `projects/copilot-studio-workflows-441630b6c9`
 - `projects/progressive-insurance-copilot-workshop-1cc1c8dbc4`
 
 The project trees preserve their original paths from `DarbotLM/a2swe`.
 Media files are stored with Git LFS.
+
+The workshop canonical content contains a proposed 60-minute facilitator agenda,
+exercise instructions and decision rubric. Its short narrated film is a
+facilitator briefing, not evidence that a workshop took place. The companion
+`projects/copilot-studio-workflows-441630b6c9/workshop/workflow-readiness.json`
+is a proposed readiness worksheet with synthetic cases and pending approvals,
+not an executable tenant deployment.
 
 ## Run the a2swe desktop app
 
@@ -42,7 +50,8 @@ existing synthetic case. The framework revision is recorded in [FRAMEWORK_UPSTRE
 ## Agent
 
 The account-level agent instructions are in `agent/SWE_AGENT.md`. The portable
-metadata and complete migrated-file inventory are in `agent-card.json`.
+metadata and original migration inventory are in `agent-card.json`; `projects.json`
+is the current project registry.
 
 Portfolio: https://github.com/swe-swarm/library
 

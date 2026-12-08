@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "renderId": "copilot-studio-workflows-441630b6c9-r1",
+  "contentDigest": "810b80eb5cc77c2eb3c8472be5ccd296e48d22523eb35f8e5fef5341e8bf92a8",
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "theme": {
+    "name": "microsoft-copilot-studio-brand",
+    "background": "#F4F8FC",
+    "foreground": "#000000",
+    "accent": "#0F6CBD",
+    "fontFamily": "'Segoe UI', Arial, sans-serif",
+    "headingFont": "'Segoe UI', Arial, sans-serif",
+    "radius": 10,
+    "palette": {
+      "primary": "#0F6CBD",
+      "header": "#000000",
+      "deep": "#000000",
+      "highlight": "#EBEBEB",
+      "paper": "#FFFFFF",
+      "line": "#C6D6E3",
+      "muted": "#666666",
+      "soft": "#E7F0F8",
+      "danger": "#B42318"
+    },
+    "source": {
+      "kind": "site",
+      "reference": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+      "retrievedAt": "2026-11-30T20:02:28.140Z",
+      "basis": "Derived from 2 documents on learn.microsoft.com: primary #0F6CBD, secondary #107C10, accent #BC2F32, dark #000000, light #EBEBEB; fonts Segoe UI. Inspired by the site; not an official brand asset."
+    }
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationSeconds": 104,
+    "sampleRate": 48000
+  }
+}

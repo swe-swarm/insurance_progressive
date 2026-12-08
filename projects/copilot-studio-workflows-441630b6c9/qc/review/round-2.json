@@ -1,0 +1,28 @@
+{
+  "round": 2,
+  "lens": "source-grounding",
+  "formatsReviewed": [],
+  "findings": [
+    {
+      "id": "release-not-produced",
+      "severity": "high",
+      "status": "open",
+      "message": "No release exists, so no output format could be opened. revision-produce fails with speech_model_unavailable: KOKORO_ONNX_MODEL; the downloaded public kokoro-v1.0.onnx did not match the pinned SHA-256 (speech_model_digest_mismatch) and was removed. The exact pinned model must be supplied; the pin was not altered and no placeholder audio was substituted.",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx", "pdf", "png", "jpeg", "remotion"]
+    },
+    {
+      "id": "canonical-grounding-checked",
+      "severity": "low",
+      "status": "resolved",
+      "message": "Canonical review only: all 7 claims in content-ir.json map to evidence in domain-pack.json; 6 quotes were verified verbatim in the stored intake receipts and quote digests recomputed. Narration text equals summary plus section bodies. Tenant configuration and the rollout gate are labelled open questions or proposals, not sourced facts.",
+      "formats": []
+    },
+    {
+      "id": "quote-locator-precision",
+      "severity": "low",
+      "status": "open",
+      "message": "Evidence ev-capacity uses a short quote fragment ('Every action your agent flow executes consumes'); claim wording adds 'Copilot Studio capacity', which the cited page supports in the same sentence but outside the quote. Consider extending the quote after release is possible.",
+      "formats": []
+    }
+  ]
+}

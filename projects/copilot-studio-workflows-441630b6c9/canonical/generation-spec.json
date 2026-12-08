@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "narrativeVariants": {
+    "enabled": true,
+    "mode": "all",
+    "stylePreset": "deadpan-corporate",
+    "reviewRequired": true,
+    "demoPolicy": "authentic-only",
+    "durationTargetSeconds": 120,
+    "characterPackId": "a2swe-original-office-v1",
+    "cast": [
+      {
+        "characterId": "narrator",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Narrator",
+        "role": "narrator",
+        "voiceProfileId": "af_heart",
+        "wardrobeLabel": "Narrator"
+      },
+      {
+        "characterId": "rae",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Rae",
+        "role": "lead",
+        "voiceProfileId": "af_sarah",
+        "wardrobeLabel": "Team"
+      },
+      {
+        "characterId": "quinn",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Quinn",
+        "role": "guide",
+        "voiceProfileId": "am_eric",
+        "wardrobeLabel": "Guide"
+      }
+    ],
+    "speech": {
+      "provider": "kokoro_onnx",
+      "roleVoices": [
+        {
+          "speakerId": "narrator",
+          "voiceProfileId": "af_heart"
+        },
+        {
+          "speakerId": "rae",
+          "voiceProfileId": "af_sarah"
+        },
+        {
+          "speakerId": "quinn",
+          "voiceProfileId": "am_eric"
+        }
+      ],
+      "voiceClone": false
+    },
+    "storyboardStyle": "cutout-office",
+    "tone": "deadpan-corporate"
+  }
+}

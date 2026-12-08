@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "copilot-studio-workflows-441630b6c9-tenant-owners",
+  "domainDigest": "faf1d013bea4471765987003bf52619ae2357b4eb96cb1e91d4c112ce11099e6",
+  "title": "Copilot Studio workflows: tenant readiness for agent flows",
+  "audience": "Tenant owners",
+  "decision": "Decide tenant readiness, name accountable administrators, set access boundaries and agree the rollout or rollback gate for agent flows.",
+  "language": "en",
+  "summary": "Microsoft documents agent flows in Copilot Studio as deterministic, capacity-metered automations that agents can call as tools. Tenant owners decide readiness, owners, access boundaries and a rollout or rollback gate; tenant-specific settings remain open questions.",
+  "claims": [
+    {
+      "claimId": "claim-deterministic",
+      "text": "Microsoft documents agent flows as deterministic: they run actions along a rule-based path.",
+      "evidenceIds": [
+        "ev-deterministic"
+      ]
+    },
+    {
+      "claimId": "claim-trigger-action",
+      "text": "Microsoft documents that every agent flow has a trigger and at least one action.",
+      "evidenceIds": [
+        "ev-trigger-action"
+      ]
+    },
+    {
+      "claimId": "claim-tool",
+      "text": "Microsoft documents that an agent's orchestrator can call an agent flow added as a tool at runtime.",
+      "evidenceIds": [
+        "ev-tool"
+      ]
+    },
+    {
+      "claimId": "claim-solutions",
+      "text": "Microsoft documents that agent flows live in solutions, which provide drafts and versioning, export, import and customization.",
+      "evidenceIds": [
+        "ev-solutions"
+      ]
+    },
+    {
+      "claimId": "claim-capacity",
+      "text": "Microsoft documents that each action an agent flow executes consumes Copilot Studio capacity.",
+      "evidenceIds": [
+        "ev-capacity"
+      ]
+    },
+    {
+      "claimId": "claim-blocked",
+      "text": "Microsoft documents that when an environment has no Copilot Credits, new agent flow runs are blocked until credits are available.",
+      "evidenceIds": [
+        "ev-blocked"
+      ]
+    },
+    {
+      "claimId": "claim-conversion",
+      "text": "Microsoft documents that converting a Power Automate cloud flow to an agent flow is a one-way operation.",
+      "evidenceIds": [
+        "ev-conversion"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-deterministic",
+      "sourceTitle": "Agent flows overview - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "retrievedAt": "2026-11-30T20:00:51.467Z"
+    },
+    {
+      "evidenceId": "ev-trigger-action",
+      "sourceTitle": "Agent flows overview - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "retrievedAt": "2026-11-30T20:00:51.467Z"
+    },
+    {
+      "evidenceId": "ev-tool",
+      "sourceTitle": "Use agent flows with your agent - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-flow",
+      "retrievedAt": "2026-11-30T20:00:43.212Z"
+    },
+    {
+      "evidenceId": "ev-solutions",
+      "sourceTitle": "Agent flows overview - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "retrievedAt": "2026-11-30T20:00:51.467Z"
+    },
+    {
+      "evidenceId": "ev-capacity",
+      "sourceTitle": "Agent flows overview - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "retrievedAt": "2026-11-30T20:00:51.467Z"
+    },
+    {
+      "evidenceId": "ev-blocked",
+      "sourceTitle": "Agent flows overview - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "retrievedAt": "2026-11-30T20:00:51.467Z"
+    },
+    {
+      "evidenceId": "ev-conversion",
+      "sourceTitle": "Agent flows overview - Microsoft Copilot Studio",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "retrievedAt": "2026-11-30T20:00:51.467Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "what-flows-are",
+      "title": "What an agent flow is",
+      "body": "Start with what you would be enabling. Microsoft documents agent flows as deterministic, following a rule-based path. Every flow has a trigger and at least one action. That predictability is the case for treating flows as the controlled part of an agent.",
+      "claimIds": [
+        "claim-deterministic",
+        "claim-trigger-action"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Sourced from the Microsoft Learn agent flows overview. No tenant configuration is asserted.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n T[Trigger] --> A[Action 1]\n A --> B[More actions]",
+        "caption": "Documented structure of an agent flow. Source: Microsoft Learn."
+      }
+    },
+    {
+      "sectionId": "how-agents-use-flows",
+      "title": "How agents call flows",
+      "body": "Agents reach flows as tools. Microsoft documents that the agent's orchestrator can call the flow at runtime. Flows live in solutions, which give drafts and versioning, export, import and customization. Open question for you: which environments and solutions will hold them, and who owns each one?",
+      "claimIds": [
+        "claim-tool",
+        "claim-solutions"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Environment and solution ownership are unverified and posed as questions.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n G[Agent orchestrator] --> F[Agent flow tool]\n F --> S[Solution in an environment]",
+        "caption": "Agent calls a flow tool held in a solution. Source: Microsoft Learn."
+      }
+    },
+    {
+      "sectionId": "capacity-gate",
+      "title": "Capacity is an operational gate",
+      "body": "Capacity is the operational risk. Each action a flow executes consumes Copilot Studio capacity. Microsoft documents that when an environment has no Copilot Credits, new flow runs are blocked until credits return. So someone must own capacity monitoring. Open question: is capacity allocated to each target environment today?",
+      "claimIds": [
+        "claim-capacity",
+        "claim-blocked"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Allocation and billing choices in the tenant are not verified here.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n A[Flow action runs] --> C[Capacity consumed]\n C --> Z{Credits left?}\n Z -->|No| B[New runs blocked]",
+        "caption": "Documented capacity behavior. Source: Microsoft Learn."
+      }
+    },
+    {
+      "sectionId": "one-way-conversion",
+      "title": "Conversion cannot be undone",
+      "body": "One change is irreversible. Microsoft documents that converting a Power Automate cloud flow to an agent flow is one-way. Treat each conversion as an approved change with a named approver, not a casual edit.",
+      "claimIds": [
+        "claim-conversion"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Approval workflow for conversion is a proposed control, not a sourced fact.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n P[Power Automate cloud flow] -->|one-way| F[Agent flow]",
+        "caption": "Conversion is one-way. Source: Microsoft Learn."
+      }
+    },
+    {
+      "sectionId": "tenant-decision",
+      "title": "The tenant owner decision",
+      "body": "Proposed gate: one pilot environment, a named owner, reviewed access boundaries and confirmed capacity. Record stop conditions and the previous solution version before rollout. Rollback means restoring an eligible version or disabling the pilot, never reversing a one-way flow conversion. Tenant policies, roles and permissions remain unverified.",
+      "claimIds": [
+        "claim-blocked",
+        "claim-conversion"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Use the proposed readiness worksheet in workshop/workflow-readiness.json. Require an administrator to supply environment, identity, connection, data-policy, capacity, alert and recovery evidence. Keep approval pending until those records exist. A rollback plan cannot reverse Power Automate-to-agent-flow conversion. Do not execute a conversion as part of this workshop.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n R[Readiness] --> O[Owners]\n O --> B[Access boundaries]\n B --> G{Rollout or rollback gate}",
+        "caption": "Proposed decision sequence for tenant owners."
+      }
+    }
+  ],
+  "voice": {
+    "style": "Calm, concrete and administrative; short sentences, open questions named",
+    "profileId": "am_michael",
+    "speed": 1,
+    "narration": "Microsoft documents agent flows in Copilot Studio as deterministic, capacity-metered automations that agents can call as tools. Tenant owners decide readiness, owners, access boundaries and a rollout or rollback gate; tenant-specific settings remain open questions.\n\nStart with what you would be enabling. Microsoft documents agent flows as deterministic, following a rule-based path. Every flow has a trigger and at least one action. That predictability is the case for treating flows as the controlled part of an agent.\n\nAgents reach flows as tools. Microsoft documents that the agent's orchestrator can call the flow at runtime. Flows live in solutions, which give drafts and versioning, export, import and customization. Open question for you: which environments and solutions will hold them, and who owns each one?\n\nCapacity is the operational risk. Each action a flow executes consumes Copilot Studio capacity. Microsoft documents that when an environment has no Copilot Credits, new flow runs are blocked until credits return. So someone must own capacity monitoring. Open question: is capacity allocated to each target environment today?\n\nOne change is irreversible. Microsoft documents that converting a Power Automate cloud flow to an agent flow is one-way. Treat each conversion as an approved change with a named approver, not a casual edit.\n\nYour decision has four parts: tenant readiness, accountable administrators, access boundaries, and a rollout or rollback gate. Proposed gate: pilot in one environment, confirm capacity, and keep conversion off until approved. Policies, roles and permissions in your tenant are unverified, so confirm them before rollout.",
+    "externalTransfer": false
+  },
+  "distribution": "external"
+}

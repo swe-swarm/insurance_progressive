@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "copilot-studio-workflows-441630b6c9",
+  "status": "indexed_not_quality_approved",
+  "excludedRoots": [
+    "qc/revisions/"
+  ],
+  "entries": [
+    {
+      "path": "qc/brand/brand-source.json",
+      "digest": "72356a8c9d2a454b637427f5e70a6a998a680584278f272f66771285ded27f53",
+      "byteSize": 4078
+    }
+  ]
+}

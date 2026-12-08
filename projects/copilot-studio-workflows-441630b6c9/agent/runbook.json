@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "runbookId": "copilot-studio-workflows-441630b6c9",
+  "projectId": "copilot-studio-workflows-441630b6c9",
+  "updatedAt": "2026-11-30T20:00:29.390Z",
+  "domainDigest": "fd67c5027fae19fcd0d8fd5d4cc21abc0eed201286fdaf79742d64dd0c068256",
+  "contentDigest": null,
+  "stage": "research",
+  "gates": [
+    {
+      "name": "domain",
+      "status": "pending",
+      "evidencePath": null,
+      "evidenceDigest": null
+    },
+    {
+      "name": "content",
+      "status": "pending",
+      "evidencePath": null,
+      "evidenceDigest": null
+    },
+    {
+      "name": "release",
+      "status": "pending",
+      "evidencePath": null,
+      "evidenceDigest": null
+    }
+  ],
+  "stages": [
+    {
+      "name": "scaffold",
+      "status": "complete",
+      "owner": null,
+      "dependencies": [],
+      "evidencePaths": [
+        "canonical/domain-pack.json"
+      ]
+    },
+    {
+      "name": "research",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "scaffold"
+      ],
+      "evidencePaths": []
+    },
+    {
+      "name": "content",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "research"
+      ],
+      "evidencePaths": []
+    },
+    {
+      "name": "render",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "content"
+      ],
+      "evidencePaths": []
+    },
+    {
+      "name": "qc",
+      "status": "not_started",
+      "owner": null,
+      "dependencies": [
+        "render"
+      ],
+      "evidencePaths": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "canonical/domain-pack.json",
+      "digest": "c95a225696c65c3e800221f68f8630718eb61ac0bbb45dfbb78e473208126ac8",
+      "mediaType": "application/vnd.a2swe.domain+json",
+      "stage": "scaffold"
+    }
+  ],
+  "blockers": [
+    "Domain evidence and release inputs are not complete."
+  ],
+  "nextAction": "Collect sources and evidence for the draft domain."
+}

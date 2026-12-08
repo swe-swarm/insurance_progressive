@@ -1,0 +1,28 @@
+{
+  "round": 4,
+  "lens": "brand-theme",
+  "formatsReviewed": [],
+  "findings": [
+    {
+      "id": "release-not-produced",
+      "severity": "high",
+      "status": "open",
+      "message": "No release exists, so no format could be opened or compared to the theme. revision-produce still fails with speech_model_unavailable: KOKORO_ONNX_MODEL; the pinned kokoro-v1.0.onnx (SHA-256 38d9b475...2bfa) must be installed at ~/Downloads/kokoro-onnx/. The pin was not altered and no placeholder was substituted. runbook-project and release-verify were not run.",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx", "pdf", "png", "jpeg", "remotion"]
+    },
+    {
+      "id": "theme-installed-from-site",
+      "severity": "low",
+      "status": "resolved",
+      "message": "canonical/render-theme.json was installed by brand-theme from learn.microsoft.com (primary #0F6CBD, Segoe UI, evidence in qc/brand/brand-source.json); no colors or fonts were hand-picked. It is site-derived, not an official brand asset, and rendered fidelity is unchecked.",
+      "formats": []
+    },
+    {
+      "id": "header-and-highlight-contrast",
+      "severity": "medium",
+      "status": "open",
+      "message": "Theme header is #000000 and highlight #EBEBEB (light gray, low contrast against the #F4F8FC background). Check header band and highlight rule legibility in every format once rendered; the theme's secondary color #107C10 is unused in the palette.",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx", "pdf", "png", "jpeg", "remotion"]
+    }
+  ]
+}

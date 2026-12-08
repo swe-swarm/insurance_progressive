@@ -1,0 +1,39 @@
+{
+  "round": 3,
+  "lens": "audience-narrative",
+  "formatsReviewed": [],
+  "findings": [
+    {
+      "id": "release-not-produced",
+      "severity": "high",
+      "status": "open",
+      "message": "Still no release: revision-produce fails with speech_model_unavailable: KOKORO_ONNX_MODEL (the pinned kokoro-v1.0.onnx, SHA-256 38d9b475...2bfa, is not installed; a public download did not match the pin and was removed). No format could be opened, runbook-project and release-verify were not run. The pin was not altered and no placeholder was substituted.",
+      "formats": ["html", "adaptiveDeck", "pptx", "docx", "pdf", "png", "jpeg", "remotion"]
+    },
+    {
+      "id": "narrative-canonical-review",
+      "severity": "low",
+      "status": "resolved",
+      "message": "Canonical narration reviewed only. Bottom line first: the summary names the tenant-owner decision (readiness, owners, access boundaries, rollout or rollback gate). Sequence fits the audience: what a flow is, how agents call it, capacity gate, irreversible conversion, then the decision. Tenant settings are posed as open questions and the gate as a proposal. Sections are short and not a feature walkthrough.",
+      "formats": []
+    },
+    {
+      "id": "decision-ordering",
+      "severity": "low",
+      "status": "open",
+      "message": "The decision is stated in the summary and last section but the first section starts with what flows are; consider opening the video with the decision once a render can be checked.",
+      "formats": ["remotion"]
+    },
+    {
+      "id": "quote-locator-precision",
+      "severity": "low",
+      "status": "open",
+      "message": "ev-capacity quote is a short fragment; the claim's 'Copilot Studio capacity' wording is supported by the same sentence outside the quote.",
+      "formats": []
+    }
+  ],
+  "toneFit": {
+    "score": 78,
+    "rubric": "Text-only assessment of canonical narration (no audio rendered): calm, concrete, administrative and not salesy; open questions are named plainly. Not higher because delivery, pacing and pronunciation could not be heard."
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "gradedAt": "2026-11-30T20:11:39.268Z",
+  "evidence": {
+    "analysis": null,
+    "mp4Qc": null,
+    "timeline": null
+  },
+  "audio": {
+    "score": null,
+    "grade": "not measured",
+    "subScores": {
+      "loudness": {
+        "score": null,
+        "weight": 25,
+        "value": null,
+        "target": "-16 LUFS ±1 LU",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "truePeak": {
+        "score": null,
+        "weight": 20,
+        "value": null,
+        "target": "≤ -1 dBTP",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "clipping": {
+        "score": null,
+        "weight": 15,
+        "value": null,
+        "target": "0 samples at full scale",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "noiseFloor": {
+        "score": null,
+        "weight": 15,
+        "value": null,
+        "target": "≤ -60 dBFS",
+        "method": "requires media analysis with detectable pauses",
+        "status": "not measured"
+      },
+      "format": {
+        "score": null,
+        "weight": 10,
+        "value": null,
+        "target": "48000 Hz stereo",
+        "method": "requires media analysis of the shipped MP4",
+        "status": "not measured"
+      },
+      "durationSync": {
+        "score": null,
+        "weight": 15,
+        "value": null,
+        "target": "within one frame",
+        "method": "requires encoded MP4 QC and timeline",
+        "status": "not measured"
+      },
+      "avOffset": {
+        "score": null,
+        "weight": 0,
+        "value": null,
+        "target": "lip-sync offset",
+        "method": "no per-event audio/visual offset measurement exists in the repository",
+        "status": "not measured"
+      }
+    }
+  },
+  "tone": {
+    "score": null,
+    "grade": "not measured",
+    "subScores": {
+      "pace": {
+        "score": null,
+        "weight": 35,
+        "value": null,
+        "target": "140-170 wpm",
+        "method": "requires narration and media analysis",
+        "status": "not measured"
+      },
+      "pauses": {
+        "score": null,
+        "weight": 20,
+        "value": null,
+        "target": "mean 0.3-1.2 s",
+        "method": "requires media analysis",
+        "status": "not measured"
+      },
+      "prosody": {
+        "score": null,
+        "weight": 0,
+        "value": null,
+        "target": "pitch and emphasis variation",
+        "method": "no pitch or prosody tracker exists in the repository",
+        "status": "not measured"
+      },
+      "transcriptMatch": {
+        "score": null,
+        "weight": 15,
+        "value": null,
+        "target": "caption/narration word F1 ≥ 0.98",
+        "method": "requires timeline subtitle cues",
+        "status": "not measured"
+      },
+      "toneFit": {
+        "score": null,
+        "weight": 30,
+        "value": null,
+        "target": "rubric grade 0-100",
+        "method": "requires a toneFit grade in the review round record",
+        "status": "not measured"
+      }
+    }
+  },
+  "notMeasured": [
+    "audio.loudness",
+    "audio.truePeak",
+    "audio.clipping",
+    "audio.noiseFloor",
+    "audio.format",
+    "audio.durationSync",
+    "audio.avOffset",
+    "tone.pace",
+    "tone.pauses",
+    "tone.prosody",
+    "tone.transcriptMatch",
+    "tone.toneFit"
+  ]
+}

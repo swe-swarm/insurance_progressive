@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "variants": {
+    "character": [
+      {
+        "id": "c1-flows", "title": "What a flow is", "kind": "setup", "sectionId": "what-flows-are", "speakerId": "rae",
+        "text": "Quinn, before we switch anything on: Microsoft documents agent flows as deterministic, rule-based paths. Every flow has a trigger and at least one action.",
+        "claimIds": ["claim-deterministic", "claim-trigger-action"],
+        "disclosure": "Rae and Quinn are fictional original characters; claims are sourced from Microsoft Learn.", "emotionHint": "dry"
+      },
+      {
+        "id": "c2-tools", "title": "Flows as tools", "kind": "evidence", "sectionId": "how-agents-use-flows", "speakerId": "quinn",
+        "text": "Agents call them as tools at runtime, and flows live in solutions with versioning and export. Which environments hold them, and who owns each one? I do not know yet.",
+        "claimIds": ["claim-tool", "claim-solutions"],
+        "disclosure": "Environment ownership is an open question, not a sourced fact.", "emotionHint": "curious"
+      },
+      {
+        "id": "c3-capacity", "title": "Capacity gate", "kind": "friction", "sectionId": "capacity-gate", "speakerId": "rae",
+        "text": "Every action consumes capacity. With no Copilot Credits in an environment, new runs are blocked. Someone has to watch that.",
+        "claimIds": ["claim-capacity", "claim-blocked"],
+        "disclosure": "Capacity allocation in any tenant is unverified.", "emotionHint": "dry"
+      },
+      {
+        "id": "c4-conversion", "title": "One-way conversion", "kind": "intervention", "sectionId": "one-way-conversion", "speakerId": "quinn",
+        "text": "Converting a Power Automate cloud flow is one-way. So each conversion gets a named approver.",
+        "claimIds": ["claim-conversion"],
+        "disclosure": "The named-approver rule is a proposed control, not a Microsoft requirement.", "emotionHint": "neutral"
+      },
+      {
+        "id": "c5-decision", "title": "The decision", "kind": "outcome", "sectionId": "tenant-decision", "speakerId": "narrator",
+        "text": "Tenant owners decide readiness, administrators, access boundaries and a rollout or rollback gate. Proposed gate: one pilot environment, capacity confirmed, conversion held until approved.",
+        "claimIds": ["claim-blocked", "claim-conversion"],
+        "disclosure": "The gate is a proposed workflow for discussion, not a deployed configuration.", "emotionHint": "warm"
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "h1-flows", "title": "What a flow is", "kind": "setup", "sectionId": "what-flows-are", "speakerId": "narrator",
+        "text": "From the tenant owner's seat: agent flows are documented as deterministic, rule-based, each with a trigger and at least one action.",
+        "claimIds": ["claim-deterministic", "claim-trigger-action"],
+        "disclosure": "Sourced from Microsoft Learn; narrator is an original voice.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h2-tools", "title": "Flows as tools", "kind": "evidence", "sectionId": "how-agents-use-flows", "speakerId": "quinn",
+        "text": "An agent's orchestrator calls a flow tool at runtime. The flow sits in a solution. As owner, ask which environment, and who is accountable.",
+        "claimIds": ["claim-tool", "claim-solutions"],
+        "disclosure": "Quinn is a fictional administrator viewpoint; ownership questions are open.", "emotionHint": "curious"
+      },
+      {
+        "id": "h3-capacity", "title": "Capacity gate", "kind": "friction", "sectionId": "capacity-gate", "speakerId": "rae",
+        "text": "Each action consumes capacity, and an environment with no credits blocks new runs. That is your operational alarm.",
+        "claimIds": ["claim-capacity", "claim-blocked"],
+        "disclosure": "Rae is a fictional operations viewpoint; tenant capacity is unverified.", "emotionHint": "dry"
+      },
+      {
+        "id": "h4-conversion", "title": "One-way conversion", "kind": "intervention", "sectionId": "one-way-conversion", "speakerId": "narrator",
+        "text": "Conversion of a cloud flow to an agent flow is one-way, so treat it as an approved change.",
+        "claimIds": ["claim-conversion"],
+        "disclosure": "Treating it as an approved change is a proposed control.", "emotionHint": "neutral"
+      },
+      {
+        "id": "h5-decision", "title": "The decision", "kind": "outcome", "sectionId": "tenant-decision", "speakerId": "quinn",
+        "text": "Decide readiness, owners, access boundaries and the rollout or rollback gate. Confirm tenant policies and roles first; we have not verified them.",
+        "claimIds": ["claim-blocked", "claim-conversion"],
+        "disclosure": "Proposed decision sequence; tenant configuration is unverified.", "emotionHint": "warm"
+      }
+    ]
+  }
+}

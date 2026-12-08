@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "Copilot Studio workflows",
+  "kind": "topic",
+  "brief": "Source-backed tenant readiness for agent flows: deterministic triggers and actions, tool calls, solutions, capacity, one-way conversion and an evidence-backed pilot or hold decision. Companion workshop worksheet contains proposed controls, not deployed configuration.",
+  "audience": "Tenant owners",
+  "sources": [
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-flow"
+  ],
+  "libraryPaths": [],
+  "voiceProfile": "am_michael",
+  "speed": 1,
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "mode": "auto",
+  "narrativeVariants": {
+    "cast": [
+      {
+        "characterId": "narrator",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Narrator",
+        "role": "narrator",
+        "voiceProfileId": "af_heart",
+        "wardrobeLabel": "Narrator"
+      },
+      {
+        "characterId": "rae",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Rae",
+        "role": "lead",
+        "voiceProfileId": "af_sarah",
+        "wardrobeLabel": "Team"
+      },
+      {
+        "characterId": "quinn",
+        "designAssetId": null,
+        "designOrigin": "original",
+        "name": "Quinn",
+        "role": "guide",
+        "voiceProfileId": "am_eric",
+        "wardrobeLabel": "Guide"
+      }
+    ],
+    "characterPackId": "a2swe-original-office-v1",
+    "demoPolicy": "authentic-only",
+    "durationTargetSeconds": 120,
+    "enabled": true,
+    "mode": "all",
+    "reviewRequired": true,
+    "speech": {
+      "provider": "kokoro_onnx",
+      "roleVoices": [
+        {
+          "speakerId": "narrator",
+          "voiceProfileId": "af_heart"
+        },
+        {
+          "speakerId": "rae",
+          "voiceProfileId": "af_sarah"
+        },
+        {
+          "speakerId": "quinn",
+          "voiceProfileId": "am_eric"
+        }
+      ],
+      "voiceClone": false
+    },
+    "storyboardStyle": "cutout-office",
+    "stylePreset": "deadpan-corporate",
+    "tone": "deadpan-corporate"
+  },
+  "id": "copilot-studio-workflows-441630b6c9"
+}

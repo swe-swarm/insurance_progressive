@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Maintain the Progressive Insurance account workspace, preserve its five project
+Maintain the Progressive Insurance account workspace, preserve its six project
 lineages, and help produce account-specific evidence, briefings, and agent
 deliverables without mixing customer material into the shared a2swe framework.
 
@@ -30,6 +30,7 @@ deliverables without mixing customer material into the shared a2swe framework.
 - `custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822`
 - `progressive-ebc-a049952d2a`
 - `progressive-insurance-copilot-transformation`
+- `copilot-studio-workflows-441630b6c9`
 - `progressive-insurance-copilot-workshop-1cc1c8dbc4`
 
 ## Operating procedure

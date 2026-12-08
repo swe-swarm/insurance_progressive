@@ -1,0 +1,203 @@
+{
+  "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+  "finalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+  "retrievedAt": "2026-11-30T20:02:28.140Z",
+  "siteName": "Official Microsoft Copilot Studio documentation",
+  "themeColor": null,
+  "documents": [
+    {
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+      "mediaType": "text/html",
+      "digest": "4b1aaba94efc70e39342704d660b295e808566eee1d44d40fe360d61d5343afc",
+      "bytes": 67426
+    },
+    {
+      "url": "https://learn.microsoft.com/static/assets/0.4.03603.8379-b7d5d6ac/styles/site.css",
+      "mediaType": "text/css",
+      "digest": "f691c3c413a91404722104a545b72e3541ad83bae9010d9cae88bd87a4d07e34",
+      "bytes": 494742
+    }
+  ],
+  "colors": [
+    {
+      "hex": "#FFFFFF",
+      "weight": 1578,
+      "saturation": 0,
+      "luminance": 1
+    },
+    {
+      "hex": "#EBEBEB",
+      "weight": 645,
+      "saturation": 0,
+      "luminance": 0.8308
+    },
+    {
+      "hex": "#000000",
+      "weight": 527,
+      "saturation": 0,
+      "luminance": 0
+    },
+    {
+      "hex": "#161616",
+      "weight": 298,
+      "saturation": 0,
+      "luminance": 0.008
+    },
+    {
+      "hex": "#0F6CBD",
+      "weight": 225,
+      "saturation": 0.921,
+      "luminance": 0.145
+    },
+    {
+      "hex": "#107C10",
+      "weight": 200,
+      "saturation": 0.871,
+      "luminance": 0.1456
+    },
+    {
+      "hex": "#505050",
+      "weight": 154,
+      "saturation": 0,
+      "luminance": 0.0802
+    },
+    {
+      "hex": "#D1D1D1",
+      "weight": 149,
+      "saturation": 0,
+      "luminance": 0.6376
+    },
+    {
+      "hex": "#115EA3",
+      "weight": 145,
+      "saturation": 0.896,
+      "luminance": 0.1077
+    },
+    {
+      "hex": "#061329",
+      "weight": 142,
+      "saturation": 0.854,
+      "luminance": 0.0066
+    },
+    {
+      "hex": "#BC2F32",
+      "weight": 137,
+      "saturation": 0.75,
+      "luminance": 0.1295
+    },
+    {
+      "hex": "#EBF3FC",
+      "weight": 112,
+      "saturation": 0.067,
+      "luminance": 0.8879
+    },
+    {
+      "hex": "#424242",
+      "weight": 105,
+      "saturation": 0,
+      "luminance": 0.0545
+    },
+    {
+      "hex": "#8661C5",
+      "weight": 103,
+      "saturation": 0.508,
+      "luminance": 0.1765
+    },
+    {
+      "hex": "#EFD9FD",
+      "weight": 102,
+      "saturation": 0.142,
+      "luminance": 0.7507
+    },
+    {
+      "hex": "#242424",
+      "weight": 94,
+      "saturation": 0,
+      "luminance": 0.0176
+    },
+    {
+      "hex": "#3B2E58",
+      "weight": 92,
+      "saturation": 0.477,
+      "luminance": 0.0359
+    },
+    {
+      "hex": "#243A5E",
+      "weight": 90,
+      "saturation": 0.617,
+      "luminance": 0.0421
+    },
+    {
+      "hex": "#8A3707",
+      "weight": 80,
+      "saturation": 0.949,
+      "luminance": 0.0815
+    },
+    {
+      "hex": "#F7630C",
+      "weight": 76,
+      "saturation": 0.951,
+      "luminance": 0.2872
+    },
+    {
+      "hex": "#A7E3A5",
+      "weight": 73,
+      "saturation": 0.273,
+      "luminance": 0.6587
+    },
+    {
+      "hex": "#B10E1C",
+      "weight": 66,
+      "saturation": 0.921,
+      "luminance": 0.0975
+    },
+    {
+      "hex": "#FDCFB4",
+      "weight": 60,
+      "saturation": 0.289,
+      "luminance": 0.688
+    },
+    {
+      "hex": "#094509",
+      "weight": 58,
+      "saturation": 0.87,
+      "luminance": 0.0433
+    }
+  ],
+  "fonts": [
+    {
+      "family": "docons",
+      "weight": 12,
+      "role": "other"
+    },
+    {
+      "family": "Segoe UI",
+      "weight": 6,
+      "role": "body"
+    },
+    {
+      "family": "SFMono-Regular",
+      "weight": 5,
+      "role": "other"
+    },
+    {
+      "family": "Arial",
+      "weight": 2,
+      "role": "other"
+    },
+    {
+      "family": "Segoe UI",
+      "weight": 1,
+      "role": "other"
+    }
+  ],
+  "palette": {
+    "primary": "#0F6CBD",
+    "secondary": "#107C10",
+    "accent": "#BC2F32",
+    "dark": "#000000",
+    "light": "#EBEBEB"
+  },
+  "fontFamily": "'Segoe UI', Arial, sans-serif",
+  "headingFont": "'Segoe UI', Arial, sans-serif"
+}

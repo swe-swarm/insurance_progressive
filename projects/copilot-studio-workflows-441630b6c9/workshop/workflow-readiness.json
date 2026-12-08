@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "proposed-not-deployed",
+  "purpose": "Facilitated pilot-readiness worksheet; not an executable agent flow or evidence of tenant configuration",
+  "evidencePack": "../canonical/domain-pack.json",
+  "owners": {
+    "businessDecisionOwner": null,
+    "environmentAdministrator": null,
+    "connectionOwner": null,
+    "capacityAndAlertOwner": null,
+    "humanApprovalOwner": null,
+    "recoveryOwner": null
+  },
+  "readiness": [
+    { "gate": "Target environment and solution identified", "evidence": null, "status": "pending" },
+    { "gate": "Identity, connector access and data policies reviewed by administrator", "evidence": null, "status": "pending" },
+    { "gate": "Capacity allocation, blocked-run alert and escalation verified", "evidence": null, "status": "pending" },
+    { "gate": "Input validation, human approval and duplicate handling demonstrated with synthetic data", "evidence": null, "status": "pending" },
+    { "gate": "Previous eligible solution version and disable-pilot recovery rehearsed", "evidence": null, "status": "pending" },
+    { "gate": "Conversion excluded unless separately approved; one-way operation acknowledged", "evidence": null, "status": "pending" }
+  ],
+  "syntheticContract": {
+    "requestId": "workshop-request-001",
+    "claimId": "synthetic-claim-001",
+    "estimateVersion": 1,
+    "amountUsd": 4200,
+    "operation": "propose-authorization",
+    "expectedDuplicateBehavior": "Return the existing receipt for the same request and estimate version without a second side effect",
+    "approvalBinding": ["claimId", "estimateVersion", "amountUsd", "operation"],
+    "supplement": { "estimateVersion": 2, "amountUsd": 5100, "approval": "new human approval required under this proposed design" }
+  },
+  "tabletopCases": [
+    { "case": "Missing required input", "expected": "Reject before any write", "actual": null, "status": "not-run" },
+    { "case": "Caller outside approved access boundary", "expected": "Deny; no side effect; route to accountable owner", "actual": null, "status": "not-run" },
+    { "case": "Duplicate approved request", "expected": "Return the original receipt; one side effect only", "actual": null, "status": "not-run" },
+    { "case": "Response lost after an accepted write", "expected": "Reconcile by request ID before retrying; do not blindly repeat the write", "actual": null, "status": "not-run" },
+    { "case": "Version 1 approval reused for version 2", "expected": "Hold; require a fresh human decision bound to version 2", "actual": null, "status": "not-run" },
+    { "case": "No environment credits", "expected": "New runs are blocked per the captured Microsoft documentation; escalate and verify recovery", "actual": null, "status": "not-run" },
+    { "case": "Unavailable read-only lookup", "expected": "Keep information unknown; do not invent a successful response", "actual": null, "status": "not-run" }
+  ],
+  "rolloutDecision": { "decision": "pending", "approver": null, "evidence": null, "stopConditions": [], "recoveryProcedure": null },
+  "disclosures": [
+    "All IDs and dollar amounts are synthetic workshop data, not customer records.",
+    "Duplicate handling and version-bound approval are proposed design controls, not built-in product guarantees.",
+    "No tenant access, capacity, licensing, deployment, or business outcome has been verified."
+  ]
+}

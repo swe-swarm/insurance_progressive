@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "domainId": "copilot-studio-workflows-441630b6c9",
+  "kind": "topic",
+  "canonicalName": "Copilot Studio workflows",
+  "asOf": "2026-11-30",
+  "windowStart": "2026-02-28",
+  "timezone": "UTC",
+  "state": "ready",
+  "sources": [
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-flows-overview",
+      "domainId": "copilot-studio-workflows-441630b6c9",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+      "publisher": "Microsoft",
+      "title": "Agent flows overview - Microsoft Copilot Studio",
+      "publicationDate": null,
+      "modifiedDate": "2026-11-12",
+      "retrievedAt": "2026-11-30T20:00:51.467Z",
+      "dateEvidence": "Page metadata updated_at 2026-11-12.",
+      "contentHash": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "distribution": "public"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-advanced-flow",
+      "domainId": "copilot-studio-workflows-441630b6c9",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/advanced-flow",
+      "publisher": "Microsoft",
+      "title": "Use agent flows with your agent - Microsoft Copilot Studio",
+      "publicationDate": null,
+      "modifiedDate": "2026-10-31",
+      "retrievedAt": "2026-11-30T20:00:43.212Z",
+      "dateEvidence": "Page metadata updated_at 2026-10-31.",
+      "contentHash": "facd4d76e9eb83c502d103b1d3da68a8d1b8b16b2cf4884b0b03f7fa49ae23da",
+      "distribution": "public"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "ev-deterministic",
+      "sourceId": "src-flows-overview",
+      "sourceDigest": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "locator": "Benefits of agent flows",
+      "quote": "Agent flows are deterministic. They execute actions or tasks following a rule-based path.",
+      "quoteDigest": "e0843b9b32820b191bd0c3d12abd95dd432d0b5fb6111fe0cabb5b201be0641f"
+    },
+    {
+      "evidenceId": "ev-trigger-action",
+      "sourceId": "src-flows-overview",
+      "sourceDigest": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "locator": "Triggers and actions in agent flows",
+      "quote": "An agent flow consists of a trigger and at least one action.",
+      "quoteDigest": "ff14b8ab0417247b26ddabadefe73e8c7d681be0775e29b66970a7e5bd7cc4ff"
+    },
+    {
+      "evidenceId": "ev-capacity",
+      "sourceId": "src-flows-overview",
+      "sourceDigest": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "locator": "Manage agent flow capacity usage",
+      "quote": "Every action your agent flow executes consumes",
+      "quoteDigest": "346883a135487033270f85e5023b012bc57de7330642ff04357f6f184500ef33"
+    },
+    {
+      "evidenceId": "ev-blocked",
+      "sourceId": "src-flows-overview",
+      "sourceDigest": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "locator": "Manage agent flow capacity usage",
+      "quote": "When an environment has no Copilot Credits available, new agent flow runs are blocked until credits are available.",
+      "quoteDigest": "649947bdc75fcf80ffb7634992a4e43f84c16d289e4a429b2fc84f66be04b182"
+    },
+    {
+      "evidenceId": "ev-conversion",
+      "sourceId": "src-flows-overview",
+      "sourceDigest": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "locator": "Convert a Power Automate flow to an agent flow",
+      "quote": "Conversion is a one-way operation.",
+      "quoteDigest": "b88cc290d7c3f5cd5d81536519ff7dc0825055bd7b8da2e520dbab72066c7425"
+    },
+    {
+      "evidenceId": "ev-solutions",
+      "sourceId": "src-flows-overview",
+      "sourceDigest": "8367c5f4c1f952050a03ca4f8f172de1f45bb375c5d9c033f1b193f4685467d5",
+      "locator": "Work with agent flows in solutions",
+      "quote": "Agent flows are included in solutions, where you have access to advanced capabilities, such as drafts and versioning, export, import, and customization.",
+      "quoteDigest": "b2cd01e4d4156b8aa8cb526861cf1e16f2411718b56d5073cdf65f197704648b"
+    },
+    {
+      "evidenceId": "ev-tool",
+      "sourceId": "src-advanced-flow",
+      "sourceDigest": "facd4d76e9eb83c502d103b1d3da68a8d1b8b16b2cf4884b0b03f7fa49ae23da",
+      "locator": "Introduction",
+      "quote": "the agent's orchestrator can call the flow at runtime",
+      "quoteDigest": "bed76b87364e4bb7e96aafbf3f9d4f8b9353e87ad9deeaa7d325e0294afe5519"
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "claim-deterministic",
+      "wording": "Microsoft documents agent flows as deterministic: they run actions along a rule-based path.",
+      "evidenceIds": ["ev-deterministic"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-trigger-action",
+      "wording": "Microsoft documents that every agent flow has a trigger and at least one action.",
+      "evidenceIds": ["ev-trigger-action"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-capacity",
+      "wording": "Microsoft documents that each action an agent flow executes consumes Copilot Studio capacity.",
+      "evidenceIds": ["ev-capacity"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-blocked",
+      "wording": "Microsoft documents that when an environment has no Copilot Credits, new agent flow runs are blocked until credits are available.",
+      "evidenceIds": ["ev-blocked"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-conversion",
+      "wording": "Microsoft documents that converting a Power Automate cloud flow to an agent flow is a one-way operation.",
+      "evidenceIds": ["ev-conversion"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-solutions",
+      "wording": "Microsoft documents that agent flows live in solutions, which provide drafts and versioning, export, import and customization.",
+      "evidenceIds": ["ev-solutions"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-tool",
+      "wording": "Microsoft documents that an agent's orchestrator can call an agent flow added as a tool at runtime.",
+      "evidenceIds": ["ev-tool"],
+      "disposition": "supported"
+    }
+  ],
+  "knownGaps": [
+    "Tenant-specific configuration (environments, DLP policies, roles, capacity allocation) is not verified and is treated as open questions for tenant owners",
+    "The theme is inspired by the public Microsoft Learn site, not an approved Progressive or Microsoft brand asset",
+    "Only two public Microsoft Learn pages were reviewed"
+  ]
+}
