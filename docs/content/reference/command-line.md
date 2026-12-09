@@ -23,6 +23,7 @@ Node: the current runtime when it satisfies `engines`, otherwise `A2SWE_NODE`.
 | `node packages/core/src/cli.ts capabilities` | Print current core capability summary |
 | `node packages/core/src/cli.ts voice-profiles` | List shared local speech profiles |
 | `node packages/core/src/cli.ts audio-render --root PROJECT --engine both --voice am_michael` | Produce matched Kokoro and ONNX narration through the managed speech producer |
+| `node packages/core/src/cli.ts audio-render --root PROJECT --engine kokoro --voice nova --cleanup on` | Produce a clean voice track: speech high-pass, boundary fades and low-pass denoise before mastering (`--cleanup` defaults to `off` for engine comparison) |
 | `node packages/core/src/cli.ts qc-index --root PROJECT` | Refresh project evidence paths and hashes |
 | `node packages/core/src/cli.ts project-init --id SLUG --name NAME --kind topic --as-of DATE --out DIR` | Create canonical draft-domain, runbook and QC records, the neutral default brand theme and the project VS Code workspace |
 | `node packages/core/src/cli.ts validate --schema ... --file ...` | Validate a contract file |

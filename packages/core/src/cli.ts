@@ -46,7 +46,7 @@ async function main(): Promise<void> {
     endpoint: { type: 'string' }, checkpoint: { type: 'string' }, url: { type: 'string' }, domain: { type: 'string' },
     review: { type: 'string' }, approvals: { type: 'string' }, trust: { type: 'string' },
     content: { type: 'string' }, render: { type: 'string' }, approval: { type: 'string' }, assets: { type: 'string' },
-    engine: { type: 'string' }, voice: { type: 'string' }, variants: { type: 'string' }, force: { type: 'boolean' }, 'keep-release': { type: 'boolean' }, 'defer-visual-variations': { type: 'boolean' },
+    engine: { type: 'string' }, voice: { type: 'string' }, cleanup: { type: 'string' }, variants: { type: 'string' }, force: { type: 'boolean' }, 'keep-release': { type: 'boolean' }, 'defer-visual-variations': { type: 'boolean' },
     'skip-media-probe': { type: 'boolean' }, install: { type: 'boolean' }, canonical: { type: 'boolean' }, audience: { type: 'string' }, scope: { type: 'string' },
     marks: { type: 'string' }, variant: {type:'string'}, 'narrative-variants': {type:'string'}, 'dry-run': {type:'boolean'}
   } });
@@ -68,7 +68,7 @@ async function main(): Promise<void> {
       '  domain-init --id SLUG --name NAME --kind company|customer|topic|framework|repository|tool --as-of YYYY-MM-DD [--out FILE]',
       '  project-init --id SLUG --name NAME --kind company|customer|topic|framework|repository|tool --as-of YYYY-MM-DD --out NEW_DIRECTORY',
       '  voice-profiles',
-      '  audio-render --root PROJECT_DIRECTORY [--engine both|kokoro|kokoro_onnx] [--voice PROFILE_ID]',
+      '  audio-render --root PROJECT_DIRECTORY [--engine both|kokoro|kokoro_onnx] [--voice PROFILE_ID] [--cleanup off|auto|on]',
       '  qc-index --root PROJECT_DIRECTORY',
       '  media-analyze --file MEDIA --out NEW_DIRECTORY',
       '  agentyankers-review --root EPISODE_DIRECTORY [--marks MARK_INDEX_JSON] [--out REPORT_JSON]',
@@ -171,7 +171,8 @@ async function main(): Promise<void> {
   if (command === 'voice-profiles' || command === 'audio-render') {
     const { voiceProfiles, renderProjectAudio } = await import('./media-remotion.ts');
     const result = command === 'voice-profiles' ? voiceProfiles()
-      : await renderProjectAudio(required('root'), values.engine ?? 'both', values.voice);
+      : await renderProjectAudio(required('root'), values.engine ?? 'both', values.voice, undefined,
+        (values.cleanup ?? 'off') as 'auto' | 'off' | 'on');
     if (command === 'audio-render') {
       const { indexProjectQc } = await import('./release.ts');
       await indexProjectQc(required('root'));

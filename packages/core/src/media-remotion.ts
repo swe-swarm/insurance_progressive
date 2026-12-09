@@ -2044,8 +2044,9 @@ async function speechEnvironment(engine: string): Promise<NodeJS.ProcessEnv & { 
 }
 
 export async function renderProjectAudio(projectDirectory: string, engine: string, profileId?: string,
-  performance?: Pick<ContentIR['voice'], 'narration' | 'speed' | 'pronunciations'>) {
+  performance?: Pick<ContentIR['voice'], 'narration' | 'speed' | 'pronunciations'>, cleanup: 'auto' | 'off' | 'on' = 'off') {
   if (!['both', 'kokoro', 'kokoro_onnx'].includes(engine)) throw new Error('invalid_speech_engine');
+  if (!['auto', 'off', 'on'].includes(cleanup)) throw new Error('invalid_audio_cleanup');
   const project = path.resolve(projectDirectory);
   const contentFile = path.join(project, 'canonical', 'content-ir.json');
   const content = existsSync(contentFile) ? validate('ContentIR', JSON.parse(await readFile(contentFile, 'utf8'))) : null;
@@ -2079,7 +2080,7 @@ export async function renderProjectAudio(projectDirectory: string, engine: strin
       };
       await writeFile(path.join(staging, 'narration.json'), stableJson(payload));
       const env = await speechEnvironment(selected);
-      env.A2SWE_AUDIO_CLEANUP = 'off';
+      env.A2SWE_AUDIO_CLEANUP = cleanup;
       const run = spawnSync(env.A2SWE_PYTHON, ['scripts/synthesize-audio.py', 'narration.json'], {
         cwd: staging, env, encoding: 'utf8', timeout: 10 * 60 * 1000, maxBuffer: 16 * 1024 * 1024, windowsHide: true
       });
@@ -2107,7 +2108,7 @@ export async function renderProjectAudio(projectDirectory: string, engine: strin
       await writeFile(path.join(target, output.metadata), stableJson(metadata));
     }
     const comparison = { schemaVersion: '1.0.0', profile, narrationSha256: sha256(narration),
-      voiceTensorSha256: expectedVoiceDigest, phonemesSha256: expectedPhonemes, cleanup: 'off',
+      voiceTensorSha256: expectedVoiceDigest, phonemesSha256: expectedPhonemes, cleanup,
       waveformParity: 'not_expected_independent_stochastic_excitation', outputs };
     await writeFile(path.join(target, 'comparison.json.tmp'), stableJson(comparison));
     await rename(path.join(target, 'comparison.json.tmp'), path.join(target, 'comparison.json'));
