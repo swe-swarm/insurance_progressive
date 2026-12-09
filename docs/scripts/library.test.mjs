@@ -64,7 +64,7 @@ test('every committed generated video is indexed and revision manifests are a su
   for (const video of videos) {
     const source = readFileSync(path.join(root, video.source));
     assert.equal(sha(source), video.digest);
-    assert.match(video.movie, /^https:\/\/media\.githubusercontent\.com\/media\/swe-swarm\/insurance_progressive\/main\//);
+    assert.match(video.movie, /^https:\/\/media\.githubusercontent\.com\/media\/swe-swarm\/insurance_progressive\/refs\/heads\/main\//);
     assert.equal(source.length, video.bytes);
     assert.ok(video.duration > 0 && video.fps > 0 && video.width > 0 && video.height > 0);
     assert.ok(existsSync(path.join(docs, 'static', video.poster)));

@@ -30,7 +30,7 @@ const mediaExtensions = new Set(['.mp4', '.webm', '.mov', '.m4v']);
 const isSourceMedia = (file) => /(^|\/)(intake|source|footage|incoming)\//.test(file)
   || /\/video-context\/[^/]+\/source\.mp4$/.test(file)
   || /\/qc\/continuous-rehearsals\/[^/]+\/source\//.test(file);
-const publicMediaUrl = (file) => `https://media.githubusercontent.com/media/${repository}/${branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
+const publicMediaUrl = (file) => `https://media.githubusercontent.com/media/${repository}/refs/heads/${branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
 const publicRawUrl = (file) => `https://raw.githubusercontent.com/${repository}/${branch}/${file.split('/').map(encodeURIComponent).join('/')}`;
 const digestName = (file) => hash(Buffer.from(file)).slice(0, 14);
 const title = (name) => name.replace(/[-_]/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
