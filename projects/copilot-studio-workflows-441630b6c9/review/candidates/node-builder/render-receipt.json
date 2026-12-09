@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "node-builder-tutorial",
+  "movieSha256": "ed61e7019321b03fc02a56fe6a9c150e4f00df5164c4edd3f5743e9f2ae64179",
+  "sourceScreenshots": [
+    {
+      "path": "../../reference/microsoft-learn/flow-example.png",
+      "sha256": "0ee1227d006e24d66a64ed77fef548a1b40a4fc6e8ec1c34fb08c3131a84d9a3",
+      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/media/flow-designer/flow-example.png",
+      "article": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flow-designer",
+      "caption": "Microsoft Learn screenshot of a published Copilot Studio designer with a trigger, action and branches."
+    },
+    {
+      "path": "../../reference/microsoft-learn/tools-numbers.png",
+      "sha256": "cbb6e1dc781a76e1b8a4057f11e7827346041b39a1e17c08c2bb5104b88cea6b",
+      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/media/flow-designer/tools-numbers.png",
+      "article": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flow-designer",
+      "caption": "Microsoft Learn designer view toolbar."
+    },
+    {
+      "path": "../../reference/microsoft-learn/icon-add-node-20px.png",
+      "sha256": "da3ac682e3444ce74416b5650d7c5010ca1722cd7ba7288cb6adb9148fa36e5e",
+      "source": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/media/advanced-flow-create/icon-add-node-20px.png",
+      "article": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flow-agent",
+      "caption": "Microsoft Learn Add node icon used in the topic-level tool sequence."
+    }
+  ],
+  "narrationSha256": "135b82d422edf8d9373d80e4764cb895b1d2859190d92c6a21d2308257bef25e",
+  "durationSeconds": 199.775828,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "segments": 10,
+  "sourceBoundary": "Instructional reconstruction, not a tenant recording."
+}

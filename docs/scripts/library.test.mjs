@@ -90,12 +90,14 @@ test('Flipcard v0.1 manifests include evidence and exact media identity without 
   }
 });
 
-test('revision library defaults to all 51 recorded renders', () => {
+test('revision library defaults to all 52 recorded renders', () => {
   const page = readFileSync(path.join(docs, 'src', 'pages', 'video-library.tsx'), 'utf8');
   const staticPage = readFileSync(path.join(docs, 'video-library', 'index.html'), 'utf8');
   assert.match(page, /useState\(true\)/);
   assert.match(staticPage, /id="all" type="checkbox" checked/);
-  assert.equal(catalog.projects.flatMap((project) => project.revisions).length, 51);
+  const videos = catalog.projects.flatMap((project) => project.revisions);
+  assert.equal(videos.length, 52);
+  assert.ok(videos.some((video) => video.source.includes('copilot-studio-workflows-441630b6c9/review/candidates/node-builder/film.mp4')));
 });
 test('all skills, including nested Office skills, have source-backed template entries', () => {
   const entries = walk(path.join(root, 'library', 'skills')).filter((f) => /^skill\.md$/i.test(path.basename(f)));

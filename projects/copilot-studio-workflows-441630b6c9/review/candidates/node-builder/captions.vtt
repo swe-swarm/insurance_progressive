@@ -1,0 +1,60 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.619
+Build an agent-callable flow in Copilot Studio, starting with the standard harness
+workflow designer. This is a documented build sequence, not a recording of a
+Progressive tenant or a deployed agent.
+
+00:00:14.619 --> 00:00:33.642
+First, open Workflows, choose New workflow, and use the standard orchestration
+Agent flows option. Put the flow in the approved solution and environment. Name
+the flow for the action it performs, then add the When an agent calls the flow
+trigger.
+
+00:00:33.642 --> 00:00:52.946
+Define the trigger contract before adding automation. For this repair-approval
+example, enter request ID, claim ID, estimate version, amount, and operation. Make
+each field explicit, because the flow must tell duplicate work from a new version.
+
+00:00:52.946 --> 00:01:11.544
+Add a read-only lookup action for the approved source. Connect only the data scope
+the administrator has approved. If the record does not exist, keep the result
+unknown and route it to a person. Never turn a failed lookup into a successful
+answer.
+
+00:01:11.544 --> 00:01:32.726
+Next, add a condition. If the same request, version, amount and operation already
+have a receipt, return that receipt without another side effect. If the version
+changed, continue to a fresh human decision. A lookup or comparison never approves
+the work.
+
+00:01:32.726 --> 00:01:52.167
+For the decision, add a human-in-the-loop approval action. Bind the approval to
+claim ID, estimate version, amount and operation. The named approver must see what
+changed. Version one cannot authorize a nine-hundred-dollar supplement on version
+two.
+
+00:01:52.167 --> 00:02:11.821
+End with Respond to the agent. Return the receipt ID, status, changed version, and
+next owner. Microsoft requires the response to be synchronous for agent use, so
+leave asynchronous response off and keep the typical run below the
+one-hundred-second action limit.
+
+00:02:11.821 --> 00:02:33.614
+Select Save draft, then Flow checker. Correct every error before publishing. Run
+Test from the designer, inspect each action's output, and compare the result with
+the expected receipt and duplicate behavior. Testing in the designer does not
+consume Copilot Studio capacity.
+
+00:02:33.614 --> 00:02:55.178
+After publishing, open the agent's Tools page. Select Add a tool, choose Flow,
+select this flow, and choose Add and configure. Write a specific description so
+the agent's orchestrator knows when to call it. Save, then test the flow from the
+agent's test chat.
+
+00:02:55.178 --> 00:03:19.776
+Finally, close the tenant gate. Confirm the environment, solution owner,
+connection scope, capacity monitoring, approval owner, stop conditions and
+recovery procedure. If any of those are unknown, keep the pilot pending. The node
+sequence is ready for review; the tenant is not automatically ready for
+deployment.

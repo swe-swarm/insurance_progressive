@@ -102,6 +102,8 @@ for (const dir of readdirSync(path.join(root, 'projects'), {withFileTypes: true}
   });
   const revisions = catalogMedia.map((source) => {
     const bound = manifestEntries.get(source), manifest = bound?.revision, output = bound?.output;
+    const catalogEntryPath = path.join(path.dirname(absolute(source)), 'catalog-entry.json');
+    const catalogEntry = existsSync(catalogEntryPath) ? json(catalogEntryPath) : null;
     const file = absolute(source);
     discoveredMovies.add(source);
     const name = path.basename(source);
@@ -135,10 +137,10 @@ for (const dir of readdirSync(path.join(root, 'projects'), {withFileTypes: true}
     if (!existsSync(path.join(docs, 'static', poster))) throw new Error(`Missing poster: ${poster}`);
     const voice = output?.voice ? [output.voice.voiceName ?? output.voice.profileId, output.voice.engine].filter(Boolean).join(' / ') : null;
     const visual = manifest && output ? visualCatalogFields(id, manifest, output) : {
-      visualLabel: source.includes('/review/candidates/claims-screenings/repair/') ? 'Studio'
+      visualLabel: catalogEntry?.visualLabel ?? (source.includes('/review/candidates/claims-screenings/repair/') ? 'Studio'
         : source.includes('/review/candidates/') ? 'Editorial' : 'Original'
-    };
-    const revision = manifest?.title ?? path.basename(path.dirname(source));
+      )};
+    const revision = manifest?.title ?? catalogEntry?.revision ?? path.basename(path.dirname(source));
     const stem = revision;
     const reportPath = manifest ? `${prefix}/qc/analysis/${manifest.title}/${stem}/analysis.json` : [
       `${path.posix.dirname(source)}/media-report.json`,
@@ -166,7 +168,7 @@ for (const dir of readdirSync(path.join(root, 'projects'), {withFileTypes: true}
       : collection === 'preview' || collection === 'picture-intermediate' ? 'Intermediate' : 'Recorded render';
     const titlePrefix = manifest ? manifest.title : collection.replaceAll('-', ' ');
     const movie = publicMediaUrl(source);
-    return {id: revisionId, projectId: id, title: `${notes.title} / ${titlePrefix} / ${name}${voice ? ` (${voice})` : ''} / ${visual.visualLabel}`, revision, revisionTitle: manifest?.title ?? titlePrefix,
+    return {id: revisionId, projectId: id, title: catalogEntry?.title ?? `${notes.title} / ${titlePrefix} / ${name}${voice ? ` (${voice})` : ''} / ${visual.visualLabel}`, revision, revisionTitle: manifest?.title ?? catalogEntry?.revision ?? titlePrefix,
       voice, source, movie, poster, captions, ...data, ...visual, latest: manifest ? manifest === current : source.includes('/claims-screenings/'),
       qc: reportMatches ? reportPath : null, state, collection, externalMedia: true};
   });

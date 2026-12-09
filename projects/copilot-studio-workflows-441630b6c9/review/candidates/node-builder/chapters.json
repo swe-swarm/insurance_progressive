@@ -1,0 +1,52 @@
+[
+  {
+    "startSeconds": 0,
+    "title": "Read the documented designer",
+    "summary": "Trigger → actions → publish/test"
+  },
+  {
+    "startSeconds": 14.61873,
+    "title": "Create in a governed solution",
+    "summary": "Workflows → New workflow → Agent flows"
+  },
+  {
+    "startSeconds": 33.642177000000004,
+    "title": "Define the trigger contract",
+    "summary": "requestId · claimId · estimateVersion · amount · operation"
+  },
+  {
+    "startSeconds": 52.945828000000006,
+    "title": "Read only from approved scope",
+    "summary": "Lookup source record"
+  },
+  {
+    "startSeconds": 71.544331,
+    "title": "Branch on an exact receipt",
+    "summary": "Same request + version + amount + operation"
+  },
+  {
+    "startSeconds": 92.72569200000001,
+    "title": "Require the human decision",
+    "summary": "Approval binds every changed field"
+  },
+  {
+    "startSeconds": 112.16721100000001,
+    "title": "Respond synchronously",
+    "summary": "Receipt ID · status · changed version · next owner"
+  },
+  {
+    "startSeconds": 131.820658,
+    "title": "Check, test and publish",
+    "summary": "Save draft → Flow checker → Test → Publish"
+  },
+  {
+    "startSeconds": 153.614082,
+    "title": "Add the flow as a tool",
+    "summary": "Agent → Tools → Add a tool → Flow"
+  },
+  {
+    "startSeconds": 175.177506,
+    "title": "Close the tenant gate",
+    "summary": "Owners · scope · capacity · stop conditions"
+  }
+]
