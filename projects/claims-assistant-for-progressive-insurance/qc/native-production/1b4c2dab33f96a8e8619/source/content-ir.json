@@ -1,0 +1,361 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "claims-assistant-for-progressive-insurance-demo-a17",
+  "domainDigest": "aeb3ed9cf1e73c5db6850acf3439de270f6e3e2a1527ddc720b83a51b7bb3a7f",
+  "title": "Jordan's shift: who will call the shop?",
+  "audience": "Claims representatives and supervisors exploring how Copilot could support their next customer conversation.",
+  "decision": "Choose one handoff for a pilot. Agree who checks the record and who makes the decision.",
+  "language": "en",
+  "summary": "Maya needs a name she can call. Follow Jordan from the first message to the keys coming home, and explore where Copilot could help along the way.",
+  "claims": [
+    {
+      "claimId": "claim-report",
+      "text": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone; this is the first of its published claim steps.",
+      "evidenceIds": [
+        "ev-report"
+      ]
+    },
+    {
+      "claimId": "claim-route",
+      "text": "Progressive documents that a representative asks whether the customer wants repairs completed or payment, so repair and payment are distinct choices.",
+      "evidenceIds": [
+        "ev-route"
+      ]
+    },
+    {
+      "claimId": "claim-schedule",
+      "text": "Progressive documents that its representative schedules repairs through a network shop or another shop.",
+      "evidenceIds": [
+        "ev-schedule"
+      ]
+    },
+    {
+      "claimId": "claim-photo",
+      "text": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the Progressive app to share with the representative.",
+      "evidenceIds": [
+        "ev-photo"
+      ]
+    },
+    {
+      "claimId": "claim-supplement",
+      "text": "Progressive documents that additional damage is sometimes found during repairs, which is why an estimate can be updated; the demonstration uses this to explain versioned approval.",
+      "evidenceIds": [
+        "ev-supp"
+      ]
+    },
+    {
+      "claimId": "claim-total-loss",
+      "text": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to pre-loss condition exceeds its value.",
+      "evidenceIds": [
+        "ev-total"
+      ]
+    },
+    {
+      "claimId": "claim-pct",
+      "text": "Progressive notes that some states may apply a percentage threshold for total loss, so this demonstration applies no universal percentage.",
+      "evidenceIds": [
+        "ev-pct"
+      ]
+    },
+    {
+      "claimId": "claim-yt",
+      "text": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title metadata was reviewed, not its footage or speech.",
+      "evidenceIds": [
+        "ev-yt"
+      ]
+    },
+    {
+      "claimId": "claim-rfi",
+      "text": "Microsoft documents a Copilot Studio request-information action that collects input from designated human reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+      "evidenceIds": [
+        "ev-rfi"
+      ]
+    },
+    {
+      "claimId": "claim-approvals",
+      "text": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action; here they are a proposed pattern, not a Progressive deployment.",
+      "evidenceIds": [
+        "ev-appr"
+      ]
+    },
+    {
+      "claimId": "claim-multistage",
+      "text": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining human and AI review, so important decisions stay human-owned.",
+      "evidenceIds": [
+        "ev-multi"
+      ]
+    },
+    {
+      "claimId": "claim-brand",
+      "text": "Progressive publishes brand guidance describing blue and white as its primary palette and a customer-commitment voice, used here for style only.",
+      "evidenceIds": [
+        "ev-color",
+        "ev-voice"
+      ]
+    },
+    {
+      "claimId": "claim-purpose",
+      "text": "Progressive states a purpose of helping people move forward and live fully.",
+      "evidenceIds": [
+        "ev-purpose"
+      ]
+    },
+    {
+      "claimId": "claim-agent-identity",
+      "text": "At Ignite 2026 Microsoft described Autopilot as an agent with its own identity and tool access, rolling out through Frontier. Preparing a call brief with a scoped agent is a proposed claims use, not evidence of availability at Progressive.",
+      "evidenceIds": [
+        "ev-agent-identity",
+        "ev-agent-frontier"
+      ]
+    },
+    {
+      "claimId": "claim-plugin-scope",
+      "text": "Microsoft describes administrator assignment of Copilot plugins and skills to users and groups. A read-only shop-document lookup would also need a separately approved connection and data scope.",
+      "evidenceIds": [
+        "ev-plugin-scope"
+      ]
+    },
+    {
+      "claimId": "claim-runtime-host",
+      "text": "Microsoft describes Copilot Managed Runtime as hosting and execution for applications. A read-only repair-packet comparison app is a proposed use of that host, not a claims decision system.",
+      "evidenceIds": [
+        "ev-runtime-host"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-report",
+      "sourceTitle": "Auto Insurance Claims Process",
+      "canonicalUrl": "https://www.progressive.com/claims/auto-process/",
+      "retrievedAt": "2026-11-20T03:15:52.855Z"
+    },
+    {
+      "evidenceId": "ev-route",
+      "sourceTitle": "Auto Insurance Claims Process",
+      "canonicalUrl": "https://www.progressive.com/claims/auto-process/",
+      "retrievedAt": "2026-11-20T03:15:52.855Z"
+    },
+    {
+      "evidenceId": "ev-schedule",
+      "sourceTitle": "Auto Insurance Claims Process",
+      "canonicalUrl": "https://www.progressive.com/claims/auto-process/",
+      "retrievedAt": "2026-11-20T03:15:52.855Z"
+    },
+    {
+      "evidenceId": "ev-photo",
+      "sourceTitle": "Guided Photo",
+      "canonicalUrl": "https://www.progressive.com/claims/faq/guided-photo/",
+      "retrievedAt": "2026-11-20T03:15:54.059Z"
+    },
+    {
+      "evidenceId": "ev-supp",
+      "sourceTitle": "Car Repair Estimates FAQ",
+      "canonicalUrl": "https://www.progressive.com/claims/faq/repair-estimates/",
+      "retrievedAt": "2026-11-20T03:15:55.427Z"
+    },
+    {
+      "evidenceId": "ev-total",
+      "sourceTitle": "Total Loss Claims",
+      "canonicalUrl": "https://www.progressive.com/claims/faq/total-loss/",
+      "retrievedAt": "2026-11-20T03:15:55.671Z"
+    },
+    {
+      "evidenceId": "ev-pct",
+      "sourceTitle": "Total Loss Claims",
+      "canonicalUrl": "https://www.progressive.com/claims/faq/total-loss/",
+      "retrievedAt": "2026-11-20T03:15:55.671Z"
+    },
+    {
+      "evidenceId": "ev-yt",
+      "sourceTitle": "What to do after your Guided Photo car repair estimate (metadata only)",
+      "canonicalUrl": "https://www.youtube.com/watch?v=7LjBSAD5gZE",
+      "retrievedAt": "2026-11-20T03:15:55.755Z"
+    },
+    {
+      "evidenceId": "ev-rfi",
+      "sourceTitle": "Request information from human review in agent flows",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information",
+      "retrievedAt": "2026-11-20T03:16:06.161Z"
+    },
+    {
+      "evidenceId": "ev-appr",
+      "sourceTitle": "Create and test an approval workflow with Power Automate",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/power-automate/modern-approvals",
+      "retrievedAt": "2026-11-20T03:16:06.273Z"
+    },
+    {
+      "evidenceId": "ev-multi",
+      "sourceTitle": "Multistage and AI approvals in agent flows (preview)",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals",
+      "retrievedAt": "2026-11-20T03:16:06.393Z"
+    },
+    {
+      "evidenceId": "ev-color",
+      "sourceTitle": "Brand.Progressive | Color",
+      "canonicalUrl": "https://design.progressive.com/color",
+      "retrievedAt": "2026-11-20T03:16:06.827Z"
+    },
+    {
+      "evidenceId": "ev-voice",
+      "sourceTitle": "Brand.Progressive | Brand Voice",
+      "canonicalUrl": "https://design.progressive.com/brand-voice",
+      "retrievedAt": "2026-11-20T03:16:07.456Z"
+    },
+    {
+      "evidenceId": "ev-purpose",
+      "sourceTitle": "Our Purpose",
+      "canonicalUrl": "https://www.progressive.com/about/purpose/",
+      "retrievedAt": "2026-11-20T03:16:07.838Z"
+    },
+    {
+      "evidenceId": "ev-agent-identity",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:47:26.385Z"
+    },
+    {
+      "evidenceId": "ev-agent-frontier",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:47:26.385Z"
+    },
+    {
+      "evidenceId": "ev-plugin-scope",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:47:26.385Z"
+    },
+    {
+      "evidenceId": "ev-runtime-host",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news",
+      "retrievedAt": "2026-11-19T22:47:26.385Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "stage-1-report",
+      "title": "Stage 1 — Report the claim",
+      "body": "First in the morning queue: Maya's report and a question about who will call the shop. Progressive lists online, app and phone reporting. Maya used the app. Jordan checks the intake receipt, contact preference and permission to call. The story puts Progressive's stated purpose of helping people move forward in practical terms: give Maya a person she can call back.",
+      "claimIds": [
+        "claim-report",
+        "claim-purpose"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Published channels and purpose are sourced; this intake, timing, customer and representative are fictional. Do not copy a Progressive screen.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n M[Maya reports the damage] --> C[Intake receipt]\n C --> J[Jordan takes the callback]",
+        "caption": "Maya's report reaches Jordan."
+      }
+    },
+    {
+      "sectionId": "stage-2-assign",
+      "title": "Stage 2 — Assign an accountable representative",
+      "body": "Jordan accepts the handoff. A scoped Copilot agent could draft a call brief from the authorized packet; its job ends at the draft. The shop contact is blank. A proposed Copilot Studio request-information step waits for Jordan to confirm it with Maya. Jordan, not the agent, checks the recipient and places the call.",
+      "claimIds": [
+        "claim-rfi",
+        "claim-agent-identity"
+      ],
+      "assetIds": [],
+      "speakerNotes": "The local Ignite claims adaptation suggests a bounded drafting task. The announcement described Autopilot's Frontier rollout, not Progressive availability. Identify the agent, manager and permitted records. The request-information action is a documented agent-flow pattern, not an actual tenant run.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n A[Jordan accepts file] --> D[Agent drafts call brief]\n D --> R[Missing shop contact: pause]\n R --> J[Jordan confirms with Maya]",
+        "caption": "The callback has an owner."
+      }
+    },
+    {
+      "sectionId": "stage-3-evidence",
+      "title": "Stage 3 — Gather evidence",
+      "body": "Photos received; inspection sheet missing. Progressive describes sending damage photos or video through Guided Photo in its app. A pilot plugin could look for the sheet in the approved folder, read-only. When the connector is unavailable, Jordan leaves the file untouched, asks the shop directly and verifies the returned sheet instead of asking Maya to upload her photos again.",
+      "claimIds": [
+        "claim-photo",
+        "claim-yt",
+        "claim-plugin-scope"
+      ],
+      "assetIds": [],
+      "speakerNotes": "The Guided Photo next-steps video is title metadata only; no footage, speech or likeness is used. Ignite supports central plugin assignment, not downstream access. The lookup and failure are illustrative. Denied access also leaves state unchanged; route follow-up to Jordan.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n P[Photos received] --> L[Shop sheet missing]\n L --> X[Lookup unavailable: no change]\n X --> J[Jordan contacts shop and checks sheet]",
+        "caption": "Photos received. Inspection sheet requested."
+      }
+    },
+    {
+      "sectionId": "stage-4-routes",
+      "title": "Stage 4 — Inspect and discuss routes",
+      "body": "With the inspection sheet in hand, Jordan can answer Maya's question about keeping her own shop. Progressive describes repairs or payment as distinct choices. Total loss is a separate assessment, generally when restoring the vehicle would cost more than its value; some states apply thresholds. Maya chooses repairs. No coverage, valuation or repairability decision is delegated to the agent.",
+      "claimIds": [
+        "claim-route",
+        "claim-total-loss",
+        "claim-pct"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Alternatives, not three outcomes of one case. No coverage, deductible, valuation or deadline is calculated.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart TD\n I[Inspection] --> R[Repair path: this case]\n I -.-> P[Payment: alternative discussion]\n I -.-> T[Total loss: alternative discussion]",
+        "caption": "Maya chooses repairs at her shop."
+      }
+    },
+    {
+      "sectionId": "stage-5-authorize",
+      "title": "Stage 5 — Authorize a specific packet version",
+      "body": "Maya's shop sends packet v1: $4,200. A proposed Power Automate “Start and wait for an approval” step holds that exact packet for Jordan. Jordan verifies the scope, authorizes v1 and schedules the repair with Maya's shop. An identical retry returns the first receipt; it does not create a second authorization.",
+      "claimIds": [
+        "claim-approvals",
+        "claim-schedule"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Approval is bound to version v1. Synthetic amounts only.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "sequenceDiagram\n participant J as Jordan\n participant A as Assistant\n J->>A: Approve packet v1\n A-->>J: Receipt R1\n J->>A: Approve again\n A-->>J: Same receipt R1",
+        "caption": "One estimate, one authorization."
+      }
+    },
+    {
+      "sectionId": "stage-6-supplement",
+      "title": "Stage 6 — Pause and review the supplement",
+      "body": "The shop uncovers a bent bracket during repair. Compare the packets: v1 $4,200; bracket work +$900; v2 $5,100. A read-only app on Copilot Managed Runtime could highlight the changed line. It cannot authorize v2. Jordan checks the shop's supporting sheet and makes a separate decision on v2. Copilot Studio multistage and AI approvals were documented as preview.",
+      "claimIds": [
+        "claim-supplement",
+        "claim-multistage",
+        "claim-runtime-host"
+      ],
+      "assetIds": [],
+      "speakerNotes": "Additional damage during repair is documented; the bracket and amounts are invented. The app is a proposal, not a deployed system. Verify that the host supports the app and that engineering, security and claims owners approve its connections. Human authorization binds to v2 and its payload; the preview is not a substitute.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n V1[v1 $4,200 approved] --> S[Supplement $900]\n S --> V2[v2 $5,100 review]\n V2 --> H[Jordan decides]",
+        "caption": "The supplement needs its own review."
+      }
+    },
+    {
+      "sectionId": "stage-7-close",
+      "title": "Stage 7 — Close with receipts and pilot measures",
+      "body": "At handoff, Jordan can trace two decisions to two versions. Once the shop confirms completion and Maya has her update, Jordan reconciles the receipts, checks for open work and records closure. For a pilot, count completed requests, missing-information rework, approval latency, exception recovery and full cost per completed case. Claims, engineering and administration owners must agree baselines, targets and a validation gate.",
+      "claimIds": [
+        "claim-brand"
+      ],
+      "assetIds": [],
+      "speakerNotes": "The original workspace draws on Progressive's blue/white palette and customer-commitment voice for style only. No private tenant access, endorsement or forecast. Agree who verifies licensing, identity, read scope, error handling and version-bound approval before any pilot.",
+      "visual": {
+        "kind": "mermaid",
+        "source": "flowchart LR\n R[Receipts] --> M[Five pilot measures]\n M --> O[Owners and validation gate]",
+        "caption": "Match the receipts before closing the file."
+      }
+    }
+  ],
+  "voice": {
+    "style": "Calm, concrete and customer-first; short sentences, plain words, human decisions named",
+    "profileId": "am_michael",
+    "speed": 1,
+    "narration": "Before Jordan has taken a sip of coffee, there's a message from Maya. She's reported damage to her car. Does she need to call the shop, or will someone do that for her? Let's spend a shift at Jordan's desk and follow that question through one file.\n\nProgressive takes reports online, in its app or by phone. Maya used the app. Jordan finds the receipt and checks how she'd like to be reached. Maya doesn't need to start again. What's missing isn't another report. It's a name she can call back.\n\nJordan takes the file. In a pilot, a Copilot agent could put the notes into a call brief. It leaves the shop contact blank rather than guessing. A Copilot Studio workflow could wait there for Jordan's answer. Jordan calls Maya, introduces himself and checks which shop she meant.\n\nHer damage photos are already in. Guided Photo lets a driver share photos or video through the Progressive app. It's the shop's inspection sheet that's missing. An approved read-only plugin could look for it, but the connection is down. Jordan calls the shop for the sheet. No need to ask Maya for those photos twice.\n\nWith the sheet in front of him, Jordan talks Maya through repairs or payment. Total loss is a different question: would it cost more to restore the car than it's worth? Some states use thresholds. There's no single percentage to apply here. Maya wants the car repaired at her own shop.\n\nThe first estimate is four thousand two hundred dollars. A Power Automate approval could hold that version until Jordan has checked the work it covers. He authorizes it and schedules repairs. The same request arrives twice. One receipt comes back both times. Maya has one appointment, not two approvals.\n\nLater the shop finds a bent bracket. That adds nine hundred dollars, bringing the second estimate to five thousand one hundred. A small app on Copilot Managed Runtime could put the changed line beside the original. It can't sign for Jordan. He checks the shop's sheet and approves the second version separately. The preview for AI-assisted approvals doesn't change whose decision this is.\n\nWhen the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file. She knows who spoke to the shop and why the amount changed. That's a useful question for a pilot: can the next representative give the same answer from the record, even when a tool lets them down?",
+    "externalTransfer": false
+  },
+  "distribution": "external"
+}

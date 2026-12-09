@@ -1,0 +1,186 @@
+[
+  {
+    "startSeconds": 0,
+    "endSeconds": 4.656666666666666,
+    "text": "Welcome to the Progressive Insurance Copilot Workshop. From Microsoft's perspective, AI only",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 4.656666666666666,
+    "endSeconds": 9.213333333333333,
+    "text": "matters when every Copilot layer adapts to Progressive's brand, your teams' real",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 9.213333333333333,
+    "endSeconds": 13.77,
+    "text": "jobs to be done, and clear human accountability.",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 13.77,
+    "endSeconds": 18.814999999999998,
+    "text": "We start with Progressive's promise of helping customers make progress. Instead of",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 18.814999999999998,
+    "endSeconds": 23.64,
+    "text": "a generic product tour, this workshop maps frontline claims handlers, supervisors, and",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 23.64,
+    "endSeconds": 28.464999999999996,
+    "text": "tenant owners to concrete workflows tested on synthetic fixtures like DEMO-A17, separating",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 28.464999999999996,
+    "endSeconds": 33.29,
+    "text": "the supply of intelligence from your authority over it.",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 33.29,
+    "endSeconds": 37.995,
+    "text": "At the personal command layer, Copilot Home unites Chat and Cowork right",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 37.995,
+    "endSeconds": 42.480000000000004,
+    "text": "beside Word, Excel, and PowerPoint. A claims handler can assemble a sourced",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 42.480000000000004,
+    "endSeconds": 46.965,
+    "text": "next-call brief, compare versioned repair estimates, and prepare a clear handoff while",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 46.965,
+    "endSeconds": 51.45,
+    "text": "keeping every outbound customer message under human review.",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 51.45,
+    "endSeconds": 56.035,
+    "text": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded workflows keep handlers,",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 56.035,
+    "endSeconds": 60.4,
+    "text": "supervisors, and repair specialists working from one canonical packet version, with structured",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 60.4,
+    "endSeconds": 64.765,
+    "text": "escalation through an authorized engagement hub whenever a live specialist needs to",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 64.765,
+    "endSeconds": 69.13,
+    "text": "step in.",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 69.13,
+    "endSeconds": 73.88749999999999,
+    "text": "For bounded follow-through, Copilot Studio event triggers and Frontier Autopilot can route",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 73.88749999999999,
+    "endSeconds": 78.425,
+    "text": "intake by documented rules and prepare missing-document reminders under explicit maker credentials,",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 78.425,
+    "endSeconds": 82.9625,
+    "text": "pausing whenever estimate scope changes so authorized people own coverage, valuation, and",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 82.9625,
+    "endSeconds": 87.5,
+    "text": "payment decisions.",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 87.5,
+    "endSeconds": 92.84,
+    "text": "Finally, Microsoft Agent 365 risk controls, multi-turn evaluation, and a clear operating",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 92.84,
+    "endSeconds": 97.96000000000001,
+    "text": "model let Progressive govern every agent at scale. Today's workshop decision is",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 97.96000000000001,
+    "endSeconds": 103.08,
+    "text": "simple: select one bounded synthetic pilot, name the business and tenant owners,",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 103.08,
+    "endSeconds": 108.2,
+    "text": "and confirm the review gates before connecting any live system.",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "startSeconds": 0,
+    "endSeconds": 4.473333333333334,
+    "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 4.473333333333334,
+    "endSeconds": 8.846666666666668,
+    "text": "named sponsor, a spending ceiling and evidence gates before any autopilot or",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 8.846666666666668,
+    "endSeconds": 13.22,
+    "text": "app expansion.",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 13.22,
+    "endSeconds": 18.008333333333333,
+    "text": "Decide whether to sponsor a single pilot, not a platform program. Microsoft",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 18.008333333333333,
+    "endSeconds": 22.576666666666668,
+    "text": "describes Copilot Studio as a low-code studio for agents and workflows that",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 22.576666666666668,
+    "endSeconds": 27.145000000000003,
+    "text": "connect to organizational data and publish where users already work. Progressive's public",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 27.145000000000003,
+    "endSeconds": 31.71333333333334,
+    "text": "site shows 30+ products and a claims area, so the value case",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 31.71333333333334,
+    "endSeconds": 36.281666666666666,
+    "text": "sits in one customer or employee process. Recommendation: name one executive sponsor",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 36.281666666666666,
+    "endSeconds": 40.85,
+    "text": "and one process.",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 40.85,
+    "endSeconds": 45.528333333333336,
+    "text": "Agents, workflows and agent flows are the documented building blocks. Connectors link",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 45.528333333333336,
+    "endSeconds": 49.986666666666665,
+    "text": "other data sources, and agent flows can call agents and include human",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 49.986666666666665,
+    "endSeconds": 54.44499999999999,
+    "text": "review steps. Some agents can have their own account to work proactively,",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 54.44499999999999,
+    "endSeconds": 58.90333333333333,
+    "text": "which is the documented basis for autopilot-style agents, while workflows include testing",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 58.90333333333333,
+    "endSeconds": 63.361666666666665,
+    "text": "and human-in-the-loop controls. App creation is in preview, so apps are a",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 63.361666666666665,
+    "endSeconds": 67.82,
+    "text": "later option.",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 67.82,
+    "endSeconds": 72.97,
+    "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 72.97,
+    "endSeconds": 77.9,
+    "text": "figures were found. Require baseline process metrics, a spending ceiling, human review",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 77.9,
+    "endSeconds": 82.83,
+    "text": "on customer-affecting steps, and security and compliance sign-off before connecting claims or",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 82.83,
+    "endSeconds": 87.75999999999999,
+    "text": "policy data. Keep autopilot agents out of scope until the pilot evidence",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 87.75999999999999,
+    "endSeconds": 92.69,
+    "text": "is reviewed.",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 92.69,
+    "endSeconds": 97.64,
+    "text": "Within the next planning cycle, name the accountable sponsor, choose the single",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 97.64,
+    "endSeconds": 102.37,
+    "text": "process, set the investment ceiling, and commission a short architecture and risk",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 102.37,
+    "endSeconds": 107.1,
+    "text": "review. Return for a stop-or-expand decision with measured evidence before any autopilot",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 107.1,
+    "endSeconds": 111.83,
+    "text": "agents, plugins or apps are funded.",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  }
+]

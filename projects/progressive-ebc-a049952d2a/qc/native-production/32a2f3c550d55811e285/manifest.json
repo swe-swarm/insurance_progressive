@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "a2swe-native-windows-1",
+  "fullSchemaValidation": false,
+  "projectId": "progressive-ebc-a049952d2a",
+  "contentDigest": "8dbf1cc4e409d147b914c70ddd8123b000768148bf95b5c2f549dcb6694c6317",
+  "domainDigest": "d2ac300482bafe39ba1da5c4aadd278535963613dd5a05a46665bb063bec9b32",
+  "outputRoot": "G:\\insurance_progressive\\projects\\progressive-ebc-a049952d2a\\qc\\native-production\\32a2f3c550d55811e285",
+  "runId": "32a2f3c550d55811e2856781533b0ebcf0ae5feb94cb9372964eb760f6a49994",
+  "certifiedRelease": false,
+  "promoted": false,
+  "cached": false,
+  "primaryFormats": [
+    "pptx",
+    "docx",
+    "pdf",
+    "html",
+    "adaptiveDeck",
+    "png",
+    "jpeg",
+    "mp4"
+  ],
+  "checks": [
+    {
+      "kind": "pdf-native-page-images",
+      "pages": 12,
+      "passed": true
+    },
+    {
+      "kind": "mp4-full-decode-streams-and-caption-bounds",
+      "passed": true
+    },
+    {
+      "kind": "ooxml-parse",
+      "path": "presentation.pptx",
+      "passed": true
+    },
+    {
+      "kind": "ooxml-parse",
+      "path": "document.docx",
+      "passed": true
+    }
+  ],
+  "runtimeDependencies": [
+    {
+      "path": "library/assets/speech/models.json",
+      "sha256": "dd2101db31a5a490bc4f880de506a26e5f8d60f33f725a6e9a1a5fa2602d43e4"
+    },
+    {
+      "path": "library/assets/speech/voice-profiles.json",
+      "sha256": "6d0df7c9af5fdfbdf32dab808dd6432124458e78b591ff38ce44242295be7325"
+    },
+    {
+      "path": "template/scripts/speech_runtime.py",
+      "sha256": "25db7fe659577eb33e8de956e48d36c3e2a5be31d6c48c5bbb0e15df373a3ccd"
+    },
+    {
+      "path": "template/speech-sources.json",
+      "sha256": "3b135c2d2c5460f4004f97f58eb3756658337298d300147deec79fe2f36317f3"
+    },
+    {
+      "path": "template/public/fonts/LICENSE.md",
+      "sha256": "da901a543c022d8e939158507dff70c3263c594c835a7065a5131ceabd191f2f"
+    }
+  ],
+  "font": {
+    "path": "source/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1"
+  },
+  "producerModuleVersion": "82d44947-483e-496a-8c7a-c0ab16069031",
+  "files": [
+    {
+      "path": "audio/narration.wav",
+      "sha256": "8985459b6ff9de405ca08826bc058b187808be6de5b156019be252d4165e71af",
+      "bytes": 7499598
+    },
+    {
+      "path": "audio/normalization-receipt.json",
+      "sha256": "6a17fbfd7b88da7d376e1d2ef19a46de34bfeb6031b861cef5cfed35f3d1f17b",
+      "bytes": 711
+    },
+    {
+      "path": "audio/raw.wav",
+      "sha256": "a9ede7b85b9164fff5a0222e55bbab495fef400f940b2b6f2e657fed886f5e64",
+      "bytes": 1874924
+    },
+    {
+      "path": "audio/raw.wav.json",
+      "sha256": "fb8d18d85605f58fc32f6dd9a2a44e6e831f3d98b33f2de812bd921484a7f3e0",
+      "bytes": 12254
+    },
+    {
+      "path": "audio/speech-job.json",
+      "sha256": "d21d9954896a1d828a1728ce8e9b9b055b631785cff021d9f589a6b8a66d2223",
+      "bytes": 870
+    },
+    {
+      "path": "caption-cues.json",
+      "sha256": "90fc93c60922762d07f7e57eb59258042879efc1e05778df676a77c1befa1fe8",
+      "bytes": 2306
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "77968bdb7eeca4e0dd843c813dcbbcadc3db6b993df125d61d366f1c55adb6c3",
+      "bytes": 865
+    },
+    {
+      "path": "deck.json",
+      "sha256": "f492d3ac607981a88dc4c83ddb3fa7b7076416e47833b188fedcd81497dd55e9",
+      "bytes": 9766
+    },
+    {
+      "path": "document.docx",
+      "sha256": "d2f24b6c446dde53d46a003d157f89421acb4b3e236676f79ebaf2d40e20e26e",
+      "bytes": 2671
+    },
+    {
+      "path": "document.pdf",
+      "sha256": "f8c8c65bc428756f7a6f883ac12701f8c0ea555e90839cc71503061bd996c704",
+      "bytes": 1297672
+    },
+    {
+      "path": "index.html",
+      "sha256": "4665e7e7538ddb8b77fe50f5897b18e91df9f4d3c967d896942c971e7182e3f2",
+      "bytes": 5485
+    },
+    {
+      "path": "movie.mp4",
+      "sha256": "b3a17cb333bdf408b28aec280e16a8266bb6442feff2f290ef5fb37b444027e7",
+      "bytes": 1461571
+    },
+    {
+      "path": "pages/001.png",
+      "sha256": "001e746d9fe0f4cbd6af7297e357ddc6ca446f5c798d5fa3ebb6766cd5621985",
+      "bytes": 35255
+    },
+    {
+      "path": "pages/002.png",
+      "sha256": "6c68e157b41b80279ba0890b080b1ab62e835f572f2567cc309da8808329fb4a",
+      "bytes": 32309
+    },
+    {
+      "path": "pages/003.png",
+      "sha256": "0596447dfa3830963a1ebc91895491d2e7817c25832435f659b522014adcd858",
+      "bytes": 44171
+    },
+    {
+      "path": "pages/004.png",
+      "sha256": "cc466f14c142b4f008c0b9e73d86ce46aeeb99a203907295e977ac5773fbf2c1",
+      "bytes": 45166
+    },
+    {
+      "path": "pages/005.png",
+      "sha256": "c05de5a24ea69f2516c50dcbebfd9f12f0ef1088e3feb38a6671cad219d4a4af",
+      "bytes": 36748
+    },
+    {
+      "path": "pages/006.png",
+      "sha256": "4e8070fdcee1900e85e352e9c8358d5420fae8d0542efccae76d996191f22edb",
+      "bytes": 35176
+    },
+    {
+      "path": "pages/007.png",
+      "sha256": "f25740caf45fa346f707273741f3d81c0e8a12ea9bdee9b1dd8210724342b1eb",
+      "bytes": 32620
+    },
+    {
+      "path": "pages/008.png",
+      "sha256": "7ebb05e9dda128245193495e5269ef355bb5c2728e0d44ae82b2b81aa71954ed",
+      "bytes": 33930
+    },
+    {
+      "path": "pages/009.png",
+      "sha256": "f6f2964cf2dd2d2be442882bcec05ab48d45c85c815dd59132d9213bf4fdafca",
+      "bytes": 33044
+    },
+    {
+      "path": "pages/010.png",
+      "sha256": "b8c71a9aab171ea31a2399e9af1a4e3a411b3a692f4d9110873a0f98d03f8f94",
+      "bytes": 41607
+    },
+    {
+      "path": "pages/011.png",
+      "sha256": "d7e2ca595e76b61ee5f9712095029aae91b697704c4e8a3e1cc29e89c2dfebb0",
+      "bytes": 35401
+    },
+    {
+      "path": "pages/012.png",
+      "sha256": "93e91bdc53459223278869a1d5b663b480702b8f763dcc7be46fda55113f9703",
+      "bytes": 37271
+    },
+    {
+      "path": "poster.jpg",
+      "sha256": "ac2e1a20a7b98eaea1c4edfaa7a745f2d2f86fe7a28527843982f4837d3d3c20",
+      "bytes": 104217
+    },
+    {
+      "path": "poster.png",
+      "sha256": "001e746d9fe0f4cbd6af7297e357ddc6ca446f5c798d5fa3ebb6766cd5621985",
+      "bytes": 35255
+    },
+    {
+      "path": "presentation.pptx",
+      "sha256": "309bfc1fc5b954a0265bf0084e5fe62c3dd27b8e67a1472cad6142beb7414900",
+      "bytes": 31232
+    },
+    {
+      "path": "scene-notes.json",
+      "sha256": "ceeb2f8f5d60649a8f95d18f242163193f0fd65cd4b767e2f6161a09ebe6eb6b",
+      "bytes": 4956
+    },
+    {
+      "path": "source/content-ir.json",
+      "sha256": "d7a1f75fa6c194fbfc5ead41547cae2d86f240a463267a1910f5e712902bdd44",
+      "bytes": 6526
+    },
+    {
+      "path": "source/domain-pack.json",
+      "sha256": "e924f297693abb71a40f2d51fb4e1ac5600d72fcdaa81b36e34356d9d9110b6e",
+      "bytes": 5904
+    },
+    {
+      "path": "source/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "bytes": 17772300
+    },
+    {
+      "path": "source/OFL-NotoSansSC.txt",
+      "sha256": "da901a543c022d8e939158507dff70c3263c594c835a7065a5131ceabd191f2f",
+      "bytes": 5619
+    },
+    {
+      "path": "source/production-speech.py",
+      "sha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+      "bytes": 6711
+    },
+    {
+      "path": "source/render-spec.json",
+      "sha256": "a9bd6a931baeac0638435c1b084215ef0252a007213a13a1419f436bb058fdba",
+      "bytes": 1454
+    },
+    {
+      "path": "video-acceptance.json",
+      "sha256": "cad7c5ca0c4b6a83ca4b096a29a3ce862b1920f6933028bbf05a52b6ff7acf76",
+      "bytes": 4351
+    }
+  ],
+  "voiceReceipt": "audio/raw.wav.json",
+  "captionAlignment": "measured utterance with proportional caption chunks; not forced word alignment",
+  "limitations": [
+    "Native canonical presentation engine; no Bob character rig or Remotion scene execution.",
+    "PDF pages are faithful native raster renderings; PPTX/DOCX text and notes remain editable.",
+    "Approval digests and asset approval are checked; new native outputs require separate editorial review."
+  ]
+}

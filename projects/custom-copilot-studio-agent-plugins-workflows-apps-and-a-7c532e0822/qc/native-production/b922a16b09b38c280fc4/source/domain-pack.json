@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "domainId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+  "kind": "topic",
+  "canonicalName": "custom copilot studio agent, plugins, workflows, apps, and autopilot agents for Progressive insurance",
+  "asOf": "2026-11-20",
+  "windowStart": "2026-02-20",
+  "timezone": "UTC",
+  "state": "ready",
+  "sources": [
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-copilot-studio",
+      "domainId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+      "publisher": "Microsoft Learn",
+      "title": "Copilot Studio overview",
+      "publicationDate": "2026-11-20",
+      "modifiedDate": "2026-11-20",
+      "retrievedAt": "2026-11-20T03:06:14.416Z",
+      "dateEvidence": "The page publication date is not exposed in the fetched text; the retrieval date is used as the as-of date.",
+      "contentHash": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-progressive-ir",
+      "domainId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+      "canonicalUrl": "https://investors.progressive.com/",
+      "publisher": "The Progressive Corporation",
+      "title": "Investor Relations | Progressive",
+      "publicationDate": "2026-11-20",
+      "modifiedDate": "2026-11-20",
+      "retrievedAt": "2026-11-20T03:06:15.048Z",
+      "dateEvidence": "The page does not expose a publication date; the retrieval date is used as the as-of date.",
+      "contentHash": "58d6a059edc94445a86583f2e8ace911d1b0a4c464cfff53de33a0298ad81359"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "ev-what",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, opening paragraph",
+      "quote": "Microsoft Copilot Studio is a graphical, low-code studio for building and managing AI-powered agents and workflows.",
+      "quoteDigest": "897f89be9ac3b0c7dbf0437924f78204bc9e23dd93285d442cfabd23715f6601"
+    },
+    {
+      "evidenceId": "ev-publish",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, opening paragraph",
+      "quote": "Build agents and workflows, connect them to your organization's data and systems, and publish them to the channels where your users already work.",
+      "quoteDigest": "109b172a31fae61090fae81d917a9aa4446c7b668f7ee67df6fe548f431f2857"
+    },
+    {
+      "evidenceId": "ev-connectors",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, introduction",
+      "quote": "Connect to other data sources through prebuilt or custom connectors to create and coordinate sophisticated logic across your solution.",
+      "quoteDigest": "1994b7df99d882546435dffcf025695ae92acc0404ff197ec32ad14f8d94a1bf"
+    },
+    {
+      "evidenceId": "ev-autonomous",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, What you can build, Agents",
+      "quote": "Some agents can be given their own account so they can work proactively on tasks and take part in shared business processes, such as onboarding a new employee or coordinating a recurring meeting.",
+      "quoteDigest": "4a2fd791c8601edc5dcf0b73c8e52922df1929210897bc4bbff1f903c21401bf"
+    },
+    {
+      "evidenceId": "ev-hitl",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, What you can build, Workflows",
+      "quote": "Workflows include built-in testing and human-in-the-loop controls for enterprise-ready automation.",
+      "quoteDigest": "7e317ece59dd4f5df8a3b67721a086a849890143c4972feb289a21fd1f0e5c80"
+    },
+    {
+      "evidenceId": "ev-apps-preview",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, preview note",
+      "quote": "The app creation experience in Copilot Studio is in preview.",
+      "quoteDigest": "b45016cf68bb15aafbac8eaa875b80f0c608bcdc28df9cf05a29c9220d50f3e8"
+    },
+    {
+      "evidenceId": "ev-flows",
+      "sourceId": "src-copilot-studio",
+      "sourceDigest": "113da9f41517bf3738fb4c3e68face813cd13885384d61216369c4e557a9fbc2",
+      "locator": "Copilot Studio overview, What you can build, Agent flows",
+      "quote": "Agent flows can run prompts, call agents, and include human review steps.",
+      "quoteDigest": "e7066b47c50586d33cfa8b385c568ac825ca67226db7ada62196b4f0e6ed067b"
+    },
+    {
+      "evidenceId": "ev-prog-products",
+      "sourceId": "src-progressive-ir",
+      "sourceDigest": "58d6a059edc94445a86583f2e8ace911d1b0a4c464cfff53de33a0298ad81359",
+      "locator": "Progressive site navigation, Insurance & more",
+      "quote": "Check out Progressive's 30+ insurance and finance products for peace of mind on the road, at home, and in your daily life.",
+      "quoteDigest": "b986915ac893274de7e259d76cb008c790a87ecefbfcc6f970642d2e589896f8"
+    },
+    {
+      "evidenceId": "ev-prog-claims",
+      "sourceId": "src-progressive-ir",
+      "sourceDigest": "58d6a059edc94445a86583f2e8ace911d1b0a4c464cfff53de33a0298ad81359",
+      "locator": "Progressive site navigation, Claims",
+      "quote": "Report or track a claim, and learn about the process",
+      "quoteDigest": "734ee5e7a6778275ac9ae532ede5c006e59addacb330f9c3a0568a88f6018beb"
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "c1",
+      "wording": "Microsoft describes Copilot Studio as a low-code studio for building and managing AI-powered agents and workflows, which can be connected to organizational data and systems and published to the channels where users already work.",
+      "evidenceIds": ["ev-what", "ev-publish"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "c2",
+      "wording": "Copilot Studio connects to other data sources through prebuilt or custom connectors, and agent flows can call agents and include human review steps.",
+      "evidenceIds": ["ev-connectors", "ev-flows"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "c3",
+      "wording": "Some Copilot Studio agents can be given their own account to work proactively and take part in shared business processes, and workflows include built-in testing and human-in-the-loop controls.",
+      "evidenceIds": ["ev-autonomous", "ev-hitl"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "c4",
+      "wording": "The app creation experience in Copilot Studio is documented as being in preview.",
+      "evidenceIds": ["ev-apps-preview"],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "c5",
+      "wording": "Progressive presents 30+ insurance and finance products and a claims area for reporting or tracking a claim, which defines the customer-facing surface where any agent would operate.",
+      "evidenceIds": ["ev-prog-products", "ev-prog-claims"],
+      "disposition": "supported"
+    }
+  ],
+  "knownGaps": [
+    "No Progressive-specific Copilot Studio deployment, licensing, tenant or architecture evidence was found in the selected public sources.",
+    "No ROI, cost, pricing, volume or performance figures were found; none are asserted.",
+    "The selected sources do not describe plugins, regulatory requirements for insurance AI, or Progressive's internal systems; proposed agents, plugins, workflows, apps and autopilot agents are recommendations, not Progressive facts.",
+    "Only two public sources were used; page publication dates are not exposed."
+  ]
+}

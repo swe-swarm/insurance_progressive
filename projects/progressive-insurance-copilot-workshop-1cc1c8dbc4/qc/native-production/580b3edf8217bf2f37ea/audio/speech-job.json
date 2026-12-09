@@ -1,0 +1,33 @@
+{
+  "voiceId": "flo_voice",
+  "speed": 1.08,
+  "pronunciations": {
+    "Cowork": "co-work"
+  },
+  "segments": [
+    {
+      "text": "Welcome to the Progressive Insurance Copilot Workshop. From Microsoft's perspective, AI only matters when every Copilot layer adapts to Progressive's brand, your teams' real jobs to be done, and clear human accountability.",
+      "sceneIndex": 0
+    },
+    {
+      "text": "We start with Progressive's promise of helping customers make progress. Instead of a generic product tour, this workshop maps frontline claims handlers, supervisors, and tenant owners to concrete workflows tested on synthetic fixtures like DEMO-A17, separating the supply of intelligence from your authority over it.",
+      "sceneIndex": 1
+    },
+    {
+      "text": "At the personal command layer, Copilot Home unites Chat and Cowork right beside Word, Excel, and PowerPoint. A claims handler can assemble a sourced next-call brief, compare versioned repair estimates, and prepare a clear handoff while keeping every outbound customer message under human review.",
+      "sceneIndex": 2
+    },
+    {
+      "text": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded workflows keep handlers, supervisors, and repair specialists working from one canonical packet version, with structured escalation through an authorized engagement hub whenever a live specialist needs to step in.",
+      "sceneIndex": 3
+    },
+    {
+      "text": "For bounded follow-through, Copilot Studio event triggers and Frontier Autopilot can route intake by documented rules and prepare missing-document reminders under explicit maker credentials, pausing whenever estimate scope changes so authorized people own coverage, valuation, and payment decisions.",
+      "sceneIndex": 4
+    },
+    {
+      "text": "Finally, Microsoft Agent 365 risk controls, multi-turn evaluation, and a clear operating model let Progressive govern every agent at scale. Today's workshop decision is simple: select one bounded synthetic pilot, name the business and tenant owners, and confirm the review gates before connecting any live system.",
+      "sceneIndex": 5
+    }
+  ]
+}

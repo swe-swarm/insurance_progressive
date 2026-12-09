@@ -1,0 +1,501 @@
+{
+  "$schema": "https://darbotlm.github.io/adaptive-slide/schemas/deck.schema.json",
+  "type": "AdaptiveDeck",
+  "version": "1.0",
+  "metadata": {
+    "title": "Progressive Insurance Copilot Workshop: Five Layers, One Job to Be Done",
+    "author": "Progressive Insurance Flobot",
+    "description": "A Microsoft-presented visionary workshop showing how all five Microsoft Copilot layers adapt to Progressive Insurance brand, personas, and real jobs to be done.",
+    "contentDigest": "60b45c4e2f9bf21c7b8bd94acd69f3c0a54c7ccc079d4a8753d2476416b281eb"
+  },
+  "defaults": {
+    "layout": "stack",
+    "transition": "fade",
+    "padding": "large"
+  },
+  "slides": [
+    {
+      "id": "scene-1",
+      "type": "AdaptiveSlide",
+      "title": "Progressive Insurance Copilot Workshop: Five Layers, One Job to Be Done",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Progressive Insurance Copilot Workshop: Five Layers, One Job to Be Done",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "A Microsoft-presented visionary workshop showing how all five Microsoft Copilot layers adapt to\nProgressive Insurance brand, personas, and real jobs to be done.",
+          "style": "body"
+        }
+      ],
+      "notes": "Select one bounded synthetic Progressive pilot, name accountable business and tenant owners, and agree on evaluation and human-approval gates before any production connector.\nClaims: \nSources: "
+    },
+    {
+      "id": "scene-2",
+      "type": "AdaptiveSlide",
+      "title": "1. Brand, persona, and jobs to be done",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "1. Brand, persona, and jobs to be done",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Delivered from Microsoft's perspective for Progressive leaders and builders. Every Copilot layer starts\nwith Progressive's mission of helping customers make progress—mapping frontline claims handlers,\nsupervisors, and tenant owners to concrete jobs to be done on synthetic fixtures rather than generic\nfeature demos.",
+          "style": "body"
+        }
+      ],
+      "notes": "Frame Microsoft as partner showing how Copilot adapts to Progressive's brand, personas, and human accountability.\nClaims: claim-prog-purpose, claim-authority\nSources: src-progressive, src-keynote"
+    },
+    {
+      "id": "scene-3",
+      "type": "AdaptiveSlide",
+      "title": "2. Personal command and Office in Copilot",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "2. Personal command and Office in Copilot",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Copilot Home brings Chat and Cowork together alongside Word, Excel, and PowerPoint. For a frontline\nrepresentative working synthetic claim DEMO-A17, this layer prepares a sourced next-call brief,\ncompares versioned repair estimates, and drafts readable handoffs while the handler approves every\noutbound message.",
+          "style": "body"
+        }
+      ],
+      "notes": "Emphasize draft-and-review workflows; no spreadsheet formula or draft authorizes payment.\nClaims: claim-home-cowork\nSources: src-copilot"
+    },
+    {
+      "id": "scene-4",
+      "type": "AdaptiveSlide",
+      "title": "3. Grounding, channels, and shared handoffs",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "3. Grounding, channels, and shared handoffs",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded context links calls, shop\nupdates, and estimate versions into one shared packet. Supervisors and specialists review the same\nversioned record, and live-agent escalation integrates through an authorized engagement hub.",
+          "style": "body"
+        }
+      ],
+      "notes": "Distinguish Microsoft product capabilities from live Progressive tenant integrations.\nClaims: claim-channels-handoff\nSources: src-channels"
+    },
+    {
+      "id": "scene-5",
+      "type": "AdaptiveSlide",
+      "title": "4. Bounded autonomy in Copilot Studio and Autopilot",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "4. Bounded autonomy in Copilot Studio and Autopilot",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Copilot Studio event triggers and Frontier Autopilot handle bounded follow-through: triage intake\nqueues by documented rules, prepare missing-document reminders, and halt cleanly on scope\nchanges. Event triggers run under explicit maker credentials so identity and least-privilege access stay\ninspectable.",
+          "style": "body"
+        }
+      ],
+      "notes": "Highlight Frontier rollout verification and strict human gates on coverage, liability, and settlement.\nClaims: claim-autopilot-rollout, claim-triggers-identity\nSources: src-copilot, src-triggers"
+    },
+    {
+      "id": "scene-6",
+      "type": "AdaptiveSlide",
+      "title": "5. Governance at scale and workshop decision",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "5. Governance at scale and workshop decision",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Separating the supply of intelligence from authority over it means pairing multi-turn evaluation with\nAgent 365 dynamic risk controls and an operating model. Leave this workshop with one bounded\nsynthetic pilot, named Progressive business and tenant owners, and explicit stop-or-scale criteria.",
+          "style": "body"
+        }
+      ],
+      "notes": "Close with one concrete owner-led workshop decision.\nClaims: claim-authority, claim-governance-eval\nSources: src-keynote, src-agent365, src-ignite, src-factory"
+    },
+    {
+      "id": "scene-7",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-prog-purpose",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-prog-purpose",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Progressive describes a dedication to helping customers make progress.",
+          "style": "body"
+        }
+      ],
+      "notes": "dedication to helping our customers make progress\nPage introduction\nClaims: claim-prog-purpose\nSources: src-progressive"
+    },
+    {
+      "id": "scene-8",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-authority",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-authority",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Microsoft's Ignite 2026 keynote frames the core architecture imperative as separating the supply of\nintelligence from the authority over it.",
+          "style": "body"
+        }
+      ],
+      "notes": "separate the supply of intelligence from the authority over it\nPage 2: architectural imperative\nClaims: claim-authority\nSources: src-keynote"
+    },
+    {
+      "id": "scene-9",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-home-cowork",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-home-cowork",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Microsoft brings Chat and Cowork together in Copilot Home as a unified daily work surface.",
+          "style": "body"
+        }
+      ],
+      "notes": "Home, where Chat and Cowork come together\nThe new foundation of work; Home\nClaims: claim-home-cowork\nSources: src-copilot"
+    },
+    {
+      "id": "scene-10",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-autopilot-rollout",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-autopilot-rollout",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Autopilot began rolling out to Frontier customers on November 17, 2026; tenant eligibility must be\nverified before any pilot.",
+          "style": "body"
+        }
+      ],
+      "notes": "Autopilot is beginning to roll out to Frontier customers today\nThe new foundation of work; introductory availability statement\nClaims: claim-autopilot-rollout\nSources: src-copilot"
+    },
+    {
+      "id": "scene-11",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-triggers-identity",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-triggers-identity",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Copilot Studio event triggers allow bounded autonomous action, and published event triggers execute\nunder the agent maker's credentials.",
+          "style": "body"
+        }
+      ],
+      "notes": "event triggers allow an agent to act autonomously\nOverview; applies to standard harness agents with generative orchestration\n\nEvent triggers can only use the agent maker's credentials\nPublishing agents with event triggers\nClaims: claim-triggers-identity\nSources: src-triggers"
+    },
+    {
+      "id": "scene-12",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-channels-handoff",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-channels-handoff",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Copilot Studio agents publish across Teams, Microsoft Copilot, SharePoint, and Power Pages, with\nlive-agent handoff requiring an engagement hub.",
+          "style": "body"
+        }
+      ],
+      "notes": "Teams, Microsoft Copilot, SharePoint, Power Pages\nDeploy agents to channels and clients\n\nHandoff requires Dynamics 365 Omnichannel or another engagement hub solution.\nHand off a conversation to a live agent\nClaims: claim-channels-handoff\nSources: src-channels"
+    },
+    {
+      "id": "scene-13",
+      "type": "AdaptiveSlide",
+      "title": "Evidence · claim-governance-eval",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Evidence · claim-governance-eval",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Microsoft Agent 365 introduces dynamic agent risk in preview alongside generally available multi-turn\nevaluation and an Agent Factory operating model.",
+          "style": "body"
+        }
+      ],
+      "notes": "Dynamic agent risk moves to preview\nFive highlights; Management: Connect your agent estate\n\nMulti-turn evaluation, now generally available\nMicrosoft Foundry: Turning production experience into better agents\n\nAn operating model, not just tools\nPDF page 5, What you get\nClaims: claim-governance-eval\nSources: src-agent365, src-ignite, src-factory"
+    },
+    {
+      "id": "scene-14",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-progressive",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-progressive",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "About Progressive\n\nhttps://www.progressive.com/about/",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: 54c374aa55cb1f3c89dab223a72dac16f536730b59293d560b94d8ff3a223219\nClaims: \nSources: src-progressive"
+    },
+    {
+      "id": "scene-15",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-keynote",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-keynote",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Microsoft Ignite 2026: Satya Nadella keynote transcript\n\nhttps://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynot\ne_Nov-2026.pdf",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: 67697c41a97813d97b72d15c4c1b167c123f4b6de95fd647bdfd0fdc778b800b\nClaims: \nSources: src-keynote"
+    },
+    {
+      "id": "scene-16",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-ignite",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-ignite",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Microsoft Ignite 2026 Book of News\n\nhttps://news.microsoft.com/events/ignite/2026/book-of-news/",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: 950d3ee8428a0258b5f419cbdd70ec818f99e4d85d96a30f96e4ddd4d21f72ed\nClaims: \nSources: src-ignite"
+    },
+    {
+      "id": "scene-17",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-copilot",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-copilot",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Copilot at Microsoft Ignite: Expanding what is possible with intelligence built for work\n\nhttps://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-wha\nts-possible-with-intelligence-built-for-work/",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: f0e63d38f509b383c9d8a1be49b9493e56027d05a0f1cf7345b59f6650394b51\nClaims: \nSources: src-copilot"
+    },
+    {
+      "id": "scene-18",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-agent365",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-agent365",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "What is new in Microsoft Agent 365: Ignite 2026\n\nhttps://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-\n2026/4571753",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: dd884b1bba62ee229381d0753d4a9164f62eafb3afb751d9f917a52434f557ba\nClaims: \nSources: src-agent365"
+    },
+    {
+      "id": "scene-19",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-triggers",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-triggers",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Event trigger overview\n\nhttps://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: 79cfd94a21bf3376d3dec496c5ab6542b8392cd912713f123f1e4256b71879eb\nClaims: \nSources: src-triggers"
+    },
+    {
+      "id": "scene-20",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-channels",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-channels",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "Publish agents to channels and clients\n\nhttps://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: bb644b39eb887cd7d0f35a5ce8255389ebc2762ad7bfd00f36c46c5e55efed27\nClaims: \nSources: src-channels"
+    },
+    {
+      "id": "scene-21",
+      "type": "AdaptiveSlide",
+      "title": "Source · src-factory",
+      "layout": {
+        "mode": "stack",
+        "gap": "large"
+      },
+      "body": [
+        {
+          "type": "Tile.Text",
+          "text": "Source · src-factory",
+          "style": "heading",
+          "weight": "bolder"
+        },
+        {
+          "type": "Tile.Text",
+          "text": "The Microsoft Agent Factory, version 1.0\n\nhttps://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/product\ns-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf",
+          "style": "body"
+        }
+      ],
+      "notes": "Source content SHA256: 2f9f93559ad210766e81e62ad8cf2bf1e229c277eef996505b7c02f6c1b227a5\nClaims: \nSources: src-factory"
+    }
+  ]
+}

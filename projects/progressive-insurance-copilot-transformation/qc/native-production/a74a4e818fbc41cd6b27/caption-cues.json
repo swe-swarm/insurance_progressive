@@ -1,0 +1,346 @@
+[
+  {
+    "startSeconds": 0,
+    "endSeconds": 4.124999999999999,
+    "text": "A request arrives. The agent is ready to act. Now the real",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 4.124999999999999,
+    "endSeconds": 8.149999999999999,
+    "text": "questions begin: under whose identity, against which data, and with what way",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 8.149999999999999,
+    "endSeconds": 12.174999999999999,
+    "text": "back? Progressive tenant owners and technical leaders, let us run a proposed",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 12.174999999999999,
+    "endSeconds": 16.2,
+    "text": "production shift, from the first event to a verified result.",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 16.2,
+    "endSeconds": 20.718333333333334,
+    "text": "Eight thirty. A new employee-service request lands in an approved SharePoint list.",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 20.718333333333334,
+    "endSeconds": 25.016666666666666,
+    "text": "This is our proposed Progressive rehearsal, using test data. Microsoft documents event",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 25.016666666666666,
+    "endSeconds": 29.315000000000005,
+    "text": "triggers for standard-harness agents with generative orchestration. The event can start work",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 29.315000000000005,
+    "endSeconds": 33.61333333333333,
+    "text": "without a user message. That changes the control problem. Before processing anything,",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 33.61333333333333,
+    "endSeconds": 37.91166666666666,
+    "text": "identify the request, validate required fields and define what happens when the",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 37.91166666666666,
+    "endSeconds": 42.21,
+    "text": "same event arrives twice.",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 42.21,
+    "endSeconds": 46.696666666666665,
+    "text": "Eight thirty-one. Stop at the credential boundary. Microsoft warns that these event",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 46.696666666666665,
+    "endSeconds": 50.96333333333333,
+    "text": "triggers use the maker's credentials. Do not assume the employee's permissions follow",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 50.96333333333333,
+    "endSeconds": 55.230000000000004,
+    "text": "a background run. Our proposed acceptance test uses a deliberately restricted connection",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 55.230000000000004,
+    "endSeconds": 59.49666666666667,
+    "text": "and a denied-access case. The tenant owner checks the payload, connector policy",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 59.49666666666667,
+    "endSeconds": 63.763333333333335,
+    "text": "and output destinations. The engineer proves that a permission failure stops the",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 63.763333333333335,
+    "endSeconds": 68.03,
+    "text": "action and leaves an understandable receipt.",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 68.03,
+    "endSeconds": 72.65666666666667,
+    "text": "Eight thirty-three. The draft reaches the request owner in Teams. The person",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 72.65666666666667,
+    "endSeconds": 77.06333333333333,
+    "text": "sees the proposed change, its source and the record it would affect.",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 77.06333333333333,
+    "endSeconds": 81.47,
+    "text": "Approval is specific to that change. Then a deterministic flow writes through",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 81.47,
+    "endSeconds": 85.87666666666667,
+    "text": "a narrow application interface and returns a durable receipt. This is the",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 85.87666666666667,
+    "endSeconds": 90.28333333333333,
+    "text": "workflow we propose, not a statement about Progressive's systems. Copilot Studio supports",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 90.28333333333333,
+    "endSeconds": 94.69,
+    "text": "several channels; each channel and client still needs its own user-experience test.",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 94.69,
+    "endSeconds": 99.48285714285714,
+    "text": "Eight thirty-five. The request is ambiguous. The agent packages the question, what",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 99.48285714285714,
+    "endSeconds": 104.05571428571429,
+    "text": "it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 104.05571428571429,
+    "endSeconds": 108.62857142857143,
+    "text": "an engagement hub such as Dynamics 365 Omnichannel. It is an integration,",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 108.62857142857143,
+    "endSeconds": 113.20142857142858,
+    "text": "not a magic transfer button. Microsoft Support's implementation adds peer review and",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 113.20142857142858,
+    "endSeconds": 117.77428571428571,
+    "text": "engineer escalation; its reported autonomous resolution rose from about ten percent to",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 117.77428571428571,
+    "endSeconds": 122.34714285714286,
+    "text": "nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 122.34714285714286,
+    "endSeconds": 126.92,
+    "text": "pilot.",
+    "sourceSegment": 4,
+    "sceneIndex": 4,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 126.92,
+    "endSeconds": 131.49,
+    "text": "Nine o'clock. A second agent appears from another platform. Ignite's Agent three",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 131.49,
+    "endSeconds": 135.84,
+    "text": "sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 135.84,
+    "endSeconds": 140.19,
+    "text": "and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 140.19,
+    "endSeconds": 144.54,
+    "text": "runbook records the owner, tools, access and spending limit for every deployed",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 144.54,
+    "endSeconds": 148.89,
+    "text": "workflow. Track completed requests and corrections beside credits consumed. A cheap failed",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 148.89,
+    "endSeconds": 153.24,
+    "text": "run is still a failed run. Revoke or pause access when the",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 153.24,
+    "endSeconds": 157.59,
+    "text": "boundary is crossed.",
+    "sourceSegment": 5,
+    "sceneIndex": 5,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 157.59,
+    "endSeconds": 162.26285714285714,
+    "text": "Before tomorrow, replay the shift. Send a duplicate event. Remove a permission.",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 162.26285714285714,
+    "endSeconds": 166.71571428571428,
+    "text": "Make the application unavailable. Verify that the employee sees a clear status",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 166.71571428571428,
+    "endSeconds": 171.16857142857143,
+    "text": "and the service owner gets a useful exception. ABN AMRO's documented implementation",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 171.16857142857143,
+    "endSeconds": 175.62142857142857,
+    "text": "pairs monitoring with continuous delivery; that operational discipline is the transferable lesson.",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 175.62142857142857,
+    "endSeconds": 180.0742857142857,
+    "text": "We ask for one bounded rehearsal, with engineering and tenant administration sharing",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 180.0742857142857,
+    "endSeconds": 184.52714285714285,
+    "text": "the evidence. No expansion until the team can show the completed work",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 184.52714285714285,
+    "endSeconds": 188.98,
+    "text": "and the recovery path.",
+    "sourceSegment": 6,
+    "sceneIndex": 6,
+    "intentionalHold": "Evidence-led static canonical scene"
+  }
+]

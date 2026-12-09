@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentId": "progressive-insurance-copilot-workshop-1cc1c8dbc4-content",
+  "domainDigest": "9c96768db30b5510797f78e4953937f9f97bcbe7ef2141466dea5e6380ab767e",
+  "title": "Progressive Insurance Copilot Workshop: Five Layers, One Job to Be Done",
+  "audience": "Progressive Insurance executive sponsors, claims operations leaders, and tenant owners; Microsoft presenter in a hands-on workshop context",
+  "decision": "Select one bounded synthetic Progressive pilot, name accountable business and tenant owners, and agree on evaluation and human-approval gates before any production connector.",
+  "language": "en",
+  "summary": "A Microsoft-presented visionary workshop showing how all five Microsoft Copilot layers adapt to Progressive Insurance brand, personas, and real jobs to be done.",
+  "claims": [
+    {
+      "claimId": "claim-prog-purpose",
+      "text": "Progressive describes a dedication to helping customers make progress.",
+      "evidenceIds": [
+        "ev-purpose"
+      ]
+    },
+    {
+      "claimId": "claim-authority",
+      "text": "Microsoft's Ignite 2026 keynote frames the core architecture imperative as separating the supply of intelligence from the authority over it.",
+      "evidenceIds": [
+        "ev-direction"
+      ]
+    },
+    {
+      "claimId": "claim-home-cowork",
+      "text": "Microsoft brings Chat and Cowork together in Copilot Home as a unified daily work surface.",
+      "evidenceIds": [
+        "ev-flowcontext"
+      ]
+    },
+    {
+      "claimId": "claim-autopilot-rollout",
+      "text": "Autopilot began rolling out to Frontier customers on November 17, 2026; tenant eligibility must be verified before any pilot.",
+      "evidenceIds": [
+        "ev-availability"
+      ]
+    },
+    {
+      "claimId": "claim-triggers-identity",
+      "text": "Copilot Studio event triggers allow bounded autonomous action, and published event triggers execute under the agent maker's credentials.",
+      "evidenceIds": [
+        "ev-event",
+        "ev-identity"
+      ]
+    },
+    {
+      "claimId": "claim-channels-handoff",
+      "text": "Copilot Studio agents publish across Teams, Microsoft Copilot, SharePoint, and Power Pages, with live-agent handoff requiring an engagement hub.",
+      "evidenceIds": [
+        "ev-channels",
+        "ev-handoff"
+      ]
+    },
+    {
+      "claimId": "claim-governance-eval",
+      "text": "Microsoft Agent 365 introduces dynamic agent risk in preview alongside generally available multi-turn evaluation and an Agent Factory operating model.",
+      "evidenceIds": [
+        "ev-controls",
+        "ev-improvement",
+        "ev-factory"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "evidenceId": "ev-purpose",
+      "sourceTitle": "About Progressive",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-direction",
+      "sourceTitle": "Microsoft Ignite 2026: Satya Nadella keynote transcript",
+      "canonicalUrl": "https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-availability",
+      "sourceTitle": "Copilot at Microsoft Ignite: Expanding what is possible with intelligence built for work",
+      "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-flowcontext",
+      "sourceTitle": "Copilot at Microsoft Ignite: Expanding what is possible with intelligence built for work",
+      "canonicalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-improvement",
+      "sourceTitle": "Microsoft Ignite 2026 Book of News",
+      "canonicalUrl": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-controls",
+      "sourceTitle": "What is new in Microsoft Agent 365: Ignite 2026",
+      "canonicalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-event",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-identity",
+      "sourceTitle": "Event trigger overview",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-channels",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-handoff",
+      "sourceTitle": "Publish agents to channels and clients",
+      "canonicalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/channels",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    },
+    {
+      "evidenceId": "ev-factory",
+      "sourceTitle": "The Microsoft Agent Factory, version 1.0",
+      "canonicalUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/The-Microsoft-Agent-Factory-white-paper-Feb-2026.pdf",
+      "retrievedAt": "2026-11-19T22:43:24.914Z"
+    }
+  ],
+  "assets": [],
+  "sections": [
+    {
+      "sectionId": "brand-persona-jtbd",
+      "title": "1. Brand, persona, and jobs to be done",
+      "body": "Delivered from Microsoft's perspective for Progressive leaders and builders. Every Copilot layer starts with Progressive's mission of helping customers make progress—mapping frontline claims handlers, supervisors, and tenant owners to concrete jobs to be done on synthetic fixtures rather than generic feature demos.",
+      "speakerNotes": "Frame Microsoft as partner showing how Copilot adapts to Progressive's brand, personas, and human accountability.",
+      "claimIds": [
+        "claim-prog-purpose",
+        "claim-authority"
+      ],
+      "assetIds": []
+    },
+    {
+      "sectionId": "personal-command-office",
+      "title": "2. Personal command and Office in Copilot",
+      "body": "Copilot Home brings Chat and Cowork together alongside Word, Excel, and PowerPoint. For a frontline representative working synthetic claim DEMO-A17, this layer prepares a sourced next-call brief, compares versioned repair estimates, and drafts readable handoffs while the handler approves every outbound message.",
+      "speakerNotes": "Emphasize draft-and-review workflows; no spreadsheet formula or draft authorizes payment.",
+      "claimIds": [
+        "claim-home-cowork"
+      ],
+      "assetIds": []
+    },
+    {
+      "sectionId": "grounding-workspaces",
+      "title": "3. Grounding, channels, and shared handoffs",
+      "body": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded context links calls, shop updates, and estimate versions into one shared packet. Supervisors and specialists review the same versioned record, and live-agent escalation integrates through an authorized engagement hub.",
+      "speakerNotes": "Distinguish Microsoft product capabilities from live Progressive tenant integrations.",
+      "claimIds": [
+        "claim-channels-handoff"
+      ],
+      "assetIds": []
+    },
+    {
+      "sectionId": "studio-autopilot",
+      "title": "4. Bounded autonomy in Copilot Studio and Autopilot",
+      "body": "Copilot Studio event triggers and Frontier Autopilot handle bounded follow-through: triage intake queues by documented rules, prepare missing-document reminders, and halt cleanly on scope changes. Event triggers run under explicit maker credentials so identity and least-privilege access stay inspectable.",
+      "speakerNotes": "Highlight Frontier rollout verification and strict human gates on coverage, liability, and settlement.",
+      "claimIds": [
+        "claim-autopilot-rollout",
+        "claim-triggers-identity"
+      ],
+      "assetIds": []
+    },
+    {
+      "sectionId": "governance-workshop-action",
+      "title": "5. Governance at scale and workshop decision",
+      "body": "Separating the supply of intelligence from authority over it means pairing multi-turn evaluation with Agent 365 dynamic risk controls and an operating model. Leave this workshop with one bounded synthetic pilot, named Progressive business and tenant owners, and explicit stop-or-scale criteria.",
+      "speakerNotes": "Close with one concrete owner-led workshop decision.",
+      "claimIds": [
+        "claim-authority",
+        "claim-governance-eval"
+      ],
+      "assetIds": []
+    }
+  ],
+  "voice": {
+    "profileId": "flo_voice",
+    "speed": 1.08,
+    "narration": "Welcome to the Progressive Insurance Copilot Workshop. From Microsoft's perspective, AI only matters when every Copilot layer adapts to Progressive's brand, your teams' real jobs to be done, and clear human accountability.\n\nWe start with Progressive's promise of helping customers make progress. Instead of a generic product tour, this workshop maps frontline claims handlers, supervisors, and tenant owners to concrete workflows tested on synthetic fixtures like DEMO-A17, separating the supply of intelligence from your authority over it.\n\nAt the personal command layer, Copilot Home unites Chat and Cowork right beside Word, Excel, and PowerPoint. A claims handler can assemble a sourced next-call brief, compare versioned repair estimates, and prepare a clear handoff while keeping every outbound customer message under human review.\n\nAcross Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded workflows keep handlers, supervisors, and repair specialists working from one canonical packet version, with structured escalation through an authorized engagement hub whenever a live specialist needs to step in.\n\nFor bounded follow-through, Copilot Studio event triggers and Frontier Autopilot can route intake by documented rules and prepare missing-document reminders under explicit maker credentials, pausing whenever estimate scope changes so authorized people own coverage, valuation, and payment decisions.\n\nFinally, Microsoft Agent 365 risk controls, multi-turn evaluation, and a clear operating model let Progressive govern every agent at scale. Today's workshop decision is simple: select one bounded synthetic pilot, name the business and tenant owners, and confirm the review gates before connecting any live system.",
+    "pronunciations": {
+      "Cowork": "co-work"
+    }
+  }
+}

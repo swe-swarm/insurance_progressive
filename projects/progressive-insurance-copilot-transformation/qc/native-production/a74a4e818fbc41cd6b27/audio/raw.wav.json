@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "kokoro_onnx",
+  "phonemizer": "misaki",
+  "voiceId": "flo_voice",
+  "speed": 1.08,
+  "voiceTensorSha256": "f2b18b55bf39a64984e8befc54b2d9cd38f1ddfc17bf0c65af321463df3a3802",
+  "models": {
+    "KOKORO_ONNX_MODEL": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    },
+    "KOKORO_ONNX_VOICES": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  },
+  "sessions": [
+    {
+      "modelSha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "forks": {
+    "kokoro": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro/commit/3ccce9ba6c97877bf41fa229cbdafff77ba56834",
+      "locked_wheel_sha256": "0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl#sha256=0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+        "archive_info": {}
+      }
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "url": "https://github.com/DarbotLM/misaki/commit/e156931ad82ebc7ef697413a081c1ad8d9b10dda",
+      "locked_wheel_sha256": "b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.2-py3-none-any.whl#sha256=b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+        "archive_info": {}
+      }
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro-onnx/commit/1b9d0a91df570f1cbeea639f6b851d8349c299e6",
+      "locked_wheel_sha256": "350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.9.4-py3-none-any.whl#sha256=350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+        "archive_info": {}
+      }
+    }
+  },
+  "modules": {
+    "kokoro": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro\\__init__.py",
+      "sha256": "a0358d090dd175c989bc0d17188d17d88b392c76b4df02c3ca6cc27b3ed1cfe2"
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro_onnx\\__init__.py",
+      "sha256": "0eea469050d1f49c668d08e2a6f25a7be6b39d1500d1786c084369f05858c73c"
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\misaki\\__init__.py",
+      "sha256": "94f533599f57cc7de15548b1c0b5ebc2e74b87795bc0c5404152e5f670f8d825"
+    },
+    "onnxruntime": {
+      "version": "1.33.0",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\onnxruntime\\__init__.py",
+      "sha256": "ba24b031c5e89c5419b2db3664f4040ca9381c3d8b78332919dd6e29137b1f48"
+    }
+  },
+  "actualMisakiCalls": [
+    {
+      "text": "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.",
+      "phonemes": "\u0250 \u0279\u0259kw\u02c8\u025bst \u0259\u0279\u02c8Ivz. \u00f0i \u02c8A\u02a4\u1d4ant \u026az \u0279\u02c8\u025bdi t\u028a \u02c8\u00e6kt. n\u02c8W \u00f0\u0259 \u0279\u02c8i\u1d4al kw\u02c8\u025bs\u02a7\u1d4anz b\u0259\u0261\u02c8\u026an: \u02c8\u028cnd\u0259\u0279 h\u02ccuz Id\u02c8\u025bnt\u0259Ti, \u0259\u0261\u02c8\u025bnst w\u02cc\u026a\u02a7 d\u02c8AT\u0259, \u00e6nd w\u026a\u00f0 w\u02cc\u028ct w\u02c8A b\u02c8\u00e6k? p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z \u00e6nd t\u02c8\u025bkn\u0259k\u1d4al l\u02c8id\u0259\u0279z, l\u02c8\u025bt \u02cc\u028cs \u0279\u02c8\u028cn \u0250 p\u0279\u0259p\u02c8Ozd p\u0279\u0259d\u02c8\u028ck\u0283\u0259n \u0283\u02c8\u026aft, f\u0279\u028cm \u00f0\u0259 f\u02c8\u025c\u0279st \u0259v\u02c8\u025bnt t\u0259 \u0250 v\u02c8\u025b\u0279\u1d7bf\u02ccId \u0279\u0259z\u02c8\u028clt."
+    },
+    {
+      "text": "Eight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+      "phonemes": "\u02c8At \u03b8\u02c8\u025c\u0279Ti. \u0250 n\u02c8u \u02cc\u025bmpl\u02ccY\u02c8is\u02cc\u025c\u0279v\u0259s \u0279\u0259kw\u02c8\u025bst l\u02c8\u00e6ndz \u026an \u0250n \u0259p\u0279\u02c8uvd \u0283\u02cc\u025b\u0279p\u02c8Ynt l\u02c8\u026ast. \u00f0\u02cc\u026as \u026az \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259h\u02c8\u025c\u0279s\u1d4al, j\u02c8uz\u026a\u014b t\u02c8\u025bst d\u02c8AT\u0259. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u02c8\u0251kj\u0259m\u0259nts \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z f\u0254\u0279 st\u02c8\u00e6nd\u0259\u0279dh\u02cc\u0251\u0279n\u0259s \u02c8A\u02a4\u1d4ants w\u026a\u00f0 \u02a4\u02c8\u025bn\u0259\u0279\u0259T\u026av \u02cc\u0254\u0279k\u0259st\u0279\u02c8A\u0283\u0259n. \u00f0i \u0259v\u02c8\u025bnt k\u00e6n st\u02c8\u0251\u0279t w\u02c8\u025c\u0279k w\u026a\u00f0\u02c8Wt \u0250 j\u02c8uz\u0259\u0279 m\u02c8\u025bs\u026a\u02a4. \u00f0\u02c8\u00e6t \u02a7\u02c8An\u02a4\u1d7bz \u00f0\u0259 k\u0259nt\u0279\u02c8Ol p\u0279\u02c8\u0251bl\u0259m. b\u0259f\u02c8\u0254\u0279 p\u0279\u02c8\u0251s\u025bs\u026a\u014b \u02c8\u025bni\u03b8\u02cc\u026a\u014b, Id\u02c8\u025bnt\u0259f\u02ccI \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst, v\u02c8\u00e6l\u026ad\u02ccAt \u0279\u0259kw\u02c8I\u0259\u0279d f\u02c8ildz \u00e6nd d\u0259f\u02c8In w\u02cc\u028ct h\u02c8\u00e6p\u0259nz w\u02cc\u025bn \u00f0\u0259 s\u02c8Am \u0259v\u02c8\u025bnt \u0259\u0279\u02c8Ivz tw\u02c8Is."
+    },
+    {
+      "text": "Eight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+      "phonemes": "\u02c8At \u03b8\u02c8\u025c\u0279Tiw\u02cc\u028cn. st\u02c8\u0251p \u00e6t \u00f0\u0259 k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4al b\u02c8Wnd\u0259\u0279i. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft w\u02c8\u0254\u0279nz \u00f0\u00e6t \u00f0iz \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z j\u02c8uz \u00f0\u0259 m\u02c8Ak\u0259\u0279z k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz. d\u02c8u n\u02cc\u0251t \u0259s\u02c8um \u00f0i \u02cc\u025bmpl\u02ccY\u02c8iz p\u0259\u0279m\u02c8\u026a\u0283\u0259nz f\u02c8\u0251lO \u0250 b\u02c8\u00e6k\u0261\u0279\u02ccWnd \u0279\u02c8\u028cn. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd \u0259ks\u02c8\u025bpt\u1d4ans t\u02c8\u025bst j\u02c8uz\u1d7bz \u0250 d\u0259l\u02c8\u026ab\u0259\u0279\u0259tli \u0279\u0259st\u0279\u02c8\u026akt\u1d7bd k\u0259n\u02c8\u025bk\u0283\u0259n \u00e6nd \u0250 d\u1d7bn\u02c8Id\u02c8\u00e6ks\u025bs k\u02c8As. \u00f0\u0259 t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279 \u02a7\u02c8\u025bks \u00f0\u0259 p\u02c8Al\u02ccOd, k\u0259n\u02c8\u025bkt\u0259\u0279 p\u02c8\u0251l\u0259si \u00e6nd \u02c8Wtp\u02cc\u028at d\u02cc\u025bst\u0259n\u02c8A\u0283\u0259nz. \u00f0i \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279 p\u0279\u02c8uvz \u00f0\u00e6t \u0250 p\u0259\u0279m\u02c8\u026a\u0283\u0259n f\u02c8Alj\u0259\u0279 st\u02c8\u0251ps \u00f0i \u02c8\u00e6k\u0283\u0259n \u00e6nd l\u02c8ivz \u0250n \u02cc\u028cnd\u0259\u0279st\u02c8\u00e6nd\u0259b\u1d4al \u0279\u0259s\u02c8it."
+    },
+    {
+      "text": "Eight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.",
+      "phonemes": "\u02c8At \u03b8\u02c8\u025c\u0279Ti\u03b8\u0279\u02cci. \u00f0\u0259 d\u0279\u02c8\u00e6ft \u0279\u02c8i\u02a7\u1d7bz \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst \u02c8On\u0259\u0279 \u026an t\u02c8imz. \u00f0\u0259 p\u02c8\u025c\u0279s\u1d4an s\u02c8iz \u00f0\u0259 p\u0279\u0259p\u02c8Ozd \u02a7\u02c8An\u02a4, \u026ats s\u02c8\u0254\u0279s \u00e6nd \u00f0\u0259 \u0279\u02c8\u025bk\u0259\u0279d \u026at w\u028ad \u0259f\u02c8\u025bkt. \u0259p\u0279\u02c8uv\u1d4al \u026az sp\u0259s\u02c8\u026af\u026ak t\u0259 \u00f0\u02c8\u00e6t \u02a7\u02c8An\u02a4. \u00f0\u02c8\u025bn \u0250 d\u0259t\u02cc\u025c\u0279m\u0259n\u02c8\u026ast\u026ak fl\u02c8O \u0279\u02c8Its \u03b8\u0279u \u0250 n\u02c8\u025b\u0279O \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02c8\u026ant\u0259\u0279f\u02ccAs \u00e6nd \u0279\u0259t\u02c8\u025c\u0279nz \u0250 d\u02c8\u028a\u0279\u0259b\u1d4al \u0279\u0259s\u02c8it. \u00f0\u02cc\u026as \u026az \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO wi p\u0279\u0259p\u02c8Oz, n\u02cc\u0251t \u0250 st\u02c8Atm\u0259nt \u0259b\u02c8Wt p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz s\u02c8\u026ast\u0259mz. k\u02c8Op\u02ccIl\u0259t st\u02c8udiO s\u0259p\u02c8\u0254\u0279ts s\u02c8\u025bv\u0259\u0279\u0259l \u02a7\u02c8\u00e6n\u1d4alz; \u02c8i\u02a7 \u02a7\u02c8\u00e6n\u1d4al \u00e6nd kl\u02c8I\u0259nt st\u02c8\u026al n\u02c8idz \u026ats \u02c8On j\u02ccuz\u0259\u0279\u026aksp\u02c8\u026a\u0279i\u0259ns t\u02c8\u025bst."
+    },
+    {
+      "text": "Eight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.",
+      "phonemes": "\u02c8At \u03b8\u02c8\u025c\u0279Tif\u02ccIv. \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst \u026az \u00e6mb\u02c8\u026a\u0261j\u0259w\u0259s. \u00f0i \u02c8A\u02a4\u1d4ant p\u02c8\u00e6k\u026a\u02a4\u1d7bz \u00f0\u0259 kw\u02c8\u025bs\u02a7\u1d4an, w\u02cc\u028ct \u026at t\u0279\u02c8Id \u00e6nd \u00f0i \u02c8\u025bv\u0259d\u1d4ans, \u00f0\u02c8\u025bn \u02c8\u025bsk\u0259l\u02ccAts. m\u02c8Ik\u0279\u0259s\u02cc\u0251fts d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd l\u02ccIvs\u02c8\u025c\u0279v\u0259s h\u02c8\u00e6nd\u0254f \u0279\u0259kw\u02c8I\u0259\u0279z \u0250n \u026an\u0261\u02c8A\u02a4m\u1d4ant h\u02c8\u028cb s\u02c8\u028c\u02a7 \u00e6z dIn\u02c8\u00e6m\u026aks \u03b8\u0279\u02c8i h\u02c8\u028cnd\u0279\u0259d s\u02c8\u026aksti f\u02c8Iv \u02c8\u0251mn\u0259\u02a7\u02cc\u00e6n\u1d4al. \u02cc\u026at \u026az \u0250n \u02cc\u026ant\u0259\u0261\u0279\u02c8A\u0283\u0259n, n\u02cc\u0251t \u0250 m\u02c8\u00e6\u02a4\u026ak t\u0279\u02c8\u00e6nsf\u0259\u0279 b\u02c8\u028ctn. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u0259p\u02c8\u0254\u0279ts \u02cc\u026ampl\u0259m\u0259nt\u02c8A\u0283\u0259n \u02c8\u00e6dz p\u02c8\u026a\u0279 \u0279\u0259vj\u02c8u \u00e6nd \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279 \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n; \u026ats \u0279\u0259p\u02c8\u0254\u0279T\u1d7bd \u0254t\u02c8\u0251n\u0259m\u0259s \u0279\u02cc\u025bz\u0259l\u02c8u\u0283\u0259n \u0279\u02c8Oz f\u0279\u028cm \u0259b\u02c8Wt t\u02c8\u025bn p\u0259\u0279s\u02c8\u025bnt t\u0259 n\u02c8\u026a\u0279li \u03b8\u02c8\u025c\u0279Tif\u02ccIv p\u0259\u0279s\u02c8\u025bnt. \u00f0\u02c8\u00e6t \u0279\u0259z\u02c8\u028clt b\u0259l\u02c8\u0254\u014bz t\u0259 m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u0259p\u02c8\u0254\u0279t, n\u02cc\u0251t \u00f0\u026as p\u0279\u0259p\u02c8Ozd p\u02c8Il\u0259t."
+    },
+    {
+      "text": "Nine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.",
+      "phonemes": "n\u02c8In \u0259kl\u02c8\u0251k. \u0250 s\u02c8\u025bk\u0259nd \u02c8A\u02a4\u1d4ant \u0259p\u02c8\u026a\u0279z f\u0279\u028cm \u0259n\u02c8\u028c\u00f0\u0259\u0279 pl\u02c8\u00e6tf\u02cc\u0254\u0279m. \u026a\u0261n\u02c8Its \u02c8A\u02a4\u1d4ant \u03b8\u0279\u02c8i s\u02c8\u026akstif\u02ccIv \u0259n\u02c8Wnsm\u0259nts \u0259d\u0279\u02c8\u025bs \u00f0\u02c8\u00e6t \u0259st\u02c8At: \u026aksp\u02c8\u00e6nd\u1d7bd Id\u02c8\u025bnt\u0259Ti k\u0259n\u02c8\u025bk\u0283\u0259nz, dIn\u02c8\u00e6m\u026ak \u0279\u02c8\u026ask \u026an p\u0279\u02c8ivj\u02ccu \u00e6nd b\u02c8\u026azn\u0259s \u02cc\u00e6n\u0259l\u02c8\u026aT\u026aks \u026an f\u0279\u02cc\u028cnt\u02c8\u026a\u0279 p\u0279\u02c8ivj\u02ccu. k\u02ccAp\u0259b\u02c8\u026al\u0259Tiz v\u02c8\u025b\u0279i bI pl\u02c8\u00e6tf\u02cc\u0254\u0279m. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd \u0279\u02c8\u028cnb\u028ak \u0279\u0259k\u02c8\u0254\u0279dz \u00f0i \u02c8On\u0259\u0279, t\u02c8ulz, \u02c8\u00e6ks\u02cc\u025bs \u00e6nd sp\u02c8\u025bnd\u026a\u014b l\u02c8\u026am\u0259t f\u0254\u0279 \u02c8\u025bv\u0259\u0279i d\u0259pl\u02c8Yd w\u02c8\u025c\u0279kfl\u02ccO. t\u0279\u02c8\u00e6k k\u0259mpl\u02c8iT\u1d7bd \u0279\u0259kw\u02c8\u025bsts \u00e6nd k\u0259\u0279\u02c8\u025bk\u0283\u0259nz b\u0259s\u02c8Id k\u0279\u02c8\u025bd\u0259ts k\u0259ns\u02c8umd. \u0250 \u02a7\u02c8ip f\u02c8Ald \u0279\u02c8\u028cn \u026az st\u02c8\u026al \u0250 f\u02c8Ald \u0279\u02c8\u028cn. \u0279\u0259v\u02c8Ok \u0254\u0279 p\u02c8\u0254z \u02c8\u00e6ks\u02cc\u025bs w\u02cc\u025bn \u00f0\u0259 b\u02c8Wnd\u0259\u0279i \u026az k\u0279\u02c8\u0254st."
+    },
+    {
+      "text": "Before tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+      "phonemes": "b\u0259f\u02c8\u0254\u0279 t\u0259m\u02c8\u0251\u0279O, \u0279ipl\u02c8A \u00f0\u0259 \u0283\u02c8\u026aft. s\u02c8\u025bnd \u0250 d\u02c8upl\u0259k\u0259t \u0259v\u02c8\u025bnt. \u0279\u0259m\u02c8uv \u0250 p\u0259\u0279m\u02c8\u026a\u0283\u0259n. m\u02ccAk \u00f0i \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02cc\u028cn\u0259v\u02c8Al\u0259b\u1d4al. v\u02c8\u025b\u0279\u0259f\u02ccI \u00f0\u00e6t \u00f0i \u02cc\u025bmpl\u02ccY\u02c8i s\u02c8iz \u0250 kl\u02c8\u026a\u0279 st\u02c8AT\u0259s \u00e6nd \u00f0\u0259 s\u02c8\u025c\u0279v\u0259s \u02c8On\u0259\u0279 \u0261\u025bts \u0250 j\u02c8usf\u1d4al \u026aks\u02c8\u025bp\u0283\u0259n. \u02ccAb\u02cci\u02c8\u025bn \u02ccA\u02cc\u025bm\u02cc\u0251\u0279\u02c8Oz d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd \u02cc\u026ampl\u0259m\u0259nt\u02c8A\u0283\u0259n p\u02c8\u025b\u0279z m\u02c8\u0251n\u026aT\u0259\u0279\u026a\u014b w\u026a\u00f0 k\u0259nt\u02c8\u026anj\u0259w\u0259s d\u0259l\u02c8\u026av\u0259\u0279i; \u00f0\u00e6t \u02cc\u0251p\u0259\u0279\u02c8A\u0283\u0259n\u1d4al d\u02c8\u026as\u0259pl\u0259n \u026az \u00f0\u0259 t\u0279\u00e6nsf\u02c8\u025c\u0279\u0259b\u1d4al l\u02c8\u025bs\u0259n. w\u02cci \u02c8\u00e6sk f\u0254\u0279 w\u02c8\u028cn b\u02c8Wnd\u1d7bd \u0279\u0259h\u02c8\u025c\u0279s\u1d4al, w\u026a\u00f0 \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279\u026a\u014b \u00e6nd t\u02c8\u025bn\u0259nt \u0259dm\u02cc\u026an\u0259st\u0279\u02c8A\u0283\u0259n \u0283\u02c8\u025b\u0279\u026a\u014b \u00f0i \u02c8\u025bv\u0259d\u1d4ans. n\u02c8O \u026aksp\u02c8\u00e6n\u0283\u0259n \u02cc\u028cnt\u02c8\u026al \u00f0\u0259 t\u02c8im k\u00e6n \u0283\u02c8O \u00f0\u0259 k\u0259mpl\u02c8iT\u1d7bd w\u02c8\u025c\u0279k \u00e6nd \u00f0\u0259 \u0279\u0259k\u02c8\u028cv\u0259\u0279i p\u02c8\u00e6\u03b8."
+    }
+  ],
+  "actualInferenceCalls": [
+    {
+      "inputSha256": {
+        "input_ids": "42416c6e963c66357d1a616fbf15b15725f94479cba74bf59d96a3d688dec4ef",
+        "style": "2073de3b7f3441cc0b521528e64ca1c1be9f323605eeafffad26e54bc6e95f00",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "6c800fe904ce54436ab16f7aa58dc149eb6851f08e98d829ac54123003de7a0c",
+        "30b4772e3df79d4269d30400c138bd4cd28fb2556a132c312ad3b3b27651cb22"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "bdc064f12944b467911cde1516e66442dddc5288891079800761e0232a7356da",
+        "style": "c455d62af9aa6f1c28fb7a2c0ad2e02212a2ae6e31219ce5c530190ab938b2a8",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "7e9262776d913106443ca98ffed04bedaa1288f7a8df13d6beadc19861179836",
+        "8416a95d43e8b1de3de8ebbad5144704709e65f96ae0291700a7b5ea9ecb3134"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "310877ce1f3f257e0bbed7f30af1c2509f68d5a3d9371d262f63a799ee23570e",
+        "style": "35d91a8e21b57f49dd3d466898a0ef9f20416a39e80d05d3a0be94bc3d8c4834",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "5ad66aec5ad254f8c2368f6aeb5cccaeb6316d753c04bd4830e06e225bfce5be",
+        "42ce263019e493a6c60934c1d00d7d112965dffe176884be7cf14e9a502f4285"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "eab560781df5aa775fd741eef163a33431c70d53c12ee177bd9d9c20551216bd",
+        "style": "35d91a8e21b57f49dd3d466898a0ef9f20416a39e80d05d3a0be94bc3d8c4834",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "a6a01bc4f745096d373405c5141b5caaf51aa3fcfe18062c0fa1a15c545264a7",
+        "ecc6868cdf95cd453e7947c7080f25d5f7e7ef8c63a0e60d1603a9ddbb68aacf"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "bb3733cc753fc9d018cd17270754cd68db3add2d15ffed2f24f2d0feefea86ce",
+        "style": "55811a1408ef07d1e07100c215900a142126653e7624eecfce0dfa135039589b",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "78f543824207f039d5d1d3f3f744efa4559d326f99d91db3b8f59947ca5daeda",
+        "62636aae7b70853a38018d795d88812aaab04a0e41c367c730e5f154460dbf86"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "061bc35e74c7f7e2bac1fa834541dffe1e23ec9a427ed4deffc96b6fd0b71550",
+        "style": "c75bbf378763805d4c203fb0423c3ac82422e2ab50afd9159425762b6fc147ad",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "b61c1d585fdc080053e2074a056a4d0c1067fa11c277049ba7e95140eda250b6",
+        "ce5bdb73ea71e512f6ce1520468ad982ec4ff52da9240e8c0da1bb1ca3929699"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "2bfcffe72d85cfe7c2f9b0c7cfb46354fb6c835172be1e6e5246fcaad6fc4521",
+        "style": "093435b7f58134ce0705e6ff393be781d45b5c50610cf0acd65a1940143d9cbc",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "3318d4eda0776b2a64a0eb0dcf2a27b763a2176af1ff3246cd4e67d51653bc14",
+        "36994e94c8b071dd7ef89ab9bd2dca1574aa3c1d92bc0c2d4ea5667d03d5afb6"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "17adf786f90973eed8d04b0c15af75f0415e3704079ea0fff06e9520e89227bd",
+        "style": "a37211e48b31b313a7397c8593698c0893a0ca5c8d40b5d9e789c2b6cf56a315",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "adfd5dcc19bd4399fbeec63eb34f6c2fe801795f32dbc6e17fba77f8feefee4c",
+        "230fea9ba30daaa579c1abfc945f1e4054b18319d23b61229f80b299644ba4e9"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "2cf8e152f8759de6f49f4b46cbf54829c50b489cd7a0a825e2149c07afbb7391",
+        "style": "fe4a372644425e320eb1304fdd7bdf5e7a3d0da113c3dbe3988e03498c402ad8",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "98a8776cb8be208cf3038af39a482199ad08f1aaa21fe820ae9bb00be7b8c663",
+        "726ace389d3ef44b4bae9b8306d627b785ad528992cc8301a5d6b9a91e1c52b3"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "d25ca6945fd95dbd3e7e63262676210763b701ed2778e72af6f89a5fa7335985",
+        "style": "8cb39798688ee89b0f449681cec070d30481aa3c5da81055507272df5bef510d",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "0b799c6fe6bb0bbbdd7bd144299e78e6212247ef61ba6206b2393c5964d38baf",
+        "6fddc68202a230c55b8406697516949648949534ca4eeb47d672864f364730ce"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "text": "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.",
+      "sceneIndex": 0,
+      "spokenText": "A request arrives. The agent is ready to act. Now the real questions begin: under whose identity, against which data, and with what way back? Progressive tenant owners and technical leaders, let us run a proposed production shift, from the first event to a verified result.",
+      "startSeconds": 0.1,
+      "endSeconds": 16.2,
+      "phonemes": [
+        "\u0250 \u0279\u0259kw\u02c8\u025bst \u0259\u0279\u02c8Ivz. \u00f0i \u02c8A\u02a4\u1d4ant \u026az \u0279\u02c8\u025bdi t\u028a \u02c8\u00e6kt. n\u02c8W \u00f0\u0259 \u0279\u02c8i\u1d4al kw\u02c8\u025bs\u02a7\u1d4anz b\u0259\u0261\u02c8\u026an: \u02c8\u028cnd\u0259\u0279 h\u02ccuz Id\u02c8\u025bnt\u0259Ti, \u0259\u0261\u02c8\u025bnst w\u02cc\u026a\u02a7 d\u02c8AT\u0259, \u00e6nd w\u026a\u00f0 w\u02cc\u028ct w\u02c8A b\u02c8\u00e6k? p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z \u00e6nd t\u02c8\u025bkn\u0259k\u1d4al l\u02c8id\u0259\u0279z, l\u02c8\u025bt \u02cc\u028cs \u0279\u02c8\u028cn \u0250 p\u0279\u0259p\u02c8Ozd p\u0279\u0259d\u02c8\u028ck\u0283\u0259n \u0283\u02c8\u026aft, f\u0279\u028cm \u00f0\u0259 f\u02c8\u025c\u0279st \u0259v\u02c8\u025bnt t\u0259 \u0250 v\u02c8\u025b\u0279\u1d7bf\u02ccId \u0279\u0259z\u02c8\u028clt."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    },
+    {
+      "text": "Eight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+      "sceneIndex": 1,
+      "spokenText": "Eight thirty. A new employee-service request lands in an approved SharePoint list. This is our proposed Progressive rehearsal, using test data. Microsoft documents event triggers for standard-harness agents with generative orchestration. The event can start work without a user message. That changes the control problem. Before processing anything, identify the request, validate required fields and define what happens when the same event arrives twice.",
+      "startSeconds": 16.42,
+      "endSeconds": 42.21,
+      "phonemes": [
+        "\u02c8At \u03b8\u02c8\u025c\u0279Ti. \u0250 n\u02c8u \u02cc\u025bmpl\u02ccY\u02c8is\u02cc\u025c\u0279v\u0259s \u0279\u0259kw\u02c8\u025bst l\u02c8\u00e6ndz \u026an \u0250n \u0259p\u0279\u02c8uvd \u0283\u02cc\u025b\u0279p\u02c8Ynt l\u02c8\u026ast. \u00f0\u02cc\u026as \u026az \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259h\u02c8\u025c\u0279s\u1d4al, j\u02c8uz\u026a\u014b t\u02c8\u025bst d\u02c8AT\u0259. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u02c8\u0251kj\u0259m\u0259nts \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z f\u0254\u0279 st\u02c8\u00e6nd\u0259\u0279dh\u02cc\u0251\u0279n\u0259s \u02c8A\u02a4\u1d4ants w\u026a\u00f0 \u02a4\u02c8\u025bn\u0259\u0279\u0259T\u026av \u02cc\u0254\u0279k\u0259st\u0279\u02c8A\u0283\u0259n. \u00f0i \u0259v\u02c8\u025bnt k\u00e6n st\u02c8\u0251\u0279t w\u02c8\u025c\u0279k w\u026a\u00f0\u02c8Wt \u0250 j\u02c8uz\u0259\u0279 m\u02c8\u025bs\u026a\u02a4. \u00f0\u02c8\u00e6t \u02a7\u02c8An\u02a4\u1d7bz \u00f0\u0259 k\u0259nt\u0279\u02c8Ol p\u0279\u02c8\u0251bl\u0259m. b\u0259f\u02c8\u0254\u0279 p\u0279\u02c8\u0251s\u025bs\u026a\u014b \u02c8\u025bni\u03b8\u02cc\u026a\u014b, Id\u02c8\u025bnt\u0259f\u02ccI \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst, v\u02c8\u00e6l\u026ad\u02ccAt \u0279\u0259kw\u02c8I\u0259\u0279d f\u02c8ildz \u00e6nd d\u0259f\u02c8In w\u02cc\u028ct h\u02c8\u00e6p\u0259nz w\u02cc\u025bn \u00f0\u0259 s\u02c8Am \u0259v\u02c8\u025bnt \u0259\u0279\u02c8Ivz tw\u02c8Is."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "Eight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+      "sceneIndex": 2,
+      "spokenText": "Eight thirty-one. Stop at the credential boundary. Microsoft warns that these event triggers use the maker's credentials. Do not assume the employee's permissions follow a background run. Our proposed acceptance test uses a deliberately restricted connection and a denied-access case. The tenant owner checks the payload, connector policy and output destinations. The engineer proves that a permission failure stops the action and leaves an understandable receipt.",
+      "startSeconds": 42.43,
+      "endSeconds": 68.03,
+      "phonemes": [
+        "\u02c8At \u03b8\u02c8\u025c\u0279Tiw\u02cc\u028cn. st\u02c8\u0251p \u00e6t \u00f0\u0259 k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4al b\u02c8Wnd\u0259\u0279i. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft w\u02c8\u0254\u0279nz \u00f0\u00e6t \u00f0iz \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z j\u02c8uz \u00f0\u0259 m\u02c8Ak\u0259\u0279z k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz. d\u02c8u n\u02cc\u0251t \u0259s\u02c8um \u00f0i \u02cc\u025bmpl\u02ccY\u02c8iz p\u0259\u0279m\u02c8\u026a\u0283\u0259nz f\u02c8\u0251lO \u0250 b\u02c8\u00e6k\u0261\u0279\u02ccWnd \u0279\u02c8\u028cn. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd \u0259ks\u02c8\u025bpt\u1d4ans t\u02c8\u025bst j\u02c8uz\u1d7bz \u0250 d\u0259l\u02c8\u026ab\u0259\u0279\u0259tli \u0279\u0259st\u0279\u02c8\u026akt\u1d7bd k\u0259n\u02c8\u025bk\u0283\u0259n \u00e6nd \u0250 d\u1d7bn\u02c8Id\u02c8\u00e6ks\u025bs k\u02c8As. \u00f0\u0259 t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279 \u02a7\u02c8\u025bks \u00f0\u0259 p\u02c8Al\u02ccOd, k\u0259n\u02c8\u025bkt\u0259\u0279 p\u02c8\u0251l\u0259si \u00e6nd \u02c8Wtp\u02cc\u028at d\u02cc\u025bst\u0259n\u02c8A\u0283\u0259nz. \u00f0i \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279 p\u0279\u02c8uvz \u00f0\u00e6t \u0250 p\u0259\u0279m\u02c8\u026a\u0283\u0259n f\u02c8Alj\u0259\u0279 st\u02c8\u0251ps \u00f0i \u02c8\u00e6k\u0283\u0259n \u00e6nd l\u02c8ivz \u0250n \u02cc\u028cnd\u0259\u0279st\u02c8\u00e6nd\u0259b\u1d4al \u0279\u0259s\u02c8it."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "Eight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.",
+      "sceneIndex": 3,
+      "spokenText": "Eight thirty-three. The draft reaches the request owner in Teams. The person sees the proposed change, its source and the record it would affect. Approval is specific to that change. Then a deterministic flow writes through a narrow application interface and returns a durable receipt. This is the workflow we propose, not a statement about Progressive's systems. Copilot Studio supports several channels; each channel and client still needs its own user-experience test.",
+      "startSeconds": 68.25,
+      "endSeconds": 94.69,
+      "phonemes": [
+        "\u02c8At \u03b8\u02c8\u025c\u0279Ti\u03b8\u0279\u02cci. \u00f0\u0259 d\u0279\u02c8\u00e6ft \u0279\u02c8i\u02a7\u1d7bz \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst \u02c8On\u0259\u0279 \u026an t\u02c8imz. \u00f0\u0259 p\u02c8\u025c\u0279s\u1d4an s\u02c8iz \u00f0\u0259 p\u0279\u0259p\u02c8Ozd \u02a7\u02c8An\u02a4, \u026ats s\u02c8\u0254\u0279s \u00e6nd \u00f0\u0259 \u0279\u02c8\u025bk\u0259\u0279d \u026at w\u028ad \u0259f\u02c8\u025bkt. \u0259p\u0279\u02c8uv\u1d4al \u026az sp\u0259s\u02c8\u026af\u026ak t\u0259 \u00f0\u02c8\u00e6t \u02a7\u02c8An\u02a4. \u00f0\u02c8\u025bn \u0250 d\u0259t\u02cc\u025c\u0279m\u0259n\u02c8\u026ast\u026ak fl\u02c8O \u0279\u02c8Its \u03b8\u0279u \u0250 n\u02c8\u025b\u0279O \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02c8\u026ant\u0259\u0279f\u02ccAs \u00e6nd \u0279\u0259t\u02c8\u025c\u0279nz \u0250 d\u02c8\u028a\u0279\u0259b\u1d4al \u0279\u0259s\u02c8it. \u00f0\u02cc\u026as \u026az \u00f0\u0259 w\u02c8\u025c\u0279kfl\u02ccO wi p\u0279\u0259p\u02c8Oz, n\u02cc\u0251t \u0250 st\u02c8Atm\u0259nt \u0259b\u02c8Wt p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz s\u02c8\u026ast\u0259mz. k\u02c8Op\u02ccIl\u0259t st\u02c8udiO s\u0259p\u02c8\u0254\u0279ts s\u02c8\u025bv\u0259\u0279\u0259l \u02a7\u02c8\u00e6n\u1d4alz; \u02c8i\u02a7 \u02a7\u02c8\u00e6n\u1d4al \u00e6nd kl\u02c8I\u0259nt st\u02c8\u026al n\u02c8idz \u026ats \u02c8On j\u02ccuz\u0259\u0279\u026aksp\u02c8\u026a\u0279i\u0259ns t\u02c8\u025bst."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "Eight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.",
+      "sceneIndex": 4,
+      "spokenText": "Eight thirty-five. The request is ambiguous. The agent packages the question, what it tried and the evidence, then escalates. Microsoft's documented live-service handoff requires an engagement hub such as Dynamics 365 Omnichannel. It is an integration, not a magic transfer button. Microsoft Support's implementation adds peer review and engineer escalation; its reported autonomous resolution rose from about ten percent to nearly thirty-five percent. That result belongs to Microsoft Support, not this proposed pilot.",
+      "startSeconds": 94.91,
+      "endSeconds": 126.92,
+      "phonemes": [
+        "\u02c8At \u03b8\u02c8\u025c\u0279Tif\u02ccIv. \u00f0\u0259 \u0279\u0259kw\u02c8\u025bst \u026az \u00e6mb\u02c8\u026a\u0261j\u0259w\u0259s. \u00f0i \u02c8A\u02a4\u1d4ant p\u02c8\u00e6k\u026a\u02a4\u1d7bz \u00f0\u0259 kw\u02c8\u025bs\u02a7\u1d4an, w\u02cc\u028ct \u026at t\u0279\u02c8Id \u00e6nd \u00f0i \u02c8\u025bv\u0259d\u1d4ans, \u00f0\u02c8\u025bn \u02c8\u025bsk\u0259l\u02ccAts. m\u02c8Ik\u0279\u0259s\u02cc\u0251fts d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd l\u02ccIvs\u02c8\u025c\u0279v\u0259s h\u02c8\u00e6nd\u0254f \u0279\u0259kw\u02c8I\u0259\u0279z \u0250n \u026an\u0261\u02c8A\u02a4m\u1d4ant h\u02c8\u028cb s\u02c8\u028c\u02a7 \u00e6z dIn\u02c8\u00e6m\u026aks \u03b8\u0279\u02c8i h\u02c8\u028cnd\u0279\u0259d s\u02c8\u026aksti f\u02c8Iv \u02c8\u0251mn\u0259\u02a7\u02cc\u00e6n\u1d4al. \u02cc\u026at \u026az \u0250n \u02cc\u026ant\u0259\u0261\u0279\u02c8A\u0283\u0259n, n\u02cc\u0251t \u0250 m\u02c8\u00e6\u02a4\u026ak t\u0279\u02c8\u00e6nsf\u0259\u0279 b\u02c8\u028ctn. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u0259p\u02c8\u0254\u0279ts \u02cc\u026ampl\u0259m\u0259nt\u02c8A\u0283\u0259n \u02c8\u00e6dz p\u02c8\u026a\u0279 \u0279\u0259vj\u02c8u \u00e6nd \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279 \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n; \u026ats \u0279\u0259p\u02c8\u0254\u0279T\u1d7bd \u0254t\u02c8\u0251n\u0259m\u0259s \u0279\u02cc\u025bz\u0259l\u02c8u\u0283\u0259n \u0279\u02c8Oz f\u0279\u028cm \u0259b\u02c8Wt t\u02c8\u025bn p\u0259\u0279s\u02c8\u025bnt t\u0259 n\u02c8\u026a\u0279li \u03b8\u02c8\u025c\u0279Tif\u02ccIv p\u0259\u0279s\u02c8\u025bnt.",
+        "\u00f0\u02c8\u00e6t \u0279\u0259z\u02c8\u028clt b\u0259l\u02c8\u0254\u014bz t\u0259 m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u0259p\u02c8\u0254\u0279t, n\u02cc\u0251t \u00f0\u026as p\u0279\u0259p\u02c8Ozd p\u02c8Il\u0259t."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.36
+    },
+    {
+      "text": "Nine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.",
+      "sceneIndex": 5,
+      "spokenText": "Nine o'clock. A second agent appears from another platform. Ignite's Agent three sixty-five announcements address that estate: expanded identity connections, dynamic risk in preview and Business Analytics in Frontier preview. Capabilities vary by platform. Our proposed runbook records the owner, tools, access and spending limit for every deployed workflow. Track completed requests and corrections beside credits consumed. A cheap failed run is still a failed run. Revoke or pause access when the boundary is crossed.",
+      "startSeconds": 127.14,
+      "endSeconds": 157.59,
+      "phonemes": [
+        "n\u02c8In \u0259kl\u02c8\u0251k. \u0250 s\u02c8\u025bk\u0259nd \u02c8A\u02a4\u1d4ant \u0259p\u02c8\u026a\u0279z f\u0279\u028cm \u0259n\u02c8\u028c\u00f0\u0259\u0279 pl\u02c8\u00e6tf\u02cc\u0254\u0279m. \u026a\u0261n\u02c8Its \u02c8A\u02a4\u1d4ant \u03b8\u0279\u02c8i s\u02c8\u026akstif\u02ccIv \u0259n\u02c8Wnsm\u0259nts \u0259d\u0279\u02c8\u025bs \u00f0\u02c8\u00e6t \u0259st\u02c8At: \u026aksp\u02c8\u00e6nd\u1d7bd Id\u02c8\u025bnt\u0259Ti k\u0259n\u02c8\u025bk\u0283\u0259nz, dIn\u02c8\u00e6m\u026ak \u0279\u02c8\u026ask \u026an p\u0279\u02c8ivj\u02ccu \u00e6nd b\u02c8\u026azn\u0259s \u02cc\u00e6n\u0259l\u02c8\u026aT\u026aks \u026an f\u0279\u02cc\u028cnt\u02c8\u026a\u0279 p\u0279\u02c8ivj\u02ccu. k\u02ccAp\u0259b\u02c8\u026al\u0259Tiz v\u02c8\u025b\u0279i bI pl\u02c8\u00e6tf\u02cc\u0254\u0279m. \u02ccW\u0259\u0279 p\u0279\u0259p\u02c8Ozd \u0279\u02c8\u028cnb\u028ak \u0279\u0259k\u02c8\u0254\u0279dz \u00f0i \u02c8On\u0259\u0279, t\u02c8ulz, \u02c8\u00e6ks\u02cc\u025bs \u00e6nd sp\u02c8\u025bnd\u026a\u014b l\u02c8\u026am\u0259t f\u0254\u0279 \u02c8\u025bv\u0259\u0279i d\u0259pl\u02c8Yd w\u02c8\u025c\u0279kfl\u02ccO. t\u0279\u02c8\u00e6k k\u0259mpl\u02c8iT\u1d7bd \u0279\u0259kw\u02c8\u025bsts \u00e6nd k\u0259\u0279\u02c8\u025bk\u0283\u0259nz b\u0259s\u02c8Id k\u0279\u02c8\u025bd\u0259ts k\u0259ns\u02c8umd. \u0250 \u02a7\u02c8ip f\u02c8Ald \u0279\u02c8\u028cn \u026az st\u02c8\u026al \u0250 f\u02c8Ald \u0279\u02c8\u028cn.",
+        "\u0279\u0259v\u02c8Ok \u0254\u0279 p\u02c8\u0254z \u02c8\u00e6ks\u02cc\u025bs w\u02cc\u025bn \u00f0\u0259 b\u02c8Wnd\u0259\u0279i \u026az k\u0279\u02c8\u0254st."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.38
+    },
+    {
+      "text": "Before tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+      "sceneIndex": 6,
+      "spokenText": "Before tomorrow, replay the shift. Send a duplicate event. Remove a permission. Make the application unavailable. Verify that the employee sees a clear status and the service owner gets a useful exception. ABN AMRO's documented implementation pairs monitoring with continuous delivery; that operational discipline is the transferable lesson. We ask for one bounded rehearsal, with engineering and tenant administration sharing the evidence. No expansion until the team can show the completed work and the recovery path.",
+      "startSeconds": 157.81,
+      "endSeconds": 188.98,
+      "phonemes": [
+        "b\u0259f\u02c8\u0254\u0279 t\u0259m\u02c8\u0251\u0279O, \u0279ipl\u02c8A \u00f0\u0259 \u0283\u02c8\u026aft. s\u02c8\u025bnd \u0250 d\u02c8upl\u0259k\u0259t \u0259v\u02c8\u025bnt. \u0279\u0259m\u02c8uv \u0250 p\u0259\u0279m\u02c8\u026a\u0283\u0259n. m\u02ccAk \u00f0i \u02cc\u00e6pl\u0259k\u02c8A\u0283\u0259n \u02cc\u028cn\u0259v\u02c8Al\u0259b\u1d4al. v\u02c8\u025b\u0279\u0259f\u02ccI \u00f0\u00e6t \u00f0i \u02cc\u025bmpl\u02ccY\u02c8i s\u02c8iz \u0250 kl\u02c8\u026a\u0279 st\u02c8AT\u0259s \u00e6nd \u00f0\u0259 s\u02c8\u025c\u0279v\u0259s \u02c8On\u0259\u0279 \u0261\u025bts \u0250 j\u02c8usf\u1d4al \u026aks\u02c8\u025bp\u0283\u0259n. \u02ccAb\u02cci\u02c8\u025bn \u02ccA\u02cc\u025bm\u02cc\u0251\u0279\u02c8Oz d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd \u02cc\u026ampl\u0259m\u0259nt\u02c8A\u0283\u0259n p\u02c8\u025b\u0279z m\u02c8\u0251n\u026aT\u0259\u0279\u026a\u014b w\u026a\u00f0 k\u0259nt\u02c8\u026anj\u0259w\u0259s d\u0259l\u02c8\u026av\u0259\u0279i; \u00f0\u00e6t \u02cc\u0251p\u0259\u0279\u02c8A\u0283\u0259n\u1d4al d\u02c8\u026as\u0259pl\u0259n \u026az \u00f0\u0259 t\u0279\u00e6nsf\u02c8\u025c\u0279\u0259b\u1d4al l\u02c8\u025bs\u0259n. w\u02cci \u02c8\u00e6sk f\u0254\u0279 w\u02c8\u028cn b\u02c8Wnd\u1d7bd \u0279\u0259h\u02c8\u025c\u0279s\u1d4al, w\u026a\u00f0 \u02cc\u025bn\u02a4\u0259n\u02c8\u026a\u0279\u026a\u014b \u00e6nd t\u02c8\u025bn\u0259nt \u0259dm\u02cc\u026an\u0259st\u0279\u02c8A\u0283\u0259n \u0283\u02c8\u025b\u0279\u026a\u014b \u00f0i \u02c8\u025bv\u0259d\u1d4ans.",
+        "n\u02c8O \u026aksp\u02c8\u00e6n\u0283\u0259n \u02cc\u028cnt\u02c8\u026al \u00f0\u0259 t\u02c8im k\u00e6n \u0283\u02c8O \u00f0\u0259 k\u0259mpl\u02c8iT\u1d7bd w\u02c8\u025c\u0279k \u00e6nd \u00f0\u0259 \u0279\u0259k\u02c8\u028cv\u0259\u0279i p\u02c8\u00e6\u03b8."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.33
+    }
+  ],
+  "durationSeconds": 189.2,
+  "rawAudioSha256": "147f0aa3685f1b3c7cbbfbc6e797c7bccf65b6f0c1e6ac4ab2d844bb7e81e7b9",
+  "producerSha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+  "pythonVersion": "3.15.2 | packaged by conda-forge | (main, Oct 26 2026, 11:40:03) [MSC v.1944 64 bit (AMD64)]",
+  "noEngineFallback": true,
+  "captionAlignment": "utterance timing; proportional chunk subdivision, not forced word alignment"
+}

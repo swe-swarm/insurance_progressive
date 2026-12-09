@@ -1,0 +1,425 @@
+[
+  {
+    "Title": "Jordan's shift: who will call the shop?",
+    "Body": "Maya needs a name she can call. Follow Jordan from the first message to the keys coming home, and\nexplore where Copilot could help along the way.",
+    "Notes": "Choose one handoff for a pilot. Agree who checks the record and who makes the decision.",
+    "ClaimIds": [],
+    "Sources": [],
+    "asset": null
+  },
+  {
+    "Title": "Stage 1 — Report the claim",
+    "Body": "First in the morning queue: Maya's report and a question about who will call the shop. Progressive lists\nonline, app and phone reporting. Maya used the app. Jordan checks the intake receipt, contact\npreference and permission to call. The story puts Progressive's stated purpose of helping people move\nforward in practical terms: give Maya a person she can call back.",
+    "Notes": "Published channels and purpose are sourced; this intake, timing, customer and representative are fictional. Do not copy a Progressive screen.",
+    "ClaimIds": [
+      "claim-report",
+      "claim-purpose"
+    ],
+    "Sources": [
+      "src-auto-process",
+      "src-purpose"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Stage 2 — Assign an accountable representative",
+    "Body": "Jordan accepts the handoff. A scoped Copilot agent could draft a call brief from the authorized packet;\nits job ends at the draft. The shop contact is blank. A proposed Copilot Studio request-information step\nwaits for Jordan to confirm it with Maya. Jordan, not the agent, checks the recipient and places the call.",
+    "Notes": "The local Ignite claims adaptation suggests a bounded drafting task. The announcement described Autopilot's Frontier rollout, not Progressive availability. Identify the agent, manager and permitted records. The request-information action is a documented agent-flow pattern, not an actual tenant run.",
+    "ClaimIds": [
+      "claim-rfi",
+      "claim-agent-identity"
+    ],
+    "Sources": [
+      "src-rfi",
+      "src-ignite-book"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Stage 3 — Gather evidence",
+    "Body": "Photos received; inspection sheet missing. Progressive describes sending damage photos or video\nthrough Guided Photo in its app. A pilot plugin could look for the sheet in the approved folder,\nread-only. When the connector is unavailable, Jordan leaves the file untouched, asks the shop directly\nand verifies the returned sheet instead of asking Maya to upload her photos again.",
+    "Notes": "The Guided Photo next-steps video is title metadata only; no footage, speech or likeness is used. Ignite supports central plugin assignment, not downstream access. The lookup and failure are illustrative. Denied access also leaves state unchanged; route follow-up to Jordan.",
+    "ClaimIds": [
+      "claim-photo",
+      "claim-yt",
+      "claim-plugin-scope"
+    ],
+    "Sources": [
+      "src-guided-photo",
+      "src-youtube-guided-photo",
+      "src-ignite-book"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Stage 4 — Inspect and discuss routes",
+    "Body": "With the inspection sheet in hand, Jordan can answer Maya's question about keeping her own shop.\nProgressive describes repairs or payment as distinct choices. Total loss is a separate assessment,\ngenerally when restoring the vehicle would cost more than its value; some states apply thresholds.\nMaya chooses repairs. No coverage, valuation or repairability decision is delegated to the agent.",
+    "Notes": "Alternatives, not three outcomes of one case. No coverage, deductible, valuation or deadline is calculated.",
+    "ClaimIds": [
+      "claim-route",
+      "claim-total-loss",
+      "claim-pct"
+    ],
+    "Sources": [
+      "src-auto-process",
+      "src-total-loss"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Stage 5 — Authorize a specific packet version",
+    "Body": "Maya's shop sends packet v1: $4,200. A proposed Power Automate “Start and wait for an approval”\nstep holds that exact packet for Jordan. Jordan verifies the scope, authorizes v1 and schedules the\nrepair with Maya's shop. An identical retry returns the first receipt; it does not create a second\nauthorization.",
+    "Notes": "Approval is bound to version v1. Synthetic amounts only.",
+    "ClaimIds": [
+      "claim-approvals",
+      "claim-schedule"
+    ],
+    "Sources": [
+      "src-approvals",
+      "src-auto-process"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Stage 6 — Pause and review the supplement",
+    "Body": "The shop uncovers a bent bracket during repair. Compare the packets: v1 $4,200; bracket work +$900;\nv2 $5,100. A read-only app on Copilot Managed Runtime could highlight the changed line. It cannot\nauthorize v2. Jordan checks the shop's supporting sheet and makes a separate decision on v2. Copilot\nStudio multistage and AI approvals were documented as preview.",
+    "Notes": "Additional damage during repair is documented; the bracket and amounts are invented. The app is a proposal, not a deployed system. Verify that the host supports the app and that engineering, security and claims owners approve its connections. Human authorization binds to v2 and its payload; the preview is not a substitute.",
+    "ClaimIds": [
+      "claim-supplement",
+      "claim-multistage",
+      "claim-runtime-host"
+    ],
+    "Sources": [
+      "src-repair-estimates",
+      "src-adv-approvals",
+      "src-ignite-book"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Stage 7 — Close with receipts and pilot measures",
+    "Body": "At handoff, Jordan can trace two decisions to two versions. Once the shop confirms completion and\nMaya has her update, Jordan reconciles the receipts, checks for open work and records closure. For a\npilot, count completed requests, missing-information rework, approval latency, exception recovery and\nfull cost per completed case. Claims, engineering and administration owners must agree baselines,\ntargets and a validation gate.",
+    "Notes": "The original workspace draws on Progressive's blue/white palette and customer-commitment voice for style only. No private tenant access, endorsement or forecast. Agree who verifies licensing, identity, read scope, error handling and version-bound approval before any pilot.",
+    "ClaimIds": [
+      "claim-brand"
+    ],
+    "Sources": [
+      "src-color",
+      "src-voice"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-report",
+    "Body": "Progressive documents that a customer can file an auto claim online, in the mobile app or by phone;\nthis is the first of its published claim steps.",
+    "Notes": "You can easily file a claim by logging in to your policy online, through the mobile app\nSubmit your claim",
+    "ClaimIds": [
+      "claim-report"
+    ],
+    "Sources": [
+      "src-auto-process"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-route",
+    "Body": "Progressive documents that a representative asks whether the customer wants repairs completed or\npayment, so repair and payment are distinct choices.",
+    "Notes": "A rep asks if you want to get your repairs completed or receive payment.\nInspection and repair options",
+    "ClaimIds": [
+      "claim-route"
+    ],
+    "Sources": [
+      "src-auto-process"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-schedule",
+    "Body": "Progressive documents that its representative schedules repairs through a network shop or another\nshop.",
+    "Notes": "Your rep schedules repairs through a network repair shop\nSchedule your repairs",
+    "ClaimIds": [
+      "claim-schedule"
+    ],
+    "Sources": [
+      "src-auto-process"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-photo",
+    "Body": "Progressive documents Guided Photo as a way to upload photos and videos of vehicle damage to the\nProgressive app to share with the representative.",
+    "Notes": "Uploading a few photos and/or videos to the Progressive app is a quick and easy way to share\nGuided Photo introduction",
+    "ClaimIds": [
+      "claim-photo"
+    ],
+    "Sources": [
+      "src-guided-photo"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-supplement",
+    "Body": "Progressive documents that additional damage is sometimes found during repairs, which is why an\nestimate can be updated; the demonstration uses this to explain versioned approval.",
+    "Notes": "Sometimes additional damage is found during repairs\nWhat does my car repair estimate include?",
+    "ClaimIds": [
+      "claim-supplement"
+    ],
+    "Sources": [
+      "src-repair-estimates"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-total-loss",
+    "Body": "Progressive documents total loss as a separate route, generally when the cost to return a vehicle to\npre-loss condition exceeds its value.",
+    "Notes": "Generally, a vehicle is a total loss when the cost to return it to its pre-loss condition is greater than the value of the vehicle.\nWhat is a total loss?",
+    "ClaimIds": [
+      "claim-total-loss"
+    ],
+    "Sources": [
+      "src-total-loss"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-pct",
+    "Body": "Progressive notes that some states may apply a percentage threshold for total loss, so this\ndemonstration applies no universal percentage.",
+    "Notes": "in some states, a vehicle may be a total loss if the repair costs would exceed a percentage (e.g., 80%)\nWhat is a total loss?",
+    "ClaimIds": [
+      "claim-pct"
+    ],
+    "Sources": [
+      "src-total-loss"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-yt",
+    "Body": "Progressive publishes a Guided Photo video about next steps after a repair estimate; only its public title\nmetadata was reviewed, not its footage or speech.",
+    "Notes": "What to do after your Guided Photo car repair estimate\nPublisher metadata title",
+    "ClaimIds": [
+      "claim-yt"
+    ],
+    "Sources": [
+      "src-youtube-guided-photo"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-rfi",
+    "Body": "Microsoft documents a Copilot Studio request-information action that collects input from designated\nhuman reviewers before a flow proceeds; here it is a proposed pattern, not a Progressive deployment.",
+    "Notes": "Collect input from designated human reviewers before proceeding with subsequent steps.\nWhat is the request information action?",
+    "ClaimIds": [
+      "claim-rfi"
+    ],
+    "Sources": [
+      "src-rfi"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-approvals",
+    "Body": "Microsoft documents Power Automate approvals added with a Start and wait for an approval action;\nhere they are a proposed pattern, not a Progressive deployment.",
+    "Notes": "To create an approval workflow, add the Approvals - Start and wait for an approval action to any flow.\nIntroduction",
+    "ClaimIds": [
+      "claim-approvals"
+    ],
+    "Sources": [
+      "src-approvals"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-multistage",
+    "Body": "Microsoft documents multistage and AI approvals in agent flows as preview functionality combining\nhuman and AI review, so important decisions stay human-owned.",
+    "Notes": "Multistage approvals combine human and AI reviews to make approval decisions based on given instructions, documents, and images.\nWhat are multistage approvals?",
+    "ClaimIds": [
+      "claim-multistage"
+    ],
+    "Sources": [
+      "src-adv-approvals"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-brand",
+    "Body": "Progressive publishes brand guidance describing blue and white as its primary palette and a\ncustomer-commitment voice, used here for style only.",
+    "Notes": "These colors portray stability, reliability, and trust\nPrimary Palette\n\nCustomer Commitment\nThe Progressive Voice",
+    "ClaimIds": [
+      "claim-brand"
+    ],
+    "Sources": [
+      "src-color",
+      "src-voice"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-purpose",
+    "Body": "Progressive states a purpose of helping people move forward and live fully.",
+    "Notes": "We exist to help people move forward and live fully\nHero",
+    "ClaimIds": [
+      "claim-purpose"
+    ],
+    "Sources": [
+      "src-purpose"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-agent-identity",
+    "Body": "At Ignite 2026 Microsoft described Autopilot as an agent with its own identity and tool access, rolling\nout through Frontier. Preparing a call brief with a scoped agent is a proposed claims use, not evidence\nof availability at Progressive.",
+    "Notes": "its own identity, memory and access to tools\nAutopilot is rolling out to Frontier customers\n\nAutopilot is rolling out through the Frontier program.\nAutopilot is rolling out to Frontier customers",
+    "ClaimIds": [
+      "claim-agent-identity"
+    ],
+    "Sources": [
+      "src-ignite-book"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-plugin-scope",
+    "Body": "Microsoft describes administrator assignment of Copilot plugins and skills to users and groups. A\nread-only shop-document lookup would also need a separately approved connection and data scope.",
+    "Notes": "centrally manage plugin and skill availability and assign access to specific users and groups\nPlugins and skills governance for Copilot and Cowork",
+    "ClaimIds": [
+      "claim-plugin-scope"
+    ],
+    "Sources": [
+      "src-ignite-book"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-runtime-host",
+    "Body": "Microsoft describes Copilot Managed Runtime as hosting and execution for applications. A read-only\nrepair-packet comparison app is a proposed use of that host, not a claims decision system.",
+    "Notes": "Microsoft-managed hosting and execution for applications\nCopilot Managed Runtime is now generally available, with new capabilities",
+    "ClaimIds": [
+      "claim-runtime-host"
+    ],
+    "Sources": [
+      "src-ignite-book"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-auto-process",
+    "Body": "Auto Insurance Claims Process\n\nhttps://www.progressive.com/claims/auto-process/",
+    "Notes": "Source content SHA256: 6a6f5557b56a1e284361465313097dcce103cae2c88978d6a68dc42d61426082",
+    "ClaimIds": [],
+    "Sources": [
+      "src-auto-process"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-guided-photo",
+    "Body": "Guided Photo\n\nhttps://www.progressive.com/claims/faq/guided-photo/",
+    "Notes": "Source content SHA256: 694ec1ae9274c55fa176a4ab75769f9eaa9d4db43d9aecb2db75b11a261b9459",
+    "ClaimIds": [],
+    "Sources": [
+      "src-guided-photo"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-repair-estimates",
+    "Body": "Car Repair Estimates FAQ\n\nhttps://www.progressive.com/claims/faq/repair-estimates/",
+    "Notes": "Source content SHA256: 367a011cac0dd8eb2514fb13c507ec96643236f7c8edd751b89cf25e816a31be",
+    "ClaimIds": [],
+    "Sources": [
+      "src-repair-estimates"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-total-loss",
+    "Body": "Total Loss Claims\n\nhttps://www.progressive.com/claims/faq/total-loss/",
+    "Notes": "Source content SHA256: cb6f95f2636ac5654156beb07b7851068d25218aae11c2c0fac0fd3c38a178c8",
+    "ClaimIds": [],
+    "Sources": [
+      "src-total-loss"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-youtube-guided-photo",
+    "Body": "What to do after your Guided Photo car repair estimate (metadata only)\n\nhttps://www.youtube.com/watch?v=7LjBSAD5gZE",
+    "Notes": "Source content SHA256: 45f8a506c479257c8fcf387b9e4db73bb0e2d17e1728f89b65c7bfdc56bd0969",
+    "ClaimIds": [],
+    "Sources": [
+      "src-youtube-guided-photo"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-rfi",
+    "Body": "Request information from human review in agent flows\n\nhttps://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-request-for-information",
+    "Notes": "Source content SHA256: 887a2895630cd25dc2fa4f8ee736763b312c81ea48d661aed1e94359f10d9090",
+    "ClaimIds": [],
+    "Sources": [
+      "src-rfi"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-approvals",
+    "Body": "Create and test an approval workflow with Power Automate\n\nhttps://learn.microsoft.com/en-us/power-automate/modern-approvals",
+    "Notes": "Source content SHA256: 0644637ce24e23462792e160ce6d251d249ab0b5aceb293299cd4ac375b5d3e1",
+    "ClaimIds": [],
+    "Sources": [
+      "src-approvals"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-adv-approvals",
+    "Body": "Multistage and AI approvals in agent flows (preview)\n\nhttps://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals",
+    "Notes": "Source content SHA256: 9ee27c7b5ae372201069ac5af22b24dcf51420cee239b109689e9579962a4152",
+    "ClaimIds": [],
+    "Sources": [
+      "src-adv-approvals"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-color",
+    "Body": "Brand.Progressive | Color\n\nhttps://design.progressive.com/color",
+    "Notes": "Source content SHA256: add80f280b0821b49b299f27ee90d02db8a2d25556d746351651b003b70276fb",
+    "ClaimIds": [],
+    "Sources": [
+      "src-color"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-voice",
+    "Body": "Brand.Progressive | Brand Voice\n\nhttps://design.progressive.com/brand-voice",
+    "Notes": "Source content SHA256: 5d5c8c6d450c7b5869b47576a7cf39a5c1f38f8033b7e1270fb5111895d8d472",
+    "ClaimIds": [],
+    "Sources": [
+      "src-voice"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-purpose",
+    "Body": "Our Purpose\n\nhttps://www.progressive.com/about/purpose/",
+    "Notes": "Source content SHA256: 009a6cf8d2e561548a37815a1e4296a0443d2317ef90c9ce64a9ab3e313c3406",
+    "ClaimIds": [],
+    "Sources": [
+      "src-purpose"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-ignite-book",
+    "Body": "Microsoft Ignite 2026 Book of News\n\nhttps://news.microsoft.com/events/ignite/2026/book-of-news",
+    "Notes": "Source content SHA256: fe565e75a6cf9cdacf043ecd16de381fc7b6295e6657a1ea197099e40b024dd5",
+    "ClaimIds": [],
+    "Sources": [
+      "src-ignite-book"
+    ],
+    "asset": null
+  }
+]

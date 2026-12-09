@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "kokoro_onnx",
+  "phonemizer": "misaki",
+  "voiceId": "am_michael",
+  "speed": 1,
+  "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1",
+  "models": {
+    "KOKORO_ONNX_MODEL": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    },
+    "KOKORO_ONNX_VOICES": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  },
+  "sessions": [
+    {
+      "modelSha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "forks": {
+    "kokoro": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro/commit/3ccce9ba6c97877bf41fa229cbdafff77ba56834",
+      "locked_wheel_sha256": "0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl#sha256=0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+        "archive_info": {}
+      }
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "url": "https://github.com/DarbotLM/misaki/commit/e156931ad82ebc7ef697413a081c1ad8d9b10dda",
+      "locked_wheel_sha256": "b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.2-py3-none-any.whl#sha256=b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+        "archive_info": {}
+      }
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro-onnx/commit/1b9d0a91df570f1cbeea639f6b851d8349c299e6",
+      "locked_wheel_sha256": "350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.9.4-py3-none-any.whl#sha256=350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+        "archive_info": {}
+      }
+    }
+  },
+  "modules": {
+    "kokoro": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro\\__init__.py",
+      "sha256": "a0358d090dd175c989bc0d17188d17d88b392c76b4df02c3ca6cc27b3ed1cfe2"
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro_onnx\\__init__.py",
+      "sha256": "0eea469050d1f49c668d08e2a6f25a7be6b39d1500d1786c084369f05858c73c"
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\misaki\\__init__.py",
+      "sha256": "94f533599f57cc7de15548b1c0b5ebc2e74b87795bc0c5404152e5f670f8d825"
+    },
+    "onnxruntime": {
+      "version": "1.33.0",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\onnxruntime\\__init__.py",
+      "sha256": "ba24b031c5e89c5419b2db3664f4040ca9381c3d8b78332919dd6e29137b1f48"
+    }
+  },
+  "actualMisakiCalls": [
+    {
+      "text": "Before Jordan has taken a sip of coffee, there's a message from Maya. She's reported damage to her car. Does she need to call the shop, or will someone do that for her? Let's spend a shift at Jordan's desk and follow that question through one file.",
+      "phonemes": "b\u0259f\u02c8\u0254\u0279 \u02a4\u02c8\u0254\u0279d\u1d4an h\u00e6z t\u02c8Ak\u0259n \u0250 s\u02c8\u026ap \u028cv k\u02c8\u0254fi, \u00f0\u025b\u0279z \u0250 m\u02c8\u025bs\u026a\u02a4 f\u0279\u028cm m\u02c8I\u0259. \u0283\u02cciz \u0279\u0259p\u02c8\u0254\u0279T\u1d7bd d\u02c8\u00e6m\u026a\u02a4 t\u0259 h\u025c\u0279 k\u02c8\u0251\u0279. d\u02c8\u028cz \u0283i n\u02c8id t\u0259 k\u02c8\u0254l \u00f0\u0259 \u0283\u02c8\u0251p, \u0254\u0279 w\u026al s\u02c8\u028cmw\u02cc\u028cn d\u02c8u \u00f0\u02c8\u00e6t f\u0254\u0279 h\u02cc\u025c\u0279? l\u02c8\u025bts sp\u02c8\u025bnd \u0250 \u0283\u02c8\u026aft \u00e6t \u02a4\u02c8\u0254\u0279d\u1d4anz d\u02c8\u025bsk \u00e6nd f\u02c8\u0251lO \u00f0\u02c8\u00e6t kw\u02c8\u025bs\u02a7\u1d4an \u03b8\u0279u w\u02c8\u028cn f\u02c8Il."
+    },
+    {
+      "text": "Progressive takes reports online, in its app or by phone. Maya used the app. Jordan finds the receipt and checks how she'd like to be reached. Maya doesn't need to start again. What's missing isn't another report. It's a name she can call back.",
+      "phonemes": "p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av t\u02c8Aks \u0279\u0259p\u02c8\u0254\u0279ts \u02cc\u0251nl\u02c8In, \u026an \u026ats \u02c8\u00e6p \u0254\u0279 bI f\u02c8On. m\u02c8I\u0259 j\u02c8uzd \u00f0i \u02c8\u00e6p. \u02a4\u02c8\u0254\u0279d\u1d4an f\u02c8Indz \u00f0\u0259 \u0279\u0259s\u02c8it \u00e6nd \u02a7\u02c8\u025bks h\u02ccW \u0283id l\u02c8Ik t\u0259 bi \u0279\u02c8i\u02a7t. m\u02c8I\u0259 d\u02c8\u028cz\u1d4ant n\u02c8id t\u0259 st\u02c8\u0251\u0279t \u0259\u0261\u02c8\u025bn. w\u02cc\u028cts m\u02c8\u026as\u026a\u014b \u02c8\u026az\u1d4ant \u0259n\u02c8\u028c\u00f0\u0259\u0279 \u0279\u0259p\u02c8\u0254\u0279t. \u02cc\u026ats \u0250 n\u02c8Am \u0283i k\u00e6n k\u02c8\u0254l b\u02c8\u00e6k."
+    },
+    {
+      "text": "Jordan takes the file. In a pilot, a Copilot agent could put the notes into a call brief. It leaves the shop contact blank rather than guessing. A Copilot Studio workflow could wait there for Jordan's answer. Jordan calls Maya, introduces himself and checks which shop she meant.",
+      "phonemes": "\u02a4\u02c8\u0254\u0279d\u1d4an t\u02c8Aks \u00f0\u0259 f\u02c8Il. \u026an \u0250 p\u02c8Il\u0259t, \u0250 k\u02c8Op\u02ccIl\u0259t \u02c8A\u02a4\u1d4ant k\u028ad p\u02cc\u028at \u00f0\u0259 n\u02c8Ots \u02c8\u026antu \u0250 k\u02c8\u0254l b\u0279\u02c8if. \u02cc\u026at l\u02c8ivz \u00f0\u0259 \u0283\u02c8\u0251p k\u02c8\u0251nt\u00e6kt bl\u02c8\u00e6\u014bk \u0279\u02c8\u00e6\u00f0\u0259\u0279 \u00f0\u0259n \u0261\u02c8\u025bs\u026a\u014b. \u0250 k\u02c8Op\u02ccIl\u0259t st\u02c8udiO w\u02c8\u025c\u0279kfl\u02ccO k\u028ad w\u02c8At \u00f0\u025b\u0279 f\u0254\u0279 \u02a4\u02c8\u0254\u0279d\u1d4anz \u02c8\u00e6ns\u0259\u0279. \u02a4\u02c8\u0254\u0279d\u1d4an k\u02c8\u0254lz m\u02c8I\u0259, \u02cc\u026ant\u0279\u0259d\u02c8us\u1d7bz h\u026ams\u02c8\u025blf \u00e6nd \u02a7\u02c8\u025bks w\u02cc\u026a\u02a7 \u0283\u02c8\u0251p \u0283i m\u02c8\u025bnt."
+    },
+    {
+      "text": "Her damage photos are already in. Guided Photo lets a driver share photos or video through the Progressive app. It's the shop's inspection sheet that's missing. An approved read-only plugin could look for it, but the connection is down. Jordan calls the shop for the sheet. No need to ask Maya for those photos twice.",
+      "phonemes": "h\u02cc\u025c\u0279 d\u02c8\u00e6m\u026a\u02a4 f\u02c8OTOz \u0251\u0279 \u02cc\u0254l\u0279\u02c8\u025bdi \u02c8\u026an. \u0261\u02c8Id\u1d7bd f\u02c8OTO l\u02c8\u025bts \u0250 d\u0279\u02c8Iv\u0259\u0279 \u0283\u02c8\u025b\u0279 f\u02c8OTOz \u0254\u0279 v\u02c8\u026adiO \u03b8\u0279u \u00f0\u0259 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u02c8\u00e6p. \u02cc\u026ats \u00f0\u0259 \u0283\u02c8\u0251ps \u026ansp\u02c8\u025bk\u0283\u0259n \u0283\u02c8it \u00f0\u00e6ts m\u02c8\u026as\u026a\u014b. \u0250n \u0259p\u0279\u02c8uvd \u0279\u02c8id\u02ccOnli pl\u02c8\u028c\u0261\u026an k\u028ad l\u02c8\u028ak f\u0254\u0279 \u026at, b\u02cc\u028ct \u00f0\u0259 k\u0259n\u02c8\u025bk\u0283\u0259n \u026az d\u02ccWn. \u02a4\u02c8\u0254\u0279d\u1d4an k\u02c8\u0254lz \u00f0\u0259 \u0283\u02c8\u0251p f\u0254\u0279 \u00f0\u0259 \u0283\u02c8it. n\u02c8O n\u02c8id t\u028a \u02c8\u00e6sk m\u02c8I\u0259 f\u0254\u0279 \u00f0Oz f\u02c8OTOz tw\u02c8Is."
+    },
+    {
+      "text": "With the sheet in front of him, Jordan talks Maya through repairs or payment. Total loss is a different question: would it cost more to restore the car than it's worth? Some states use thresholds. There's no single percentage to apply here. Maya wants the car repaired at her own shop.",
+      "phonemes": "w\u02cc\u026a\u00f0 \u00f0\u0259 \u0283\u02c8it \u026an f\u0279\u02c8\u028cnt \u028cv h\u02cc\u026am, \u02a4\u02c8\u0254\u0279d\u1d4an t\u02c8\u0254ks m\u02c8I\u0259 \u03b8\u0279u \u0279\u0259p\u02c8\u025b\u0279z \u0254\u0279 p\u02c8Am\u1d4ant. t\u02c8OT\u1d4al l\u02c8\u0254s \u026az \u0250 d\u02c8\u026af\u0259\u0279\u0259nt kw\u02c8\u025bs\u02a7\u1d4an: w\u028ad \u026at k\u02c8\u0254st m\u02c8\u0254\u0279 t\u0259 \u0279\u0259st\u02c8\u0254\u0279 \u00f0\u0259 k\u02c8\u0251\u0279 \u00f0\u0259n \u026ats w\u02c8\u025c\u0279\u03b8? s\u02cc\u028cm st\u02c8Ats j\u02c8uz \u03b8\u0279\u02c8\u025b\u0283h\u02ccOldz. \u00f0\u02cc\u025b\u0279z n\u02c8O s\u02c8\u026a\u014b\u0261\u1d4al p\u0259\u0279s\u02c8\u025bnt\u026a\u02a4 t\u028a \u0259pl\u02c8I h\u02c8\u026a\u0279. m\u02c8I\u0259 w\u02c8\u0251nts \u00f0\u0259 k\u02c8\u0251\u0279 \u0279\u0259p\u02c8\u025b\u0279d \u00e6t h\u025c\u0279 \u02c8On \u0283\u02c8\u0251p."
+    },
+    {
+      "text": "The first estimate is four thousand two hundred dollars. A Power Automate approval could hold that version until Jordan has checked the work it covers. He authorizes it and schedules repairs. The same request arrives twice. One receipt comes back both times. Maya has one appointment, not two approvals.",
+      "phonemes": "\u00f0\u0259 f\u02c8\u025c\u0279st \u02c8\u025bst\u0259m\u0259t \u026az f\u02c8\u0254\u0279 \u03b8\u02c8Wz\u1d4and t\u02c8u h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279z. \u0250 p\u02c8W\u0259\u0279 \u02c8\u0254T\u0259m\u02ccAt \u0259p\u0279\u02c8uv\u1d4al k\u028ad h\u02c8Old \u00f0\u02c8\u00e6t v\u02c8\u025c\u0279\u0292\u0259n \u02cc\u028cnt\u02c8\u026al \u02a4\u02c8\u0254\u0279d\u1d4an h\u00e6z \u02a7\u02c8\u025bkt \u00f0\u0259 w\u02c8\u025c\u0279k \u026at k\u02c8\u028cv\u0259\u0279z. h\u02cci \u02c8\u0254\u03b8\u0259\u0279\u02ccIz\u1d7bz \u026at \u00e6nd sk\u02c8\u025b\u02a4\u02cculz \u0279\u0259p\u02c8\u025b\u0279z. \u00f0\u0259 s\u02c8Am \u0279\u0259kw\u02c8\u025bst \u0259\u0279\u02c8Ivz tw\u02c8Is. w\u02c8\u028cn \u0279\u0259s\u02c8it k\u02c8\u028cmz b\u02c8\u00e6k b\u02c8O\u03b8 t\u02c8Imz. m\u02c8I\u0259 h\u00e6z w\u02c8\u028cn \u0259p\u02c8Yntm\u0259nt, n\u02cc\u0251t t\u02c8u \u0259p\u0279\u02c8uv\u1d4alz."
+    },
+    {
+      "text": "Later the shop finds a bent bracket. That adds nine hundred dollars, bringing the second estimate to five thousand one hundred. A small app on Copilot Managed Runtime could put the changed line beside the original. It can't sign for Jordan. He checks the shop's sheet and approves the second version separately. The preview for AI-assisted approvals doesn't change whose decision this is.",
+      "phonemes": "l\u02c8AT\u0259\u0279 \u00f0\u0259 \u0283\u02c8\u0251p f\u02c8Indz \u0250 b\u02c8\u025bnt b\u0279\u02c8\u00e6k\u0259t. \u00f0\u02c8\u00e6t \u02c8\u00e6dz n\u02c8In h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279z, b\u0279\u02c8\u026a\u014b\u026a\u014b \u00f0\u0259 s\u02c8\u025bk\u0259nd \u02c8\u025bst\u0259m\u0259t t\u0259 f\u02c8Iv \u03b8\u02c8Wz\u1d4and w\u02c8\u028cn h\u02c8\u028cnd\u0279\u0259d. \u0250 sm\u02c8\u0254l \u02c8\u00e6p \u02cc\u0254n k\u02c8Op\u02ccIl\u0259t m\u02c8\u00e6n\u026a\u02a4d \u0279\u02c8\u028cntIm k\u028ad p\u02cc\u028at \u00f0\u0259 \u02a7\u02c8An\u02a4d l\u02c8In b\u0259s\u02c8Id \u00f0i \u0259\u0279\u02c8\u026a\u02a4\u0259n\u1d4al. \u02cc\u026at k\u02c8\u00e6nt s\u02c8In f\u0254\u0279 \u02a4\u02c8\u0254\u0279d\u1d4an. h\u02cci \u02a7\u02c8\u025bks \u00f0\u0259 \u0283\u02c8\u0251ps \u0283\u02c8it \u00e6nd \u0259p\u0279\u02c8uvz \u00f0\u0259 s\u02c8\u025bk\u0259nd v\u02c8\u025c\u0279\u0292\u0259n s\u02c8\u025bp\u0259\u0279\u0259tli. \u00f0\u0259 p\u0279\u02c8ivj\u02ccu f\u0254\u0279 \u02ccAI\u0259s\u02c8\u026ast\u1d7bd \u0259p\u0279\u02c8uv\u1d4alz d\u02c8\u028cz\u1d4ant \u02a7\u02c8An\u02a4 h\u02ccuz d\u0259s\u02c8\u026a\u0292\u1d4an \u00f0\u026as \u026az."
+    },
+    {
+      "text": "When the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file. She knows who spoke to the shop and why the amount changed. That's a useful question for a pilot: can the next representative give the same answer from the record, even when a tool lets them down?",
+      "phonemes": "w\u02cc\u025bn \u00f0\u0259 \u0283\u02c8\u0251p k\u0259nf\u02c8\u025c\u0279mz \u00f0\u0259 w\u02c8\u025c\u0279k \u026az f\u02c8\u026an\u0259\u0283t, \u02a4\u02c8\u0254\u0279d\u1d4an m\u02c8\u00e6\u02a7\u1d7bz \u02c8i\u02a7 \u0279\u0259s\u02c8it t\u028a \u026ats \u02c8\u025bst\u0259m\u0259t, \u02c8\u028cpd\u02ccAts m\u02c8I\u0259 \u00e6nd kl\u02c8Oz\u1d7bz \u00f0\u0259 f\u02c8Il. \u0283\u02cci n\u02c8Oz h\u02ccu sp\u02c8Ok t\u0259 \u00f0\u0259 \u0283\u02c8\u0251p \u00e6nd w\u02ccI \u00f0i \u0259m\u02c8Wnt \u02a7\u02c8An\u02a4d. \u00f0\u02c8\u00e6ts \u0250 j\u02c8usf\u1d4al kw\u02c8\u025bs\u02a7\u1d4an f\u0254\u0279 \u0250 p\u02c8Il\u0259t: k\u00e6n \u00f0\u0259 n\u02c8\u025bkst \u0279\u02cc\u025bp\u0279\u0259z\u02c8\u025bnt\u0259T\u026av \u0261\u02c8\u026av \u00f0\u0259 s\u02c8Am \u02c8\u00e6ns\u0259\u0279 f\u0279\u028cm \u00f0\u0259 \u0279\u02c8\u025bk\u0259\u0279d, \u02c8iv\u0259n w\u02cc\u025bn \u0250 t\u02c8ul l\u02c8\u025bts \u00f0\u02cc\u025bm d\u02ccWn?"
+    }
+  ],
+  "actualInferenceCalls": [
+    {
+      "inputSha256": {
+        "input_ids": "a78b9a96befee9f791387698e269ed8e2584bc396302222d894f5d0a30624fb6",
+        "style": "1b8cd157e8c90abd2ad1bbaa4b863c0c496501a10d6a95d21b14fccca9df3872",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "a17fe4eced1c9d84e07b6621878099c78000f7edacf5b4e644c78e33978328e1",
+        "8c3acdeca69c8c745571400cba0167b725d43ea33f79d0ac4b55ae32b70c1cd9"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "a0a2e809fb40730c9af8ed18ea724fd0b5c2fa42be85973a2cd0639bcad77ac9",
+        "style": "cddb22258635ec4def71f42f323f9865713ddcc18aa865273be3d8e059a4270a",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "07129b3aa07f8c9327741162749d12a573e0a13d6388073aec7a7ccb3bd4baf5",
+        "04c38dec38d0b09130205e9f9e295f21e11a5f6cc7c4cdb5ac9188be515b52b7"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "cb92f08b6db1cd3d1d0172a71d8e36215554ab856e59cc63aac75459a4712bb4",
+        "style": "818beb225cfdfc7af9e7fc5fc464331ba154aded9e8989e3eac414fc4ecaa630",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "6007ed6f3da7013297d67dd965d71f6eca6898606136fb550a6aaa053e448340",
+        "9c52ff2b807a094cd7ea9d1347fab8189a301cb4f14fc6f6cf7bc2a75a00e9d7"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "21ab78fb705b35e0eec7e0610199929352e64664af316bb9b1d8075a792238f0",
+        "style": "91795ece9e599d455c4202bfadbcfa1b80075ace2b9f19bca3525459c4f6b97d",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "f95d19fd0c83e79fad1ded00fd8d7303fba9271bc7428237963bd7f221e650a0",
+        "5afe18a9fa4b55652a940b9ce62225d2d55cb2b2fa1aa7c101893d290e2dacc6"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "08e7e34d8a5465aa81932bff619e226537d024cea7da336bb0c55f12ec9477f8",
+        "style": "b7e7181e47029b94587eab5355ab76bea5eb3ec978a7ed61b270d2806bd04671",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "fb89b9672b8cd9c4bfde296096ae212abb835cef53fca3bf8c7e755e074399db",
+        "73130f3193f747c3c8a6b883a758ecb79e3eb7f234b12635a83f9d638905bc2c"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "5c9383e9cc6ea88e3ec6c2f096fbf9b13fcc99ac2363c001b9fca4b70ed921a0",
+        "style": "106a68a3616209cd8020494efa04801179345722393b4f9e85355873a2d0ae37",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "b1ffd1368ade03703021d3ed3e5c4d460642e94b1c153531119d5edc908e5979",
+        "484edb5568b77be6cbc526c64a08c5ca47f57d8cad4e19d647f6f8eba9ab81a6"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "c624e6837f10bdb48dc74e354cb1acb12b39b3e5cbcfc869946030409b02700c",
+        "style": "fe8c02d0a4e40fbd5342b9b56fb9411462b9b16de89a827f713600a686b54a70",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "4f16571af2173ec2309db8b49506a11c03b40e4deace4bbd74699b56ff0a291c",
+        "c1a6fa650e6f5b31c845beabbc9dce587db1701dedcc10243296e1378d0cf79c"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "04d929e0e7902e1c805cfe5c58493001ed6ea1db5e32545131b7d609105d91e4",
+        "style": "23fa839ba89b5d9f9a52857a13a5161830e7536c7bb00fb62583edce4d005959",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "a5f6d4e0b4d40fda361c79c1ab6d84566185cf0401ee003bcddb26c493f66e53",
+        "0517c5362149c094b60531182fd72c9d9e6c240f088d5c99f62d700f85a577f0"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "text": "Before Jordan has taken a sip of coffee, there's a message from Maya. She's reported damage to her car. Does she need to call the shop, or will someone do that for her? Let's spend a shift at Jordan's desk and follow that question through one file.",
+      "sceneIndex": 0,
+      "spokenText": "Before Jordan has taken a sip of coffee, there's a message from Maya. She's reported damage to her car. Does she need to call the shop, or will someone do that for her? Let's spend a shift at Jordan's desk and follow that question through one file.",
+      "startSeconds": 0.1,
+      "endSeconds": 15.61,
+      "phonemes": [
+        "b\u0259f\u02c8\u0254\u0279 \u02a4\u02c8\u0254\u0279d\u1d4an h\u00e6z t\u02c8Ak\u0259n \u0250 s\u02c8\u026ap \u028cv k\u02c8\u0254fi, \u00f0\u025b\u0279z \u0250 m\u02c8\u025bs\u026a\u02a4 f\u0279\u028cm m\u02c8I\u0259. \u0283\u02cciz \u0279\u0259p\u02c8\u0254\u0279T\u1d7bd d\u02c8\u00e6m\u026a\u02a4 t\u0259 h\u025c\u0279 k\u02c8\u0251\u0279. d\u02c8\u028cz \u0283i n\u02c8id t\u0259 k\u02c8\u0254l \u00f0\u0259 \u0283\u02c8\u0251p, \u0254\u0279 w\u026al s\u02c8\u028cmw\u02cc\u028cn d\u02c8u \u00f0\u02c8\u00e6t f\u0254\u0279 h\u02cc\u025c\u0279? l\u02c8\u025bts sp\u02c8\u025bnd \u0250 \u0283\u02c8\u026aft \u00e6t \u02a4\u02c8\u0254\u0279d\u1d4anz d\u02c8\u025bsk \u00e6nd f\u02c8\u0251lO \u00f0\u02c8\u00e6t kw\u02c8\u025bs\u02a7\u1d4an \u03b8\u0279u w\u02c8\u028cn f\u02c8Il."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.33
+    },
+    {
+      "text": "Progressive takes reports online, in its app or by phone. Maya used the app. Jordan finds the receipt and checks how she'd like to be reached. Maya doesn't need to start again. What's missing isn't another report. It's a name she can call back.",
+      "sceneIndex": 1,
+      "spokenText": "Progressive takes reports online, in its app or by phone. Maya used the app. Jordan finds the receipt and checks how she'd like to be reached. Maya doesn't need to start again. What's missing isn't another report. It's a name she can call back.",
+      "startSeconds": 15.83,
+      "endSeconds": 31.57,
+      "phonemes": [
+        "p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av t\u02c8Aks \u0279\u0259p\u02c8\u0254\u0279ts \u02cc\u0251nl\u02c8In, \u026an \u026ats \u02c8\u00e6p \u0254\u0279 bI f\u02c8On. m\u02c8I\u0259 j\u02c8uzd \u00f0i \u02c8\u00e6p. \u02a4\u02c8\u0254\u0279d\u1d4an f\u02c8Indz \u00f0\u0259 \u0279\u0259s\u02c8it \u00e6nd \u02a7\u02c8\u025bks h\u02ccW \u0283id l\u02c8Ik t\u0259 bi \u0279\u02c8i\u02a7t. m\u02c8I\u0259 d\u02c8\u028cz\u1d4ant n\u02c8id t\u0259 st\u02c8\u0251\u0279t \u0259\u0261\u02c8\u025bn. w\u02cc\u028cts m\u02c8\u026as\u026a\u014b \u02c8\u026az\u1d4ant \u0259n\u02c8\u028c\u00f0\u0259\u0279 \u0279\u0259p\u02c8\u0254\u0279t. \u02cc\u026ats \u0250 n\u02c8Am \u0283i k\u00e6n k\u02c8\u0254l b\u02c8\u00e6k."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.32
+    },
+    {
+      "text": "Jordan takes the file. In a pilot, a Copilot agent could put the notes into a call brief. It leaves the shop contact blank rather than guessing. A Copilot Studio workflow could wait there for Jordan's answer. Jordan calls Maya, introduces himself and checks which shop she meant.",
+      "sceneIndex": 2,
+      "spokenText": "Jordan takes the file. In a pilot, a Copilot agent could put the notes into a call brief. It leaves the shop contact blank rather than guessing. A Copilot Studio workflow could wait there for Jordan's answer. Jordan calls Maya, introduces himself and checks which shop she meant.",
+      "startSeconds": 31.79,
+      "endSeconds": 50.26,
+      "phonemes": [
+        "\u02a4\u02c8\u0254\u0279d\u1d4an t\u02c8Aks \u00f0\u0259 f\u02c8Il. \u026an \u0250 p\u02c8Il\u0259t, \u0250 k\u02c8Op\u02ccIl\u0259t \u02c8A\u02a4\u1d4ant k\u028ad p\u02cc\u028at \u00f0\u0259 n\u02c8Ots \u02c8\u026antu \u0250 k\u02c8\u0254l b\u0279\u02c8if. \u02cc\u026at l\u02c8ivz \u00f0\u0259 \u0283\u02c8\u0251p k\u02c8\u0251nt\u00e6kt bl\u02c8\u00e6\u014bk \u0279\u02c8\u00e6\u00f0\u0259\u0279 \u00f0\u0259n \u0261\u02c8\u025bs\u026a\u014b. \u0250 k\u02c8Op\u02ccIl\u0259t st\u02c8udiO w\u02c8\u025c\u0279kfl\u02ccO k\u028ad w\u02c8At \u00f0\u025b\u0279 f\u0254\u0279 \u02a4\u02c8\u0254\u0279d\u1d4anz \u02c8\u00e6ns\u0259\u0279. \u02a4\u02c8\u0254\u0279d\u1d4an k\u02c8\u0254lz m\u02c8I\u0259, \u02cc\u026ant\u0279\u0259d\u02c8us\u1d7bz h\u026ams\u02c8\u025blf \u00e6nd \u02a7\u02c8\u025bks w\u02cc\u026a\u02a7 \u0283\u02c8\u0251p \u0283i m\u02c8\u025bnt."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.33
+    },
+    {
+      "text": "Her damage photos are already in. Guided Photo lets a driver share photos or video through the Progressive app. It's the shop's inspection sheet that's missing. An approved read-only plugin could look for it, but the connection is down. Jordan calls the shop for the sheet. No need to ask Maya for those photos twice.",
+      "sceneIndex": 3,
+      "spokenText": "Her damage photos are already in. Guided Photo lets a driver share photos or video through the Progressive app. It's the shop's inspection sheet that's missing. An approved read-only plugin could look for it, but the connection is down. Jordan calls the shop for the sheet. No need to ask Maya for those photos twice.",
+      "startSeconds": 50.48,
+      "endSeconds": 71.03,
+      "phonemes": [
+        "h\u02cc\u025c\u0279 d\u02c8\u00e6m\u026a\u02a4 f\u02c8OTOz \u0251\u0279 \u02cc\u0254l\u0279\u02c8\u025bdi \u02c8\u026an. \u0261\u02c8Id\u1d7bd f\u02c8OTO l\u02c8\u025bts \u0250 d\u0279\u02c8Iv\u0259\u0279 \u0283\u02c8\u025b\u0279 f\u02c8OTOz \u0254\u0279 v\u02c8\u026adiO \u03b8\u0279u \u00f0\u0259 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u02c8\u00e6p. \u02cc\u026ats \u00f0\u0259 \u0283\u02c8\u0251ps \u026ansp\u02c8\u025bk\u0283\u0259n \u0283\u02c8it \u00f0\u00e6ts m\u02c8\u026as\u026a\u014b. \u0250n \u0259p\u0279\u02c8uvd \u0279\u02c8id\u02ccOnli pl\u02c8\u028c\u0261\u026an k\u028ad l\u02c8\u028ak f\u0254\u0279 \u026at, b\u02cc\u028ct \u00f0\u0259 k\u0259n\u02c8\u025bk\u0283\u0259n \u026az d\u02ccWn. \u02a4\u02c8\u0254\u0279d\u1d4an k\u02c8\u0254lz \u00f0\u0259 \u0283\u02c8\u0251p f\u0254\u0279 \u00f0\u0259 \u0283\u02c8it. n\u02c8O n\u02c8id t\u028a \u02c8\u00e6sk m\u02c8I\u0259 f\u0254\u0279 \u00f0Oz f\u02c8OTOz tw\u02c8Is."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "With the sheet in front of him, Jordan talks Maya through repairs or payment. Total loss is a different question: would it cost more to restore the car than it's worth? Some states use thresholds. There's no single percentage to apply here. Maya wants the car repaired at her own shop.",
+      "sceneIndex": 4,
+      "spokenText": "With the sheet in front of him, Jordan talks Maya through repairs or payment. Total loss is a different question: would it cost more to restore the car than it's worth? Some states use thresholds. There's no single percentage to apply here. Maya wants the car repaired at her own shop.",
+      "startSeconds": 71.25,
+      "endSeconds": 89.2,
+      "phonemes": [
+        "w\u02cc\u026a\u00f0 \u00f0\u0259 \u0283\u02c8it \u026an f\u0279\u02c8\u028cnt \u028cv h\u02cc\u026am, \u02a4\u02c8\u0254\u0279d\u1d4an t\u02c8\u0254ks m\u02c8I\u0259 \u03b8\u0279u \u0279\u0259p\u02c8\u025b\u0279z \u0254\u0279 p\u02c8Am\u1d4ant. t\u02c8OT\u1d4al l\u02c8\u0254s \u026az \u0250 d\u02c8\u026af\u0259\u0279\u0259nt kw\u02c8\u025bs\u02a7\u1d4an: w\u028ad \u026at k\u02c8\u0254st m\u02c8\u0254\u0279 t\u0259 \u0279\u0259st\u02c8\u0254\u0279 \u00f0\u0259 k\u02c8\u0251\u0279 \u00f0\u0259n \u026ats w\u02c8\u025c\u0279\u03b8? s\u02cc\u028cm st\u02c8Ats j\u02c8uz \u03b8\u0279\u02c8\u025b\u0283h\u02ccOldz. \u00f0\u02cc\u025b\u0279z n\u02c8O s\u02c8\u026a\u014b\u0261\u1d4al p\u0259\u0279s\u02c8\u025bnt\u026a\u02a4 t\u028a \u0259pl\u02c8I h\u02c8\u026a\u0279. m\u02c8I\u0259 w\u02c8\u0251nts \u00f0\u0259 k\u02c8\u0251\u0279 \u0279\u0259p\u02c8\u025b\u0279d \u00e6t h\u025c\u0279 \u02c8On \u0283\u02c8\u0251p."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    },
+    {
+      "text": "The first estimate is four thousand two hundred dollars. A Power Automate approval could hold that version until Jordan has checked the work it covers. He authorizes it and schedules repairs. The same request arrives twice. One receipt comes back both times. Maya has one appointment, not two approvals.",
+      "sceneIndex": 5,
+      "spokenText": "The first estimate is four thousand two hundred dollars. A Power Automate approval could hold that version until Jordan has checked the work it covers. He authorizes it and schedules repairs. The same request arrives twice. One receipt comes back both times. Maya has one appointment, not two approvals.",
+      "startSeconds": 89.42,
+      "endSeconds": 109.45,
+      "phonemes": [
+        "\u00f0\u0259 f\u02c8\u025c\u0279st \u02c8\u025bst\u0259m\u0259t \u026az f\u02c8\u0254\u0279 \u03b8\u02c8Wz\u1d4and t\u02c8u h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279z. \u0250 p\u02c8W\u0259\u0279 \u02c8\u0254T\u0259m\u02ccAt \u0259p\u0279\u02c8uv\u1d4al k\u028ad h\u02c8Old \u00f0\u02c8\u00e6t v\u02c8\u025c\u0279\u0292\u0259n \u02cc\u028cnt\u02c8\u026al \u02a4\u02c8\u0254\u0279d\u1d4an h\u00e6z \u02a7\u02c8\u025bkt \u00f0\u0259 w\u02c8\u025c\u0279k \u026at k\u02c8\u028cv\u0259\u0279z. h\u02cci \u02c8\u0254\u03b8\u0259\u0279\u02ccIz\u1d7bz \u026at \u00e6nd sk\u02c8\u025b\u02a4\u02cculz \u0279\u0259p\u02c8\u025b\u0279z. \u00f0\u0259 s\u02c8Am \u0279\u0259kw\u02c8\u025bst \u0259\u0279\u02c8Ivz tw\u02c8Is. w\u02c8\u028cn \u0279\u0259s\u02c8it k\u02c8\u028cmz b\u02c8\u00e6k b\u02c8O\u03b8 t\u02c8Imz. m\u02c8I\u0259 h\u00e6z w\u02c8\u028cn \u0259p\u02c8Yntm\u0259nt, n\u02cc\u0251t t\u02c8u \u0259p\u0279\u02c8uv\u1d4alz."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    },
+    {
+      "text": "Later the shop finds a bent bracket. That adds nine hundred dollars, bringing the second estimate to five thousand one hundred. A small app on Copilot Managed Runtime could put the changed line beside the original. It can't sign for Jordan. He checks the shop's sheet and approves the second version separately. The preview for AI-assisted approvals doesn't change whose decision this is.",
+      "sceneIndex": 6,
+      "spokenText": "Later the shop finds a bent bracket. That adds nine hundred dollars, bringing the second estimate to five thousand one hundred. A small app on Copilot Managed Runtime could put the changed line beside the original. It can't sign for Jordan. He checks the shop's sheet and approves the second version separately. The preview for AI-assisted approvals doesn't change whose decision this is.",
+      "startSeconds": 109.67,
+      "endSeconds": 134.71,
+      "phonemes": [
+        "l\u02c8AT\u0259\u0279 \u00f0\u0259 \u0283\u02c8\u0251p f\u02c8Indz \u0250 b\u02c8\u025bnt b\u0279\u02c8\u00e6k\u0259t. \u00f0\u02c8\u00e6t \u02c8\u00e6dz n\u02c8In h\u02c8\u028cnd\u0279\u0259d d\u02c8\u0251l\u0259\u0279z, b\u0279\u02c8\u026a\u014b\u026a\u014b \u00f0\u0259 s\u02c8\u025bk\u0259nd \u02c8\u025bst\u0259m\u0259t t\u0259 f\u02c8Iv \u03b8\u02c8Wz\u1d4and w\u02c8\u028cn h\u02c8\u028cnd\u0279\u0259d. \u0250 sm\u02c8\u0254l \u02c8\u00e6p \u02cc\u0254n k\u02c8Op\u02ccIl\u0259t m\u02c8\u00e6n\u026a\u02a4d \u0279\u02c8\u028cntIm k\u028ad p\u02cc\u028at \u00f0\u0259 \u02a7\u02c8An\u02a4d l\u02c8In b\u0259s\u02c8Id \u00f0i \u0259\u0279\u02c8\u026a\u02a4\u0259n\u1d4al. \u02cc\u026at k\u02c8\u00e6nt s\u02c8In f\u0254\u0279 \u02a4\u02c8\u0254\u0279d\u1d4an. h\u02cci \u02a7\u02c8\u025bks \u00f0\u0259 \u0283\u02c8\u0251ps \u0283\u02c8it \u00e6nd \u0259p\u0279\u02c8uvz \u00f0\u0259 s\u02c8\u025bk\u0259nd v\u02c8\u025c\u0279\u0292\u0259n s\u02c8\u025bp\u0259\u0279\u0259tli. \u00f0\u0259 p\u0279\u02c8ivj\u02ccu f\u0254\u0279 \u02ccAI\u0259s\u02c8\u026ast\u1d7bd \u0259p\u0279\u02c8uv\u1d4alz d\u02c8\u028cz\u1d4ant \u02a7\u02c8An\u02a4 h\u02ccuz d\u0259s\u02c8\u026a\u0292\u1d4an \u00f0\u026as \u026az."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "When the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file. She knows who spoke to the shop and why the amount changed. That's a useful question for a pilot: can the next representative give the same answer from the record, even when a tool lets them down?",
+      "sceneIndex": 7,
+      "spokenText": "When the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file. She knows who spoke to the shop and why the amount changed. That's a useful question for a pilot: can the next representative give the same answer from the record, even when a tool lets them down?",
+      "startSeconds": 134.93,
+      "endSeconds": 155.32,
+      "phonemes": [
+        "w\u02cc\u025bn \u00f0\u0259 \u0283\u02c8\u0251p k\u0259nf\u02c8\u025c\u0279mz \u00f0\u0259 w\u02c8\u025c\u0279k \u026az f\u02c8\u026an\u0259\u0283t, \u02a4\u02c8\u0254\u0279d\u1d4an m\u02c8\u00e6\u02a7\u1d7bz \u02c8i\u02a7 \u0279\u0259s\u02c8it t\u028a \u026ats \u02c8\u025bst\u0259m\u0259t, \u02c8\u028cpd\u02ccAts m\u02c8I\u0259 \u00e6nd kl\u02c8Oz\u1d7bz \u00f0\u0259 f\u02c8Il. \u0283\u02cci n\u02c8Oz h\u02ccu sp\u02c8Ok t\u0259 \u00f0\u0259 \u0283\u02c8\u0251p \u00e6nd w\u02ccI \u00f0i \u0259m\u02c8Wnt \u02a7\u02c8An\u02a4d. \u00f0\u02c8\u00e6ts \u0250 j\u02c8usf\u1d4al kw\u02c8\u025bs\u02a7\u1d4an f\u0254\u0279 \u0250 p\u02c8Il\u0259t: k\u00e6n \u00f0\u0259 n\u02c8\u025bkst \u0279\u02cc\u025bp\u0279\u0259z\u02c8\u025bnt\u0259T\u026av \u0261\u02c8\u026av \u00f0\u0259 s\u02c8Am \u02c8\u00e6ns\u0259\u0279 f\u0279\u028cm \u00f0\u0259 \u0279\u02c8\u025bk\u0259\u0279d, \u02c8iv\u0259n w\u02cc\u025bn \u0250 t\u02c8ul l\u02c8\u025bts \u00f0\u02cc\u025bm d\u02ccWn?"
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    }
+  ],
+  "durationSeconds": 155.54,
+  "rawAudioSha256": "1102e5441373359a94f283997fae96c69bd79b520bd761f07aefa6efaa89684f",
+  "producerSha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+  "pythonVersion": "3.15.2 | packaged by conda-forge | (main, Oct 26 2026, 11:40:03) [MSC v.1944 64 bit (AMD64)]",
+  "noEngineFallback": true,
+  "captionAlignment": "utterance timing; proportional chunk subdivision, not forced word alignment"
+}

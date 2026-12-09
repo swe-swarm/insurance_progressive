@@ -1,0 +1,142 @@
+[
+  {
+    "Title": "Progressive EBC: Operating the Pilot",
+    "Body": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+    "Notes": "Approve a time-boxed, governed Microsoft Copilot pilot with named owners and measurable stop-or-scale criteria.",
+    "ClaimIds": [],
+    "Sources": [],
+    "asset": null
+  },
+  {
+    "Title": "The leader decision",
+    "Body": "One leader decision opens the pilot: name the accountable sponsor.",
+    "Notes": "The sponsor decision is a proposal; the purpose statement is sourced.",
+    "ClaimIds": [
+      "claim-prog-purpose"
+    ],
+    "Sources": [
+      "src-progressive-about"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Governance handoff",
+    "Body": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be\naccountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+    "Notes": "Handoff structure is a proposal. Accountability, privacy and memory statements are sourced from Microsoft.",
+    "ClaimIds": [
+      "claim-rai-account",
+      "claim-rai-privacy",
+      "claim-rai-memory"
+    ],
+    "Sources": [
+      "src-microsoft-rai"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Outcome scorecard",
+    "Body": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should\nperform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+    "Notes": "Targets are not claimed. Microsoft's reliable-and-safe principle and the 1937 founding are sourced.",
+    "ClaimIds": [
+      "claim-rai-safe",
+      "claim-prog-founded"
+    ],
+    "Sources": [
+      "src-microsoft-rai",
+      "src-progressive-about"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-prog-purpose",
+    "Body": "Progressive states that at its heart is a dedication to helping customers make progress.",
+    "Notes": "at the heart of Progressive is a deep-rooted dedication to helping our customers make progress\nPage intro paragraph",
+    "ClaimIds": [
+      "claim-prog-purpose"
+    ],
+    "Sources": [
+      "src-progressive-about"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-prog-founded",
+    "Body": "Progressive has operated since its founding in 1937.",
+    "Notes": "Since our founding in 1937\nPage intro paragraph",
+    "ClaimIds": [
+      "claim-prog-founded"
+    ],
+    "Sources": [
+      "src-progressive-about"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-rai-safe",
+    "Body": "Microsoft says AI systems should perform reliably and safely.",
+    "Notes": "AI systems should perform reliably and safely.\nPrinciples: Reliability and safety",
+    "ClaimIds": [
+      "claim-rai-safe"
+    ],
+    "Sources": [
+      "src-microsoft-rai"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-rai-privacy",
+    "Body": "Microsoft says AI systems should be secure and respect privacy.",
+    "Notes": "AI systems should be secure and respect privacy.\nPrinciples: Privacy and security",
+    "ClaimIds": [
+      "claim-rai-privacy"
+    ],
+    "Sources": [
+      "src-microsoft-rai"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-rai-account",
+    "Body": "Microsoft says people should be accountable for AI systems.",
+    "Notes": "People should be accountable for AI systems.\nPrinciples: Accountability",
+    "ClaimIds": [
+      "claim-rai-account"
+    ],
+    "Sources": [
+      "src-microsoft-rai"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Evidence · claim-rai-memory",
+    "Body": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across\nconversations, as a case reviewed for privacy and security.",
+    "Notes": "Memory in Microsoft 365 Copilot enables the AI assistant to retain information about users across conversations to provide contextually relevant responses.\nCase studies: memory in Microsoft 365 Copilot",
+    "ClaimIds": [
+      "claim-rai-memory"
+    ],
+    "Sources": [
+      "src-microsoft-rai"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-progressive-about",
+    "Body": "About Progressive\n\nhttps://www.progressive.com/about/",
+    "Notes": "Source content SHA256: 00fd20f4346d0ad45dff487120ff56f58e02effd1ca8110f20d0b52b36114c91",
+    "ClaimIds": [],
+    "Sources": [
+      "src-progressive-about"
+    ],
+    "asset": null
+  },
+  {
+    "Title": "Source · src-microsoft-rai",
+    "Body": "Microsoft Responsible AI: Principles and approach\n\nhttps://www.microsoft.com/en-us/ai/principles-and-approach",
+    "Notes": "Source content SHA256: e6be5d778014042c229672391c16669615162a43c67ff14301933a5ee4a4edc4",
+    "ClaimIds": [],
+    "Sources": [
+      "src-microsoft-rai"
+    ],
+    "asset": null
+  }
+]

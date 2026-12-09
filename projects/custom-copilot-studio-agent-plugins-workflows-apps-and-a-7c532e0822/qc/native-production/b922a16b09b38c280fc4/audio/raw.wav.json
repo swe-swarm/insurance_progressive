@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "kokoro_onnx",
+  "phonemizer": "misaki",
+  "voiceId": "am_michael",
+  "speed": 1,
+  "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1",
+  "models": {
+    "KOKORO_ONNX_MODEL": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    },
+    "KOKORO_ONNX_VOICES": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  },
+  "sessions": [
+    {
+      "modelSha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "forks": {
+    "kokoro": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro/commit/3ccce9ba6c97877bf41fa229cbdafff77ba56834",
+      "locked_wheel_sha256": "0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl#sha256=0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+        "archive_info": {}
+      }
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "url": "https://github.com/DarbotLM/misaki/commit/e156931ad82ebc7ef697413a081c1ad8d9b10dda",
+      "locked_wheel_sha256": "b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.2-py3-none-any.whl#sha256=b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+        "archive_info": {}
+      }
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro-onnx/commit/1b9d0a91df570f1cbeea639f6b851d8349c299e6",
+      "locked_wheel_sha256": "350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.9.4-py3-none-any.whl#sha256=350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+        "archive_info": {}
+      }
+    }
+  },
+  "modules": {
+    "kokoro": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro\\__init__.py",
+      "sha256": "a0358d090dd175c989bc0d17188d17d88b392c76b4df02c3ca6cc27b3ed1cfe2"
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro_onnx\\__init__.py",
+      "sha256": "0eea469050d1f49c668d08e2a6f25a7be6b39d1500d1786c084369f05858c73c"
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\misaki\\__init__.py",
+      "sha256": "94f533599f57cc7de15548b1c0b5ebc2e74b87795bc0c5404152e5f670f8d825"
+    },
+    "onnxruntime": {
+      "version": "1.33.0",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\onnxruntime\\__init__.py",
+      "sha256": "ba24b031c5e89c5419b2db3664f4040ca9381c3d8b78332919dd6e29137b1f48"
+    }
+  },
+  "actualMisakiCalls": [
+    {
+      "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "phonemes": "b\u02c8\u0251T\u0259m l\u02c8In: f\u02c8\u028cnd \u0250 s\u02c8\u026a\u014b\u0261\u1d4al, hj\u02ccum\u0259ns\u02c8up\u0259\u0279v\u02ccIzd \u02c8A\u02a4\u1d4ant\u00e6ndw\u02c8\u025c\u0279kfl\u02ccO p\u02c8Il\u0259t \u00e6t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av, w\u026a\u00f0 \u0250 n\u02c8Amd sp\u02c8\u0251ns\u0259\u0279, \u0250 sp\u02c8\u025bnd\u026a\u014b s\u02c8il\u026a\u014b \u00e6nd \u02c8\u025bv\u0259d\u1d4ans \u0261\u02c8Ats b\u0259f\u02c8\u0254\u0279 \u02c8\u025bni \u02c8\u0254TOp\u02ccIl\u0259t \u0254\u0279 \u02c8\u00e6p \u026aksp\u02c8\u00e6n\u0283\u0259n."
+    },
+    {
+      "text": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "phonemes": "d\u0259s\u02c8Id w\u02c8\u025b\u00f0\u0259\u0279 t\u0259 sp\u02c8\u0251ns\u0259\u0279 \u0250 s\u02c8\u026a\u014b\u0261\u1d4al p\u02c8Il\u0259t, n\u02cc\u0251t \u0250 pl\u02c8\u00e6tf\u02cc\u0254\u0279m p\u0279\u02c8O\u0261\u0279\u02cc\u00e6m. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u0259sk\u0279\u02c8Ibz k\u02c8Op\u02ccIl\u0259t st\u02c8udiO \u00e6z \u0250 l\u02ccOk\u02c8Od st\u02c8udiO f\u0254\u0279 \u02c8A\u02a4\u1d4ants \u00e6nd w\u02c8\u025c\u0279kfl\u02ccOz \u00f0\u00e6t k\u0259n\u02c8\u025bkt t\u028a \u02cc\u0254\u0279\u0261\u0259n\u0259z\u02c8A\u0283\u0259n\u1d4al d\u02c8AT\u0259 \u00e6nd p\u02c8\u028cbl\u026a\u0283 w\u02cc\u025b\u0279 j\u02c8uz\u0259\u0279z \u02cc\u0254l\u0279\u02c8\u025bdi w\u02c8\u025c\u0279k. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz p\u02c8\u028cbl\u026ak s\u02c8It \u0283\u02c8Oz \u03b8\u02c8\u025c\u0279Ti pl\u02c8\u028cs p\u0279\u02c8\u0251d\u02cc\u028ckts \u00e6nd \u0250 kl\u02c8Amz \u02c8\u025b\u0279i\u0259, s\u02ccO \u00f0\u0259 v\u02c8\u00e6lju k\u02c8As s\u02c8\u026ats \u026an w\u02c8\u028cn k\u02c8\u028cst\u0259m\u0259\u0279 \u0254\u0279 \u02cc\u025bmpl\u02ccY\u02c8i p\u0279\u02c8\u0251s\u02cc\u025bs. \u0279\u02cc\u025bk\u0259m\u0259nd\u02c8A\u0283\u0259n: n\u02c8Am w\u02c8\u028cn \u026a\u0261z\u02c8\u025bkj\u0259T\u026av sp\u02c8\u0251ns\u0259\u0279 \u00e6nd w\u02c8\u028cn p\u0279\u02c8\u0251s\u02cc\u025bs."
+    },
+    {
+      "text": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "phonemes": "\u02c8A\u02a4\u1d4ants, w\u02c8\u025c\u0279kfl\u02ccOz \u00e6nd \u02c8A\u02a4\u1d4ant fl\u02c8Oz \u0251\u0279 \u00f0\u0259 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd b\u02c8\u026ald\u026a\u014b bl\u02c8\u0251ks. k\u0259n\u02c8\u025bkt\u0259\u0279z l\u02c8\u026a\u014bk \u02c8\u028c\u00f0\u0259\u0279 d\u02c8AT\u0259 s\u02c8\u0254\u0279s\u1d7bz, \u00e6nd \u02c8A\u02a4\u1d4ant fl\u02c8Oz k\u00e6n k\u02c8\u0254l \u02c8A\u02a4\u1d4ants \u00e6nd \u026ankl\u02c8ud hj\u02c8um\u0259n \u0279\u0259vj\u02c8u st\u02c8\u025bps. s\u02cc\u028cm \u02c8A\u02a4\u1d4ants k\u00e6n h\u00e6v \u00f0\u025b\u0279 \u02c8On \u0259k\u02c8Wnt t\u0259 w\u02c8\u025c\u0279k p\u0279O\u02c8\u00e6kt\u0259vli, w\u02cc\u026a\u02a7 \u026az \u00f0\u0259 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd b\u02c8As\u026as f\u0254\u0279 \u02c8\u0254TOp\u02ccIl\u0259tst\u02ccIl \u02c8A\u02a4\u1d4ants, w\u02ccIl w\u02c8\u025c\u0279kfl\u02ccOz \u026ankl\u02c8ud t\u02c8\u025bst\u026a\u014b \u00e6nd hj\u02c8um\u0259n\u026an\u00f0\u0259l\u02c8up k\u0259nt\u0279\u02c8Olz. \u02c8\u00e6p k\u0279i\u02c8A\u0283\u0259n \u026az \u026an p\u0279\u02c8ivj\u02ccu, s\u02ccO \u02c8\u00e6ps \u0251\u0279 \u0250 l\u02c8AT\u0259\u0279 \u02c8\u0251p\u0283\u0259n."
+    },
+    {
+      "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "phonemes": "s\u02c8\u0254\u0279s\u1d7bz \u0283\u02c8O k\u02ccAp\u0259b\u02c8\u026al\u0259Ti, n\u02cc\u0251t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259z\u02c8\u028clts: n\u02c8O d\u0259pl\u02c8Ym\u0259nt, k\u02c8\u0254st, v\u02c8\u0251lj\u02ccum \u0254\u0279 \u0279\u0259t\u02c8\u025c\u0279n f\u02c8\u026a\u0261j\u0259\u0279z w\u025c\u0279 f\u02c8Wnd. \u0279\u0259kw\u02c8I\u0259\u0279 b\u02c8Asl\u02ccIn p\u0279\u02c8\u0251s\u02cc\u025bs m\u02c8\u025bt\u0279\u026aks, \u0250 sp\u02c8\u025bnd\u026a\u014b s\u02c8il\u026a\u014b, hj\u02c8um\u0259n \u0279\u0259vj\u02c8u \u02cc\u0254n k\u02c8\u028cst\u0259m\u0259\u0279\u0259f\u02cc\u025bkt\u026a\u014b st\u02c8\u025bps, \u00e6nd s\u0259kj\u02c8\u028a\u0279\u0259Ti \u00e6nd k\u0259mpl\u02c8I\u0259ns s\u02c8In\u02cc\u0254f b\u0259f\u02c8\u0254\u0279 k\u0259n\u02c8\u025bkt\u026a\u014b kl\u02c8Amz \u0254\u0279 p\u02c8\u0251l\u0259si d\u02c8AT\u0259. k\u02c8ip \u02c8\u0254TOp\u02ccIl\u0259t \u02c8A\u02a4\u1d4ants \u02c8Wt \u028cv sk\u02c8Op \u02cc\u028cnt\u02c8\u026al \u00f0\u0259 p\u02c8Il\u0259t \u02c8\u025bv\u0259d\u1d4ans \u026az \u0279\u0259vj\u02c8ud."
+    },
+    {
+      "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "phonemes": "w\u026a\u00f0\u02c8\u026an \u00f0\u0259 n\u02c8\u025bkst pl\u02c8\u00e6n\u026a\u014b s\u02c8Ik\u0259l, n\u02c8Am \u00f0i \u0259k\u02c8Wnt\u0259b\u0259l sp\u02c8\u0251ns\u0259\u0279, \u02a7\u02c8uz \u00f0\u0259 s\u02c8\u026a\u014b\u0261\u1d4al p\u0279\u02c8\u0251s\u02cc\u025bs, s\u02c8\u025bt \u00f0i \u026anv\u02c8\u025bstm\u1d4ant s\u02c8il\u026a\u014b, \u00e6nd k\u0259m\u02c8\u026a\u0283\u0259n \u0250 \u0283\u02c8\u0254\u0279t \u02c8\u0251\u0279k\u0259t\u02cc\u025bk\u02a7\u0259\u0279 \u00e6nd \u0279\u02c8\u026ask \u0279\u0259vj\u02c8u. \u0279\u0259t\u02c8\u025c\u0279n f\u0254\u0279 \u0250 st\u02c8\u0251p\u0254\u0279\u026aksp\u02c8\u00e6nd d\u0259s\u02c8\u026a\u0292\u1d4an w\u026a\u00f0 m\u02c8\u025b\u0292\u0259\u0279d \u02c8\u025bv\u0259d\u1d4ans b\u0259f\u02c8\u0254\u0279 \u02c8\u025bni \u02c8\u0254TOp\u02ccIl\u0259t \u02c8A\u02a4\u1d4ants, pl\u02c8\u028c\u0261\u026anz \u0254\u0279 \u02c8\u00e6ps \u0251\u0279 f\u02c8\u028cnd\u1d7bd."
+    }
+  ],
+  "actualInferenceCalls": [
+    {
+      "inputSha256": {
+        "input_ids": "ffa6bfe34e6100ae671df229f524ab9dcf646e3ddd8dd13e5dff52c7212651d1",
+        "style": "0cbb100d0593e9aa4d18b4f58bfc422159b188305cf4cda701ca5f00da8b1944",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "ddb7fcbcfedfe1602832e6aad05c9d87d029a7278f7ef74b09c5f36b9ebac966",
+        "5e1af3a55ff5e8e8e27edfd5283d978138b895f8a309334f45b1b0b64c283ed4"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "f3d2008225f8659223aa01720aa5f7cd6ff363d5412ff83fb405edb4656becd7",
+        "style": "d54d94f84cf612c3417b28c18a03fc3a80413e62126cfb5a8a5b4ba671f7fce1",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "d794a4d67ed9622be097950460b75d3cea49dadbd034745bbf1a6436a434dca3",
+        "b4489ee00dee9b73099742b311afc28a4ba91861dbf1ba5ea9e9c03195142748"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "cea996a8525d0f0e9a9e4bb1ff97da0b6396456ec0de5936a536863d5b865652",
+        "style": "f0f1cafd86a680fffbffa29fcfe206824b74315f33e66706d82391714ffaaf9d",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "8c5829cf19a2bee7dd0b579ed62a71f26f729e35cede8bea3e6502b85e15d4db",
+        "a652bb5b19eeeb72ffcf80787965f4ddb2e30472fb757f609001057c49d6dcb6"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "f45856503f63fcf0736a644da4089621b646d9abbdbadc8859d4ea6e5bb95f9a",
+        "style": "dc89cb65eed32f7d807497b940a6bd1bad4a5a2d0ffa35b4c79a8a0a38a52d27",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "70a4fb791c323c2c7c8e4990b56a070fa65d5d0a926de594ae9b5e35192d953e",
+        "dfabe67ae6df45efbae5c6eac723bf1c02f251ef8b1538dcb8d354d4d4a3a2d5"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "78ec8f4deacf1f861b3a05a28659c17cc64a5135bd2b06b7cac05eedec308623",
+        "style": "744f7bb0bd8d879d4f3d87f96ee1e7589006562d6295e900b6d8c72ffb682e29",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "3f5ee06cadabd6da314661450f374e0f623a1283036ba294b5533fd34dead060",
+        "8e5a59e63492e5477dde1fa248dd37abacda6a01550ccbec0b10fd3a2fdb48ca"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "text": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "sceneIndex": 0,
+      "spokenText": "Bottom line: fund a single, human-supervised agent-and-workflow pilot at Progressive, with a named sponsor, a spending ceiling and evidence gates before any autopilot or app expansion.",
+      "startSeconds": 0.1,
+      "endSeconds": 13.22,
+      "phonemes": [
+        "b\u02c8\u0251T\u0259m l\u02c8In: f\u02c8\u028cnd \u0250 s\u02c8\u026a\u014b\u0261\u1d4al, hj\u02ccum\u0259ns\u02c8up\u0259\u0279v\u02ccIzd \u02c8A\u02a4\u1d4ant\u00e6ndw\u02c8\u025c\u0279kfl\u02ccO p\u02c8Il\u0259t \u00e6t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av, w\u026a\u00f0 \u0250 n\u02c8Amd sp\u02c8\u0251ns\u0259\u0279, \u0250 sp\u02c8\u025bnd\u026a\u014b s\u02c8il\u026a\u014b \u00e6nd \u02c8\u025bv\u0259d\u1d4ans \u0261\u02c8Ats b\u0259f\u02c8\u0254\u0279 \u02c8\u025bni \u02c8\u0254TOp\u02ccIl\u0259t \u0254\u0279 \u02c8\u00e6p \u026aksp\u02c8\u00e6n\u0283\u0259n."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.33
+    },
+    {
+      "text": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "sceneIndex": 1,
+      "spokenText": "Decide whether to sponsor a single pilot, not a platform program. Microsoft describes Copilot Studio as a low-code studio for agents and workflows that connect to organizational data and publish where users already work. Progressive's public site shows 30+ products and a claims area, so the value case sits in one customer or employee process. Recommendation: name one executive sponsor and one process.",
+      "startSeconds": 13.44,
+      "endSeconds": 40.85,
+      "phonemes": [
+        "d\u0259s\u02c8Id w\u02c8\u025b\u00f0\u0259\u0279 t\u0259 sp\u02c8\u0251ns\u0259\u0279 \u0250 s\u02c8\u026a\u014b\u0261\u1d4al p\u02c8Il\u0259t, n\u02cc\u0251t \u0250 pl\u02c8\u00e6tf\u02cc\u0254\u0279m p\u0279\u02c8O\u0261\u0279\u02cc\u00e6m. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft d\u0259sk\u0279\u02c8Ibz k\u02c8Op\u02ccIl\u0259t st\u02c8udiO \u00e6z \u0250 l\u02ccOk\u02c8Od st\u02c8udiO f\u0254\u0279 \u02c8A\u02a4\u1d4ants \u00e6nd w\u02c8\u025c\u0279kfl\u02ccOz \u00f0\u00e6t k\u0259n\u02c8\u025bkt t\u028a \u02cc\u0254\u0279\u0261\u0259n\u0259z\u02c8A\u0283\u0259n\u1d4al d\u02c8AT\u0259 \u00e6nd p\u02c8\u028cbl\u026a\u0283 w\u02cc\u025b\u0279 j\u02c8uz\u0259\u0279z \u02cc\u0254l\u0279\u02c8\u025bdi w\u02c8\u025c\u0279k. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz p\u02c8\u028cbl\u026ak s\u02c8It \u0283\u02c8Oz \u03b8\u02c8\u025c\u0279Ti pl\u02c8\u028cs p\u0279\u02c8\u0251d\u02cc\u028ckts \u00e6nd \u0250 kl\u02c8Amz \u02c8\u025b\u0279i\u0259, s\u02ccO \u00f0\u0259 v\u02c8\u00e6lju k\u02c8As s\u02c8\u026ats \u026an w\u02c8\u028cn k\u02c8\u028cst\u0259m\u0259\u0279 \u0254\u0279 \u02cc\u025bmpl\u02ccY\u02c8i p\u0279\u02c8\u0251s\u02cc\u025bs. \u0279\u02cc\u025bk\u0259m\u0259nd\u02c8A\u0283\u0259n: n\u02c8Am w\u02c8\u028cn \u026a\u0261z\u02c8\u025bkj\u0259T\u026av sp\u02c8\u0251ns\u0259\u0279 \u00e6nd w\u02c8\u028cn p\u0279\u02c8\u0251s\u02cc\u025bs."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    },
+    {
+      "text": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "sceneIndex": 2,
+      "spokenText": "Agents, workflows and agent flows are the documented building blocks. Connectors link other data sources, and agent flows can call agents and include human review steps. Some agents can have their own account to work proactively, which is the documented basis for autopilot-style agents, while workflows include testing and human-in-the-loop controls. App creation is in preview, so apps are a later option.",
+      "startSeconds": 41.07,
+      "endSeconds": 67.82,
+      "phonemes": [
+        "\u02c8A\u02a4\u1d4ants, w\u02c8\u025c\u0279kfl\u02ccOz \u00e6nd \u02c8A\u02a4\u1d4ant fl\u02c8Oz \u0251\u0279 \u00f0\u0259 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd b\u02c8\u026ald\u026a\u014b bl\u02c8\u0251ks. k\u0259n\u02c8\u025bkt\u0259\u0279z l\u02c8\u026a\u014bk \u02c8\u028c\u00f0\u0259\u0279 d\u02c8AT\u0259 s\u02c8\u0254\u0279s\u1d7bz, \u00e6nd \u02c8A\u02a4\u1d4ant fl\u02c8Oz k\u00e6n k\u02c8\u0254l \u02c8A\u02a4\u1d4ants \u00e6nd \u026ankl\u02c8ud hj\u02c8um\u0259n \u0279\u0259vj\u02c8u st\u02c8\u025bps. s\u02cc\u028cm \u02c8A\u02a4\u1d4ants k\u00e6n h\u00e6v \u00f0\u025b\u0279 \u02c8On \u0259k\u02c8Wnt t\u0259 w\u02c8\u025c\u0279k p\u0279O\u02c8\u00e6kt\u0259vli, w\u02cc\u026a\u02a7 \u026az \u00f0\u0259 d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd b\u02c8As\u026as f\u0254\u0279 \u02c8\u0254TOp\u02ccIl\u0259tst\u02ccIl \u02c8A\u02a4\u1d4ants, w\u02ccIl w\u02c8\u025c\u0279kfl\u02ccOz \u026ankl\u02c8ud t\u02c8\u025bst\u026a\u014b \u00e6nd hj\u02c8um\u0259n\u026an\u00f0\u0259l\u02c8up k\u0259nt\u0279\u02c8Olz. \u02c8\u00e6p k\u0279i\u02c8A\u0283\u0259n \u026az \u026an p\u0279\u02c8ivj\u02ccu, s\u02ccO \u02c8\u00e6ps \u0251\u0279 \u0250 l\u02c8AT\u0259\u0279 \u02c8\u0251p\u0283\u0259n."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "sceneIndex": 3,
+      "spokenText": "Sources show capability, not Progressive results: no deployment, cost, volume or return figures were found. Require baseline process metrics, a spending ceiling, human review on customer-affecting steps, and security and compliance sign-off before connecting claims or policy data. Keep autopilot agents out of scope until the pilot evidence is reviewed.",
+      "startSeconds": 68.04,
+      "endSeconds": 92.69,
+      "phonemes": [
+        "s\u02c8\u0254\u0279s\u1d7bz \u0283\u02c8O k\u02ccAp\u0259b\u02c8\u026al\u0259Ti, n\u02cc\u0251t p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0279\u0259z\u02c8\u028clts: n\u02c8O d\u0259pl\u02c8Ym\u0259nt, k\u02c8\u0254st, v\u02c8\u0251lj\u02ccum \u0254\u0279 \u0279\u0259t\u02c8\u025c\u0279n f\u02c8\u026a\u0261j\u0259\u0279z w\u025c\u0279 f\u02c8Wnd. \u0279\u0259kw\u02c8I\u0259\u0279 b\u02c8Asl\u02ccIn p\u0279\u02c8\u0251s\u02cc\u025bs m\u02c8\u025bt\u0279\u026aks, \u0250 sp\u02c8\u025bnd\u026a\u014b s\u02c8il\u026a\u014b, hj\u02c8um\u0259n \u0279\u0259vj\u02c8u \u02cc\u0254n k\u02c8\u028cst\u0259m\u0259\u0279\u0259f\u02cc\u025bkt\u026a\u014b st\u02c8\u025bps, \u00e6nd s\u0259kj\u02c8\u028a\u0279\u0259Ti \u00e6nd k\u0259mpl\u02c8I\u0259ns s\u02c8In\u02cc\u0254f b\u0259f\u02c8\u0254\u0279 k\u0259n\u02c8\u025bkt\u026a\u014b kl\u02c8Amz \u0254\u0279 p\u02c8\u0251l\u0259si d\u02c8AT\u0259. k\u02c8ip \u02c8\u0254TOp\u02ccIl\u0259t \u02c8A\u02a4\u1d4ants \u02c8Wt \u028cv sk\u02c8Op \u02cc\u028cnt\u02c8\u026al \u00f0\u0259 p\u02c8Il\u0259t \u02c8\u025bv\u0259d\u1d4ans \u026az \u0279\u0259vj\u02c8ud."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.33
+    },
+    {
+      "text": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "sceneIndex": 4,
+      "spokenText": "Within the next planning cycle, name the accountable sponsor, choose the single process, set the investment ceiling, and commission a short architecture and risk review. Return for a stop-or-expand decision with measured evidence before any autopilot agents, plugins or apps are funded.",
+      "startSeconds": 92.91,
+      "endSeconds": 111.83,
+      "phonemes": [
+        "w\u026a\u00f0\u02c8\u026an \u00f0\u0259 n\u02c8\u025bkst pl\u02c8\u00e6n\u026a\u014b s\u02c8Ik\u0259l, n\u02c8Am \u00f0i \u0259k\u02c8Wnt\u0259b\u0259l sp\u02c8\u0251ns\u0259\u0279, \u02a7\u02c8uz \u00f0\u0259 s\u02c8\u026a\u014b\u0261\u1d4al p\u0279\u02c8\u0251s\u02cc\u025bs, s\u02c8\u025bt \u00f0i \u026anv\u02c8\u025bstm\u1d4ant s\u02c8il\u026a\u014b, \u00e6nd k\u0259m\u02c8\u026a\u0283\u0259n \u0250 \u0283\u02c8\u0254\u0279t \u02c8\u0251\u0279k\u0259t\u02cc\u025bk\u02a7\u0259\u0279 \u00e6nd \u0279\u02c8\u026ask \u0279\u0259vj\u02c8u. \u0279\u0259t\u02c8\u025c\u0279n f\u0254\u0279 \u0250 st\u02c8\u0251p\u0254\u0279\u026aksp\u02c8\u00e6nd d\u0259s\u02c8\u026a\u0292\u1d4an w\u026a\u00f0 m\u02c8\u025b\u0292\u0259\u0279d \u02c8\u025bv\u0259d\u1d4ans b\u0259f\u02c8\u0254\u0279 \u02c8\u025bni \u02c8\u0254TOp\u02ccIl\u0259t \u02c8A\u02a4\u1d4ants, pl\u02c8\u028c\u0261\u026anz \u0254\u0279 \u02c8\u00e6ps \u0251\u0279 f\u02c8\u028cnd\u1d7bd."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    }
+  ],
+  "durationSeconds": 112.05,
+  "rawAudioSha256": "34a498e1eaae8acb6a5adea9c88cca005fa92d37a216e5331c490f64edce4289",
+  "producerSha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+  "pythonVersion": "3.15.2 | packaged by conda-forge | (main, Oct 26 2026, 11:40:03) [MSC v.1944 64 bit (AMD64)]",
+  "noEngineFallback": true,
+  "captionAlignment": "utterance timing; proportional chunk subdivision, not forced word alignment"
+}

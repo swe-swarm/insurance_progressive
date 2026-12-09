@@ -1,0 +1,74 @@
+[
+  {
+    "startSeconds": 0,
+    "endSeconds": 2.555,
+    "text": "The leader decision, the governance handoff, and the scorecard that closes the",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 2.555,
+    "endSeconds": 5.01,
+    "text": "loop.",
+    "sourceSegment": 0,
+    "sceneIndex": 0,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 5.01,
+    "endSeconds": 9.68,
+    "text": "One leader decision opens the pilot: name the accountable sponsor.",
+    "sourceSegment": 1,
+    "sceneIndex": 1,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 9.68,
+    "endSeconds": 14.41,
+    "text": "The sponsor hands governance to a named owner for each use case.",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 14.41,
+    "endSeconds": 18.92,
+    "text": "Microsoft says people should be accountable for AI systems. The owner confirms",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 18.92,
+    "endSeconds": 23.43,
+    "text": "what Copilot memory retains across conversations.",
+    "sourceSegment": 2,
+    "sceneIndex": 2,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 23.43,
+    "endSeconds": 28.713333333333335,
+    "text": "The scorecard tracks three outcomes, each with an owner and a rule.",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 28.713333333333335,
+    "endSeconds": 33.77666666666667,
+    "text": "Microsoft says AI systems should perform reliably and safely. Progressive has operated",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  },
+  {
+    "startSeconds": 33.77666666666667,
+    "endSeconds": 38.84,
+    "text": "since 1937; the pilot keeps that pace deliberate.",
+    "sourceSegment": 3,
+    "sceneIndex": 3,
+    "intentionalHold": "Evidence-led static canonical scene"
+  }
+]

@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.977
+Before Jordan has taken a sip of coffee, there's a message from
+
+2
+00:00:03.977 --> 00:00:07.855
+Maya. She's reported damage to her car. Does she need to call
+
+3
+00:00:07.855 --> 00:00:11.732
+the shop, or will someone do that for her? Let's spend a
+
+4
+00:00:11.732 --> 00:00:15.610
+shift at Jordan's desk and follow that question through one file.
+
+5
+00:00:15.610 --> 00:00:19.765
+Progressive takes reports online, in its app or by phone. Maya used
+
+6
+00:00:19.765 --> 00:00:23.700
+the app. Jordan finds the receipt and checks how she'd like to
+
+7
+00:00:23.700 --> 00:00:27.635
+be reached. Maya doesn't need to start again. What's missing isn't another
+
+8
+00:00:27.635 --> 00:00:31.570
+report. It's a name she can call back.
+
+9
+00:00:31.570 --> 00:00:36.407
+Jordan takes the file. In a pilot, a Copilot agent could put
+
+10
+00:00:36.407 --> 00:00:41.025
+the notes into a call brief. It leaves the shop contact blank
+
+11
+00:00:41.025 --> 00:00:45.642
+rather than guessing. A Copilot Studio workflow could wait there for Jordan's
+
+12
+00:00:45.642 --> 00:00:50.260
+answer. Jordan calls Maya, introduces himself and checks which shop she meant.
+
+13
+00:00:50.260 --> 00:00:54.590
+Her damage photos are already in. Guided Photo lets a driver share
+
+14
+00:00:54.590 --> 00:00:58.700
+photos or video through the Progressive app. It's the shop's inspection sheet
+
+15
+00:00:58.700 --> 00:01:02.810
+that's missing. An approved read-only plugin could look for it, but the
+
+16
+00:01:02.810 --> 00:01:06.920
+connection is down. Jordan calls the shop for the sheet. No need
+
+17
+00:01:06.920 --> 00:01:11.030
+to ask Maya for those photos twice.
+
+18
+00:01:11.030 --> 00:01:14.840
+With the sheet in front of him, Jordan talks Maya through repairs
+
+19
+00:01:14.840 --> 00:01:18.430
+or payment. Total loss is a different question: would it cost more
+
+20
+00:01:18.430 --> 00:01:22.020
+to restore the car than it's worth? Some states use thresholds. There's
+
+21
+00:01:22.020 --> 00:01:25.610
+no single percentage to apply here. Maya wants the car repaired at
+
+22
+00:01:25.610 --> 00:01:29.200
+her own shop.
+
+23
+00:01:29.200 --> 00:01:33.426
+The first estimate is four thousand two hundred dollars. A Power Automate
+
+24
+00:01:33.426 --> 00:01:37.432
+approval could hold that version until Jordan has checked the work it
+
+25
+00:01:37.432 --> 00:01:41.438
+covers. He authorizes it and schedules repairs. The same request arrives twice.
+
+26
+00:01:41.438 --> 00:01:45.444
+One receipt comes back both times. Maya has one appointment, not two
+
+27
+00:01:45.444 --> 00:01:49.450
+approvals.
+
+28
+00:01:49.450 --> 00:01:53.843
+Later the shop finds a bent bracket. That adds nine hundred dollars,
+
+29
+00:01:53.843 --> 00:01:58.016
+bringing the second estimate to five thousand one hundred. A small app
+
+30
+00:01:58.016 --> 00:02:02.190
+on Copilot Managed Runtime could put the changed line beside the original.
+
+31
+00:02:02.190 --> 00:02:06.363
+It can't sign for Jordan. He checks the shop's sheet and approves
+
+32
+00:02:06.363 --> 00:02:10.536
+the second version separately. The preview for AI-assisted approvals doesn't change whose
+
+33
+00:02:10.536 --> 00:02:14.710
+decision this is.
+
+34
+00:02:14.710 --> 00:02:19.008
+When the shop confirms the work is finished, Jordan matches each receipt
+
+35
+00:02:19.008 --> 00:02:23.086
+to its estimate, updates Maya and closes the file. She knows who
+
+36
+00:02:23.086 --> 00:02:27.163
+spoke to the shop and why the amount changed. That's a useful
+
+37
+00:02:27.163 --> 00:02:31.242
+question for a pilot: can the next representative give the same answer
+
+38
+00:02:31.242 --> 00:02:35.320
+from the record, even when a tool lets them down?
+

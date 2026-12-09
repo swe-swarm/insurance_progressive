@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "kokoro_onnx",
+  "phonemizer": "misaki",
+  "voiceId": "flo_voice",
+  "speed": 1.08,
+  "voiceTensorSha256": "f2b18b55bf39a64984e8befc54b2d9cd38f1ddfc17bf0c65af321463df3a3802",
+  "models": {
+    "KOKORO_ONNX_MODEL": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    },
+    "KOKORO_ONNX_VOICES": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  },
+  "sessions": [
+    {
+      "modelSha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "forks": {
+    "kokoro": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro/commit/3ccce9ba6c97877bf41fa229cbdafff77ba56834",
+      "locked_wheel_sha256": "0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl#sha256=0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+        "archive_info": {}
+      }
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "url": "https://github.com/DarbotLM/misaki/commit/e156931ad82ebc7ef697413a081c1ad8d9b10dda",
+      "locked_wheel_sha256": "b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.2-py3-none-any.whl#sha256=b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+        "archive_info": {}
+      }
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro-onnx/commit/1b9d0a91df570f1cbeea639f6b851d8349c299e6",
+      "locked_wheel_sha256": "350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.9.4-py3-none-any.whl#sha256=350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+        "archive_info": {}
+      }
+    }
+  },
+  "modules": {
+    "kokoro": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro\\__init__.py",
+      "sha256": "a0358d090dd175c989bc0d17188d17d88b392c76b4df02c3ca6cc27b3ed1cfe2"
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro_onnx\\__init__.py",
+      "sha256": "0eea469050d1f49c668d08e2a6f25a7be6b39d1500d1786c084369f05858c73c"
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\misaki\\__init__.py",
+      "sha256": "94f533599f57cc7de15548b1c0b5ebc2e74b87795bc0c5404152e5f670f8d825"
+    },
+    "onnxruntime": {
+      "version": "1.33.0",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\onnxruntime\\__init__.py",
+      "sha256": "ba24b031c5e89c5419b2db3664f4040ca9381c3d8b78332919dd6e29137b1f48"
+    }
+  },
+  "actualMisakiCalls": [
+    {
+      "text": "Welcome to the Progressive Insurance Copilot Workshop. From Microsoft's perspective, AI only matters when every Copilot layer adapts to Progressive's brand, your teams' real jobs to be done, and clear human accountability.",
+      "phonemes": "w\u02c8\u025blk\u0259m t\u0259 \u00f0\u0259 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u026an\u0283\u02c8\u028a\u0279\u0259ns k\u02c8Op\u02ccIl\u0259t w\u02c8\u025c\u0279k\u0283\u02cc\u0251p. f\u0279\u02cc\u028cm m\u02c8Ik\u0279\u0259s\u02cc\u0251fts p\u0259\u0279sp\u02c8\u025bkt\u026av, \u02c8A\u02ccI \u02c8Onli m\u02c8\u00e6T\u0259\u0279z w\u02cc\u025bn \u02c8\u025bv\u0259\u0279i k\u02c8Op\u02ccIl\u0259t l\u02c8A\u0259\u0279 \u0259d\u02c8\u00e6pts t\u0259 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz b\u0279\u02c8\u00e6nd, j\u028a\u0279 t\u02c8imz \u0279\u02c8i\u1d4al \u02a4\u02c8\u0251bz t\u0259 bi d\u02c8\u028cn, \u00e6nd kl\u02c8\u026a\u0279 hj\u02c8um\u0259n \u0259k\u02ccWnt\u0259b\u02c8\u026al\u0259Ti."
+    },
+    {
+      "text": "We start with Progressive's promise of helping customers make progress. Instead of a generic product tour, this workshop maps frontline claims handlers, supervisors, and tenant owners to concrete workflows tested on synthetic fixtures like DEMO-A17, separating the supply of intelligence from your authority over it.",
+      "phonemes": "w\u02cci st\u02c8\u0251\u0279t w\u026a\u00f0 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz p\u0279\u02c8\u0251m\u0259s \u028cv h\u02c8\u025blp\u026a\u014b k\u02c8\u028cst\u0259m\u0259\u0279z m\u02ccAk p\u0279\u02c8\u0251\u0261\u0279\u0259s. \u026anst\u02c8\u025bd \u028cv \u0250 \u02a4\u0259n\u02c8\u025b\u0279\u026ak p\u0279\u02c8\u0251d\u02cc\u028ckt t\u02c8\u028a\u0279, \u00f0\u026as w\u02c8\u025c\u0279k\u0283\u02cc\u0251p m\u02c8\u00e6ps f\u0279\u02c8\u028cntlIn kl\u02c8Amz h\u02c8\u00e6nd\u1d4al\u0259\u0279z, s\u02c8up\u0259\u0279v\u02ccIz\u0259\u0279z, \u00e6nd t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z t\u0259 k\u02c8\u0251nk\u0279\u02ccit w\u02c8\u025c\u0279kfl\u02ccOz t\u02c8\u025bst\u1d7bd \u02cc\u0254n s\u026an\u03b8\u02c8\u025bT\u026ak f\u02c8\u026aks\u02a7\u0259\u0279z l\u02c8Ik d\u02c8\u025bmO \u02c8A s\u02cc\u025bv\u0259nt\u02c8in, s\u02c8\u025bp\u0259\u0279\u02ccAT\u026a\u014b \u00f0\u0259 s\u0259pl\u02c8I \u028cv \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans f\u0279\u028cm j\u028a\u0279 \u0259\u03b8\u02c8\u0254\u0279\u0259Ti \u02c8Ov\u0259\u0279 \u026at."
+    },
+    {
+      "text": "At the personal command layer, Copilot Home unites Chat and co-work right beside Word, Excel, and PowerPoint. A claims handler can assemble a sourced next-call brief, compare versioned repair estimates, and prepare a clear handoff while keeping every outbound customer message under human review.",
+      "phonemes": "\u02cc\u00e6t \u00f0\u0259 p\u02c8\u025c\u0279s\u1d4an\u0259l k\u0259m\u02c8\u00e6nd l\u02c8A\u0259\u0279, k\u02c8Op\u02ccIl\u0259t h\u02c8Om jun\u02c8Its \u02a7\u02c8\u00e6t \u00e6nd k\u02ccOw\u02c8\u025c\u0279k \u0279\u02c8It b\u0259s\u02c8Id w\u02c8\u025c\u0279d, \u026aks\u02c8\u025bl, \u00e6nd p\u02c8W\u0259\u0279p\u02ccYnt. \u0250 kl\u02c8Amz h\u02c8\u00e6nd\u1d4al\u0259\u0279 k\u00e6n \u0259s\u02c8\u025bmb\u1d4al \u0250 s\u02c8\u0254\u0279st n\u02c8\u025bkstk\u02cc\u0254l b\u0279\u02c8if, k\u0259mp\u02c8\u025b\u0279 v\u02c8\u025c\u0279\u0292\u0259nd \u0279\u0259p\u02c8\u025b\u0279 \u02c8\u025bst\u0259m\u0259ts, \u00e6nd p\u0279ip\u02c8\u025b\u0279 \u0250 kl\u02c8\u026a\u0279 h\u02c8\u00e6nd\u0254f w\u02ccIl k\u02c8ip\u026a\u014b \u02c8\u025bv\u0259\u0279i \u02c8Wtb\u02ccWnd k\u02c8\u028cst\u0259m\u0259\u0279 m\u02c8\u025bs\u026a\u02a4 \u02c8\u028cnd\u0259\u0279 hj\u02c8um\u0259n \u0279\u0259vj\u02c8u."
+    },
+    {
+      "text": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded workflows keep handlers, supervisors, and repair specialists working from one canonical packet version, with structured escalation through an authorized engagement hub whenever a live specialist needs to step in.",
+      "phonemes": "\u0259k\u0279\u02c8\u0254s t\u02c8imz, m\u02c8Ik\u0279\u0259s\u02cc\u0251ft k\u02c8Op\u02ccIl\u0259t, \u0283\u02cc\u025b\u0279p\u02c8Ynt, \u00e6nd p\u02c8W\u0259\u0279 p\u02c8A\u02a4\u1d7bz, \u0261\u0279\u02c8Wnd\u1d7bd w\u02c8\u025c\u0279kfl\u02ccOz k\u02c8ip h\u02c8\u00e6nd\u1d4al\u0259\u0279z, s\u02c8up\u0259\u0279v\u02ccIz\u0259\u0279z, \u00e6nd \u0279\u0259p\u02c8\u025b\u0279 sp\u02c8\u025b\u0283\u1d4al\u026asts w\u02c8\u025c\u0279k\u026a\u014b f\u0279\u028cm w\u02c8\u028cn k\u0259n\u02c8\u0251n\u0259k\u1d4al p\u02c8\u00e6k\u0259t v\u02c8\u025c\u0279\u0292\u0259n, w\u026a\u00f0 st\u0279\u02c8\u028ck\u02a7\u0259\u0279d \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n \u03b8\u0279u \u0250n \u02c8\u0254\u03b8\u0259\u0279\u02ccIzd \u026an\u0261\u02c8A\u02a4m\u1d4ant h\u02c8\u028cb w\u0259n\u02c8\u025bv\u0259\u0279 \u0250 l\u02c8Iv sp\u02c8\u025b\u0283\u1d4al\u026ast n\u02c8idz t\u0259 st\u02c8\u025bp \u02c8\u026an."
+    },
+    {
+      "text": "For bounded follow-through, Copilot Studio event triggers and Frontier Autopilot can route intake by documented rules and prepare missing-document reminders under explicit maker credentials, pausing whenever estimate scope changes so authorized people own coverage, valuation, and payment decisions.",
+      "phonemes": "f\u02cc\u0254\u0279 b\u02c8Wnd\u1d7bd f\u02c8\u0251lO\u03b8\u0279\u02ccu, k\u02c8Op\u02ccIl\u0259t st\u02c8udiO \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z \u00e6nd f\u0279\u02cc\u028cnt\u02c8\u026a\u0279 \u02c8\u0254TOp\u02ccIl\u0259t k\u00e6n \u0279\u02c8ut \u02c8\u026ant\u02ccAk bI d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd \u0279\u02c8ulz \u00e6nd p\u0279ip\u02c8\u025b\u0279 m\u02cc\u026as\u026a\u014bd\u02c8\u0251kj\u0259m\u0259nt \u0279\u0259m\u02c8Ind\u0259\u0279z \u02c8\u028cnd\u0259\u0279 \u026akspl\u02c8\u026as\u0259t m\u02c8Ak\u0259\u0279 k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz, p\u02c8\u0254z\u026a\u014b w\u0259n\u02c8\u025bv\u0259\u0279 \u02c8\u025bst\u0259m\u02ccAt sk\u02c8Op \u02a7\u02c8An\u02a4\u1d7bz s\u02ccO \u02c8\u0254\u03b8\u0259\u0279\u02ccIzd p\u02c8ip\u1d4al \u02c8On k\u02c8\u028cv\u0259\u0279\u026a\u02a4, v\u02cc\u00e6lju\u02c8A\u0283\u0259n, \u00e6nd p\u02c8Am\u1d4ant d\u0259s\u02c8\u026a\u0292\u1d4anz."
+    },
+    {
+      "text": "Finally, Microsoft Agent 365 risk controls, multi-turn evaluation, and a clear operating model let Progressive govern every agent at scale. Today's workshop decision is simple: select one bounded synthetic pilot, name the business and tenant owners, and confirm the review gates before connecting any live system.",
+      "phonemes": "f\u02c8In\u1d4ali, m\u02c8Ik\u0279\u0259s\u02cc\u0251ft \u02c8A\u02a4\u1d4ant \u03b8\u0279\u02c8i h\u02c8\u028cnd\u0279\u0259d s\u02c8\u026aksti f\u02c8Iv \u0279\u02c8\u026ask k\u0259nt\u0279\u02c8Olz, m\u02c8\u028cltit\u02cc\u025c\u0279n \u0259v\u02cc\u00e6lj\u028a\u02c8A\u0283\u0259n, \u00e6nd \u0250 kl\u02c8\u026a\u0279 \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b m\u02c8\u0251d\u1d4al l\u02c8\u025bt p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0261\u02c8\u028cv\u0259\u0279n \u02c8\u025bv\u0259\u0279i \u02c8A\u02a4\u1d4ant \u00e6t sk\u02c8Al. t\u0259d\u02c8Az w\u02c8\u025c\u0279k\u0283\u02cc\u0251p d\u0259s\u02c8\u026a\u0292\u1d4an \u026az s\u02c8\u026amp\u0259l: s\u0259l\u02c8\u025bkt w\u02c8\u028cn b\u02c8Wnd\u1d7bd s\u026an\u03b8\u02c8\u025bT\u026ak p\u02c8Il\u0259t, n\u02c8Am \u00f0\u0259 b\u02c8\u026azn\u0259s \u00e6nd t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z, \u00e6nd k\u0259nf\u02c8\u025c\u0279m \u00f0\u0259 \u0279\u0259vj\u02c8u \u0261\u02c8Ats b\u0259f\u02c8\u0254\u0279 k\u0259n\u02c8\u025bkt\u026a\u014b \u02c8\u025bni l\u02c8Iv s\u02c8\u026ast\u0259m."
+    }
+  ],
+  "actualInferenceCalls": [
+    {
+      "inputSha256": {
+        "input_ids": "7255c8b840c3cbbbb34174631955e0eec941b33a31336d0acea3ce03dac535e4",
+        "style": "614d1310c48f8a796aa040237fd6c2dff287442eb6deec47f28376739ba18121",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "599534fa52b20b19fcb9998c3e3cfd9d575104dd21c831b474992a59a935bf7a",
+        "b17148661329ccacea1a194e8bc5ac5391b5a7cc5e0c3f1b5987eaad0bb547c4"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "50a0fae93091e439faa50d5a799808e66081ff424f61b6878aa1cee67e081c4d",
+        "style": "ed66f63bec7c788708df6f941c40fbd5b8db74c3003ede33821820180afb6292",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "67bd7ad440b3ba543f915fce013e0ac6bebcd7004d9641dba7022c11aaef7d9c",
+        "d28f2cf8e13f21bda23a54a27e5c67c48d93a70f9fb0d9eb8d4530099f867bdd"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "046a1475e1eeff35238cfc798c888e0b5d829446b08fccf95ac7b6435a52412b",
+        "style": "c405d8c906772616928862ad7a07b3ec3164a36f5a63c872bfcac41f4f384878",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "5d0c2c44b89c799c3713726067f88a6c89dee5e78b50a2b0a6f2eea430957179",
+        "bf9f8e323ed69c6a23041ed40824a00fc1b4c6437c58802d6ca610fa5892e805"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "f76f575743407fee4f193cd1e20b5fdcdddccbd5b6d82ae4d5501281179cb463",
+        "style": "787ffa4e69f93736a2d6a0f70af05083d963ac8601ac47fa50b61df85f421f1a",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "896843c3099d4578fe3730c5a795f22607f25c2fe1a0017699f257e0db1f7bac",
+        "9a2e56bdb9a89e445143357a14b5f55d74b277754601cf51e92e8739ca4cc143"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "aa4893a0e8a65d120b921c66fb36b38b1e7d840979f22c69f69fc17122b4dd6a",
+        "style": "6e83600b2b6b529f70ffd512632d24e8e1a8dd8ac9739bbbbbc77c29d0f9449d",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "cd5f1da06f7971c1d0ec42abdad28c1c6f36226119ab20c182681b9341735fc8",
+        "50d672f78e9d5d07d2cbc13bf798b7136e5faf156c4463ccc6c6f30a33f0c90c"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "99b352b6dfe55d4c2743d6a04398d91003830846cc4732755d4cc63f8ffbebd5",
+        "style": "06ad5d6a5089801bb14f5a5d94f13722db7b1e9031fd918fd9eec51288cc8108",
+        "speed": "18d7a7167300e3fb43be797e51d923797adf1cd6b9073bc10db9d79af66a17b9"
+      },
+      "outputSha256": [
+        "d15148cd65ed631cc64c9d1dc4e88db94d0a47440aa472bdc1f8f6cfc102cff7",
+        "19e1295d9493cbdee7a4cc3660bbe6ba4bec9f6399aaad43550495006db94f53"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "text": "Welcome to the Progressive Insurance Copilot Workshop. From Microsoft's perspective, AI only matters when every Copilot layer adapts to Progressive's brand, your teams' real jobs to be done, and clear human accountability.",
+      "sceneIndex": 0,
+      "spokenText": "Welcome to the Progressive Insurance Copilot Workshop. From Microsoft's perspective, AI only matters when every Copilot layer adapts to Progressive's brand, your teams' real jobs to be done, and clear human accountability.",
+      "startSeconds": 0.1,
+      "endSeconds": 13.77,
+      "phonemes": [
+        "w\u02c8\u025blk\u0259m t\u0259 \u00f0\u0259 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u026an\u0283\u02c8\u028a\u0279\u0259ns k\u02c8Op\u02ccIl\u0259t w\u02c8\u025c\u0279k\u0283\u02cc\u0251p. f\u0279\u02cc\u028cm m\u02c8Ik\u0279\u0259s\u02cc\u0251fts p\u0259\u0279sp\u02c8\u025bkt\u026av, \u02c8A\u02ccI \u02c8Onli m\u02c8\u00e6T\u0259\u0279z w\u02cc\u025bn \u02c8\u025bv\u0259\u0279i k\u02c8Op\u02ccIl\u0259t l\u02c8A\u0259\u0279 \u0259d\u02c8\u00e6pts t\u0259 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz b\u0279\u02c8\u00e6nd, j\u028a\u0279 t\u02c8imz \u0279\u02c8i\u1d4al \u02a4\u02c8\u0251bz t\u0259 bi d\u02c8\u028cn, \u00e6nd kl\u02c8\u026a\u0279 hj\u02c8um\u0259n \u0259k\u02ccWnt\u0259b\u02c8\u026al\u0259Ti."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "We start with Progressive's promise of helping customers make progress. Instead of a generic product tour, this workshop maps frontline claims handlers, supervisors, and tenant owners to concrete workflows tested on synthetic fixtures like DEMO-A17, separating the supply of intelligence from your authority over it.",
+      "sceneIndex": 1,
+      "spokenText": "We start with Progressive's promise of helping customers make progress. Instead of a generic product tour, this workshop maps frontline claims handlers, supervisors, and tenant owners to concrete workflows tested on synthetic fixtures like DEMO-A17, separating the supply of intelligence from your authority over it.",
+      "startSeconds": 13.99,
+      "endSeconds": 33.29,
+      "phonemes": [
+        "w\u02cci st\u02c8\u0251\u0279t w\u026a\u00f0 p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026avz p\u0279\u02c8\u0251m\u0259s \u028cv h\u02c8\u025blp\u026a\u014b k\u02c8\u028cst\u0259m\u0259\u0279z m\u02ccAk p\u0279\u02c8\u0251\u0261\u0279\u0259s. \u026anst\u02c8\u025bd \u028cv \u0250 \u02a4\u0259n\u02c8\u025b\u0279\u026ak p\u0279\u02c8\u0251d\u02cc\u028ckt t\u02c8\u028a\u0279, \u00f0\u026as w\u02c8\u025c\u0279k\u0283\u02cc\u0251p m\u02c8\u00e6ps f\u0279\u02c8\u028cntlIn kl\u02c8Amz h\u02c8\u00e6nd\u1d4al\u0259\u0279z, s\u02c8up\u0259\u0279v\u02ccIz\u0259\u0279z, \u00e6nd t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z t\u0259 k\u02c8\u0251nk\u0279\u02ccit w\u02c8\u025c\u0279kfl\u02ccOz t\u02c8\u025bst\u1d7bd \u02cc\u0254n s\u026an\u03b8\u02c8\u025bT\u026ak f\u02c8\u026aks\u02a7\u0259\u0279z l\u02c8Ik d\u02c8\u025bmO \u02c8A s\u02cc\u025bv\u0259nt\u02c8in, s\u02c8\u025bp\u0259\u0279\u02ccAT\u026a\u014b \u00f0\u0259 s\u0259pl\u02c8I \u028cv \u026ant\u02c8\u025bl\u0259\u02a4\u1d4ans f\u0279\u028cm j\u028a\u0279 \u0259\u03b8\u02c8\u0254\u0279\u0259Ti \u02c8Ov\u0259\u0279 \u026at."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    },
+    {
+      "text": "At the personal command layer, Copilot Home unites Chat and Cowork right beside Word, Excel, and PowerPoint. A claims handler can assemble a sourced next-call brief, compare versioned repair estimates, and prepare a clear handoff while keeping every outbound customer message under human review.",
+      "sceneIndex": 2,
+      "spokenText": "At the personal command layer, Copilot Home unites Chat and co-work right beside Word, Excel, and PowerPoint. A claims handler can assemble a sourced next-call brief, compare versioned repair estimates, and prepare a clear handoff while keeping every outbound customer message under human review.",
+      "startSeconds": 33.51,
+      "endSeconds": 51.45,
+      "phonemes": [
+        "\u02cc\u00e6t \u00f0\u0259 p\u02c8\u025c\u0279s\u1d4an\u0259l k\u0259m\u02c8\u00e6nd l\u02c8A\u0259\u0279, k\u02c8Op\u02ccIl\u0259t h\u02c8Om jun\u02c8Its \u02a7\u02c8\u00e6t \u00e6nd k\u02ccOw\u02c8\u025c\u0279k \u0279\u02c8It b\u0259s\u02c8Id w\u02c8\u025c\u0279d, \u026aks\u02c8\u025bl, \u00e6nd p\u02c8W\u0259\u0279p\u02ccYnt. \u0250 kl\u02c8Amz h\u02c8\u00e6nd\u1d4al\u0259\u0279 k\u00e6n \u0259s\u02c8\u025bmb\u1d4al \u0250 s\u02c8\u0254\u0279st n\u02c8\u025bkstk\u02cc\u0254l b\u0279\u02c8if, k\u0259mp\u02c8\u025b\u0279 v\u02c8\u025c\u0279\u0292\u0259nd \u0279\u0259p\u02c8\u025b\u0279 \u02c8\u025bst\u0259m\u0259ts, \u00e6nd p\u0279ip\u02c8\u025b\u0279 \u0250 kl\u02c8\u026a\u0279 h\u02c8\u00e6nd\u0254f w\u02ccIl k\u02c8ip\u026a\u014b \u02c8\u025bv\u0259\u0279i \u02c8Wtb\u02ccWnd k\u02c8\u028cst\u0259m\u0259\u0279 m\u02c8\u025bs\u026a\u02a4 \u02c8\u028cnd\u0259\u0279 hj\u02c8um\u0259n \u0279\u0259vj\u02c8u."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.32
+    },
+    {
+      "text": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded workflows keep handlers, supervisors, and repair specialists working from one canonical packet version, with structured escalation through an authorized engagement hub whenever a live specialist needs to step in.",
+      "sceneIndex": 3,
+      "spokenText": "Across Teams, Microsoft Copilot, SharePoint, and Power Pages, grounded workflows keep handlers, supervisors, and repair specialists working from one canonical packet version, with structured escalation through an authorized engagement hub whenever a live specialist needs to step in.",
+      "startSeconds": 51.67,
+      "endSeconds": 69.13,
+      "phonemes": [
+        "\u0259k\u0279\u02c8\u0254s t\u02c8imz, m\u02c8Ik\u0279\u0259s\u02cc\u0251ft k\u02c8Op\u02ccIl\u0259t, \u0283\u02cc\u025b\u0279p\u02c8Ynt, \u00e6nd p\u02c8W\u0259\u0279 p\u02c8A\u02a4\u1d7bz, \u0261\u0279\u02c8Wnd\u1d7bd w\u02c8\u025c\u0279kfl\u02ccOz k\u02c8ip h\u02c8\u00e6nd\u1d4al\u0259\u0279z, s\u02c8up\u0259\u0279v\u02ccIz\u0259\u0279z, \u00e6nd \u0279\u0259p\u02c8\u025b\u0279 sp\u02c8\u025b\u0283\u1d4al\u026asts w\u02c8\u025c\u0279k\u026a\u014b f\u0279\u028cm w\u02c8\u028cn k\u0259n\u02c8\u0251n\u0259k\u1d4al p\u02c8\u00e6k\u0259t v\u02c8\u025c\u0279\u0292\u0259n, w\u026a\u00f0 st\u0279\u02c8\u028ck\u02a7\u0259\u0279d \u02cc\u025bsk\u0259l\u02c8A\u0283\u0259n \u03b8\u0279u \u0250n \u02c8\u0254\u03b8\u0259\u0279\u02ccIzd \u026an\u0261\u02c8A\u02a4m\u1d4ant h\u02c8\u028cb w\u0259n\u02c8\u025bv\u0259\u0279 \u0250 l\u02c8Iv sp\u02c8\u025b\u0283\u1d4al\u026ast n\u02c8idz t\u0259 st\u02c8\u025bp \u02c8\u026an."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.32
+    },
+    {
+      "text": "For bounded follow-through, Copilot Studio event triggers and Frontier Autopilot can route intake by documented rules and prepare missing-document reminders under explicit maker credentials, pausing whenever estimate scope changes so authorized people own coverage, valuation, and payment decisions.",
+      "sceneIndex": 4,
+      "spokenText": "For bounded follow-through, Copilot Studio event triggers and Frontier Autopilot can route intake by documented rules and prepare missing-document reminders under explicit maker credentials, pausing whenever estimate scope changes so authorized people own coverage, valuation, and payment decisions.",
+      "startSeconds": 69.35,
+      "endSeconds": 87.5,
+      "phonemes": [
+        "f\u02cc\u0254\u0279 b\u02c8Wnd\u1d7bd f\u02c8\u0251lO\u03b8\u0279\u02ccu, k\u02c8Op\u02ccIl\u0259t st\u02c8udiO \u0259v\u02c8\u025bnt t\u0279\u02c8\u026a\u0261\u0259\u0279z \u00e6nd f\u0279\u02cc\u028cnt\u02c8\u026a\u0279 \u02c8\u0254TOp\u02ccIl\u0259t k\u00e6n \u0279\u02c8ut \u02c8\u026ant\u02ccAk bI d\u02c8\u0251kj\u0259m\u02cc\u025bnt\u1d7bd \u0279\u02c8ulz \u00e6nd p\u0279ip\u02c8\u025b\u0279 m\u02cc\u026as\u026a\u014bd\u02c8\u0251kj\u0259m\u0259nt \u0279\u0259m\u02c8Ind\u0259\u0279z \u02c8\u028cnd\u0259\u0279 \u026akspl\u02c8\u026as\u0259t m\u02c8Ak\u0259\u0279 k\u0279\u0259d\u02c8\u025bn\u02a7\u1d4alz, p\u02c8\u0254z\u026a\u014b w\u0259n\u02c8\u025bv\u0259\u0279 \u02c8\u025bst\u0259m\u02ccAt sk\u02c8Op \u02a7\u02c8An\u02a4\u1d7bz s\u02ccO \u02c8\u0254\u03b8\u0259\u0279\u02ccIzd p\u02c8ip\u1d4al \u02c8On k\u02c8\u028cv\u0259\u0279\u026a\u02a4, v\u02cc\u00e6lju\u02c8A\u0283\u0259n, \u00e6nd p\u02c8Am\u1d4ant d\u0259s\u02c8\u026a\u0292\u1d4anz."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.33
+    },
+    {
+      "text": "Finally, Microsoft Agent 365 risk controls, multi-turn evaluation, and a clear operating model let Progressive govern every agent at scale. Today's workshop decision is simple: select one bounded synthetic pilot, name the business and tenant owners, and confirm the review gates before connecting any live system.",
+      "sceneIndex": 5,
+      "spokenText": "Finally, Microsoft Agent 365 risk controls, multi-turn evaluation, and a clear operating model let Progressive govern every agent at scale. Today's workshop decision is simple: select one bounded synthetic pilot, name the business and tenant owners, and confirm the review gates before connecting any live system.",
+      "startSeconds": 87.72,
+      "endSeconds": 108.2,
+      "phonemes": [
+        "f\u02c8In\u1d4ali, m\u02c8Ik\u0279\u0259s\u02cc\u0251ft \u02c8A\u02a4\u1d4ant \u03b8\u0279\u02c8i h\u02c8\u028cnd\u0279\u0259d s\u02c8\u026aksti f\u02c8Iv \u0279\u02c8\u026ask k\u0259nt\u0279\u02c8Olz, m\u02c8\u028cltit\u02cc\u025c\u0279n \u0259v\u02cc\u00e6lj\u028a\u02c8A\u0283\u0259n, \u00e6nd \u0250 kl\u02c8\u026a\u0279 \u02c8\u0251p\u0259\u0279\u02ccAT\u026a\u014b m\u02c8\u0251d\u1d4al l\u02c8\u025bt p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av \u0261\u02c8\u028cv\u0259\u0279n \u02c8\u025bv\u0259\u0279i \u02c8A\u02a4\u1d4ant \u00e6t sk\u02c8Al. t\u0259d\u02c8Az w\u02c8\u025c\u0279k\u0283\u02cc\u0251p d\u0259s\u02c8\u026a\u0292\u1d4an \u026az s\u02c8\u026amp\u0259l: s\u0259l\u02c8\u025bkt w\u02c8\u028cn b\u02c8Wnd\u1d7bd s\u026an\u03b8\u02c8\u025bT\u026ak p\u02c8Il\u0259t, n\u02c8Am \u00f0\u0259 b\u02c8\u026azn\u0259s \u00e6nd t\u02c8\u025bn\u0259nt \u02c8On\u0259\u0279z, \u00e6nd k\u0259nf\u02c8\u025c\u0279m \u00f0\u0259 \u0279\u0259vj\u02c8u \u0261\u02c8Ats b\u0259f\u02c8\u0254\u0279 k\u0259n\u02c8\u025bkt\u026a\u014b \u02c8\u025bni l\u02c8Iv s\u02c8\u026ast\u0259m."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.36
+    }
+  ],
+  "durationSeconds": 108.42,
+  "rawAudioSha256": "a92c78c894bd7b8a1c88971e8629ef3ba50c8d339366c5c245c11dc794f9a621",
+  "producerSha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+  "pythonVersion": "3.15.2 | packaged by conda-forge | (main, Oct 26 2026, 11:40:03) [MSC v.1944 64 bit (AMD64)]",
+  "noEngineFallback": true,
+  "captionAlignment": "utterance timing; proportional chunk subdivision, not forced word alignment"
+}

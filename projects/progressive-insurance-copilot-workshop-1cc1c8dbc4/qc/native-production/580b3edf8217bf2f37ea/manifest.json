@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "a2swe-native-windows-1",
+  "fullSchemaValidation": false,
+  "projectId": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+  "contentDigest": "60b45c4e2f9bf21c7b8bd94acd69f3c0a54c7ccc079d4a8753d2476416b281eb",
+  "domainDigest": "9c96768db30b5510797f78e4953937f9f97bcbe7ef2141466dea5e6380ab767e",
+  "outputRoot": "G:\\insurance_progressive\\projects\\progressive-insurance-copilot-workshop-1cc1c8dbc4\\qc\\native-production\\580b3edf8217bf2f37ea",
+  "runId": "580b3edf8217bf2f37ea0bc3db8f4d9d202473452f2ad5ac202d2bcf0e7bf64e",
+  "certifiedRelease": false,
+  "promoted": false,
+  "cached": false,
+  "primaryFormats": [
+    "pptx",
+    "docx",
+    "pdf",
+    "html",
+    "adaptiveDeck",
+    "png",
+    "jpeg",
+    "mp4"
+  ],
+  "checks": [
+    {
+      "kind": "pdf-native-page-images",
+      "pages": 21,
+      "passed": true
+    },
+    {
+      "kind": "mp4-full-decode-streams-and-caption-bounds",
+      "passed": true
+    },
+    {
+      "kind": "ooxml-parse",
+      "path": "presentation.pptx",
+      "passed": true
+    },
+    {
+      "kind": "ooxml-parse",
+      "path": "document.docx",
+      "passed": true
+    }
+  ],
+  "runtimeDependencies": [
+    {
+      "path": "library/assets/speech/models.json",
+      "sha256": "dd2101db31a5a490bc4f880de506a26e5f8d60f33f725a6e9a1a5fa2602d43e4"
+    },
+    {
+      "path": "library/assets/speech/voice-profiles.json",
+      "sha256": "6d0df7c9af5fdfbdf32dab808dd6432124458e78b591ff38ce44242295be7325"
+    },
+    {
+      "path": "template/scripts/speech_runtime.py",
+      "sha256": "25db7fe659577eb33e8de956e48d36c3e2a5be31d6c48c5bbb0e15df373a3ccd"
+    },
+    {
+      "path": "template/speech-sources.json",
+      "sha256": "3b135c2d2c5460f4004f97f58eb3756658337298d300147deec79fe2f36317f3"
+    },
+    {
+      "path": "template/public/fonts/LICENSE.md",
+      "sha256": "da901a543c022d8e939158507dff70c3263c594c835a7065a5131ceabd191f2f"
+    }
+  ],
+  "font": {
+    "path": "source/NotoSansSC.ttf",
+    "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+    "license": "SIL Open Font License 1.1"
+  },
+  "producerModuleVersion": "016b7f91-ac43-4b3c-8eb4-a844b24b1387",
+  "files": [
+    {
+      "path": "audio/narration.wav",
+      "sha256": "c1587f59494a2d756472389a6a7b81e10733514e348e4fdb74b26fee75ea2df1",
+      "bytes": 20816718
+    },
+    {
+      "path": "audio/normalization-receipt.json",
+      "sha256": "b9dfaf4d5c1fc51eefb2f55bed6d009f281159bd0bef33ec4c91864f19f30752",
+      "bytes": 711
+    },
+    {
+      "path": "audio/raw.wav",
+      "sha256": "a92c78c894bd7b8a1c88971e8629ef3ba50c8d339366c5c245c11dc794f9a621",
+      "bytes": 5204204
+    },
+    {
+      "path": "audio/raw.wav.json",
+      "sha256": "f3666a31a3ba963566bd6f96b27534945124052fa386cb31941113d779b11e33",
+      "bytes": 25268
+    },
+    {
+      "path": "audio/speech-job.json",
+      "sha256": "de9bdb4de8460fc2375ac5df4d7026161d2fa6ce1900405cb82d9003c3a613c9",
+      "bytes": 2194
+    },
+    {
+      "path": "caption-cues.json",
+      "sha256": "beb9e4208a149485fe551eeb19e4746399451d30f3126c4c1a569fc873827a5e",
+      "bytes": 6289
+    },
+    {
+      "path": "captions.vtt",
+      "sha256": "95ba923c95bdbd7aae2b0a0c236ebd52f3e11c5a497644647b8f9dc583d274a6",
+      "bytes": 2538
+    },
+    {
+      "path": "deck.json",
+      "sha256": "c6f729c1b496d91b4f7cb8214c1f3fec200d51e6b377ec9a8b23bbcb0a939979",
+      "bytes": 18872
+    },
+    {
+      "path": "document.docx",
+      "sha256": "0dce665eb596ea6d8550fb5bb544ce58bf37fa67741dd87bba0ade6b5393814f",
+      "bytes": 4871
+    },
+    {
+      "path": "document.pdf",
+      "sha256": "4f0d88b049dec6bd4784316ed6f77a579d483ad8147f17c7c35a858dbff22f07",
+      "bytes": 2715364
+    },
+    {
+      "path": "index.html",
+      "sha256": "86fb3fecd70b3940da6e7f0cae7a9398386885cedc9de46c909d923ec6c08ab7",
+      "bytes": 10864
+    },
+    {
+      "path": "movie.mp4",
+      "sha256": "8e30a2d27a4404335af9cf01282617528b96ffac059db70ab7a0614ef9cf3bf4",
+      "bytes": 4577307
+    },
+    {
+      "path": "pages/001.png",
+      "sha256": "df636c852a4188e3d35f565c7ded596236ad474b5d6455b84d822a487ac13a67",
+      "bytes": 53017
+    },
+    {
+      "path": "pages/002.png",
+      "sha256": "ee5e2e8dd4ee8a097a0a6c42eb2c1af9348b43e8c9b5e21cea74a4e2a7cce45f",
+      "bytes": 59817
+    },
+    {
+      "path": "pages/003.png",
+      "sha256": "cf0f189ca36102ba84501fb8572b47756857b44065b62a4519ad47015c31061d",
+      "bytes": 60101
+    },
+    {
+      "path": "pages/004.png",
+      "sha256": "cd1412127a286bfde64efd0ce7924246d80ff8f606e1c36075ef5f3e120fe19b",
+      "bytes": 57445
+    },
+    {
+      "path": "pages/005.png",
+      "sha256": "0d621fd228b3cc0afe15adde359b18769694d1ef1629a6ca79f128c415551a9e",
+      "bytes": 61928
+    },
+    {
+      "path": "pages/006.png",
+      "sha256": "a33304130ecdb8df19629c5a911c5e8ecd4f8d43beecfca02a63ec4b5f83d4b9",
+      "bytes": 61246
+    },
+    {
+      "path": "pages/007.png",
+      "sha256": "d90e6375c5b67c219a4d2af28fbb264dfc8f6ecac536081b3ee81f492c56bd41",
+      "bytes": 35429
+    },
+    {
+      "path": "pages/008.png",
+      "sha256": "49d5ea314455cbde46b90acc382d0e037c3d14a5c621c55f10f5ab954e745261",
+      "bytes": 40174
+    },
+    {
+      "path": "pages/009.png",
+      "sha256": "9a425157a52ec1050bcce7975abb5bc7ad23fbe303eedc830ba2646be8fd268f",
+      "bytes": 36659
+    },
+    {
+      "path": "pages/010.png",
+      "sha256": "e1831d6e49a812fb75b185ccf0914662a3903ab983c708235e160d920fbd12b9",
+      "bytes": 40609
+    },
+    {
+      "path": "pages/011.png",
+      "sha256": "2dd094c29cd7a70ccb6e72c207f40922bef6ea399885b0c6f8c4033b2298584c",
+      "bytes": 42477
+    },
+    {
+      "path": "pages/012.png",
+      "sha256": "3ae4adb0a96ad964d3b96d73b0f14936ef6e7b44eba5a315d5f159acfe7a74bb",
+      "bytes": 42554
+    },
+    {
+      "path": "pages/013.png",
+      "sha256": "4a854423620f4028c016a5ef1383683739f81822e088eb4af33ea45830d6c947",
+      "bytes": 45257
+    },
+    {
+      "path": "pages/014.png",
+      "sha256": "3a9d8717ca68ecdbd48241e75bcf8a79e61d3f7585d0c16516d0c07edc3f1c9f",
+      "bytes": 33444
+    },
+    {
+      "path": "pages/015.png",
+      "sha256": "b463985b7555247c77812fc25d010c2fb79abaf824ec3e002835d14bdacd92b2",
+      "bytes": 44028
+    },
+    {
+      "path": "pages/016.png",
+      "sha256": "5cc202e12560baf740e2f44543ddab7afe2fee10ad935de9d86c9fd585b2a5d3",
+      "bytes": 35895
+    },
+    {
+      "path": "pages/017.png",
+      "sha256": "a572b896d1a4d2d7fe8d770c7810bf564729ac86ab862555a3e781722d0bb981",
+      "bytes": 47177
+    },
+    {
+      "path": "pages/018.png",
+      "sha256": "9e42a7dbdf5993f85f7fe41345797f9c888a876745359442f72f122848352c1b",
+      "bytes": 43860
+    },
+    {
+      "path": "pages/019.png",
+      "sha256": "c200a154cab68c8d646cab29457878c4d2f4325c3dff20b5447db866e8f8a0a9",
+      "bytes": 35847
+    },
+    {
+      "path": "pages/020.png",
+      "sha256": "85469facaced9942547add47348a27e0dc0f4ad49c68519e11db45ce1209ba7e",
+      "bytes": 36295
+    },
+    {
+      "path": "pages/021.png",
+      "sha256": "9e3acad87a2718ff3da9ab001bcf5edcc1c26a984269fcac6817e91aa1075f08",
+      "bytes": 45998
+    },
+    {
+      "path": "poster.jpg",
+      "sha256": "f016d823377b5505d985801c62e6c5b556c7d0a399b23af0c8ae6d6d3b3f3614",
+      "bytes": 141629
+    },
+    {
+      "path": "poster.png",
+      "sha256": "df636c852a4188e3d35f565c7ded596236ad474b5d6455b84d822a487ac13a67",
+      "bytes": 53017
+    },
+    {
+      "path": "presentation.pptx",
+      "sha256": "46200e0c7d96f9c037c42d6afe102ed4700126e1b751b9a33af474d4ddc8d2d2",
+      "bytes": 54659
+    },
+    {
+      "path": "scene-notes.json",
+      "sha256": "bae5e6947b7a792289d2b3e1f56fd7a8e68f9d1f066b09b1effa96ae9ff16951",
+      "bytes": 10619
+    },
+    {
+      "path": "source/content-ir.json",
+      "sha256": "4565452b68110360d36a8298a6e5a347877ab82d241ace6bca3e3f499d2b5975",
+      "bytes": 11076
+    },
+    {
+      "path": "source/domain-pack.json",
+      "sha256": "4e63e6ee76bc374a1321e3b1894e75b6a0e2eec57f0b1904e3e8ffac21371bab",
+      "bytes": 12792
+    },
+    {
+      "path": "source/NotoSansSC.ttf",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "bytes": 17772300
+    },
+    {
+      "path": "source/OFL-NotoSansSC.txt",
+      "sha256": "da901a543c022d8e939158507dff70c3263c594c835a7065a5131ceabd191f2f",
+      "bytes": 5619
+    },
+    {
+      "path": "source/production-speech.py",
+      "sha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+      "bytes": 6711
+    },
+    {
+      "path": "source/render-spec.json",
+      "sha256": "4c0afffacb4918266f5fb5e2e695c7011c35804664546e68cdb729c6379bebaa",
+      "bytes": 1435
+    },
+    {
+      "path": "video-acceptance.json",
+      "sha256": "e831240eca06f10edecac353f3ff4aaa14e53d2ffef475f1d61a237a0660597f",
+      "bytes": 4379
+    }
+  ],
+  "voiceReceipt": "audio/raw.wav.json",
+  "captionAlignment": "measured utterance with proportional caption chunks; not forced word alignment",
+  "limitations": [
+    "Native canonical presentation engine; no Bob character rig or Remotion scene execution.",
+    "PDF pages are faithful native raster renderings; PPTX/DOCX text and notes remain editable.",
+    "Approval digests and asset approval are checked; new native outputs require separate editorial review."
+  ]
+}

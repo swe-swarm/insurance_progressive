@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "renderId": "progressive-insurance-copilot-workshop-1cc1c8dbc4-r1",
+  "contentDigest": "60b45c4e2f9bf21c7b8bd94acd69f3c0a54c7ccc079d4a8753d2476416b281eb",
+  "formats": [
+    "html",
+    "adaptiveDeck",
+    "pptx",
+    "docx",
+    "pdf",
+    "png",
+    "jpeg",
+    "remotion"
+  ],
+  "theme": {
+    "name": "progressive-workshop-brand",
+    "background": "#F3F9FC",
+    "foreground": "#2D2D2D",
+    "accent": "#0077B3",
+    "fontFamily": "'96 Sans', 'Segoe UI', Arial, sans-serif",
+    "headingFont": "'96 Sans Condensed', '96 Sans', 'Segoe UI', Arial, sans-serif",
+    "radius": 10,
+    "palette": {
+      "primary": "#0077B3",
+      "header": "#FFFFFF",
+      "deep": "#0A3360",
+      "highlight": "#8FD8F2",
+      "paper": "#FFFFFF",
+      "line": "#D1E2E5",
+      "muted": "#405E7C",
+      "soft": "#F4F9FA",
+      "danger": "#D41659"
+    },
+    "source": {
+      "kind": "site",
+      "reference": "https://design.progressive.com/",
+      "retrievedAt": "2026-12-06T20:45:00.000Z",
+      "basis": "Aligned to Progressive brand guidelines (design.progressive.com): Progressive Blue #0077B3, White #FFFFFF, Steel Blue 900 #0A3360, Gray 900 #2D2D2D, Blue 100 #F3F9FC, 96 Sans / 96 Sans Condensed typography."
+    }
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "durationSeconds": 115,
+    "sampleRate": 48000
+  }
+}

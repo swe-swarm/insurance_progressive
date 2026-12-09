@@ -1,0 +1,21 @@
+{
+  "inputSha256": "34a498e1eaae8acb6a5adea9c88cca005fa92d37a216e5331c490f64edce4289",
+  "outputSha256": "cfbcb6dd7d904864b833e5628ebe5f53ee1245e734f632625344d0c974514473",
+  "filter": "loudnorm=I=-16:TP=-1.5:LRA=11",
+  "measured": {
+    "input_i": "-17.21",
+    "input_tp": "-4.48",
+    "input_lra": "2.40",
+    "input_thresh": "-27.54",
+    "output_i": "-15.82",
+    "output_tp": "-2.38",
+    "output_lra": "2.30",
+    "output_thresh": "-26.15",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.18"
+  },
+  "accepted": true,
+  "sampleRate": 48000,
+  "channels": 2,
+  "ffmpegVersion": "ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\r"
+}

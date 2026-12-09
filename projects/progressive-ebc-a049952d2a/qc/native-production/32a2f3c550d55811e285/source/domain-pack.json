@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "domainId": "progressive-ebc-a049952d2a",
+  "kind": "topic",
+  "canonicalName": "Progressive EBC",
+  "asOf": "2026-11-19",
+  "windowStart": "2026-02-19",
+  "timezone": "UTC",
+  "state": "ready",
+  "sources": [
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-progressive-about",
+      "domainId": "progressive-ebc-a049952d2a",
+      "canonicalUrl": "https://www.progressive.com/about/",
+      "publisher": "The Progressive Corporation",
+      "title": "About Progressive",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T21:06:00.000Z",
+      "dateEvidence": "No publication date is shown on the page; retrieval date recorded.",
+      "contentHash": "00fd20f4346d0ad45dff487120ff56f58e02effd1ca8110f20d0b52b36114c91",
+      "distribution": "public"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "sourceId": "src-microsoft-rai",
+      "domainId": "progressive-ebc-a049952d2a",
+      "canonicalUrl": "https://www.microsoft.com/en-us/ai/principles-and-approach",
+      "publisher": "Microsoft",
+      "title": "Microsoft Responsible AI: Principles and approach",
+      "publicationDate": null,
+      "modifiedDate": null,
+      "retrievedAt": "2026-11-19T21:06:00.000Z",
+      "dateEvidence": "No publication date is shown on the page; retrieval date recorded.",
+      "contentHash": "e6be5d778014042c229672391c16669615162a43c67ff14301933a5ee4a4edc4",
+      "distribution": "public"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "ev-prog-purpose",
+      "sourceId": "src-progressive-about",
+      "sourceDigest": "00fd20f4346d0ad45dff487120ff56f58e02effd1ca8110f20d0b52b36114c91",
+      "locator": "Page intro paragraph",
+      "quote": "at the heart of Progressive is a deep-rooted dedication to helping our customers make progress",
+      "quoteDigest": "3706c5a5edaf79101026a466a80496ce8bd71f7fb24e1b4171829f92be76b43e"
+    },
+    {
+      "evidenceId": "ev-prog-founded",
+      "sourceId": "src-progressive-about",
+      "sourceDigest": "00fd20f4346d0ad45dff487120ff56f58e02effd1ca8110f20d0b52b36114c91",
+      "locator": "Page intro paragraph",
+      "quote": "Since our founding in 1937",
+      "quoteDigest": "76ae14fd511e6e82025c9b179a691d84c8867e4728b300d3d6b0d0eac3299b83"
+    },
+    {
+      "evidenceId": "ev-rai-safe",
+      "sourceId": "src-microsoft-rai",
+      "sourceDigest": "e6be5d778014042c229672391c16669615162a43c67ff14301933a5ee4a4edc4",
+      "locator": "Principles: Reliability and safety",
+      "quote": "AI systems should perform reliably and safely.",
+      "quoteDigest": "215ab7f6bb184133f9dc5957c59e223a67a1665d18a49c4dc817dba7d017b98a"
+    },
+    {
+      "evidenceId": "ev-rai-privacy",
+      "sourceId": "src-microsoft-rai",
+      "sourceDigest": "e6be5d778014042c229672391c16669615162a43c67ff14301933a5ee4a4edc4",
+      "locator": "Principles: Privacy and security",
+      "quote": "AI systems should be secure and respect privacy.",
+      "quoteDigest": "0fb7f7bbf613adcd9290c8cff575276ed9339997a593049615e6e0f70e69e45d"
+    },
+    {
+      "evidenceId": "ev-rai-account",
+      "sourceId": "src-microsoft-rai",
+      "sourceDigest": "e6be5d778014042c229672391c16669615162a43c67ff14301933a5ee4a4edc4",
+      "locator": "Principles: Accountability",
+      "quote": "People should be accountable for AI systems.",
+      "quoteDigest": "c59cc6dbc7dc521664ffaadf65a14dfaaa4e2cbca71bf3986236e9d140156541"
+    },
+    {
+      "evidenceId": "ev-rai-memory",
+      "sourceId": "src-microsoft-rai",
+      "sourceDigest": "e6be5d778014042c229672391c16669615162a43c67ff14301933a5ee4a4edc4",
+      "locator": "Case studies: memory in Microsoft 365 Copilot",
+      "quote": "Memory in Microsoft 365 Copilot enables the AI assistant to retain information about users across conversations to provide contextually relevant responses.",
+      "quoteDigest": "5c2a7dcf03d92ac11131330ee7f1ca5f0dff4010786feadd83329b92830b4606"
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "claim-prog-purpose",
+      "wording": "Progressive states that at its heart is a dedication to helping customers make progress.",
+      "evidenceIds": [
+        "ev-prog-purpose"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-prog-founded",
+      "wording": "Progressive has operated since its founding in 1937.",
+      "evidenceIds": [
+        "ev-prog-founded"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-rai-safe",
+      "wording": "Microsoft says AI systems should perform reliably and safely.",
+      "evidenceIds": [
+        "ev-rai-safe"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-rai-privacy",
+      "wording": "Microsoft says AI systems should be secure and respect privacy.",
+      "evidenceIds": [
+        "ev-rai-privacy"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-rai-account",
+      "wording": "Microsoft says people should be accountable for AI systems.",
+      "evidenceIds": [
+        "ev-rai-account"
+      ],
+      "disposition": "supported"
+    },
+    {
+      "claimId": "claim-rai-memory",
+      "wording": "Microsoft documents memory in Microsoft 365 Copilot, which retains information about users across conversations, as a case reviewed for privacy and security.",
+      "evidenceIds": [
+        "ev-rai-memory"
+      ],
+      "disposition": "supported"
+    }
+  ],
+  "knownGaps": [
+    "No Progressive-specific Copilot deployment facts, metrics or internal data were provided or sourced; pilot targets are proposals, not findings.",
+    "Narration production is blocked: Windows Python 3.15.2 has no onnxruntime wheel (pip finds no distribution), and kokoro-onnx/misaki releases require Python below 3.14."
+  ]
+}

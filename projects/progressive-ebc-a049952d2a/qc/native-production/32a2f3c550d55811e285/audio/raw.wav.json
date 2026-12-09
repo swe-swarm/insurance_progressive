@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "1.0.0",
+  "engine": "kokoro_onnx",
+  "phonemizer": "misaki",
+  "voiceId": "am_michael",
+  "speed": 1,
+  "voiceTensorSha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1",
+  "models": {
+    "KOKORO_ONNX_MODEL": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\kokoro-v1.0.onnx",
+      "sha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa"
+    },
+    "KOKORO_ONNX_VOICES": {
+      "path": "C:\\Users\\dayour\\Downloads\\kokoro-onnx\\voices-v1.0.bin",
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  },
+  "sessions": [
+    {
+      "modelSha256": "38d9b475042451924cfc9313cdf1e996da27228ab51ffa96a69e7ac7c6942bfa",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "forks": {
+    "kokoro": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro/commit/3ccce9ba6c97877bf41fa229cbdafff77ba56834",
+      "locked_wheel_sha256": "0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro-0.9.4-py3-none-any.whl#sha256=0178a1b52848c5110860b2e41a7e4ee0c89e1c33ee6c8a5caa17960d04967af6",
+        "archive_info": {}
+      }
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "url": "https://github.com/DarbotLM/misaki/commit/e156931ad82ebc7ef697413a081c1ad8d9b10dda",
+      "locked_wheel_sha256": "b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/misaki-0.9.4+py315.2-py3-none-any.whl#sha256=b9687b99632c64adbf8c8b9938bd365b8883cdd5ef41135edbbbc93bc8db06af",
+        "archive_info": {}
+      }
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "url": "https://github.com/DarbotLM/kokoro-onnx/commit/1b9d0a91df570f1cbeea639f6b851d8349c299e6",
+      "locked_wheel_sha256": "350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+      "installed_source": {
+        "url": "file:///G:/a2swe/.a2swe/speech315/verified-wheels/kokoro_onnx-0.9.4-py3-none-any.whl#sha256=350b721b1b41d005c2e859c51b05e456c52515f3754873fc91574385bb5395c1",
+        "archive_info": {}
+      }
+    }
+  },
+  "modules": {
+    "kokoro": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro\\__init__.py",
+      "sha256": "a0358d090dd175c989bc0d17188d17d88b392c76b4df02c3ca6cc27b3ed1cfe2"
+    },
+    "kokoro-onnx": {
+      "version": "0.9.4",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\kokoro_onnx\\__init__.py",
+      "sha256": "0eea469050d1f49c668d08e2a6f25a7be6b39d1500d1786c084369f05858c73c"
+    },
+    "misaki": {
+      "version": "0.9.4+py315.2",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\misaki\\__init__.py",
+      "sha256": "94f533599f57cc7de15548b1c0b5ebc2e74b87795bc0c5404152e5f670f8d825"
+    },
+    "onnxruntime": {
+      "version": "1.33.0",
+      "path": "G:\\a2swe\\.a2swe\\speech315\\lib\\python\\site-packages\\onnxruntime\\__init__.py",
+      "sha256": "ba24b031c5e89c5419b2db3664f4040ca9381c3d8b78332919dd6e29137b1f48"
+    }
+  },
+  "actualMisakiCalls": [
+    {
+      "text": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "phonemes": "\u00f0\u0259 l\u02c8id\u0259\u0279 d\u0259s\u02c8\u026a\u0292\u1d4an, \u00f0\u0259 \u0261\u02c8\u028cv\u0259\u0279n\u0259ns h\u02c8\u00e6nd\u0254f, \u00e6nd \u00f0\u0259 sk\u02c8\u0254\u0279k\u02cc\u0251\u0279d \u00f0\u00e6t kl\u02c8Oz\u1d7bz \u00f0\u0259 l\u02c8up."
+    },
+    {
+      "text": "One leader decision opens the pilot: name the accountable sponsor.",
+      "phonemes": "w\u02c8\u028cn l\u02c8id\u0259\u0279 d\u0259s\u02c8\u026a\u0292\u1d4an \u02c8Op\u1d4anz \u00f0\u0259 p\u02c8Il\u0259t: n\u02c8Am \u00f0i \u0259k\u02c8Wnt\u0259b\u0259l sp\u02c8\u0251ns\u0259\u0279."
+    },
+    {
+      "text": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "phonemes": "\u00f0\u0259 sp\u02c8\u0251ns\u0259\u0279 h\u02c8\u00e6ndz \u0261\u02c8\u028cv\u0259\u0279n\u0259ns t\u0259 \u0250 n\u02c8Amd \u02c8On\u0259\u0279 f\u0254\u0279 \u02c8i\u02a7 j\u02c8us k\u02c8As. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u02c8\u025bz p\u02c8ip\u1d4al \u0283\u02cc\u028ad bi \u0259k\u02c8Wnt\u0259b\u0259l f\u0254\u0279 \u02c8A\u02ccI s\u02c8\u026ast\u0259mz. \u00f0i \u02c8On\u0259\u0279 k\u0259nf\u02c8\u025c\u0279mz w\u02cc\u028ct k\u02c8Op\u02ccIl\u0259t m\u02c8\u025bm\u0259\u0279i \u0279\u0259t\u02c8Anz \u0259k\u0279\u02c8\u0254s k\u02cc\u0251nv\u0259\u0279s\u02c8A\u0283\u0259nz."
+    },
+    {
+      "text": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "phonemes": "\u00f0\u0259 sk\u02c8\u0254\u0279k\u02cc\u0251\u0279d t\u0279\u02c8\u00e6ks \u03b8\u0279\u02c8i \u02c8Wtk\u02cc\u028cmz, \u02c8i\u02a7 w\u026a\u00f0 \u0250n \u02c8On\u0259\u0279 \u00e6nd \u0250 \u0279\u02c8ul. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u02c8\u025bz \u02c8A\u02ccI s\u02c8\u026ast\u0259mz \u0283\u02cc\u028ad p\u0259\u0279f\u02c8\u0254\u0279m \u0279\u0259l\u02c8I\u0259bli \u00e6nd s\u02c8Afli. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av h\u00e6z \u02c8\u0251p\u0259\u0279\u02ccAT\u1d7bd s\u02c8\u026ans n\u02ccInt\u02c8in \u03b8\u02c8\u025c\u0279Ti s\u02c8\u025bv\u0259n; \u00f0\u0259 p\u02c8Il\u0259t k\u02c8ips \u00f0\u02c8\u00e6t p\u02c8As d\u0259l\u02c8\u026ab\u0259\u0279\u0259t."
+    }
+  ],
+  "actualInferenceCalls": [
+    {
+      "inputSha256": {
+        "input_ids": "362087e1168b4a01dfc70c2f3c6d3ef9e140ddbe76d1b2745786b65f6b24196c",
+        "style": "2c37853375fc72ca8580a1cd2b8997d49fba060b7c5128eabf22133075d643bd",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "e59724977a68a9ff53780f4f5c8cca48a3c22a1670bfe8b37a226c0290729006",
+        "e6992f3048b7fb2d5428d70e000f1a44b0d29c720077473be4d26c007c87fe71"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "d56cbb58f6c9880a3390d21bb7c26dc5095e90f3f0c874437192b49204b3eecc",
+        "style": "73bb205ce1cda928fada7776f531951b1697dd8c7a57840db0e0e24823d75056",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "1ffbe016d879646a907ee21ca2cc33d9f1f3c29f285877316ff847f808ead43a",
+        "214f70ec790e0e6632912defb9401fb54d208beb230998a63e12545ea1f4ee9a"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "24f2c7bbdbc8f3a70c97d36907c46418b9cec92cc90a564410680e32d0d8d6bf",
+        "style": "263fe4b5f935f40fd26117fb4a297841a16cfe1b78f86238794ca142cbc5433f",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "9094158246b4e5918ebc62d19d0039ab44404caf099da7c824a85500bab70d85",
+        "da02d34b09bef6e26abb61349f3276dc4e84c71cd6dd6c8b239d266fdc39113e"
+      ]
+    },
+    {
+      "inputSha256": {
+        "input_ids": "01434a1fce99418eaf11ccb114b122216f0f32ac6ab50ef14cbfab927bdb464a",
+        "style": "ee529ea54f030003bf403f3b22f3ac03d8137f6f3f57bd798e818956637101ad",
+        "speed": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+      },
+      "outputSha256": [
+        "00bf36e64f124e80bf37e5f08e4ed0c58c82c270684ec8a3e3fda5f270a69a3b",
+        "87f6ee8bfef31bcb331ef29f454a1b54fea5a1bc7e90a30bdc7f35ef42acfe2c"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "text": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "sceneIndex": 0,
+      "spokenText": "The leader decision, the governance handoff, and the scorecard that closes the loop.",
+      "startSeconds": 0.1,
+      "endSeconds": 5.01,
+      "phonemes": [
+        "\u00f0\u0259 l\u02c8id\u0259\u0279 d\u0259s\u02c8\u026a\u0292\u1d4an, \u00f0\u0259 \u0261\u02c8\u028cv\u0259\u0279n\u0259ns h\u02c8\u00e6nd\u0254f, \u00e6nd \u00f0\u0259 sk\u02c8\u0254\u0279k\u02cc\u0251\u0279d \u00f0\u00e6t kl\u02c8Oz\u1d7bz \u00f0\u0259 l\u02c8up."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.31
+    },
+    {
+      "text": "One leader decision opens the pilot: name the accountable sponsor.",
+      "sceneIndex": 1,
+      "spokenText": "One leader decision opens the pilot: name the accountable sponsor.",
+      "startSeconds": 5.23,
+      "endSeconds": 9.68,
+      "phonemes": [
+        "w\u02c8\u028cn l\u02c8id\u0259\u0279 d\u0259s\u02c8\u026a\u0292\u1d4an \u02c8Op\u1d4anz \u00f0\u0259 p\u02c8Il\u0259t: n\u02c8Am \u00f0i \u0259k\u02c8Wnt\u0259b\u0259l sp\u02c8\u0251ns\u0259\u0279."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.35
+    },
+    {
+      "text": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "sceneIndex": 2,
+      "spokenText": "The sponsor hands governance to a named owner for each use case. Microsoft says people should be accountable for AI systems. The owner confirms what Copilot memory retains across conversations.",
+      "startSeconds": 9.9,
+      "endSeconds": 23.43,
+      "phonemes": [
+        "\u00f0\u0259 sp\u02c8\u0251ns\u0259\u0279 h\u02c8\u00e6ndz \u0261\u02c8\u028cv\u0259\u0279n\u0259ns t\u0259 \u0250 n\u02c8Amd \u02c8On\u0259\u0279 f\u0254\u0279 \u02c8i\u02a7 j\u02c8us k\u02c8As. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u02c8\u025bz p\u02c8ip\u1d4al \u0283\u02cc\u028ad bi \u0259k\u02c8Wnt\u0259b\u0259l f\u0254\u0279 \u02c8A\u02ccI s\u02c8\u026ast\u0259mz. \u00f0i \u02c8On\u0259\u0279 k\u0259nf\u02c8\u025c\u0279mz w\u02cc\u028ct k\u02c8Op\u02ccIl\u0259t m\u02c8\u025bm\u0259\u0279i \u0279\u0259t\u02c8Anz \u0259k\u0279\u02c8\u0254s k\u02cc\u0251nv\u0259\u0279s\u02c8A\u0283\u0259nz."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.32
+    },
+    {
+      "text": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "sceneIndex": 3,
+      "spokenText": "The scorecard tracks three outcomes, each with an owner and a rule. Microsoft says AI systems should perform reliably and safely. Progressive has operated since 1937; the pilot keeps that pace deliberate.",
+      "startSeconds": 23.65,
+      "endSeconds": 38.84,
+      "phonemes": [
+        "\u00f0\u0259 sk\u02c8\u0254\u0279k\u02cc\u0251\u0279d t\u0279\u02c8\u00e6ks \u03b8\u0279\u02c8i \u02c8Wtk\u02cc\u028cmz, \u02c8i\u02a7 w\u026a\u00f0 \u0250n \u02c8On\u0259\u0279 \u00e6nd \u0250 \u0279\u02c8ul. m\u02c8Ik\u0279\u0259s\u02cc\u0251ft s\u02c8\u025bz \u02c8A\u02ccI s\u02c8\u026ast\u0259mz \u0283\u02cc\u028ad p\u0259\u0279f\u02c8\u0254\u0279m \u0279\u0259l\u02c8I\u0259bli \u00e6nd s\u02c8Afli. p\u0279\u0259\u0261\u0279\u02c8\u025bs\u026av h\u00e6z \u02c8\u0251p\u0259\u0279\u02ccAT\u1d7bd s\u02c8\u026ans n\u02ccInt\u02c8in \u03b8\u02c8\u025c\u0279Ti s\u02c8\u025bv\u0259n; \u00f0\u0259 p\u02c8Il\u0259t k\u02c8ips \u00f0\u02c8\u00e6t p\u02c8As d\u0259l\u02c8\u026ab\u0259\u0279\u0259t."
+      ],
+      "isPhonemes": true,
+      "trimStartSeconds": 0.34
+    }
+  ],
+  "durationSeconds": 39.06,
+  "rawAudioSha256": "a9ede7b85b9164fff5a0222e55bbab495fef400f940b2b6f2e657fed886f5e64",
+  "producerSha256": "482ac4a091f4cd100469a0141cadc9239a43eab10602bb667d14ec2f3a82b6e3",
+  "pythonVersion": "3.15.2 | packaged by conda-forge | (main, Oct 26 2026, 11:40:03) [MSC v.1944 64 bit (AMD64)]",
+  "noEngineFallback": true,
+  "captionAlignment": "utterance timing; proportional chunk subdivision, not forced word alignment"
+}
