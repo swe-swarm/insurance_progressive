@@ -37,6 +37,7 @@ export function LibraryShell({title, description, children}: {title: string; des
       <nav className="library-tabs" aria-label="Production workspace">
         <Link isNavLink activeClassName="library-active" to="/video-library">Revision Library</Link>
         <a href="/insurance_progressive/flobot/">Flobot workspace</a>
+        <a href="https://darbotlm.github.io/autobot_claims/">Autobot Claims</a>
         <Link isNavLink activeClassName="library-active" to="/templates">Templates</Link>
         <Link isNavLink activeClassName="library-active" to="/tagging">Tagging</Link>
       </nav>
