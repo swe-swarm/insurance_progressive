@@ -1,0 +1,21 @@
+This is a live build in Copilot Studio, in the darbotlabs environment. Open Workflows. The workflow is Claims Assist, Guided Intake and Review.
+
+Here is the whole route. A new email starts the run. A classifier sorts it by state. New York goes to a person first, because New York policies can differ. Everything else goes straight to an intake agent.
+
+The trigger is When a new email arrives, on the claims mailbox connection, watching the Inbox. The email body is what the classifier reads.
+
+Add a Classify node and name it NAM STATE. Create two categories. New York matches when New York is mentioned anywhere. Not New York covers any other location. Copilot Studio adds a default category for anything it can't place.
+
+Connect New York to a Human review node. The reviewer gets the intake plan in Teams, confirms it is complete, names the missing evidence and the next owner. This is administrative review, not a claim approval.
+
+When the reviewer responds, an agent node drafts the follow-up. It returns a task list with owners, the missing evidence, and a checklist for closing the claim.
+
+Before publishing, open Review. It found two problems. The advanced connector policy blocks the Human review connector, and the intake agent needs at least one named output.
+
+Fix the policy in the Power Platform admin center. Under Advanced connector policies, add Human review to the allow list for the environment group, and save. The allow list now has thirty one connectors.
+
+Back in the designer, give the intake agent structured output with three named properties: plan, missing evidence, and next owner. The Needs setup warning clears.
+
+The Not New York branch posts those outputs to Teams. In the message, insert the email subject, the plan, the missing evidence and the next owner from the dynamic content picker.
+
+Save the draft. Review shows no problems, so publish. Claims Assist is live. New York claims wait for a person, and everything else moves on its own.

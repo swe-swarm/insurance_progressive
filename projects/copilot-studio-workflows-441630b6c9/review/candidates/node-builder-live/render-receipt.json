@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "node-builder-live",
+  "movieSha256": "1db435fe5936def9080962dfe1818626e7496b3f5eb28c72825a26dbe67ba674",
+  "durationSeconds": 160.533333,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "step": 1,
+      "heading": "Open Workflows",
+      "capture": "reference/copilot-studio-live/01-workflows.png",
+      "captureSha256": "4fbc98de3af995e809f6df7d4a3454a048a7267f3b4b8c664a4c2031b615e36a",
+      "crop": {
+        "left": 657,
+        "top": 57,
+        "width": 1493,
+        "height": 662,
+        "scale": 1.1788345612860014
+      },
+      "startSeconds": 4.2,
+      "endSeconds": 16.466
+    },
+    {
+      "step": 2,
+      "heading": "The route: classify by state",
+      "capture": "reference/copilot-studio-live/10-ny-flow-overview.png",
+      "captureSha256": "289150ecc191f123b739f55cfb5f2a86b024c4b04e4b351cda8481305dcc3f3b",
+      "crop": {
+        "left": 595,
+        "top": 241,
+        "width": 1602,
+        "height": 710,
+        "scale": 1.0986267166042447
+      },
+      "startSeconds": 16.466,
+      "endSeconds": 31.732
+    },
+    {
+      "step": 3,
+      "heading": "Trigger: when a new email arrives",
+      "capture": "reference/copilot-studio-live/33-trigger.png",
+      "captureSha256": "a9eb85d2b08a4bd4656fff3d14843c3de7e236a8f632ab3e2520cc29eb462dd7",
+      "crop": {
+        "left": 610,
+        "top": 57,
+        "width": 1928,
+        "height": 855,
+        "scale": 0.9128630705394191
+      },
+      "startSeconds": 31.732,
+      "endSeconds": 43.222
+    },
+    {
+      "step": 4,
+      "heading": "Classify node: New York or not",
+      "capture": "reference/copilot-studio-live/30-classify-nam-state.png",
+      "captureSha256": "9e19d01b11f2b556238b9e5f8e5460631750ae1ed34c774e69633116604d5fdc",
+      "crop": {
+        "left": 1021,
+        "top": 269,
+        "width": 1531,
+        "height": 679,
+        "scale": 1.1495754408883083
+      },
+      "startSeconds": 43.222,
+      "endSeconds": 61.238
+    },
+    {
+      "step": 5,
+      "heading": "New York: human review in Teams",
+      "capture": "reference/copilot-studio-live/31-human-review.png",
+      "captureSha256": "a172d5ab8df68c5e0f991b7f9d526e4d80ef5fec860b484869c3bebe70fab0e2",
+      "crop": {
+        "left": 1361,
+        "top": 198,
+        "width": 1191,
+        "height": 527,
+        "scale": 1.4777497900923593
+      },
+      "startSeconds": 61.238,
+      "endSeconds": 76.839
+    },
+    {
+      "step": 6,
+      "heading": "An agent drafts the follow-up",
+      "capture": "reference/copilot-studio-live/32-draft-follow-up.png",
+      "captureSha256": "bbf7cafa5f4b8081dddabf2ca442759606cd9d3411dc6104a7ca491aecfed156",
+      "crop": {
+        "left": 1418,
+        "top": 255,
+        "width": 1134,
+        "height": 503,
+        "scale": 1.5520282186948853
+      },
+      "startSeconds": 76.839,
+      "endSeconds": 88.894
+    },
+    {
+      "step": 7,
+      "heading": "Review finds two problems",
+      "capture": "reference/copilot-studio-live/13-ny-flow-problems.png",
+      "captureSha256": "a5079ab6ecfc00334d1d673dea4d22c048ff4d3481c4ef6b868a745407e85956",
+      "crop": {
+        "left": 1418,
+        "top": 35,
+        "width": 1134,
+        "height": 503,
+        "scale": 1.5520282186948853
+      },
+      "startSeconds": 88.894,
+      "endSeconds": 102.44
+    },
+    {
+      "step": 8,
+      "heading": "Allow Human review in the connector policy",
+      "capture": "reference/copilot-studio-live/25-acp-human-review-added.png",
+      "captureSha256": "4891a8a0e6e984ca7d963d9aa6b6d8d1be7930c1df50a5574a04d1af0212be5b",
+      "crop": {
+        "left": 1621,
+        "top": 19,
+        "width": 925,
+        "height": 427,
+        "scale": 1.873536299765808
+      },
+      "startSeconds": 102.44,
+      "endSeconds": 117.52
+    },
+    {
+      "step": 9,
+      "heading": "Name the intake agent's outputs",
+      "capture": "reference/copilot-studio-live/15-intake-properties.png",
+      "captureSha256": "8f9352953ce83bf50cd629222e3a0f349baa90561f6c3c89157add5eee758a8f",
+      "crop": {
+        "left": 1418,
+        "top": 553,
+        "width": 1134,
+        "height": 503,
+        "scale": 1.5520282186948853
+      },
+      "startSeconds": 117.52,
+      "endSeconds": 129.861
+    },
+    {
+      "step": 10,
+      "heading": "Post the plan to Teams",
+      "capture": "reference/copilot-studio-live/35-post-message-done.png",
+      "captureSha256": "03d77d5d15e3610d2c00e17a310d8b9d7981a76e28ed5e6387479fa324d9efe3",
+      "crop": {
+        "left": 1389,
+        "top": 354,
+        "width": 1162,
+        "height": 515,
+        "scale": 1.5146299483648882
+      },
+      "startSeconds": 129.861,
+      "endSeconds": 143.189
+    },
+    {
+      "step": 11,
+      "heading": "Save and publish",
+      "capture": "reference/copilot-studio-live/38-published-overview.png",
+      "captureSha256": "03d77d5d15e3610d2c00e17a310d8b9d7981a76e28ed5e6387479fa324d9efe3",
+      "crop": {
+        "left": 227,
+        "top": 0,
+        "width": 2183,
+        "height": 978,
+        "scale": 0.8062299587723316
+      },
+      "startSeconds": 143.189,
+      "endSeconds": 155.559
+    }
+  ],
+  "sourceBoundary": "Every step frame is a crop of a real Copilot Studio or Power Platform admin center capture; highlights mark the edited controls."
+}

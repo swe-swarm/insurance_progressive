@@ -466,5 +466,14 @@
     "fps": 30,
     "duration": 196.7,
     "codec": "h264"
+  },
+  "projects/copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/film.mp4": {
+    "digest": "1db435fe5936def9080962dfe1818626e7496b3f5eb28c72825a26dbe67ba674",
+    "bytes": 17607589,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 160.533333,
+    "codec": "h264"
   }
 }

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claims Futures | Run of show</title>
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#101d2c;color:#f2f6fb;font:17px/1.5 "Segoe UI",Arial,sans-serif}
+  main,footer{max-width:1180px;margin:auto;padding:clamp(18px,4vw,52px)}header{max-width:72ch}
+  h1{font-weight:550;letter-spacing:-.05em;font-size:clamp(42px,6vw,78px);line-height:1.03;margin:12px 0}
+  h2{font-weight:550;margin:40px 0 8px}h3{font-weight:600;margin:0;font-size:22px}
+  p{margin:.5em 0}small{letter-spacing:.16em;text-transform:uppercase}nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 12px}
+  a{color:#aee5ef;text-underline-offset:.24em}nav a,.links a{padding:6px 14px;border:1px solid #688399;border-radius:30px;text-decoration:none;display:inline-block}
+  nav a[aria-current=page]{color:#132c40;background:#cce9ed;border-color:#cce9ed}a:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:3px}
+  ol.show{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:seg}
+  ol.show>li{counter-increment:seg;display:grid;grid-template-columns:92px 1fr;gap:18px;padding:18px;border:1px solid #2c4258;border-radius:14px;background:#13253a}
+  ol.show>li::before{content:counter(seg,decimal-leading-zero);font-size:34px;font-weight:600;color:#ffb547;line-height:1}
+  .time{color:#9fc3e8;font-size:15px;letter-spacing:.06em}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  video{width:100%;aspect-ratio:16/9;background:#080f18;display:block;border-radius:12px;margin-top:12px}
+  ul.check{padding-left:1.2em}ul.check li{margin:.3em 0}footer{padding-top:0;color:#c0d0dd}footer p{max-width:72ch}
+</style>
+<main><header><small>Claims Futures &nbsp; / &nbsp; Run of show</small><h1>From a dented bumper to a published workflow.</h1>
+  <p>About 25 minutes: three films set the scene, a live Copilot Studio build shows the workflow, and Autobot Claims runs a claim end to end. Every link below is the presentation copy.</p></header>
+  <nav aria-label="Site sections"><a href="../claims-futures/">Screening room</a><a href="./" aria-current="page">Run of show</a><a href="../video-library/">Revision Library</a><a href="../flobot/">Flobot workspace</a><a href="https://darbotlm.github.io/autobot_claims/">Autobot Claims</a></nav>
+
+  <h2>Running order</h2>
+  <ol class="show">
+    <li><div><h3>The number on the note</h3><p class="time">FILM · 1:28 · LIVE ACTION</p>
+      <p>Open on the customer. Maya calls about a repair, Jordan inspects and calls back. Frames the problem: a claim moves between people, and each handoff needs a clear owner.</p>
+      <div class="links"><a href="../claims-futures/#human">Play</a><a data-asset="claims:human/presentation/deck.pptx">PowerPoint</a><a data-asset="claims:human/presentation/document.pdf">PDF</a></div></div></li>
+    <li><div><h3>Repair desk: the $900 difference</h3><p class="time">FILM · 1:11 · PRODUCT WALKTHROUGH</p>
+      <p>Jordan compares two versions of the estimate in a working prototype. The added bracket explains the jump from $4,200 to $5,100. Offer the workspace for anyone who wants to try it.</p>
+      <div class="links"><a href="../claims-futures/#product">Play</a><a data-asset="claims:product/workspace.html">Try the workspace</a><a data-asset="claims:product/presentation/deck.pptx">PowerPoint</a><a data-asset="claims:product/presentation/document.pdf">PDF</a></div></div></li>
+    <li><div><h3>The second signature</h3><p class="time">FILM · 1:14 · CINEMATIC REPAIR</p>
+      <p>The repair itself: scraped bumper, mounting bracket, shop paperwork, keys returned. Close the story before showing how it is built.</p>
+      <div class="links"><a href="../claims-futures/#repair">Play</a><a data-asset="claims:repair/presentation/deck.pptx">PowerPoint</a><a data-asset="claims:repair/presentation/document.pdf">PDF</a></div></div></li>
+    <li><div><h3>Route New York claims to a person</h3><p class="time">FILM · 2:41 · LIVE COPILOT STUDIO BUILD</p>
+      <p>Claims Assist, built and published in the darbotlabs environment. A classifier routes New York to human review in Teams, because New York policies can differ; other states go straight to an intake agent. Includes the connector policy change that allowed Human review.</p>
+      <video controls playsinline preload="none" data-film="workflow"></video>
+      <div class="links"><a href="https://copilotstudio.preview.microsoft.com/environments/cf7ff9ef-f698-e22d-b864-28f0b7851614/flows/07889606-1e5f-07e4-71f9-234a27baeeb1">Open the flow (live)</a><a data-asset="workflow:transcript.txt">Transcript</a><a data-asset="workflow:sources.json">Capture receipts</a></div></div></li>
+    <li><div><h3>Autobot Claims, end to end</h3><p class="time">LIVE DEMO · 5–8 MIN</p>
+      <p>Start a claim on the page and submit the New claim form. The pipeline adds it to the table, redeploys the page and renders a narrated status video, then comments on the issue. A claim located in New York stops with <em>needs-review</em> until a person adds <em>approved</em>: the same rule as the Copilot Studio flow.</p>
+      <div class="links"><a href="https://darbotlm.github.io/autobot_claims/">Open Autobot Claims</a><a href="https://github.com/DarbotLM/autobot_claims/issues">Issues</a><a href="https://github.com/DarbotLM/autobot_claims/actions/workflows/claim-pipeline.yml">Pipeline runs</a><a href="https://m365.cloud.microsoft/chat/?titleId=T_37fc6cbf-c626-0f65-ba00-de6ebd146ea7">autobot_claims agent</a></div></div></li>
+    <li><div><h3>Questions and the record</h3><p class="time">Q&amp;A · OPEN</p>
+      <p>Use the Revision Library to show how each film changed, with Flipcard reviews, and the Flobot workspace for the six projects behind the work.</p>
+      <div class="links"><a href="../video-library/">Revision Library</a><a href="../flobot/">Flobot workspace</a></div></div></li>
+  </ol>
+
+  <h2>Before you present</h2>
+  <ul class="check">
+    <li>Sign in to GitHub (to submit the New claim form) and to Microsoft 365 (for Copilot Studio and the agent) in the browser you present from.</li>
+    <li>Have a New York claim ready to show the review stop, for example a location ending in <em>Brooklyn, NY</em>, and one from another state to show the full run. A run takes about four minutes, so file the second one before the films start.</li>
+    <li>Claims Assist is published and listens to the claims mailbox. Expect a Teams message or review request when a test email arrives.</li>
+    <li>Keep local copies of the films and decks in case the network is slow.</li>
+  </ul>
+</main>
+<footer><details><summary>About this concept</summary><p>Jordan and Maya are original roles, and every Autobot claim is a synthetic SAMPLE record. The Copilot workflows are pilot ideas, not deployed Progressive systems or claims of Microsoft endorsement.</p></details></footer>
+<script>
+  const hosted=location.hostname==='swe-swarm.github.io';
+  const folders={claims:'projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings/',
+    workflow:'projects/copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/'};
+  const assets=(key)=>hosted?'https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/'+folders[key]:'../../'+folders[key];
+  const movies=(key)=>hosted?'https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/'+folders[key]:assets(key);
+  for(const a of document.querySelectorAll('a[data-asset]')){const [key,file]=a.dataset.asset.split(':');a.href=assets(key)+file}
+  for(const video of document.querySelectorAll('video[data-film]')){const key=video.dataset.film,track=document.createElement('track');
+    if(hosted)video.crossOrigin='anonymous';video.poster=assets(key)+'poster.jpg';
+    Object.assign(track,{kind:'captions',srclang:'en',label:'English',src:assets(key)+'captions.vtt'});video.append(track);video.src=movies(key)+'film.mp4'}
+</script>
+</html>

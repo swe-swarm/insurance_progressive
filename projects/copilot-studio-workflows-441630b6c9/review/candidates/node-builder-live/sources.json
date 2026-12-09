@@ -1,0 +1,75 @@
+{
+  "kind": "live-capture-tutorial",
+  "flow": {
+    "name": "Claims Assist - Guided Intake and Review",
+    "id": "07889606-1e5f-07e4-71f9-234a27baeeb1",
+    "environment": "darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)",
+    "state": "Published 2026-12-09"
+  },
+  "captures": [
+    {
+      "step": 1,
+      "capture": "reference/copilot-studio-live/01-workflows.png",
+      "sha256": "4fbc98de3af995e809f6df7d4a3454a048a7267f3b4b8c664a4c2031b615e36a"
+    },
+    {
+      "step": 2,
+      "capture": "reference/copilot-studio-live/10-ny-flow-overview.png",
+      "sha256": "289150ecc191f123b739f55cfb5f2a86b024c4b04e4b351cda8481305dcc3f3b"
+    },
+    {
+      "step": 3,
+      "capture": "reference/copilot-studio-live/33-trigger.png",
+      "sha256": "a9eb85d2b08a4bd4656fff3d14843c3de7e236a8f632ab3e2520cc29eb462dd7"
+    },
+    {
+      "step": 4,
+      "capture": "reference/copilot-studio-live/30-classify-nam-state.png",
+      "sha256": "9e19d01b11f2b556238b9e5f8e5460631750ae1ed34c774e69633116604d5fdc"
+    },
+    {
+      "step": 5,
+      "capture": "reference/copilot-studio-live/31-human-review.png",
+      "sha256": "a172d5ab8df68c5e0f991b7f9d526e4d80ef5fec860b484869c3bebe70fab0e2"
+    },
+    {
+      "step": 6,
+      "capture": "reference/copilot-studio-live/32-draft-follow-up.png",
+      "sha256": "bbf7cafa5f4b8081dddabf2ca442759606cd9d3411dc6104a7ca491aecfed156"
+    },
+    {
+      "step": 7,
+      "capture": "reference/copilot-studio-live/13-ny-flow-problems.png",
+      "sha256": "a5079ab6ecfc00334d1d673dea4d22c048ff4d3481c4ef6b868a745407e85956"
+    },
+    {
+      "step": 8,
+      "capture": "reference/copilot-studio-live/25-acp-human-review-added.png",
+      "sha256": "4891a8a0e6e984ca7d963d9aa6b6d8d1be7930c1df50a5574a04d1af0212be5b"
+    },
+    {
+      "step": 9,
+      "capture": "reference/copilot-studio-live/15-intake-properties.png",
+      "sha256": "8f9352953ce83bf50cd629222e3a0f349baa90561f6c3c89157add5eee758a8f"
+    },
+    {
+      "step": 10,
+      "capture": "reference/copilot-studio-live/35-post-message-done.png",
+      "sha256": "03d77d5d15e3610d2c00e17a310d8b9d7981a76e28ed5e6387479fa324d9efe3"
+    },
+    {
+      "step": 11,
+      "capture": "reference/copilot-studio-live/38-published-overview.png",
+      "sha256": "03d77d5d15e3610d2c00e17a310d8b9d7981a76e28ed5e6387479fa324d9efe3"
+    }
+  ],
+  "narration": {
+    "engine": "kokoro-onnx",
+    "voice": "am_michael",
+    "speed": 1,
+    "modelSha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+    "voicesSha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "note": "Kokoro v1.0 model-files release. The a2swe-pinned normalized ONNX export was not available on this machine."
+  },
+  "movieSha256": "1db435fe5936def9080962dfe1818626e7496b3f5eb28c72825a26dbe67ba674"
+}

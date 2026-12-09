@@ -1,0 +1,50 @@
+[
+  {
+    "startSeconds": 0,
+    "title": "Route New York claims to a person"
+  },
+  {
+    "startSeconds": 4.2,
+    "title": "Open Workflows"
+  },
+  {
+    "startSeconds": 16.466,
+    "title": "The route: classify by state"
+  },
+  {
+    "startSeconds": 31.732,
+    "title": "Trigger: when a new email arrives"
+  },
+  {
+    "startSeconds": 43.222,
+    "title": "Classify node: New York or not"
+  },
+  {
+    "startSeconds": 61.238,
+    "title": "New York: human review in Teams"
+  },
+  {
+    "startSeconds": 76.839,
+    "title": "An agent drafts the follow-up"
+  },
+  {
+    "startSeconds": 88.894,
+    "title": "Review finds two problems"
+  },
+  {
+    "startSeconds": 102.44,
+    "title": "Allow Human review in the connector policy"
+  },
+  {
+    "startSeconds": 117.52,
+    "title": "Name the intake agent's outputs"
+  },
+  {
+    "startSeconds": 129.861,
+    "title": "Post the plan to Teams"
+  },
+  {
+    "startSeconds": 143.189,
+    "title": "Save and publish"
+  }
+]

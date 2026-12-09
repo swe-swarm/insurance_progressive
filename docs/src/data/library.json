@@ -407,6 +407,31 @@
       ],
       "revisions": [
         {
+          "id": "copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/film.mp4",
+          "projectId": "copilot-studio-workflows-441630b6c9",
+          "title": "Route New York claims to a person: live Copilot Studio build",
+          "revision": "node-builder-02",
+          "revisionTitle": "node-builder-02",
+          "voice": null,
+          "source": "projects/copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/film.mp4",
+          "movie": "https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/projects/copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/film.mp4",
+          "poster": "library/posters/copilot-studio-workflows-441630b6c9-9528c7d588a8cc.jpg",
+          "captions": "https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/projects/copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/captions.vtt",
+          "digest": "1db435fe5936def9080962dfe1818626e7496b3f5eb28c72825a26dbe67ba674",
+          "bytes": 17607589,
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "duration": 160.533333,
+          "codec": "h264",
+          "visualLabel": "Live capture",
+          "latest": false,
+          "qc": null,
+          "state": "Candidate",
+          "collection": "candidate",
+          "externalMedia": true
+        },
+        {
           "id": "copilot-studio-workflows-441630b6c9/review/candidates/node-builder/film.mp4",
           "projectId": "copilot-studio-workflows-441630b6c9",
           "title": "Build the repair decision as an agent flow",
@@ -2664,7 +2689,7 @@
       "tags": [],
       "recipe": null,
       "image": null,
-      "digest": "b119a9242088ed295cad74d2090dcf6f7cf4afa2dffab919474ecf6946a2d74e"
+      "digest": "386a28caeb5ab09256b39c1593267bf21f2784ca3e4d372ce098279a398470fc"
     },
     {
       "id": "template/package.json",
