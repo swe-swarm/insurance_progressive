@@ -42,6 +42,31 @@
           "externalMedia": true
         },
         {
+          "id": "claims-assistant-for-progressive-insurance/qc/native-production/1b4c2dab33f96a8e8619/movie.mp4",
+          "projectId": "claims-assistant-for-progressive-insurance",
+          "title": "Jordan's shift: who will call the shop? / render / movie.mp4 / Original",
+          "revision": "1b4c2dab33f96a8e8619",
+          "revisionTitle": "render",
+          "voice": null,
+          "source": "projects/claims-assistant-for-progressive-insurance/qc/native-production/1b4c2dab33f96a8e8619/movie.mp4",
+          "movie": "https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/projects/claims-assistant-for-progressive-insurance/qc/native-production/1b4c2dab33f96a8e8619/movie.mp4",
+          "poster": "library/posters/claims-assistant-for-progressive-insurance-e4d674582d9de6.jpg",
+          "captions": "https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/projects/claims-assistant-for-progressive-insurance/qc/native-production/1b4c2dab33f96a8e8619/captions.vtt",
+          "digest": "5c8b146c495bb4619cc034e66598b7e9442c8dab0390ec0f69e52d03e06c7a9e",
+          "bytes": 6589230,
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "duration": 155.566667,
+          "codec": "h264",
+          "visualLabel": "Original",
+          "latest": false,
+          "qc": null,
+          "state": "Recorded render",
+          "collection": "render",
+          "externalMedia": true
+        },
+        {
           "id": "claims-assistant-for-progressive-insurance/release/outputs/remotion/dist/render.mp4",
           "projectId": "claims-assistant-for-progressive-insurance",
           "title": "Jordan's shift: who will call the shop? / release / render.mp4 / Original",
@@ -500,6 +525,31 @@
           "externalMedia": true
         },
         {
+          "id": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/native-production/b922a16b09b38c280fc4/movie.mp4",
+          "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
+          "title": "Progressive: approve a bounded Copilot Studio agent pilot / render / movie.mp4 / Original",
+          "revision": "b922a16b09b38c280fc4",
+          "revisionTitle": "render",
+          "voice": null,
+          "source": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/native-production/b922a16b09b38c280fc4/movie.mp4",
+          "movie": "https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/native-production/b922a16b09b38c280fc4/movie.mp4",
+          "poster": "library/posters/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822-d19efd32fb71dd.jpg",
+          "captions": "https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/native-production/b922a16b09b38c280fc4/captions.vtt",
+          "digest": "335e9a9d35118d1eb056de76379ca6b4ca656df807d3f6839d45acb165c53ee9",
+          "bytes": 4705893,
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "duration": 112.066667,
+          "codec": "h264",
+          "visualLabel": "Original",
+          "latest": false,
+          "qc": null,
+          "state": "Recorded render",
+          "collection": "render",
+          "externalMedia": true
+        },
+        {
           "id": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/release/outputs/remotion/dist/render.mp4",
           "projectId": "custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822",
           "title": "Progressive: approve a bounded Copilot Studio agent pilot / release / render.mp4 / Original",
@@ -819,6 +869,31 @@
           "externalMedia": true
         },
         {
+          "id": "progressive-ebc-a049952d2a/qc/native-production/32a2f3c550d55811e285/movie.mp4",
+          "projectId": "progressive-ebc-a049952d2a",
+          "title": "Progressive EBC: Operating the Pilot / render / movie.mp4 / Original",
+          "revision": "32a2f3c550d55811e285",
+          "revisionTitle": "render",
+          "voice": null,
+          "source": "projects/progressive-ebc-a049952d2a/qc/native-production/32a2f3c550d55811e285/movie.mp4",
+          "movie": "https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/projects/progressive-ebc-a049952d2a/qc/native-production/32a2f3c550d55811e285/movie.mp4",
+          "poster": "library/posters/progressive-ebc-a049952d2a-a8e094691b730a.jpg",
+          "captions": "https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/projects/progressive-ebc-a049952d2a/qc/native-production/32a2f3c550d55811e285/captions.vtt",
+          "digest": "b3a17cb333bdf408b28aec280e16a8266bb6442feff2f290ef5fb37b444027e7",
+          "bytes": 1461571,
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "duration": 39.066667,
+          "codec": "h264",
+          "visualLabel": "Original",
+          "latest": false,
+          "qc": null,
+          "state": "Recorded render",
+          "collection": "render",
+          "externalMedia": true
+        },
+        {
           "id": "progressive-ebc-a049952d2a/qc/revisions/progressive-ebc-a049952d2a-2026-01/outputs/remotion/dist/render.mp4",
           "projectId": "progressive-ebc-a049952d2a",
           "title": "Progressive EBC: Operating the Pilot / archived qc / render.mp4 / Original",
@@ -1071,6 +1146,31 @@
           "qc": null,
           "state": "Historical revision",
           "collection": "revision",
+          "externalMedia": true
+        },
+        {
+          "id": "progressive-insurance-copilot-transformation/qc/native-production/a74a4e818fbc41cd6b27/movie.mp4",
+          "projectId": "progressive-insurance-copilot-transformation",
+          "title": "Progressive Insurance: A Tenant Owner’s Production Shift / render / movie.mp4 / Original",
+          "revision": "a74a4e818fbc41cd6b27",
+          "revisionTitle": "render",
+          "voice": null,
+          "source": "projects/progressive-insurance-copilot-transformation/qc/native-production/a74a4e818fbc41cd6b27/movie.mp4",
+          "movie": "https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/projects/progressive-insurance-copilot-transformation/qc/native-production/a74a4e818fbc41cd6b27/movie.mp4",
+          "poster": "library/posters/progressive-insurance-copilot-transformation-3d3984e9fcd1e1.jpg",
+          "captions": "https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/projects/progressive-insurance-copilot-transformation/qc/native-production/a74a4e818fbc41cd6b27/captions.vtt",
+          "digest": "b2df19a6608ee617846411372d40c1798fa762035280cfc2aa94ab9b0bf0197d",
+          "bytes": 8404308,
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "duration": 189.2,
+          "codec": "h264",
+          "visualLabel": "Original",
+          "latest": false,
+          "qc": null,
+          "state": "Recorded render",
+          "collection": "render",
           "externalMedia": true
         },
         {
@@ -1462,8 +1562,34 @@
         "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/canonical/domain-pack.json",
         "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/agent/runbook.json"
       ],
-      "revisions": [],
-      "state": "Not rendered"
+      "revisions": [
+        {
+          "id": "progressive-insurance-copilot-workshop-1cc1c8dbc4/qc/native-production/580b3edf8217bf2f37ea/movie.mp4",
+          "projectId": "progressive-insurance-copilot-workshop-1cc1c8dbc4",
+          "title": "Progressive Insurance Copilot Workshop: Five Layers, One Job to Be Done / render / movie.mp4 / Original",
+          "revision": "580b3edf8217bf2f37ea",
+          "revisionTitle": "render",
+          "voice": null,
+          "source": "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/qc/native-production/580b3edf8217bf2f37ea/movie.mp4",
+          "movie": "https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/qc/native-production/580b3edf8217bf2f37ea/movie.mp4",
+          "poster": "library/posters/progressive-insurance-copilot-workshop-1cc1c8dbc4-b54a5bca2f5f85.jpg",
+          "captions": "https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/qc/native-production/580b3edf8217bf2f37ea/captions.vtt",
+          "digest": "8e30a2d27a4404335af9cf01282617528b96ffac059db70ab7a0614ef9cf3bf4",
+          "bytes": 4577307,
+          "width": 1920,
+          "height": 1080,
+          "fps": 30,
+          "duration": 108.433333,
+          "codec": "h264",
+          "visualLabel": "Original",
+          "latest": false,
+          "qc": null,
+          "state": "Recorded render",
+          "collection": "render",
+          "externalMedia": true
+        }
+      ],
+      "state": "Generated"
     }
   ],
   "templates": [
@@ -1517,7 +1643,7 @@
       "tags": [],
       "recipe": null,
       "image": null,
-      "digest": "183f5f402880ac74690c737990216d9036200f77c074c2590666ef50d340c972"
+      "digest": "5a73247687bcb2ff9407ae9d5f334c49b102592195d0858917926a363ac491e8"
     },
     {
       "id": "projects/copilot-studio-workflows-441630b6c9/agent/SWE_AGENT.md",
@@ -2689,7 +2815,7 @@
       "tags": [],
       "recipe": null,
       "image": null,
-      "digest": "386a28caeb5ab09256b39c1593267bf21f2784ca3e4d372ce098279a398470fc"
+      "digest": "0d0aca6619e0d11aed6b10b3eb5cb450dc0df36f8deb600ffbff52493aef7630"
     },
     {
       "id": "template/package.json",
@@ -3375,7 +3501,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "f587056c8b97cb3cee5710ce7c2e6ec4ada6761f1fd20d98d2cb5002721d208a"
+      "digest": "177d1d24a8f2d156c6056275266b58f1a73dadd0ae5b8c9d7cb275e638bbc829"
     },
     {
       "id": "library/skills/copilot-studio-knowledge-readiness/skill.md",
@@ -4594,7 +4720,7 @@
         ]
       },
       "image": null,
-      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
+      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
     },
     {
       "id": "template/brand-recipes.json#decision-and-next-step",
@@ -4646,7 +4772,7 @@
         ]
       },
       "image": null,
-      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
+      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
     },
     {
       "id": "template/brand-recipes.json#illustrative-dashboard",
@@ -4724,7 +4850,7 @@
         ]
       },
       "image": null,
-      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
+      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
     },
     {
       "id": "template/brand-recipes.json#opening-question",
@@ -4776,7 +4902,7 @@
         ]
       },
       "image": null,
-      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
+      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
     },
     {
       "id": "template/brand-recipes.json#routing-process",
@@ -4841,7 +4967,7 @@
         ]
       },
       "image": null,
-      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
+      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
     },
     {
       "id": "template/brand-recipes.json#three-part-agenda",
@@ -4919,7 +5045,7 @@
         ]
       },
       "image": null,
-      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
+      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
     },
     {
       "id": "projects/copilot-studio-workflows-441630b6c9/canonical/content-ir.json",
@@ -4964,7 +5090,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "48811b6d97823751abb2bca93f291d164f96048905290c3f9ed72236344dffda"
+      "digest": "d7a1f75fa6c194fbfc5ead41547cae2d86f240a463267a1910f5e712902bdd44"
     },
     {
       "id": "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/canonical/content-ir.json",
@@ -4994,7 +5120,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91"
+      "digest": "c98576c75b37a3061123f00022e8208b89714d2c22e6e8e65cfa9045193f4fde"
     },
     {
       "id": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/canonical/content-ir.json",
@@ -5009,7 +5135,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "9c10b4e2af2edc44b0b2d5ab729b338bcc572f1d57772107384cbce426509e10"
+      "digest": "003e901724fbc3427ac598819ea1538fedf1f9d73ce91e42e18b7be27f9b764b"
     }
   ]
 }

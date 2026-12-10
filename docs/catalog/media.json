@@ -475,5 +475,50 @@
     "fps": 30,
     "duration": 160.533333,
     "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/qc/native-production/1b4c2dab33f96a8e8619/movie.mp4": {
+    "digest": "5c8b146c495bb4619cc034e66598b7e9442c8dab0390ec0f69e52d03e06c7a9e",
+    "bytes": 6589230,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 155.566667,
+    "codec": "h264"
+  },
+  "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/qc/native-production/b922a16b09b38c280fc4/movie.mp4": {
+    "digest": "335e9a9d35118d1eb056de76379ca6b4ca656df807d3f6839d45acb165c53ee9",
+    "bytes": 4705893,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 112.066667,
+    "codec": "h264"
+  },
+  "projects/progressive-ebc-a049952d2a/qc/native-production/32a2f3c550d55811e285/movie.mp4": {
+    "digest": "b3a17cb333bdf408b28aec280e16a8266bb6442feff2f290ef5fb37b444027e7",
+    "bytes": 1461571,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 39.066667,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-transformation/qc/native-production/a74a4e818fbc41cd6b27/movie.mp4": {
+    "digest": "b2df19a6608ee617846411372d40c1798fa762035280cfc2aa94ab9b0bf0197d",
+    "bytes": 8404308,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 189.2,
+    "codec": "h264"
+  },
+  "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/qc/native-production/580b3edf8217bf2f37ea/movie.mp4": {
+    "digest": "8e30a2d27a4404335af9cf01282617528b96ffac059db70ab7a0614ef9cf3bf4",
+    "bytes": 4577307,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 108.433333,
+    "codec": "h264"
   }
 }

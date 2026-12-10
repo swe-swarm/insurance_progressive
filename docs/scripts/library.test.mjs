@@ -90,13 +90,13 @@ test('Flipcard v0.1 manifests include evidence and exact media identity without 
   }
 });
 
-test('revision library defaults to all 53 recorded renders', () => {
+test('revision library defaults to all 58 recorded renders', () => {
   const page = readFileSync(path.join(docs, 'src', 'pages', 'video-library.tsx'), 'utf8');
   const staticPage = readFileSync(path.join(docs, 'video-library', 'index.html'), 'utf8');
   assert.match(page, /useState\(true\)/);
   assert.match(staticPage, /id="all" type="checkbox" checked/);
   const videos = catalog.projects.flatMap((project) => project.revisions);
-  assert.equal(videos.length, 53);
+  assert.equal(videos.length, 58);
   assert.ok(videos.some((video) => video.source.includes('copilot-studio-workflows-441630b6c9/review/candidates/node-builder/film.mp4')));
   assert.ok(videos.some((video) => video.source.includes('copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/film.mp4')));
 });
