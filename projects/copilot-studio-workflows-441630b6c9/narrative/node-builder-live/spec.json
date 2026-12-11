@@ -1,0 +1,40 @@
+{
+  "id": "workflow-node-builder-live",
+  "title": "Route New York claims to a person",
+  "subtitle": "A live Copilot Studio build of Claims Assist, Guided Intake and Review",
+  "kicker": "CLAIMS ASSIST  ·  COPILOT STUDIO",
+  "titleNote": "Recorded in the darbotlabs environment on December 9, 2026. Every screen is a capture of the real flow.",
+  "chrome": {"left": "CLAIMS ASSIST  ·  LIVE BUILD IN COPILOT STUDIO", "right": "darbotlabs environment  ·  captured Dec 9, 2026"},
+  "capturesDir": "../../reference/copilot-studio-live",
+  "transcript": "transcript.txt",
+  "outDir": "../../review/candidates/node-builder-live",
+  "posterStep": 2,
+  "steps": [
+    {"file": "01-workflows", "head": "Open Workflows", "roi": [515, 45, 1170, 519], "marks": [[532, 196, 1135, 32], [1538, 114, 134, 34]]},
+    {"file": "10-ny-flow-overview", "head": "The route: classify by state", "roi": [420, 170, 1130, 501], "marks": [[748, 377, 155, 136]]},
+    {"file": "33-trigger", "head": "Trigger: when a new email arrives", "roi": [430, 40, 1360, 603], "marks": [[446, 446, 156, 45], [1545, 110, 230, 106], [1547, 371, 118, 24]]},
+    {"file": "30-classify-nam-state", "head": "Classify node: New York or not", "roi": [720, 190, 1080, 479], "marks": [[748, 377, 155, 136], [1547, 336, 228, 160]]},
+    {"file": "31-human-review", "head": "New York: human review in Teams", "roi": [960, 140, 840, 372], "marks": [[1034, 282, 206, 44], [1547, 205, 227, 34], [1548, 456, 224, 22]]},
+    {"file": "32-draft-follow-up", "head": "An agent drafts the follow-up", "roi": [1000, 180, 800, 355], "marks": [[1316, 390, 201, 44], [1547, 272, 227, 78]]},
+    {"file": "13-ny-flow-problems", "head": "Review finds two problems", "roi": [1000, 25, 800, 355], "marks": [[1436, 88, 282, 30], [1436, 126, 186, 30]]},
+    {"file": "25-acp-human-review-added", "head": "Allow Human review in the connector policy", "roi": [1270, 15, 725, 335], "marks": [[1282, 74, 212, 20], [1288, 319, 682, 23]]},
+    {"file": "15-intake-properties", "head": "Name the intake agent's outputs", "roi": [1000, 390, 800, 355], "marks": [[1549, 444, 212, 100], [1029, 628, 186, 46]]},
+    {"file": "35-post-message-done", "head": "Post the plan to Teams", "roi": [980, 250, 820, 363], "marks": [[1556, 283, 209, 110]]},
+    {"file": "38-published-overview", "head": "Save and publish", "roi": [160, 0, 1540, 690], "marks": [[313, 55, 1211, 32], [366, 10, 60, 18]]}
+  ],
+  "endCard": {
+    "eyebrow": "PUBLISHED",
+    "heading": "Claims Assist is live",
+    "rows": [
+      ["New York", "Human review in Teams, then an agent drafts the follow-up"],
+      ["Not New York", "Intake agent returns plan, missing evidence and next owner"],
+      ["Governance", "Human review allowed in the advanced connector policy"]
+    ]
+  },
+  "catalogEntry": {"title": "Route New York claims to a person: live Copilot Studio build", "revision": "node-builder-02", "visualLabel": "Live capture"},
+  "sources": {
+    "kind": "live-capture-tutorial",
+    "flow": {"name": "Claims Assist - Guided Intake and Review", "id": "07889606-1e5f-07e4-71f9-234a27baeeb1",
+      "environment": "darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)", "state": "Published 2026-12-09"}
+  }
+}

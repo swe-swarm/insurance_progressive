@@ -1,7 +1,8 @@
-// Live Copilot Studio build of the Claims Assist New York routing flow, from real captures.
-//   node render.mjs
-// Inputs: transcript.txt, speak.py and reference/copilot-studio-live/*.png (captured 2026-12-09 in the
-// darbotlabs environment, flow 07889606-1e5f-07e4-71f9-234a27baeeb1). Output: review/candidates/node-builder-live/.
+// Narrated live-capture film from real product screenshots, driven by a spec.
+//   node scripts/live-capture/render-live.mjs <spec.json>
+// The spec names the captures, the transcript (one paragraph per step) and, per step, the region to
+// show (`roi`) and the controls to highlight (`marks`), both in coordinates of a 2000-px-wide view of
+// the capture. Paths in the spec are relative to the spec file. See README.md.
 import {mkdir, readFile, writeFile, rm} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
@@ -10,44 +11,20 @@ import {fileURLToPath} from 'node:url';
 import sharp from 'sharp';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const project = path.resolve(here, '../..'), root = path.resolve(project, '../..');
-const captures = path.join(project, 'reference', 'copilot-studio-live');
-const scratch = path.join(root, '.a2swe', 'workflow-node-builder-live');
-const out = path.join(project, 'review', 'candidates', 'node-builder-live');
+const root = path.resolve(here, '../..');
+const specPath = path.resolve(process.argv[2] ?? '');
+const spec = JSON.parse(await readFile(specPath, 'utf8'));
+const specDir = path.dirname(specPath);
+const captures = path.resolve(specDir, spec.capturesDir);
+const scratch = path.join(root, '.a2swe', spec.id);
+const out = path.resolve(specDir, spec.outDir);
 const python = process.env.NODE_BUILDER_PYTHON ?? path.join(root, '.a2swe', 'autobot-pipeline-venv', 'Scripts', 'python.exe');
 const KOKORO_MODEL = process.env.KOKORO_MODEL ?? 'A:\\gen-audio\\models\\kokoro-v1.0.onnx';
 const KOKORO_VOICES = process.env.KOKORO_VOICES ?? 'A:\\gen-audio\\models\\voices-v1.0.bin';
 // The kokoro-onnx model-files-v1.0 release; the a2swe-pinned normalized export (38d9b4...) is not on this machine.
 const MODEL_SHA = '7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5';
-const VOICE = 'am_michael', FPS = 30, W = 1920, H = 1080;
-const title = 'Route New York claims to a person';
-const subtitle = 'A live Copilot Studio build of Claims Assist, Guided Intake and Review';
-
-// Regions and highlights are in the coordinates of a 2000-px-wide view of each capture.
-const steps = [
-  {file: '01-workflows', head: 'Open Workflows', roi: [515, 45, 1170, 519],
-    marks: [[532, 196, 1135, 32], [1538, 114, 134, 34]]},
-  {file: '10-ny-flow-overview', head: 'The route: classify by state', roi: [420, 170, 1130, 501],
-    marks: [[748, 377, 155, 136]]},
-  {file: '33-trigger', head: 'Trigger: when a new email arrives', roi: [430, 40, 1360, 603],
-    marks: [[446, 446, 156, 45], [1545, 110, 230, 106], [1547, 371, 118, 24]]},
-  {file: '30-classify-nam-state', head: 'Classify node: New York or not', roi: [720, 190, 1080, 479],
-    marks: [[748, 377, 155, 136], [1547, 336, 228, 160]]},
-  {file: '31-human-review', head: 'New York: human review in Teams', roi: [960, 140, 840, 372],
-    marks: [[1034, 282, 206, 44], [1547, 205, 227, 34], [1548, 456, 224, 22]]},
-  {file: '32-draft-follow-up', head: 'An agent drafts the follow-up', roi: [1000, 180, 800, 355],
-    marks: [[1316, 390, 201, 44], [1547, 272, 227, 78]]},
-  {file: '13-ny-flow-problems', head: 'Review finds two problems', roi: [1000, 25, 800, 355],
-    marks: [[1436, 88, 282, 30], [1436, 126, 186, 30]]},
-  {file: '25-acp-human-review-added', head: 'Allow Human review in the connector policy', roi: [1270, 15, 725, 335],
-    marks: [[1282, 74, 212, 20], [1288, 319, 682, 23]]},
-  {file: '15-intake-properties', head: "Name the intake agent's outputs", roi: [1000, 390, 800, 355],
-    marks: [[1549, 444, 212, 100], [1029, 628, 186, 46]]},
-  {file: '35-post-message-done', head: 'Post the plan to Teams', roi: [980, 250, 820, 363],
-    marks: [[1556, 283, 209, 110]]},
-  {file: '38-published-overview', head: 'Save and publish', roi: [160, 0, 1540, 690],
-    marks: [[313, 55, 1211, 32], [366, 10, 60, 18]]},
-];
+const VOICE = spec.voice ?? 'am_michael', FPS = 30, W = 1920, H = 1080;
+const {title, subtitle, steps} = spec;
 
 const sha = async (file) => createHash('sha256').update(await readFile(file)).digest('hex');
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -79,14 +56,15 @@ const background = (extra = '') => `<svg xmlns="http://www.w3.org/2000/svg" widt
   <rect width="${W}" height="${H}" fill="url(#bg)"/><rect width="${W}" height="${H}" fill="url(#g1)"/><rect width="${W}" height="${H}" fill="url(#g2)"/>
   ${extra}</svg>`;
 const chrome = (index) => `
-  <text x="80" y="66" font-family="${FONT}" font-size="24" font-weight="600" letter-spacing="3" fill="#E8F1FF">CLAIMS ASSIST  ·  LIVE BUILD IN COPILOT STUDIO</text>
-  <text x="1840" y="66" text-anchor="end" font-family="${FONT}" font-size="21" fill="#8FB4E0">darbotlabs environment  ·  captured Dec 9, 2026</text>
+  <text x="80" y="66" font-family="${FONT}" font-size="24" font-weight="600" letter-spacing="3" fill="#E8F1FF">${esc(spec.chrome.left)}</text>
+  <text x="1840" y="66" text-anchor="end" font-family="${FONT}" font-size="21" fill="#8FB4E0">${esc(spec.chrome.right)}</text>
   ${steps.map((_, n) => `<rect x="${80 + n * (1760 / steps.length)}" y="1046" width="${1760 / steps.length - 8}" height="6" rx="3" fill="${n <= index ? '#5EA2FF' : '#FFFFFF'}" fill-opacity="${n <= index ? 1 : 0.16}"/>`).join('')}`;
 
 async function stepFrames(step, index) {
   const file = path.join(captures, `${step.file}.png`);
   const meta = await sharp(file).metadata();
-  const s = meta.width / 2000;
+  // `space` is the width of the coordinate system roi and marks are written in (default 2000).
+  const s = meta.width / (step.space ?? spec.space ?? 2000);
   const [rx, ry, rw, rh] = step.roi;
   const crop = {left: Math.round(rx * s), top: Math.round(ry * s), width: Math.min(Math.round(rw * s), meta.width - Math.round(rx * s)),
     height: Math.min(Math.round(rh * s), meta.height - Math.round(ry * s))};
@@ -124,10 +102,10 @@ await rm(scratch, {recursive: true, force: true});
 await mkdir(scratch, {recursive: true});
 await mkdir(out, {recursive: true});
 if (await sha(KOKORO_MODEL) !== MODEL_SHA) throw Error(`Kokoro model digest mismatch: ${KOKORO_MODEL}`);
-const transcript = (await readFile(path.join(here, 'transcript.txt'), 'utf8')).trim();
+const transcript = (await readFile(path.resolve(specDir, spec.transcript), 'utf8')).trim();
 const paragraphs = transcript.split(/\r?\n\s*\r?\n/);
 if (paragraphs.length !== steps.length) throw Error(`transcript has ${paragraphs.length} paragraphs for ${steps.length} steps`);
-const request = {voice: VOICE, speed: 1.0, leadIn: 4.2, lead: 0.7, gap: 0.3, tail: 0.9, outro: 5.0, paragraphs};
+const request = {voice: VOICE, speed: spec.speed ?? 1.0, leadIn: spec.leadIn ?? 4.2, lead: 0.7, gap: 0.3, tail: 0.9, outro: spec.outro ?? 5.0, paragraphs};
 await writeFile(path.join(scratch, 'speech.json'), JSON.stringify(request));
 run(python, [path.join(here, 'speak.py'), path.join(scratch, 'speech.json'), scratch],
   {env: {...process.env, KOKORO_MODEL, KOKORO_VOICES, PYTHONUTF8: '1'}});
@@ -145,11 +123,11 @@ const fadeBoth = (d) => `fade=t=in:st=0:d=0.35,fade=t=out:st=${(d - 0.35).toFixe
 
 const titleCard = path.join(scratch, 'title.png');
 await writeFile(titleCard, await card(`
-  <text x="160" y="410" font-family="${FONT}" font-size="26" font-weight="700" letter-spacing="4" fill="#FFB547">CLAIMS ASSIST  ·  COPILOT STUDIO</text>
+  <text x="160" y="410" font-family="${FONT}" font-size="26" font-weight="700" letter-spacing="4" fill="#FFB547">${esc(spec.kicker)}</text>
   <text x="160" y="510" font-family="${FONT}" font-size="84" font-weight="600" fill="#FFFFFF">${esc(title)}</text>
   <text x="160" y="580" font-family="${FONT}" font-size="34" fill="#A9C6EA">${esc(subtitle)}</text>
   <rect x="160" y="640" width="180" height="6" rx="3" fill="#5EA2FF"/>
-  <text x="160" y="712" font-family="${FONT}" font-size="24" fill="#8FB4E0">Recorded in the darbotlabs environment on December 9, 2026. Every screen is a capture of the real flow.</text>`));
+  <text x="160" y="712" font-family="${FONT}" font-size="24" fill="#8FB4E0">${esc(spec.titleNote)}</text>`));
 encode('00-title', [titleCard], `[0]${fadeBoth(request.leadIn)},format=yuv420p[v]`, request.leadIn);
 
 const receipts = [];
@@ -159,21 +137,19 @@ for (const [index, step] of steps.entries()) {
   const {base, marked, crop} = await stepFrames(step, index);
   const a = path.join(scratch, `step-${index + 1}-a.png`), b = path.join(scratch, `step-${index + 1}-b.png`);
   await writeFile(a, base); await writeFile(b, marked);
-  if (index === 1) await sharp(marked).jpeg({quality: 88}).toFile(path.join(out, 'poster.jpg'));
+  if (index === (spec.posterStep ?? 1) - 1) await sharp(marked).jpeg({quality: 88}).toFile(path.join(out, 'poster.jpg'));
   encode(`step-${String(index + 1).padStart(2, '0')}`, [a, b],
     `[1]format=rgba,fade=t=in:st=1.0:d=0.6:alpha=1[h];[0][h]overlay,${fadeBoth(duration)},format=yuv420p[v]`, duration);
-  receipts.push({step: index + 1, heading: step.head, capture: `reference/copilot-studio-live/${step.file}.png`,
+  receipts.push({step: index + 1, heading: step.head, capture: path.relative(out, path.join(captures, `${step.file}.png`)).split(path.sep).join('/'),
     captureSha256: await sha(path.join(captures, `${step.file}.png`)), crop, startSeconds: scene.start, endSeconds: scene.end});
 }
 
 const endStart = timings.scenes.at(-1).end, endDuration = timings.durationSeconds - endStart;
 const endCard = path.join(scratch, 'end.png');
 await writeFile(endCard, await card(`
-  <text x="160" y="330" font-family="${FONT}" font-size="26" font-weight="700" letter-spacing="4" fill="#5EA2FF">PUBLISHED</text>
-  <text x="160" y="430" font-family="${FONT}" font-size="76" font-weight="600" fill="#FFFFFF">Claims Assist is live</text>
-  ${[['New York', 'Human review in Teams, then an agent drafts the follow-up'],
-     ['Not New York', 'Intake agent returns plan, missing evidence and next owner'],
-     ['Governance', 'Human review allowed in the advanced connector policy']].map(([k, v], n) => `
+  <text x="160" y="330" font-family="${FONT}" font-size="26" font-weight="700" letter-spacing="4" fill="#5EA2FF">${esc(spec.endCard.eyebrow)}</text>
+  <text x="160" y="430" font-family="${FONT}" font-size="76" font-weight="600" fill="#FFFFFF">${esc(spec.endCard.heading)}</text>
+  ${spec.endCard.rows.map(([k, v], n) => `
   <text x="160" y="${540 + n * 78}" font-family="${FONT}" font-size="32" font-weight="700" fill="#FFB547">${esc(k)}</text>
   <text x="470" y="${540 + n * 78}" font-family="${FONT}" font-size="32" fill="#E8F1FF">${esc(v)}</text>`).join('')}`));
 encode('99-end', [endCard], `[0]${fadeBoth(endDuration)},format=yuv420p[v]`, endDuration);
@@ -191,20 +167,17 @@ await writeFile(path.join(out, 'captions.vtt'), `WEBVTT\n\n${cues.join('\n\n')}\
 await writeFile(path.join(out, 'transcript.txt'), transcript + '\n');
 await writeFile(path.join(out, 'chapters.json'), JSON.stringify([{startSeconds: 0, title}, ...steps.map((step, i) =>
   ({startSeconds: timings.scenes[i].start, title: step.head}))], null, 2) + '\n');
-await writeFile(path.join(out, 'catalog-entry.json'), JSON.stringify({title: `${title}: live Copilot Studio build`,
-  revision: 'node-builder-02', visualLabel: 'Live capture'}, null, 2) + '\n');
+await writeFile(path.join(out, 'catalog-entry.json'), JSON.stringify(spec.catalogEntry, null, 2) + '\n');
 const probe = JSON.parse(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=codec_name,width,height', '-of', 'json', film]));
 const movieSha256 = await sha(film);
 await writeFile(path.join(out, 'sources.json'), JSON.stringify({
-  kind: 'live-capture-tutorial',
-  flow: {name: 'Claims Assist - Guided Intake and Review', id: '07889606-1e5f-07e4-71f9-234a27baeeb1',
-    environment: 'darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)', state: 'Published 2026-12-09'},
+  ...spec.sources,
   captures: receipts.map(({step, capture, captureSha256}) => ({step, capture, sha256: captureSha256})),
   narration: {engine: 'kokoro-onnx', voice: VOICE, speed: request.speed, modelSha256: timings.modelSha256, voicesSha256: timings.voicesSha256,
     note: 'Kokoro v1.0 model-files release. The a2swe-pinned normalized ONNX export was not available on this machine.'},
   movieSha256,
 }, null, 2) + '\n');
-await writeFile(path.join(out, 'render-receipt.json'), JSON.stringify({schemaVersion: '1.0.0', kind: 'node-builder-live',
+await writeFile(path.join(out, 'render-receipt.json'), JSON.stringify({schemaVersion: '1.0.0', kind: 'live-capture', spec: path.relative(out, specPath).split(path.sep).join('/'),
   movieSha256, durationSeconds: Number(probe.format.duration), fps: FPS, width: W, height: H, steps: receipts,
-  sourceBoundary: 'Every step frame is a crop of a real Copilot Studio or Power Platform admin center capture; highlights mark the edited controls.'}, null, 2) + '\n');
+  sourceBoundary: 'Every step frame is a crop of a real product capture; highlights mark the controls the narration names.'}, null, 2) + '\n');
 console.log(JSON.stringify({film, durationSeconds: Number(probe.format.duration), movieSha256}, null, 2));
