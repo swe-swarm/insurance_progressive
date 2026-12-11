@@ -82,9 +82,13 @@ votes are converted to 8 and 3.
 ## Sending feedback to Autobot Claims
 
 Submit signs the viewer in with Microsoft (MSAL popup) and sends a
-`videoFeedback` event activity, with the rating, comment and Flipcard JSON, to
+`videoFeedback` message, with the rating, comment and Flipcard JSON, to
 the Copilot Studio agent `autobot_claims` through the Microsoft 365 Agents SDK.
-The agent files a GitHub issue in `swe-swarm/insurance_progressive`. The page
+The agent runs on the new Copilot Studio experience, which ignores event
+activities, so the payload goes as a message (the same object is kept in the
+activity `value`). The agent's `video-feedback-to-github` skill files a GitHub
+issue in `swe-swarm/insurance_progressive` with the GitHub MCP Server tool and
+replies with the issue link. The page
 shows the issue number when the agent replies with the issue link; otherwise
 the feedback stays in the browser marked as not confirmed.
 

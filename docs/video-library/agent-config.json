@@ -1,6 +1,6 @@
 {
-  "tenantId": "",
-  "clientId": "",
+  "tenantId": "6b104499-c49f-45dc-b3a2-df95efd6eeb4",
+  "clientId": "ad1b00c1-8ac5-4708-84ad-0117b1fbe72d",
   "environmentId": "cf7ff9ef-f698-e22d-b864-28f0b7851614",
   "schemaName": "darbot_autobot_claims_DzrCMD",
   "redirectPath": "auth.html"

@@ -108,6 +108,20 @@ function withTimeout(work, timeoutMs) {
   return Promise.race([work, timeout]).finally(() => clearTimeout(timer));
 }
 
+// autobot_claims runs on the generative Copilot Studio harness, which has no
+// event-triggered topics and ignores event activities. The event is therefore
+// delivered as a message whose text is the event name plus its JSON value; the
+// agent's video-feedback-to-github skill recognises that shape.
+export function deliverableActivity(activity) {
+  if (activity?.type !== 'event') return activity;
+  return {
+    type: 'message',
+    text: `${activity.name}\n\`\`\`json\n${JSON.stringify(activity.value ?? null, null, 2)}\n\`\`\``,
+    value: activity.value,
+    channelData: {eventName: activity.name},
+  };
+}
+
 // Starts a conversation, sends the feedback event activity and returns the
 // activities the agent produced for that turn (plain JSON objects).
 export async function sendVideoFeedback(config, activity, {pageUrl, timeoutMs = 60000, onStage} = {}) {
@@ -122,7 +136,7 @@ export async function sendVideoFeedback(config, activity, {pageUrl, timeoutMs = 
       const start = await client.startConversationWithResponse(true);
       if (!start.conversationId) throw new AgentFeedbackError('agent-error', 'Autobot Claims did not start a conversation.');
       const replies = [];
-      for await (const reply of client.executeStreaming({...activity, conversation: {id: start.conversationId}}, start.conversationId)) {
+      for await (const reply of client.executeStreaming({...deliverableActivity(activity), conversation: {id: start.conversationId}}, start.conversationId)) {
         replies.push(JSON.parse(JSON.stringify(reply)));
       }
       return replies;
