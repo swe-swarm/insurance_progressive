@@ -1718,7 +1718,7 @@
       "tags": [],
       "recipe": null,
       "image": null,
-      "digest": "5a73247687bcb2ff9407ae9d5f334c49b102592195d0858917926a363ac491e8"
+      "digest": "183f5f402880ac74690c737990216d9036200f77c074c2590666ef50d340c972"
     },
     {
       "id": "projects/copilot-studio-workflows-441630b6c9/agent/SWE_AGENT.md",
@@ -2890,7 +2890,7 @@
       "tags": [],
       "recipe": null,
       "image": null,
-      "digest": "0d0aca6619e0d11aed6b10b3eb5cb450dc0df36f8deb600ffbff52493aef7630"
+      "digest": "386a28caeb5ab09256b39c1593267bf21f2784ca3e4d372ce098279a398470fc"
     },
     {
       "id": "template/package.json",
@@ -3576,7 +3576,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "177d1d24a8f2d156c6056275266b58f1a73dadd0ae5b8c9d7cb275e638bbc829"
+      "digest": "f587056c8b97cb3cee5710ce7c2e6ec4ada6761f1fd20d98d2cb5002721d208a"
     },
     {
       "id": "library/skills/copilot-studio-knowledge-readiness/skill.md",
@@ -4795,7 +4795,7 @@
         ]
       },
       "image": null,
-      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
+      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
     },
     {
       "id": "template/brand-recipes.json#decision-and-next-step",
@@ -4847,7 +4847,7 @@
         ]
       },
       "image": null,
-      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
+      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
     },
     {
       "id": "template/brand-recipes.json#illustrative-dashboard",
@@ -4925,7 +4925,7 @@
         ]
       },
       "image": null,
-      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
+      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
     },
     {
       "id": "template/brand-recipes.json#opening-question",
@@ -4977,7 +4977,7 @@
         ]
       },
       "image": null,
-      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
+      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
     },
     {
       "id": "template/brand-recipes.json#routing-process",
@@ -5042,7 +5042,7 @@
         ]
       },
       "image": null,
-      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
+      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
     },
     {
       "id": "template/brand-recipes.json#three-part-agenda",
@@ -5120,7 +5120,7 @@
         ]
       },
       "image": null,
-      "digest": "b5c7c775181dc10fb464b515a1673cd70db7e6f85bd7074f7d523e723505ef8f"
+      "digest": "4865603479fa60fbe949ec02555abf6f93947b16ab2330011fc02ffaa8a8b4cd"
     },
     {
       "id": "projects/copilot-studio-workflows-441630b6c9/canonical/content-ir.json",
@@ -5165,7 +5165,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "d7a1f75fa6c194fbfc5ead41547cae2d86f240a463267a1910f5e712902bdd44"
+      "digest": "48811b6d97823751abb2bca93f291d164f96048905290c3f9ed72236344dffda"
     },
     {
       "id": "projects/progressive-insurance-copilot-workshop-1cc1c8dbc4/canonical/content-ir.json",
@@ -5195,7 +5195,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "c98576c75b37a3061123f00022e8208b89714d2c22e6e8e65cfa9045193f4fde"
+      "digest": "ea606c0bfa0b865bbdf3c887a90b3e7de7237ed0dc3d5d19ad83358533983c91"
     },
     {
       "id": "projects/custom-copilot-studio-agent-plugins-workflows-apps-and-a-7c532e0822/canonical/content-ir.json",
@@ -5210,7 +5210,7 @@
       ],
       "recipe": null,
       "image": null,
-      "digest": "003e901724fbc3427ac598819ea1538fedf1f9d73ce91e42e18b7be27f9b764b"
+      "digest": "9c10b4e2af2edc44b0b2d5ab729b338bcc572f1d57772107384cbce426509e10"
     }
   ]
 }

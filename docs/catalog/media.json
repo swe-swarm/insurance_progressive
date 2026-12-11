@@ -520,5 +520,32 @@
     "fps": 30,
     "duration": 108.433333,
     "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings-live/human/film.mp4": {
+    "digest": "ef1a15bfafb124d0b8da26195fd571bcee2a321415289eb43160d0e348ce2ae0",
+    "bytes": 70739189,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 179.2,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings-live/product/film.mp4": {
+    "digest": "dfbf7f69585273501183645fbaa86c1c8b465c69d8a184c96a17af28b32080dc",
+    "bytes": 39831392,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 163.733333,
+    "codec": "h264"
+  },
+  "projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings-live/repair/film.mp4": {
+    "digest": "8e7f3a61ceb8483c14e01f720bc726a77b61f294483f74eb8ac70448f618cec8",
+    "bytes": 45135427,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 160.1,
+    "codec": "h264"
   }
 }
