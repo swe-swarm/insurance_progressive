@@ -1,0 +1,61 @@
+[
+  {
+    "startSeconds": 0,
+    "title": "The scrape",
+    "summary": "Maya reports damage and asks who will contact the shop."
+  },
+  {
+    "startSeconds": 11.583,
+    "title": "The inspection sheet",
+    "summary": "Jordan confirms the shop and calls for the missing inspection sheet."
+  },
+  {
+    "startSeconds": 26.125,
+    "title": "The first estimate",
+    "summary": "Jordan reviews the $4,200 scope and schedules the work."
+  },
+  {
+    "startSeconds": 38.5,
+    "title": "Behind the bumper",
+    "summary": "A bent mounting bracket adds $900 to the repair."
+  },
+  {
+    "startSeconds": 47.292,
+    "title": "A second signature",
+    "summary": "The two estimates can be compared, but Jordan makes a separate approval."
+  },
+  {
+    "startSeconds": 60,
+    "title": "Keys back",
+    "summary": "Jordan matches receipts to estimates and gives Maya the reason for the change."
+  },
+  {
+    "startSeconds": 74.433,
+    "title": "Now watch the real sign-off",
+    "summary": "Claims Assist routes a New York claim to a reviewer in Teams before an agent drafts the follow-up."
+  },
+  {
+    "startSeconds": 77.933,
+    "title": "A person signs off before the work continues"
+  },
+  {
+    "startSeconds": 82.133,
+    "title": "A claim email arrives"
+  },
+  {
+    "startSeconds": 97.289,
+    "title": "The classifier picks New York"
+  },
+  {
+    "startSeconds": 109.125,
+    "title": "The reviewer answers in Teams"
+  },
+  {
+    "startSeconds": 125.58,
+    "title": "An agent drafts the follow-up"
+  },
+  {
+    "startSeconds": 141.533,
+    "title": "Everything else skips the stop"
+  }
+]

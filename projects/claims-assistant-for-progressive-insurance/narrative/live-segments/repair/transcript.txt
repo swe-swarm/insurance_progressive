@@ -1,0 +1,9 @@
+This is Claims Assist running for real. A claim email arrives in the claims inbox: a rear-end collision on the Brooklyn-Queens Expressway, with the claimant, policy, vehicle and police report.
+
+The flow starts on its own. The classifier reads the email and picks New York, so this run goes to human review instead of straight to the intake agent.
+
+The reviewer gets the request in Teams with the full claim. Their notes say what is on file and what is missing, the rear damage photos and the repair estimate. They name the next owner, Jordan, the field adjuster. Then they submit.
+
+That signature is what lets the run continue. An agent takes the claim and the reviewer's notes, and drafts the follow-up: verified inputs, missing evidence, tasks with owners, and a checklist for closing the claim.
+
+Anything that isn't New York skips the stop. An earlier run took the Not New York branch: the intake agent built its plan and posted it to Teams, in about two and a half minutes.

@@ -16,7 +16,7 @@
 <main><header><small>Claims Futures &nbsp; / &nbsp; Screening room</small><h1>One repair. Three films.</h1>
   <p>Maya has a question for the shop. Jordan has a decision to make. Choose the conversation, the working prototype, or the repair itself.</p></header>
   <nav aria-label="Screening room sections"><a href="./" aria-current="page">Screening room</a><a href="../presentation/">Run of show</a><a href="../video-library/">Revision Library</a><a href="../flobot/">Flobot workspace</a><a href="https://darbotlm.github.io/autobot_claims/">Autobot Claims</a></nav>
-  <nav aria-label="Choose a film"><a href="#human">Live action</a><a href="#product">Product walkthrough</a><a href="#repair">Cinematic repair</a></nav>
+  <nav aria-label="Choose a film"><a href="#human">Live action</a><a href="#product">Product walkthrough</a><a href="#repair">Cinematic repair</a><a href="#live">Live Copilot Studio build</a></nav>
   <video controls playsinline preload="metadata" aria-labelledby="title"></video>
   <h2 id="title"></h2><p id="description"></p>
   <nav id="downloads" aria-label="Presentation assets"></nav>
@@ -24,24 +24,29 @@
 </main>
 <footer><details><summary>About this concept</summary><p>Jordan and Maya are original roles. Public claims guidance informs their choices. The Copilot workflows are pilot ideas, not deployed Progressive systems or claims of Microsoft endorsement.</p></details></footer>
 <script>
-  const folder='projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings/';
-  const repo='swe-swarm/insurance_progressive/main/';
+  const screenings='projects/claims-assistant-for-progressive-insurance/review/candidates/claims-screenings-live/';
   const hosted=location.hostname==='swe-swarm.github.io';
-  const assets=hosted?'https://raw.githubusercontent.com/'+repo+folder:'../../'+folder;
-  const movies=hosted?'https://media.githubusercontent.com/media/'+repo+folder:assets;
+  const assetsFor=(folder)=>hosted?'https://raw.githubusercontent.com/swe-swarm/insurance_progressive/main/'+folder:'../../'+folder;
+  const moviesFor=(folder)=>hosted?'https://media.githubusercontent.com/media/swe-swarm/insurance_progressive/refs/heads/main/'+folder:assetsFor(folder);
   const films={
-    human:["The number on the note","A phone call, an inspection and a callback. Maya and Jordan’s conversation plays over live-action footage and an original score."],
-    product:["Repair desk: The $900 difference","Watch Jordan compare two versions of an estimate in a working prototype. Open the workspace to repeat the decisions yourself."],
-    repair:["The second signature","An original 3D short follows the scraped bumper, the added bracket, the shop paperwork and the return of the keys."]
+    human:{folder:screenings+'human/',title:"The number on the note",description:"A phone call, an inspection and a callback. Maya and Jordan’s conversation plays over live-action footage and an original score. Then the real autobot_claims agent picks today’s callbacks from Dataverse and drafts Maya’s note.",deck:true,audio:true,review:true},
+    product:{folder:screenings+'product/',title:"Repair desk: The $900 difference",description:"Watch Jordan compare two versions of an estimate in a working prototype. Then a real claim goes through the Autobot Claims pipeline on GitHub, including the New York stop for a person.",deck:true,audio:true,review:true,workspace:true},
+    repair:{folder:screenings+'repair/',title:"The second signature",description:"An original 3D short follows the scraped bumper, the added bracket, the shop paperwork and the return of the keys. Then Claims Assist runs for real: a New York claim waits for a reviewer in Teams before an agent drafts the follow-up.",deck:true,audio:true,review:true},
+    live:{folder:'projects/copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/',title:"Route New York claims to a person",description:"A live build in Copilot Studio. Every screen is a capture of Claims Assist in the darbotlabs environment: a classifier sends New York claims to human review in Teams, and other states go straight to an intake agent."}
   };
   function selectFilm(){
     const hash=location.hash.slice(1), id=Object.hasOwn(films,hash)?hash:hash==='hybrid'?'product':'human';
-    const [title,description]=films[id], base=assets+id+'/', src=movies+id+'/film.mp4';
+    const film=films[id], base=assetsFor(film.folder), movies=moviesFor(film.folder), src=movies+'film.mp4';
     const video=document.querySelector('video'), track=document.createElement('track');
     document.querySelectorAll('nav[aria-label="Choose a film"] a').forEach(a=>a.setAttribute('aria-current',String(a.hash==='#'+id)));
-    document.getElementById('title').textContent=title;document.getElementById('description').textContent=description;
-    const files=[['MP4',src],['PowerPoint',base+'presentation/deck.pptx'],['PDF',base+'presentation/document.pdf'],['Audio',movies+id+'/soundtrack.m4a'],['Speaker document',base+'presentation/document.docx'],['Transcript',base+'transcript.txt'],['Captions',base+'captions.vtt'],['Sources & credits',base+'sources.json'],['Conker’s review',base+'conker-review.json']];
-    if(id==='product')files.unshift(['Try the workspace',hosted?'workspace.html':base+'workspace.html']);
+    document.getElementById('title').textContent=film.title;document.getElementById('description').textContent=film.description;
+    const files=[['MP4',src]];
+    if(film.workspace)files.push(['Try the workspace',hosted?'workspace.html':base+'workspace.html']);
+    if(film.deck)files.push(['PowerPoint',base+'presentation/deck.pptx'],['PDF',base+'presentation/document.pdf']);
+    if(film.audio)files.push(['Audio',movies+'soundtrack.m4a']);
+    if(film.deck)files.push(['Speaker document',base+'presentation/document.docx']);
+    files.push(['Transcript',base+'transcript.txt'],['Captions',base+'captions.vtt'],['Sources & credits',base+'sources.json']);
+    if(film.review)files.push(['Conker’s review',base+'conker-review.json']);
     document.getElementById('downloads').replaceChildren(...files.map(([label,href])=>{const a=document.createElement('a');a.textContent=label;a.href=href;return a}));
     video.pause();if(hosted)video.crossOrigin='anonymous';video.poster=base+'poster.jpg';track.kind='captions';track.srclang='en';track.label='English';track.src=base+'captions.vtt';
     video.replaceChildren(track);video.src=src;video.load();

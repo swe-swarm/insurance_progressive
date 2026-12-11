@@ -1,0 +1,598 @@
+{
+  "story": {
+    "title": "The number on the note",
+    "fps": 30,
+    "totalFrames": 2628,
+    "sources": [
+      {
+        "id": "4053004",
+        "title": "A Woman Working on her Laptop while Drinking Coffee",
+        "type": "licensed live-action footage",
+        "creator": "KATRIN BOLOVTSOVA",
+        "credit": "KATRIN BOLOVTSOVA / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/a-woman-working-on-her-laptop-while-drinking-coffee-4053004/",
+        "downloadUrl": "https://videos.pexels.com/video-files/4053004/4053004-uhd_3840_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "da77ca985fcb7419d308562e39485bc72842735b33aad2c0398e54ed103e2d2d",
+        "originalBytes": 25892587,
+        "originalWidth": 3840,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 9.04,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "4053221",
+        "title": "A Woman Talking on the Phone while Sitting Down by the Window",
+        "type": "licensed live-action footage",
+        "creator": "KATRIN BOLOVTSOVA",
+        "credit": "KATRIN BOLOVTSOVA / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/a-woman-talking-on-the-phone-while-sitting-down-by-the-window-4053221/",
+        "downloadUrl": "https://videos.pexels.com/video-files/4053221/4053221-uhd_3840_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "15065a53f4ae260672911baf749266a1756a4c3c5d3b527e4e0168b26e5c2453",
+        "originalBytes": 11526351,
+        "originalWidth": 2560,
+        "originalHeight": 1440,
+        "originalDurationSeconds": 7.28,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "4053225",
+        "title": "A Woman Talking on the Phone while Sitting Down by the Window",
+        "type": "licensed live-action footage",
+        "creator": "KATRIN BOLOVTSOVA",
+        "credit": "KATRIN BOLOVTSOVA / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/a-woman-talking-on-the-phone-while-sitting-down-by-the-window-4053225/",
+        "downloadUrl": "https://videos.pexels.com/video-files/4053225/4053225-uhd_3840_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "5d92e3eb3a0162cccf9958afe3fb2bccb2a3040e59a8542917458d07c51e820a",
+        "originalBytes": 11925067,
+        "originalWidth": 3840,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 10.96,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "5280031",
+        "title": "A Man Typing on His Laptop",
+        "type": "licensed live-action footage",
+        "creator": "Monstera Production",
+        "credit": "Monstera Production / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/a-man-typing-on-his-laptop-5280031/",
+        "downloadUrl": "https://videos.pexels.com/video-files/5280031/5280031-uhd_4096_2160_30fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "1310d279b901bd82704046b0af301a49bdb54748194f2ac5fecb58f75353955a",
+        "originalBytes": 11599639,
+        "originalWidth": 2732,
+        "originalHeight": 1440,
+        "originalDurationSeconds": 7.166667,
+        "originalFrameRate": "30/1"
+      },
+      {
+        "id": "5280029",
+        "title": "A Man Reviewing and Signing Documents",
+        "type": "licensed live-action footage",
+        "creator": "Monstera Production",
+        "credit": "Monstera Production / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/a-man-reviewing-and-signing-documents-5280029/",
+        "downloadUrl": "https://videos.pexels.com/video-files/5280029/5280029-uhd_4096_2160_30fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "d8cd54336e1619e502b871ae3d3951f359b422c81369e7393c1fbc3ba169c082",
+        "originalBytes": 33302837,
+        "originalWidth": 4096,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 19.166667,
+        "originalFrameRate": "30/1"
+      },
+      {
+        "id": "6597520",
+        "title": "Person Looking the Papers",
+        "type": "licensed live-action footage",
+        "creator": "Luis Moraleda",
+        "credit": "Luis Moraleda / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/person-looking-the-papers-6597520/",
+        "downloadUrl": "https://videos.pexels.com/video-files/6597520/6597520-hd_1920_1080_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "7b490fac2e7e154391b73325fe1907dc654cc42737738b9da0252d9726124a14",
+        "originalBytes": 6982011,
+        "originalWidth": 1920,
+        "originalHeight": 1080,
+        "originalDurationSeconds": 12.24,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "6870343",
+        "title": "A Mechanic Repairing a Car",
+        "type": "licensed live-action footage",
+        "creator": "Gustavo Fring",
+        "credit": "Gustavo Fring / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/a-mechanic-repairing-a-car-6870343/",
+        "downloadUrl": "https://videos.pexels.com/video-files/6870343/6870343-uhd_3840_2160_30fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "ba48d7be1c315052d680a5a993a77fea774d755e6d4011a24c633d8882f5a3c7",
+        "originalBytes": 33970663,
+        "originalWidth": 3840,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 17.283933,
+        "originalFrameRate": "30000/1001"
+      },
+      {
+        "id": "8135727",
+        "title": "Woman Placing Papers Into A Folder",
+        "type": "licensed live-action footage",
+        "creator": "kaboompics",
+        "credit": "kaboompics / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/woman-placing-papers-into-a-folder-8135727/",
+        "downloadUrl": "https://videos.pexels.com/video-files/8135727/8135727-uhd_4096_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "0cec6d5269958358dd6477bdacdb1d43ebbd9bc5eabd2a7ece917489bf3b51aa",
+        "originalBytes": 63997121,
+        "originalWidth": 4096,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 37.64,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "7565185",
+        "title": "Close up Shot of a Mechanic Repairing a Vehicle",
+        "type": "licensed live-action footage",
+        "creator": "cottonbro studio",
+        "credit": "cottonbro studio / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/close-up-shot-of-a-mechanic-repairing-a-vehicle-7565185/",
+        "downloadUrl": "https://videos.pexels.com/video-files/7565185/7565185-uhd_4096_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "d01b9905a7e0d5bae653aeb0c3d590fa0ae11e7926e393bf9258f8215aebc5df",
+        "originalBytes": 91682033,
+        "originalWidth": 4096,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 36.12,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "7966845",
+        "title": "Close Up of a Woman using a Cellphone",
+        "type": "licensed live-action footage",
+        "creator": "Darlene Alderson",
+        "credit": "Darlene Alderson / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/close-up-of-a-woman-using-a-cellphone-7966845/",
+        "downloadUrl": "https://videos.pexels.com/video-files/7966845/7966845-uhd_3840_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "4b6a4642afa9221709fda45e6144d2c20fd60daf4080541f769a0fe2d2862317",
+        "originalBytes": 23213378,
+        "originalWidth": 3840,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 7.84,
+        "originalFrameRate": "25/1"
+      },
+      {
+        "id": "4513068",
+        "title": "Person Getting Car Key",
+        "type": "licensed live-action footage",
+        "creator": "Anastasia Shuraeva",
+        "credit": "Anastasia Shuraeva / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/person-getting-car-key-4513068/",
+        "downloadUrl": "https://videos.pexels.com/video-files/4513068/4513068-uhd_4096_2160_24fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "a46ce25fe26f0dbe73885b817d06fcc4f85d286eeb0b83b4abc06bd3421de284",
+        "originalBytes": 13521769,
+        "originalWidth": 4096,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 4.875,
+        "originalFrameRate": "24/1"
+      },
+      {
+        "id": "5951269",
+        "title": "Side Mirror of a Car Driving Through the Woods",
+        "type": "licensed live-action footage",
+        "creator": "kaboompics",
+        "credit": "kaboompics / Pexels",
+        "sourceUrl": "https://www.pexels.com/video/side-mirror-of-a-car-driving-through-the-woods-5951269/",
+        "downloadUrl": "https://videos.pexels.com/video-files/5951269/5951269-uhd_4096_2160_25fps.mp4",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "originalSha256": "4d6565678ec36e3e20aef41a1aa9ceb996acfad9d4e97f37959117b8f76525c2",
+        "originalBytes": 40326950,
+        "originalWidth": 4096,
+        "originalHeight": 2160,
+        "originalDurationSeconds": 15.72,
+        "originalFrameRate": "25/1"
+      }
+    ],
+    "usage": "An independently edited dramatization using stock models and performed voices, not a testimonial. No one shown is identified as an actual claimant, employee, endorser, or member of a particular shop. The imagery does not document the case or a specific bracket. The amounts are scenario details, not coverage guidance.",
+    "licenseVerification": [
+      "https://www.pexels.com/license/",
+      "https://help.pexels.com/hc/en-us/articles/360042295174-What-is-the-license-of-the-photos-and-videos-on-Pexels",
+      "https://help.pexels.com/hc/en-us/articles/360042295214-Can-I-use-the-photos-and-videos-for-a-commercial-project"
+    ],
+    "rightsChecked": "2026-12-05",
+    "pictureEdit": [
+      {
+        "startFrame": 0,
+        "endFrameExclusive": 93,
+        "sourceId": "4053004",
+        "sourceStartSeconds": 0.36,
+        "framing": [
+          940,
+          896,
+          2240,
+          1260
+        ],
+        "purpose": "Before work: coffee, fingertips, daylight."
+      },
+      {
+        "startFrame": 93,
+        "endFrameExclusive": 275,
+        "sourceId": "4053221",
+        "sourceStartSeconds": 0.44,
+        "framing": [
+          632,
+          302,
+          1920,
+          1080
+        ],
+        "purpose": "Maya has one practical question. The apartment, not an interface, leads."
+      },
+      {
+        "startFrame": 275,
+        "endFrameExclusive": 456,
+        "sourceId": "5280031",
+        "sourceStartSeconds": 0.47,
+        "framing": [
+          86,
+          64,
+          2432,
+          1368
+        ],
+        "purpose": "A voice crosses a cut to the desk; another person takes up the problem."
+      },
+      {
+        "startFrame": 456,
+        "endFrameExclusive": 575,
+        "sourceId": "6597520",
+        "sourceStartSeconds": 1.03,
+        "framing": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "purpose": "Shallow-focus evidence insert: which number belongs on the note?"
+      },
+      {
+        "startFrame": 575,
+        "endFrameExclusive": 765,
+        "sourceId": "5280029",
+        "sourceStartSeconds": 5.32,
+        "framing": [
+          476,
+          142,
+          3296,
+          1854
+        ],
+        "purpose": "Hold on the reader, not on a graphic of an agent."
+      },
+      {
+        "startFrame": 765,
+        "endFrameExclusive": 950,
+        "sourceId": "4053225",
+        "sourceStartSeconds": 4.49,
+        "framing": [
+          1380,
+          318,
+          2368,
+          1332
+        ],
+        "purpose": "A return to the same actor and apartment, now closer."
+      },
+      {
+        "startFrame": 950,
+        "endFrameExclusive": 1082,
+        "sourceId": "6870343",
+        "sourceStartSeconds": 0.52,
+        "framing": [
+          318,
+          184,
+          3104,
+          1746
+        ],
+        "purpose": "While Maya describes the service desk, meet the people doing the work."
+      },
+      {
+        "startFrame": 1082,
+        "endFrameExclusive": 1218,
+        "sourceId": "5280029",
+        "sourceStartSeconds": 14.43,
+        "framing": [
+          1040,
+          984,
+          2048,
+          1152
+        ],
+        "purpose": "Beside Jordan's writing hand, a callback slip identifies Maya's service desk and the owner of the call."
+      },
+      {
+        "startFrame": 1218,
+        "endFrameExclusive": 1326,
+        "sourceId": "8135727",
+        "sourceStartSeconds": 1.12,
+        "framing": [
+          480,
+          492,
+          2944,
+          1656
+        ],
+        "purpose": "One folder for the work already approved."
+      },
+      {
+        "startFrame": 1326,
+        "endFrameExclusive": 1440,
+        "sourceId": "7565185",
+        "sourceStartSeconds": 15.9,
+        "framing": [
+          408,
+          224,
+          3296,
+          1854
+        ],
+        "purpose": "A wrench breaks the rhythm of the file work."
+      },
+      {
+        "startFrame": 1440,
+        "endFrameExclusive": 1619,
+        "sourceId": "6870343",
+        "sourceStartSeconds": 10.67,
+        "framing": [
+          542,
+          26,
+          2176,
+          1224
+        ],
+        "purpose": "The inspector reaches farther: additional work, not a demonstration of a particular bracket."
+      },
+      {
+        "startFrame": 1619,
+        "endFrameExclusive": 1758,
+        "sourceId": "7966845",
+        "sourceStartSeconds": 2.03,
+        "framing": [
+          1000,
+          448,
+          2688,
+          1512
+        ],
+        "purpose": "Time has passed. A waiting hand taps a phone outside."
+      },
+      {
+        "startFrame": 1758,
+        "endFrameExclusive": 1888,
+        "sourceId": "6597520",
+        "sourceStartSeconds": 7.43,
+        "framing": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "purpose": "A later page, not a repeat of the first approval."
+      },
+      {
+        "startFrame": 1888,
+        "endFrameExclusive": 2033,
+        "sourceId": "4053004",
+        "sourceStartSeconds": 4.03,
+        "framing": [
+          1086,
+          944,
+          2112,
+          1188
+        ],
+        "purpose": "Give the wait a real room and a cup instead of a progress indicator."
+      },
+      {
+        "startFrame": 2033,
+        "endFrameExclusive": 2188,
+        "sourceId": "5280029",
+        "sourceStartSeconds": 0.05,
+        "framing": [
+          888,
+          218,
+          2848,
+          1602
+        ],
+        "purpose": "The same reviewer personally checks the new packet."
+      },
+      {
+        "startFrame": 2188,
+        "endFrameExclusive": 2314,
+        "sourceId": "8135727",
+        "sourceStartSeconds": 28.24,
+        "framing": [
+          416,
+          536,
+          2816,
+          1584
+        ],
+        "purpose": "The new papers have a place of their own."
+      },
+      {
+        "startFrame": 2314,
+        "endFrameExclusive": 2427,
+        "sourceId": "4513068",
+        "sourceStartSeconds": 0.08,
+        "framing": [
+          224,
+          34,
+          3712,
+          2088
+        ],
+        "purpose": "The hand enters after the cut; the key leaves the counter on Maya's line."
+      },
+      {
+        "startFrame": 2427,
+        "endFrameExclusive": 2628,
+        "sourceId": "5951269",
+        "sourceStartSeconds": 2.01,
+        "framing": [
+          128,
+          0,
+          3840,
+          2160
+        ],
+        "purpose": "Return to a window, but now the world is moving. Leave room after the last word."
+      }
+    ],
+    "dialogue": {
+      "variant": "character",
+      "acceptedRun": "5004f13b42fb9813dc39accb6b093b3b72bcbc4fa8227f4db481784dc07dbe19",
+      "manifestSha256": "f042d85584ff3711ceab300bf11038f45e3615e66ce79268079485a1e7ab0687",
+      "used": "original 48 kHz PCM narration.wav",
+      "sha256": "a82e41eec406b83fd17b59bebdf9358f4442736b594a71c13dd8a0c6d7c82aca",
+      "transcriptSha256": "fcbb4f9e5814050f92a6351c10c6f0b6e78027c3c61a5030844ba09ff27a6572",
+      "acceptedCaptionsSha256": "c690903ea117460033fbf2d1db2cac5dc4d6af55fa3de3d28215385af60166c2",
+      "sourceVoices": {
+        "Maya": "af_sarah / kokoro_onnx",
+        "Jordan": "am_eric / kokoro_onnx"
+      },
+      "edits": [
+        {
+          "turn": 0,
+          "speaker": "Maya",
+          "sourceFrames": [
+            0,
+            264
+          ],
+          "at": 27
+        },
+        {
+          "turn": 2,
+          "speaker": "Jordan",
+          "sourceFrames": [
+            466,
+            803
+          ],
+          "at": 299
+        },
+        {
+          "turn": 3,
+          "speaker": "Jordan",
+          "sourceFrames": [
+            803,
+            1027
+          ],
+          "at": 643
+        },
+        {
+          "turn": 4,
+          "speaker": "Maya",
+          "sourceFrames": [
+            1027,
+            1219
+          ],
+          "at": 871
+        },
+        {
+          "turn": 10,
+          "speaker": "Jordan",
+          "sourceFrames": [
+            2511,
+            2841
+          ],
+          "at": 1090
+        },
+        {
+          "turn": 11,
+          "speaker": "Maya",
+          "sourceFrames": [
+            2841,
+            3130
+          ],
+          "at": 1428
+        },
+        {
+          "turn": 12,
+          "speaker": "Jordan",
+          "sourceFrames": [
+            3130,
+            3408
+          ],
+          "at": 1726
+        },
+        {
+          "turn": 13,
+          "speaker": "Jordan",
+          "sourceFrames": [
+            3408,
+            3724
+          ],
+          "at": 2033
+        },
+        {
+          "turn": 14,
+          "speaker": "Maya",
+          "sourceFrames": [
+            3724,
+            3913
+          ],
+          "at": 2364
+        }
+      ]
+    },
+    "music": {
+      "credit": "Original procedural felt-key score for this edit",
+      "source": "narrative/human-film/score.py",
+      "thirdPartyRecordings": false
+    },
+    "reproduce": "From the repository root: python projects\\claims-assistant-for-progressive-insurance\\narrative\\human-film\\render.py"
+  },
+  "live": {
+    "kind": "live-capture-segment",
+    "agent": {
+      "name": "autobot_claims",
+      "surface": "Microsoft 365 Copilot (Cowork)",
+      "environment": "darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)"
+    },
+    "captures": [
+      {
+        "step": 1,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/62-agent-1.png",
+        "sha256": "fde2677cafffe608a32e7214e4416ed13f203cbf955a3726df2ab46e89d5a501"
+      },
+      {
+        "step": 2,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/63-agent-steps.png",
+        "sha256": "794fdd2986e848ccd51409b701ccd399dc861a5a9279f9cb903beba806b565c4"
+      },
+      {
+        "step": 3,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/62-agent-2.png",
+        "sha256": "cb654434ed5526cf30309953e4d1124cf81540cf2d1a1e1b2d8cbe53e6559223"
+      },
+      {
+        "step": 4,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/64-agent-maya.png",
+        "sha256": "450ada6e662eae4947ea531c64339aaea29a13d4ffae7f457c40528ddb09fa1a"
+      }
+    ],
+    "narration": {
+      "engine": "kokoro-onnx",
+      "voice": "am_michael",
+      "speed": 1,
+      "modelSha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "voicesSha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "note": "Kokoro v1.0 model-files release. The a2swe-pinned normalized ONNX export was not available on this machine."
+    },
+    "movieSha256": "addee48d70583ff5d5508a31fa048fe9a2cf461833773a0340bfabc1c20a6cfd"
+  },
+  "movieSha256": "ef1a15bfafb124d0b8da26195fd571bcee2a321415289eb43160d0e348ce2ae0"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "startSeconds": 0,
+    "title": "The original estimate",
+    "summary": "Maya chose her own shop. Jordan checks the first estimate before authorizing $4,200."
+  },
+  {
+    "startSeconds": 9.1,
+    "title": "One request, one receipt",
+    "summary": "A duplicate submission returns the existing receipt. It does not create another appointment."
+  },
+  {
+    "startSeconds": 21.8,
+    "title": "The shop finds a bracket",
+    "summary": "A damaged part adds $900. The original decision does not cover the new work."
+  },
+  {
+    "startSeconds": 29.4,
+    "title": "Compare the two versions",
+    "summary": "A read-only comparison shows which line changed and reconciles $4,200 with $5,100."
+  },
+  {
+    "startSeconds": 42.2,
+    "title": "Jordan decides",
+    "summary": "Jordan checks the shop sheet and records a separate decision against version 02."
+  },
+  {
+    "startSeconds": 54.2,
+    "title": "Hand off the record",
+    "summary": "The next representative can trace both receipts, the earlier lookup failure and the customer update."
+  },
+  {
+    "startSeconds": 70.867,
+    "title": "Now file a real claim",
+    "summary": "The Autobot Claims page sends a claim through the GitHub pipeline, with a New York stop for a person."
+  },
+  {
+    "startSeconds": 74.367,
+    "title": "File a claim and watch the pipeline"
+  },
+  {
+    "startSeconds": 78.567,
+    "title": "Start a claim on the page"
+  },
+  {
+    "startSeconds": 96.452,
+    "title": "Add claim opens a filled-in GitHub issue"
+  },
+  {
+    "startSeconds": 109.54,
+    "title": "New York stops for a person"
+  },
+  {
+    "startSeconds": 124.833,
+    "title": "Approved: the pipeline runs"
+  },
+  {
+    "startSeconds": 138.905,
+    "title": "The issue gets the video and closes"
+  },
+  {
+    "startSeconds": 147.784,
+    "title": "The status video plays on the page"
+  }
+]

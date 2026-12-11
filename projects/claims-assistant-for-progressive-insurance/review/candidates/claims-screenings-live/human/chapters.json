@@ -1,0 +1,62 @@
+[
+  {
+    "startSeconds": 0,
+    "title": "Before work",
+    "summary": "Maya has reported the damage. She has the shop's number, but not a clear next step."
+  },
+  {
+    "startSeconds": 9.167,
+    "title": "Two numbers",
+    "summary": "Jordan wants a read-only brief on what Maya has said and what still needs a human answer."
+  },
+  {
+    "startSeconds": 21.433,
+    "title": "The service desk",
+    "summary": "Jordan makes the call rather than guessing. Maya recognizes the number for the people who know her car."
+  },
+  {
+    "startSeconds": 36.333,
+    "title": "The first receipt",
+    "summary": "Jordan approves the listed $4,200 in work. A duplicate request does not create a second approval."
+  },
+  {
+    "startSeconds": 47.6,
+    "title": "What they couldn't see",
+    "summary": "An additional $900 for bracket work prompts a new question. The original signature does not cover the change."
+  },
+  {
+    "startSeconds": 67.767,
+    "title": "Another decision",
+    "summary": "Jordan checks the shop's new sheet and approves a revised $5,100 estimate. Two decisions now have two receipts."
+  },
+  {
+    "startSeconds": 77.133,
+    "title": "Keys in hand",
+    "summary": "The car is back. Maya can identify the receipt for the bracket, and the question that mattered to her is answered."
+  },
+  {
+    "startSeconds": 87.6,
+    "title": "Now watch the real agent do it",
+    "summary": "Jordan asks the autobot_claims agent who needs a callback, and it drafts Maya's note from Dataverse."
+  },
+  {
+    "startSeconds": 91.1,
+    "title": "Ask the claims agent who needs a callback"
+  },
+  {
+    "startSeconds": 95.3,
+    "title": "Ask who needs a callback today"
+  },
+  {
+    "startSeconds": 115.909,
+    "title": "It reads the claims in Dataverse"
+  },
+  {
+    "startSeconds": 131.655,
+    "title": "Maya's good news, and a duplicate claim number"
+  },
+  {
+    "startSeconds": 157.122,
+    "title": "It drafts Maya's callback note"
+  }
+]

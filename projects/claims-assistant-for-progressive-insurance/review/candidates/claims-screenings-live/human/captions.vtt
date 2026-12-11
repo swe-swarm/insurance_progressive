@@ -1,0 +1,159 @@
+WEBVTT
+
+00:00:01.033 --> 00:00:03.900
+Maya: Hi. I reported the damage in the app
+before work. I've
+
+00:00:03.900 --> 00:00:06.800
+got the number right here. Do I call my
+repair shop
+
+00:00:06.800 --> 00:00:09.433
+now, or is someone going to call them for
+me?
+
+00:00:10.100 --> 00:00:12.933
+Jordan: I'd ask the Copilot agent for two
+things before I call:
+
+00:00:12.933 --> 00:00:15.767
+what Maya's already told me, and what I
+still need to
+
+00:00:15.767 --> 00:00:18.367
+ask. I see two numbers for the shop. Let's
+leave
+
+00:00:18.367 --> 00:00:20.967
+the contact blank until I know which one to
+use.
+
+00:00:21.567 --> 00:00:24.000
+Jordan: Maya? This is Jordan. I'll handle
+the call to the
+
+00:00:24.000 --> 00:00:26.433
+shop. I've paused the request because there
+are two numbers
+
+00:00:26.433 --> 00:00:28.633
+on the note. Which one did they give you?
+
+00:00:29.167 --> 00:00:32.333
+Maya: The one marked service desk. Thanks
+for asking. It's the
+
+00:00:32.333 --> 00:00:35.200
+same shop I take the car to every winter.
+
+00:00:36.467 --> 00:00:39.300
+Jordan: I've checked the first packet. Four
+thousand two hundred dollars, for
+
+00:00:39.300 --> 00:00:41.900
+the work listed there. I've approved that
+version and scheduled
+
+00:00:41.900 --> 00:00:44.500
+it with your shop. They sent the same
+request twice;
+
+00:00:44.500 --> 00:00:47.100
+I gave them the first receipt, not a second
+approval.
+
+00:00:47.733 --> 00:00:50.800
+Maya: Jordan, the shop called about a bent
+bracket they
+
+00:00:50.800 --> 00:00:53.867
+couldn't see before. They said another nine
+hundred dollars.
+
+00:00:53.867 --> 00:00:56.967
+Is that already approved because you signed
+the estimate?
+
+00:00:57.667 --> 00:01:00.067
+Jordan: No. My signature was for the first
+packet. A comparison
+
+00:01:00.067 --> 00:01:02.233
+app could point me to that new line, but
+
+00:01:02.233 --> 00:01:04.400
+I need the shop's sheet before I can say
+
+00:01:04.400 --> 00:01:06.567
+yes. I'll call you back after I've checked
+it.
+
+00:01:07.900 --> 00:01:11.367
+Jordan: Maya, I've checked the sheet
+against the new packet. They added the
+
+00:01:11.367 --> 00:01:14.867
+bracket work. I've approved the second
+estimate at five thousand one hundred
+
+00:01:14.867 --> 00:01:18.067
+dollars. You'll see two receipts because I
+made two different decisions.
+
+00:01:18.933 --> 00:01:21.900
+Maya: I've got my keys back. And I can tell
+which receipt
+
+00:01:21.900 --> 00:01:24.867
+goes with the bracket now. That's what I
+wanted to know.
+
+00:01:36.000 --> 00:01:43.450
+This is the real claims agent, autobot claims, running in
+Microsoft 365 Copilot.
+
+00:01:43.750 --> 00:01:48.674
+Jordan asks which claims need a callback today, and what to tell
+each customer.
+
+00:01:48.974 --> 00:01:54.709
+After about two and a half minutes it returns ten claims, each
+with a reason and a talking point.
+
+00:01:56.609 --> 00:01:58.124
+Here is how it got there.
+
+00:01:58.424 --> 00:02:02.968
+It queried the claims table in Dataverse, in the darbotlabs
+environment.
+
+00:02:03.268 --> 00:02:10.455
+It searched mail, calendar, files and Teams, and it opened the
+new intake email for a claim in Brooklyn.
+
+00:02:12.355 --> 00:02:15.065
+Maya Okafor is on the list with good news.
+
+00:02:15.365 --> 00:02:23.765
+The other driver's insurer accepted liability, so her five
+hundred dollar deductible will be pursued once the repair bill
+arrives.
+
+00:02:24.065 --> 00:02:26.401
+The agent also catches a problem.
+
+00:02:26.701 --> 00:02:35.922
+The Brooklyn email reuses a claim number that already belongs to
+another customer, so the new claim needs its own number before
+anyone calls.
+
+00:02:37.822 --> 00:02:40.239
+Then Jordan asks for Maya's callback note.
+
+00:02:40.539 --> 00:02:46.483
+The agent drafts it from her record: what changed, what to
+expect next, and what we need from her.
+
+00:02:46.783 --> 00:02:53.006
+It tells Jordan to confirm the repair status with the shop
+before calling, instead of promising a date.

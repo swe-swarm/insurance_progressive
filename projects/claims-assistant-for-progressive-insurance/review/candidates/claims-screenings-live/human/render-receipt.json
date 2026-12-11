@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "story-plus-live",
+  "compose": "../../../../narrative/live-segments/human/compose.json",
+  "storyDurationSeconds": 87.6,
+  "bridgeDurationSeconds": 3.5,
+  "liveStartSeconds": 91.1,
+  "liveDurationSeconds": 88.1,
+  "durationSeconds": 179.2,
+  "movieSha256": "ef1a15bfafb124d0b8da26195fd571bcee2a321415289eb43160d0e348ce2ae0",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "story": {
+    "folder": "../../claims-screenings/human",
+    "movieSha256": "9128f046210b694881424e3859c8ae85aa2907c29b4e4d4985c67de6676cc486"
+  },
+  "live": {
+    "folder": "../../../../../../.a2swe/live-segments/human",
+    "movieSha256": "addee48d70583ff5d5508a31fa048fe9a2cf461833773a0340bfabc1c20a6cfd"
+  },
+  "bridge": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "Now watch the real agent do it",
+    "body": "Jordan asks the autobot_claims agent who needs a callback, and it drafts Maya's note from Dataverse."
+  },
+  "loudness": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -2,
+    "targetLufs": -16,
+    "maxTruePeakDbtp": -1.5,
+    "normalization": "dynamic"
+  }
+}

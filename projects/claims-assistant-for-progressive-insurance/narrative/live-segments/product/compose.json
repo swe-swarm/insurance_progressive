@@ -1,0 +1,15 @@
+{
+  "story": "../../../review/candidates/claims-screenings/product",
+  "live": "../../../../../.a2swe/live-segments/product",
+  "outDir": "../../../review/candidates/claims-screenings-live/product",
+  "bridge": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "Now file a real claim",
+    "body": "The Autobot Claims page sends a claim through the GitHub pipeline, with a New York stop for a person."
+  },
+  "catalogEntry": {
+    "title": "Repair desk: The $900 difference: story + live pipeline",
+    "revision": "claims-screenings-live-product",
+    "visualLabel": "Story + live capture"
+  }
+}

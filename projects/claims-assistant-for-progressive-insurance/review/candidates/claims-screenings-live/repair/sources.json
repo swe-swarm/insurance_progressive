@@ -1,0 +1,85 @@
+{
+  "story": {
+    "title": "The second signature | Claims Assistant",
+    "medium": "Original, purpose-built 3D animation; not live-action footage.",
+    "picture": {
+      "origin": "Original geometry, surface design, light, lenses, print props, editing and animation authored in the repair-film source. No imported models, photos, footage, or brand logos."
+    },
+    "sound": {
+      "narration": "Complete recorded sentences edited from the project-produced Classic narration. Kokoro-82M, am_michael, American English. No impersonation or live recorded speaker.",
+      "originalRecordingSeconds": 165.375,
+      "sourceAudioSha256": "4b31ee2f05cf385af3c0cb4e2b26aea5b81e0f0fbc6f69a8fc5cd9751c4b28e4",
+      "model": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "implementation": "https://github.com/hexgrad/kokoro",
+      "effects": "Procedurally synthesized shop air, metal contacts, paper and key sounds; no stock audio or music."
+    },
+    "context": [
+      {
+        "title": "Progressive: auto claims process",
+        "url": "https://www.progressive.com/claims/auto-process/"
+      },
+      {
+        "title": "Progressive: updated estimates during repairs",
+        "url": "https://www.progressive.com/claims/faq/repair-estimates/"
+      },
+      {
+        "title": "Microsoft: approval workflows",
+        "url": "https://learn.microsoft.com/en-us/power-automate/modern-approvals"
+      },
+      {
+        "title": "Microsoft Ignite Book of News",
+        "url": "https://news.microsoft.com/events/ignite/2026/book-of-news"
+      }
+    ],
+    "scope": "Scenario amounts and paperwork are illustrative. Software-assisted steps are proposed concepts, not evidence of a deployed Progressive system."
+  },
+  "live": {
+    "kind": "live-capture-segment",
+    "flow": {
+      "name": "Claims Assist - Guided Intake and Review",
+      "id": "07889606-1e5f-07e4-71f9-234a27baeeb1",
+      "environment": "darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)",
+      "runs": [
+        "08584046680445449951722279517CU11",
+        "08584047163091885216964465725CU08"
+      ]
+    },
+    "captures": [
+      {
+        "step": 1,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/50-outlook-compose.png",
+        "sha256": "052b1c082e1dd924c55e696d5d80b506b51ef998b0fd25f362a1f6e0c5cbf4cf"
+      },
+      {
+        "step": 2,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/57-ny-run.png",
+        "sha256": "87420ba9c3e1d2ab7377c49750bad37b10fba17a75da8fcc430888f8cb439e44"
+      },
+      {
+        "step": 3,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/55-teams-review-filled.png",
+        "sha256": "0984d8d6999fbbd4012fc4904ab1f7cba9365d313a6ae1fa8469be5b12acebe0"
+      },
+      {
+        "step": 4,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/59-ny-run-followup.png",
+        "sha256": "5e40098546671178916203331961d97f099835b5de00e5b53a205b3726950a26"
+      },
+      {
+        "step": 5,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/41-run.png",
+        "sha256": "87d4fbb17e415c34aeaf14b6b09ea09110f32f238acbe56e8619ab362867faff"
+      }
+    ],
+    "narration": {
+      "engine": "kokoro-onnx",
+      "voice": "am_michael",
+      "speed": 1,
+      "modelSha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "voicesSha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "note": "Kokoro v1.0 model-files release. The a2swe-pinned normalized ONNX export was not available on this machine."
+    },
+    "movieSha256": "b5f25b95b11519246781f4dda2146acf7079b9355a4feddec63b493d81a7364b"
+  },
+  "movieSha256": "8e7f3a61ceb8483c14e01f720bc726a77b61f294483f74eb8ac70448f618cec8"
+}

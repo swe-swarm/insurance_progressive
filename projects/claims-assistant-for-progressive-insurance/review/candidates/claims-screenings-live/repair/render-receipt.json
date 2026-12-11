@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "story-plus-live",
+  "compose": "../../../../narrative/live-segments/repair/compose.json",
+  "storyDurationSeconds": 74.433,
+  "bridgeDurationSeconds": 3.5,
+  "liveStartSeconds": 77.933,
+  "liveDurationSeconds": 82.167,
+  "durationSeconds": 160.1,
+  "movieSha256": "8e7f3a61ceb8483c14e01f720bc726a77b61f294483f74eb8ac70448f618cec8",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "story": {
+    "folder": "../../claims-screenings/repair",
+    "movieSha256": "cdfa31970b8b00dcac703fdb85c2b62d3a2ef32011153407ac2827d47b3dd168"
+  },
+  "live": {
+    "folder": "../../../../../../.a2swe/live-segments/repair",
+    "movieSha256": "b5f25b95b11519246781f4dda2146acf7079b9355a4feddec63b493d81a7364b"
+  },
+  "bridge": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "Now watch the real sign-off",
+    "body": "Claims Assist routes a New York claim to a reviewer in Teams before an agent drafts the follow-up."
+  },
+  "loudness": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -2,
+    "targetLufs": -16,
+    "maxTruePeakDbtp": -1.5,
+    "normalization": "dynamic"
+  }
+}

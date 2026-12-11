@@ -1,0 +1,23 @@
+Before Jordan has taken a sip of coffee, there's a message from Maya. She's reported damage to her car. Does she need to call the shop, or will someone do that for her?
+
+Jordan calls Maya, introduces himself and checks which shop she meant. It's the shop's inspection sheet that's missing. Jordan calls the shop for the sheet. Maya wants the car repaired at her own shop.
+
+The first estimate is four thousand two hundred dollars. A Power Automate approval could hold that version until Jordan has checked the work it covers. He authorizes it and schedules repairs.
+
+Later the shop finds a bent bracket. That adds nine hundred dollars, bringing the second estimate to five thousand one hundred.
+
+A small app on Copilot Managed Runtime could put the changed line beside the original. It can't sign for Jordan. He checks the shop's sheet and approves the second version separately.
+
+When the shop confirms the work is finished, Jordan matches each receipt to its estimate, updates Maya and closes the file. She knows who spoke to the shop and why the amount changed.
+
+— In the real system —
+
+This is Claims Assist running for real. A claim email arrives in the claims inbox: a rear-end collision on the Brooklyn-Queens Expressway, with the claimant, policy, vehicle and police report.
+
+The flow starts on its own. The classifier reads the email and picks New York, so this run goes to human review instead of straight to the intake agent.
+
+The reviewer gets the request in Teams with the full claim. Their notes say what is on file and what is missing, the rear damage photos and the repair estimate. They name the next owner, Jordan, the field adjuster. Then they submit.
+
+That signature is what lets the run continue. An agent takes the claim and the reviewer's notes, and drafts the follow-up: verified inputs, missing evidence, tasks with owners, and a checklist for closing the claim.
+
+Anything that isn't New York skips the stop. An earlier run took the Not New York branch: the intake agent built its plan and posted it to Teams, in about two and a half minutes.

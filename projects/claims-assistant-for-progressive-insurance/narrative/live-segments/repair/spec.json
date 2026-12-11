@@ -1,0 +1,204 @@
+{
+  "id": "screening-live-repair",
+  "title": "A person signs off before the work continues",
+  "subtitle": "Claims Assist running for real: email, classifier, human review in Teams, follow-up agent",
+  "kicker": "IN THE REAL SYSTEM  ·  CLAIMS ASSIST",
+  "titleNote": "Captured in the darbotlabs environment on December 10, 2026. The claim is a synthetic SAMPLE record.",
+  "chrome": {
+    "left": "CLAIMS ASSIST  ·  A LIVE RUN",
+    "right": "darbotlabs environment  ·  captured Dec 10, 2026"
+  },
+  "capturesDir": "../../../reference/live-capture",
+  "transcript": "transcript.txt",
+  "outDir": "../../../../../.a2swe/live-segments/repair",
+  "posterStep": 2,
+  "steps": [
+    {
+      "file": "50-outlook-compose",
+      "space": 1912,
+      "head": "A claim email arrives",
+      "roi": [
+        20,
+        140,
+        1220,
+        340
+      ],
+      "marks": [
+        [
+          24,
+          242,
+          424,
+          26
+        ],
+        [
+          50,
+          451,
+          585,
+          16
+        ]
+      ]
+    },
+    {
+      "file": "57-ny-run",
+      "head": "The classifier picks New York",
+      "roi": [
+        60,
+        60,
+        1110,
+        830
+      ],
+      "marks": [
+        [
+          92,
+          128,
+          182,
+          44
+        ],
+        [
+          133,
+          536,
+          184,
+          38
+        ],
+        [
+          501,
+          338,
+          278,
+          64
+        ]
+      ]
+    },
+    {
+      "file": "55-teams-review-filled",
+      "space": 1912,
+      "head": "The reviewer answers in Teams",
+      "roi": [
+        680,
+        230,
+        520,
+        620
+      ],
+      "marks": [
+        [
+          728,
+          274,
+          390,
+          28
+        ],
+        [
+          728,
+          310,
+          414,
+          54
+        ],
+        [
+          728,
+          688,
+          424,
+          36
+        ],
+        [
+          730,
+          793,
+          76,
+          36
+        ]
+      ]
+    },
+    {
+      "file": "59-ny-run-followup",
+      "head": "An agent drafts the follow-up",
+      "roi": [
+        870,
+        180,
+        920,
+        700
+      ],
+      "marks": [
+        [
+          878,
+          484,
+          268,
+          62
+        ],
+        [
+          1470,
+          518,
+          276,
+          52
+        ],
+        [
+          1471,
+          592,
+          276,
+          282
+        ]
+      ]
+    },
+    {
+      "file": "41-run",
+      "head": "Everything else skips the stop",
+      "roi": [
+        60,
+        60,
+        1520,
+        700
+      ],
+      "marks": [
+        [
+          629,
+          443,
+          180,
+          36
+        ],
+        [
+          991,
+          670,
+          249,
+          62
+        ],
+        [
+          1328,
+          678,
+          209,
+          62
+        ]
+      ]
+    }
+  ],
+  "endCard": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "The second signature, in software",
+    "rows": [
+      [
+        "Trigger",
+        "A claim email starts Claims Assist on its own"
+      ],
+      [
+        "Review",
+        "New York goes to a person in Teams first"
+      ],
+      [
+        "Follow-up",
+        "An agent turns the reviewer's notes into tasks"
+      ]
+    ]
+  },
+  "catalogEntry": {
+    "title": "Live segment: Claims Assist run",
+    "revision": "screening-live-repair",
+    "visualLabel": "Live capture"
+  },
+  "sources": {
+    "kind": "live-capture-segment",
+    "flow": {
+      "name": "Claims Assist - Guided Intake and Review",
+      "id": "07889606-1e5f-07e4-71f9-234a27baeeb1",
+      "environment": "darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)",
+      "runs": [
+        "08584046680445449951722279517CU11",
+        "08584047163091885216964465725CU08"
+      ]
+    }
+  }
+}

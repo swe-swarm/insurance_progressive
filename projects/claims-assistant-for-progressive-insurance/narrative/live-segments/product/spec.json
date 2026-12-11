@@ -1,0 +1,229 @@
+{
+  "id": "screening-live-product",
+  "space": 1912,
+  "title": "File a claim and watch the pipeline",
+  "subtitle": "Autobot Claims on GitHub Pages, from the form to a published status video",
+  "kicker": "IN THE REAL SYSTEM  ·  AUTOBOT CLAIMS PIPELINE",
+  "titleNote": "Captured on December 10, 2026 at darbotlm.github.io/autobot_claims. Every claim is a synthetic SAMPLE record.",
+  "chrome": {
+    "left": "AUTOBOT CLAIMS  ·  CLAIM PIPELINE ON GITHUB",
+    "right": "DarbotLM/autobot_claims  ·  captured Dec 10, 2026"
+  },
+  "capturesDir": "../../../reference/live-capture",
+  "transcript": "transcript.txt",
+  "outDir": "../../../../../.a2swe/live-segments/product",
+  "posterStep": 6,
+  "steps": [
+    {
+      "file": "wa-2-form",
+      "head": "Start a claim on the page",
+      "roi": [
+        480,
+        60,
+        940,
+        830
+      ],
+      "marks": [
+        [
+          498,
+          102,
+          902,
+          60
+        ],
+        [
+          498,
+          860,
+          148,
+          28
+        ]
+      ]
+    },
+    {
+      "file": "wa-3-issue-form",
+      "head": "Add claim opens a filled-in GitHub issue",
+      "roi": [
+        280,
+        112,
+        1340,
+        832
+      ],
+      "marks": [
+        [
+          380,
+          205,
+          914,
+          38
+        ],
+        [
+          328,
+          466,
+          966,
+          172
+        ],
+        [
+          1320,
+          286,
+          80,
+          26
+        ],
+        [
+          1189,
+          905,
+          104,
+          38
+        ]
+      ]
+    },
+    {
+      "file": "ny-5-needs-review",
+      "head": "New York stops for a person",
+      "roi": [
+        330,
+        270,
+        1240,
+        470
+      ],
+      "marks": [
+        [
+          343,
+          346,
+          347,
+          28
+        ],
+        [
+          343,
+          450,
+          894,
+          50
+        ],
+        [
+          343,
+          616,
+          272,
+          28
+        ]
+      ]
+    },
+    {
+      "file": "ny-7-pipeline-done",
+      "head": "Approved: the pipeline runs",
+      "roi": [
+        360,
+        200,
+        1530,
+        300
+      ],
+      "marks": [
+        [
+          378,
+          250,
+          204,
+          26
+        ],
+        [
+          378,
+          424,
+          1434,
+          48
+        ]
+      ]
+    },
+    {
+      "file": "ny-8-issue-closed",
+      "head": "The issue gets the video and closes",
+      "roi": [
+        330,
+        0,
+        1240,
+        720
+      ],
+      "marks": [
+        [
+          346,
+          453,
+          714,
+          42
+        ],
+        [
+          343,
+          616,
+          362,
+          92
+        ],
+        [
+          331,
+          11,
+          102,
+          34
+        ]
+      ]
+    },
+    {
+      "file": "ny-10-studio-video",
+      "head": "The status video plays on the page",
+      "roi": [
+        90,
+        50,
+        1380,
+        790
+      ],
+      "marks": [
+        [
+          104,
+          294,
+          234,
+          54
+        ],
+        [
+          398,
+          144,
+          168,
+          24
+        ],
+        [
+          1276,
+          216,
+          114,
+          32
+        ]
+      ]
+    }
+  ],
+  "endCard": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "From form to film in three minutes",
+    "rows": [
+      [
+        "Intake",
+        "The page files a GitHub issue with the full claim record"
+      ],
+      [
+        "Review",
+        "New York claims wait for a person to approve"
+      ],
+      [
+        "Output",
+        "Claims table, Pages site and a narrated status video"
+      ]
+    ]
+  },
+  "catalogEntry": {
+    "title": "Live segment: Autobot Claims pipeline",
+    "revision": "screening-live-product",
+    "visualLabel": "Live capture"
+  },
+  "sources": {
+    "kind": "live-capture-segment",
+    "pipeline": {
+      "repo": "DarbotLM/autobot_claims",
+      "issues": [
+        5,
+        6
+      ],
+      "runs": [
+        "https://github.com/DarbotLM/autobot_claims/actions/runs/48659826073"
+      ],
+      "site": "https://darbotlm.github.io/autobot_claims/"
+    }
+  }
+}

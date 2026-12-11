@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "story-plus-live",
+  "compose": "../../../../narrative/live-segments/product/compose.json",
+  "storyDurationSeconds": 70.867,
+  "bridgeDurationSeconds": 3.5,
+  "liveStartSeconds": 74.367,
+  "liveDurationSeconds": 89.367,
+  "durationSeconds": 163.8,
+  "movieSha256": "dfbf7f69585273501183645fbaa86c1c8b465c69d8a184c96a17af28b32080dc",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "story": {
+    "folder": "../../claims-screenings/product",
+    "movieSha256": "0e589f251522b02c925d642810af3e21f1b853ca906f0c27e556524c73b57e47"
+  },
+  "live": {
+    "folder": "../../../../../../.a2swe/live-segments/product",
+    "movieSha256": "2e975af188ed4cda50839ad2e725ce7edc19bd2497bd2e524c553a9f6b3ca5fd"
+  },
+  "bridge": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "Now file a real claim",
+    "body": "The Autobot Claims page sends a claim through the GitHub pipeline, with a New York stop for a person."
+  },
+  "loudness": {
+    "integratedLufs": -16,
+    "truePeakDbtp": -2,
+    "targetLufs": -16,
+    "maxTruePeakDbtp": -1.5,
+    "normalization": "dynamic"
+  }
+}

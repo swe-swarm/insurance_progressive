@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.898 --> 00:00:05.093
+Before Jordan has taken a sip of coffee,
+there's a message from Maya.
+
+00:00:05.512 --> 00:00:07.667
+She's reported damage to her car.
+
+00:00:08.073 --> 00:00:11.508
+Does she need to call the shop,
+or will someone do that for her?
+
+00:00:12.140 --> 00:00:15.130
+Jordan calls Maya, introduces himself
+
+00:00:15.130 --> 00:00:17.045
+and checks which shop she meant.
+
+00:00:17.348 --> 00:00:20.143
+It's the shop's inspection sheet that's missing.
+
+00:00:20.595 --> 00:00:22.650
+Jordan calls the shop for the sheet.
+
+00:00:23.057 --> 00:00:26.062
+Maya wants the car repaired at her own shop.
+
+00:00:26.690 --> 00:00:29.665
+The first estimate is four thousand
+two hundred dollars.
+
+00:00:29.880 --> 00:00:32.830
+A Power Automate approval could hold that version
+
+00:00:32.830 --> 00:00:35.295
+until Jordan has checked the work it covers.
+
+00:00:35.557 --> 00:00:38.442
+He authorizes it and schedules repairs.
+
+00:00:39.448 --> 00:00:41.663
+Later the shop finds a bent bracket.
+
+00:00:42.157 --> 00:00:44.177
+That adds nine hundred dollars,
+
+00:00:44.177 --> 00:00:47.232
+bringing the second estimate
+to five thousand one hundred.
+
+00:00:47.628 --> 00:00:50.528
+A small app on Copilot Managed Runtime
+
+00:00:50.528 --> 00:00:53.233
+could put the changed line beside the original.
+
+00:00:53.505 --> 00:00:55.340
+It can't sign for Jordan.
+
+00:00:55.812 --> 00:00:57.392
+He checks the shop's sheet
+
+00:00:57.392 --> 00:00:59.947
+and approves the second version separately.
+
+00:01:00.835 --> 00:01:03.345
+When the shop confirms the work is finished,
+
+00:01:03.345 --> 00:01:06.375
+Jordan matches each receipt to its estimate,
+
+00:01:06.375 --> 00:01:08.810
+updates Maya and closes the file.
+
+00:01:09.210 --> 00:01:12.775
+She knows who spoke to the shop
+and why the amount changed.
+
+00:01:22.833 --> 00:01:25.276
+This is Claims Assist running for real.
+
+00:01:25.576 --> 00:01:36.089
+A claim email arrives in the claims inbox: a rear-end collision
+on the Brooklyn-Queens Expressway, with the claimant, policy,
+vehicle and police report.
+
+00:01:37.989 --> 00:01:39.721
+The flow starts on its own.
+
+00:01:40.021 --> 00:01:47.925
+The classifier reads the email and picks New York, so this run
+goes to human review instead of straight to the intake agent.
+
+00:01:49.825 --> 00:01:53.092
+The reviewer gets the request in Teams with the full claim.
+
+00:01:53.392 --> 00:01:59.330
+Their notes say what is on file and what is missing, the rear
+damage photos and the repair estimate.
+
+00:01:59.630 --> 00:02:02.930
+They name the next owner, Jordan, the field adjuster.
+
+00:02:03.230 --> 00:02:04.380
+Then they submit.
+
+00:02:06.280 --> 00:02:09.217
+That signature is what lets the run continue.
+
+00:02:09.517 --> 00:02:20.333
+An agent takes the claim and the reviewer's notes, and drafts
+the follow-up: verified inputs, missing evidence, tasks with
+owners, and a checklist for closing the claim.
+
+00:02:22.233 --> 00:02:24.704
+Anything that isn't New York skips the stop.
+
+00:02:25.004 --> 00:02:33.853
+An earlier run took the Not New York branch: the intake agent
+built its plan and posted it to Teams, in about two and a half
+minutes.

@@ -1,0 +1,15 @@
+{
+  "story": "../../../review/candidates/claims-screenings/repair",
+  "live": "../../../../../.a2swe/live-segments/repair",
+  "outDir": "../../../review/candidates/claims-screenings-live/repair",
+  "bridge": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "Now watch the real sign-off",
+    "body": "Claims Assist routes a New York claim to a reviewer in Teams before an agent drafts the follow-up."
+  },
+  "catalogEntry": {
+    "title": "The second signature: story + live workflow",
+    "revision": "claims-screenings-live-repair",
+    "visualLabel": "Story + live capture"
+  }
+}

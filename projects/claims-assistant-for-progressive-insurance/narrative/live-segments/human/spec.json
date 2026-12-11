@@ -1,0 +1,35 @@
+{
+  "id": "screening-live-human",
+  "space": 1912,
+  "title": "Ask the claims agent who needs a callback",
+  "subtitle": "The autobot_claims agent in Microsoft 365 Copilot, reading real Dataverse records",
+  "kicker": "IN THE REAL SYSTEM  ·  AUTOBOT_CLAIMS AGENT",
+  "titleNote": "Captured in Microsoft 365 Copilot on December 10, 2026. Claims are synthetic SAMPLE records in the darbotlabs environment.",
+  "chrome": {"left": "AUTOBOT_CLAIMS AGENT  ·  MICROSOFT 365 COPILOT", "right": "darbotlabs environment  ·  captured Dec 10, 2026"},
+  "capturesDir": "../../../reference/live-capture",
+  "transcript": "transcript.txt",
+  "outDir": "../../../../../.a2swe/live-segments/human",
+  "posterStep": 1,
+  "steps": [
+    {"file": "62-agent-1", "head": "Ask who needs a callback today", "roi": [262, 0, 1640, 800],
+      "marks": [[702, 78, 546, 72], [516, 214, 164, 26], [516, 438, 732, 112], [1526, 110, 332, 60]]},
+    {"file": "63-agent-steps", "head": "It reads the claims in Dataverse", "roi": [500, 50, 1400, 750],
+      "marks": [[526, 250, 304, 26], [524, 346, 232, 248], [526, 696, 672, 28]]},
+    {"file": "62-agent-2", "head": "Maya's good news, and a duplicate claim number", "roi": [500, 230, 760, 570],
+      "marks": [[518, 412, 732, 50], [518, 576, 732, 104]]},
+    {"file": "64-agent-maya", "head": "It drafts Maya's callback note", "roi": [500, 40, 1400, 760],
+      "marks": [[702, 52, 546, 70], [516, 341, 612, 26], [518, 476, 730, 172]]}
+  ],
+  "endCard": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "The callback list writes itself",
+    "rows": [
+      ["Data", "Claims read live from Dataverse, plus mail, calendar and Teams"],
+      ["Judgment", "Ten callbacks ranked by injury, no car, or no news"],
+      ["Caution", "Flags a duplicate claim number before anyone calls"]
+    ]
+  },
+  "catalogEntry": {"title": "Live segment: autobot_claims callbacks", "revision": "screening-live-human", "visualLabel": "Live capture"},
+  "sources": {"kind": "live-capture-segment", "agent": {"name": "autobot_claims", "surface": "Microsoft 365 Copilot (Cowork)",
+    "environment": "darbotlabs (cf7ff9ef-f698-e22d-b864-28f0b7851614)"}}
+}

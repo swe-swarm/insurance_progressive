@@ -1,0 +1,36 @@
+{
+  "scope": "sampled-frame editorial feedback (not a full watch or listening review)",
+  "reviewer": "agentconker",
+  "version": "0.9.8",
+  "original": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "product",
+    "sourceMovieSha256": "c93b3a85fdf80ad26d1e2ad62a1974467d2ddd1254bc5fa704051156059b9ac2",
+    "oldFrameSha256": "56f1d54c8542967acfd62cbbd6091e86ca72ce35504114d717eca4bd3e5147b3",
+    "contactSheetSha256": "7f94e3cb9c3bb39cd12ab34f40d5160e445fafca78dafdf858151596890a3afd",
+    "sampleSeconds": [
+      1.5,
+      10.6,
+      23.3,
+      30.9,
+      43.7,
+      55.7
+    ],
+    "feedback": "The rejected frame is a concept title card; the new samples show a claims workflow, so I’d judge this as the standalone product demo. At 30.9s, crop in on the “What changed?” comparison so the $4,200 → $5,100 revision and the $900 “Damaged bracket” row are legible at presentation size. That’s the key decision point, and it’s easy to miss in the wide dashboard view."
+  },
+  "revision": {
+    "reviewer": "agentconker",
+    "version": "0.9.8",
+    "style": "sampled-frame editorial feedback (not a full watch or listening review)",
+    "film": "product",
+    "sourceMovieSha256": "0e589f251522b02c925d642810af3e21f1b853ca906f0c27e556524c73b57e47",
+    "oldFrameSha256": "7f94e3cb9c3bb39cd12ab34f40d5160e445fafca78dafdf858151596890a3afd",
+    "contactSheetSha256": "f857aa375ee1ce81f6c4005ad09224931546e0df5668862542a7701c89da2a8a",
+    "sampleSeconds": [
+      30.9
+    ],
+    "feedback": "Yes—the revised 30.9s frame enlarges the “What changed?” comparison, making the approved $4,200 and revised $5,100 (+$900) clearly legible. The highlighted “Damaged bracket” row reads “Added in v02,” with a dash under v01 and $900 under v02; nothing essential to the original note remains illegible in this frame."
+  }
+}

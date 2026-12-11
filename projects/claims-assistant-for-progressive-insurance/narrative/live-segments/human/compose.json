@@ -1,0 +1,15 @@
+{
+  "story": "../../../review/candidates/claims-screenings/human",
+  "live": "../../../../../.a2swe/live-segments/human",
+  "outDir": "../../../review/candidates/claims-screenings-live/human",
+  "bridge": {
+    "eyebrow": "IN THE REAL SYSTEM",
+    "heading": "Now watch the real agent do it",
+    "body": "Jordan asks the autobot_claims agent who needs a callback, and it drafts Maya's note from Dataverse."
+  },
+  "catalogEntry": {
+    "title": "The number on the note: story + live agent",
+    "revision": "claims-screenings-live-human",
+    "visualLabel": "Story + live capture"
+  }
+}

@@ -1,0 +1,23 @@
+The shop's first estimate comes to four thousand two hundred dollars. That's the version I've checked. I'd have Power Automate wait for my decision before it sends a receipt. Now that I've approved it, I'll call Maya's shop and schedule the repair.
+
+The shop sent that request twice. I checked the second packet against the first. Nothing changed, so I sent back the receipt they already had. Maya still has one repair appointment.
+
+The shop found a damaged bracket it couldn't see during the inspection. That adds nine hundred dollars, bringing the estimate to five thousand one hundred. Jordan could use a read-only app on Copilot Managed Runtime to compare the two estimates. He hasn't approved the extra work yet.
+
+My first approval was for the original estimate, not the bracket. Even with AI-assisted approvals in preview, this is my call. I've checked the extra work against the shop's sheet. I'll record my decision on version two and tell Maya what changed.
+
+Jordan checks the shop's completion note, Maya's update and both approvals before recording closure. For the pilot, hand that record to a second representative. Can they tell what changed, who approved it and what happened when the lookup failed? Measure the rework before calling this an improvement.
+
+— In the real system —
+
+This is the Autobot Claims page on GitHub Pages, and every step here really ran. A new claim goes in through the same kind of form Jordan uses: Maya's rear bumper, and the cracked mounting bracket behind it, with a rental requested.
+
+Add claim opens a GitHub issue that is already filled in. It has the claim number, the full record as data, and the new claim label. Submitting it starts the claim pipeline.
+
+A second claim happened in Brooklyn. New York policies can differ, so the pipeline stops, labels the issue needs review, and explains why. Nothing is published until a person adds the approved label.
+
+Once it is approved, the pipeline runs. It adds the claim to the table, publishes the page, renders a narrated status video, and publishes again. The whole run took about three minutes.
+
+Then it reports back on the issue, with the video and its link. It removes the review label and closes the issue.
+
+On the page, the claim is on the board and its status video plays in the Studio tab. Nobody edited a spreadsheet or uploaded a file.

@@ -1,0 +1,7 @@
+This is the real claims agent, autobot claims, running in Microsoft 365 Copilot. Jordan asks which claims need a callback today, and what to tell each customer. After about two and a half minutes it returns ten claims, each with a reason and a talking point.
+
+Here is how it got there. It queried the claims table in Dataverse, in the darbotlabs environment. It searched mail, calendar, files and Teams, and it opened the new intake email for a claim in Brooklyn.
+
+Maya Okafor is on the list with good news. The other driver's insurer accepted liability, so her five hundred dollar deductible will be pursued once the repair bill arrives. The agent also catches a problem. The Brooklyn email reuses a claim number that already belongs to another customer, so the new claim needs its own number before anyone calls.
+
+Then Jordan asks for Maya's callback note. The agent drafts it from her record: what changed, what to expect next, and what we need from her. It tells Jordan to confirm the repair status with the shop before calling, instead of promising a date.

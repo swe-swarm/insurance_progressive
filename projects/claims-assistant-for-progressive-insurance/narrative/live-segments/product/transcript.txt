@@ -1,0 +1,11 @@
+This is the Autobot Claims page on GitHub Pages, and every step here really ran. A new claim goes in through the same kind of form Jordan uses: Maya's rear bumper, and the cracked mounting bracket behind it, with a rental requested.
+
+Add claim opens a GitHub issue that is already filled in. It has the claim number, the full record as data, and the new claim label. Submitting it starts the claim pipeline.
+
+A second claim happened in Brooklyn. New York policies can differ, so the pipeline stops, labels the issue needs review, and explains why. Nothing is published until a person adds the approved label.
+
+Once it is approved, the pipeline runs. It adds the claim to the table, publishes the page, renders a narrated status video, and publishes again. The whole run took about three minutes.
+
+Then it reports back on the issue, with the video and its link. It removes the review label and closes the issue.
+
+On the page, the claim is on the board and its status video plays in the Studio tab. Nobody edited a spreadsheet or uploaded a file.

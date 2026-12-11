@@ -1,0 +1,27 @@
+Maya: Hi. I reported the damage in the app before work. I've got the number right here. Do I call my repair shop now, or is someone going to call them for me?
+
+Jordan: I'd ask the Copilot agent for two things before I call: what Maya's already told me, and what I still need to ask. I see two numbers for the shop. Let's leave the contact blank until I know which one to use.
+
+Jordan: Maya? This is Jordan. I'll handle the call to the shop. I've paused the request because there are two numbers on the note. Which one did they give you?
+
+Maya: The one marked service desk. Thanks for asking. It's the same shop I take the car to every winter.
+
+Jordan: I've checked the first packet. Four thousand two hundred dollars, for the work listed there. I've approved that version and scheduled it with your shop. They sent the same request twice; I gave them the first receipt, not a second approval.
+
+Maya: Jordan, the shop called about a bent bracket they couldn't see before. They said another nine hundred dollars. Is that already approved because you signed the estimate?
+
+Jordan: No. My signature was for the first packet. A comparison app could point me to that new line, but I need the shop's sheet before I can say yes. I'll call you back after I've checked it.
+
+Jordan: Maya, I've checked the sheet against the new packet. They added the bracket work. I've approved the second estimate at five thousand one hundred dollars. You'll see two receipts because I made two different decisions.
+
+Maya: I've got my keys back. And I can tell which receipt goes with the bracket now. That's what I wanted to know.
+
+— In the real system —
+
+This is the real claims agent, autobot claims, running in Microsoft 365 Copilot. Jordan asks which claims need a callback today, and what to tell each customer. After about two and a half minutes it returns ten claims, each with a reason and a talking point.
+
+Here is how it got there. It queried the claims table in Dataverse, in the darbotlabs environment. It searched mail, calendar, files and Teams, and it opened the new intake email for a claim in Brooklyn.
+
+Maya Okafor is on the list with good news. The other driver's insurer accepted liability, so her five hundred dollar deductible will be pursued once the repair bill arrives. The agent also catches a problem. The Brooklyn email reuses a claim number that already belongs to another customer, so the new claim needs its own number before anyone calls.
+
+Then Jordan asks for Maya's callback note. The agent drafts it from her record: what changed, what to expect next, and what we need from her. It tells Jordan to confirm the repair status with the shop before calling, instead of promising a date.

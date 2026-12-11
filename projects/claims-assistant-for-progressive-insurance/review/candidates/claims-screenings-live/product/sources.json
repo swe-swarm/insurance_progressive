@@ -1,0 +1,70 @@
+{
+  "story": {
+    "picture": "Original interactive Repair desk prototype, captured from full Chrome. Decisions are local to this example; not a deployed insurance system.",
+    "workspaceSha256": "e355ebd61aa3583a2f63844ef010500bfe18818a9fc7071d2c4a941ecdc26a3a",
+    "audio": {
+      "source": "Claims Futures Hybrid narration",
+      "sourceMovieSha256": "bd092db1cd9e11a47b78d39e743323e40352035c417d266c5b15d6410a222b09",
+      "firstFrame": 2252,
+      "lastFrameExclusive": 4378,
+      "sourceFps": 30
+    },
+    "evidence": "../../../../canonical/domain-pack.json"
+  },
+  "live": {
+    "kind": "live-capture-segment",
+    "pipeline": {
+      "repo": "DarbotLM/autobot_claims",
+      "issues": [
+        5,
+        6
+      ],
+      "runs": [
+        "https://github.com/DarbotLM/autobot_claims/actions/runs/48659826073"
+      ],
+      "site": "https://darbotlm.github.io/autobot_claims/"
+    },
+    "captures": [
+      {
+        "step": 1,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/wa-2-form.png",
+        "sha256": "bf3dade23a43a7c6c4266c3b3a1b386769a4a3837384ec0e1e9526235abd8919"
+      },
+      {
+        "step": 2,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/wa-3-issue-form.png",
+        "sha256": "47f5cda112b23f766ea9115e78f722cf7cdcd2455adb8055ce60382b12ceace6"
+      },
+      {
+        "step": 3,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/ny-5-needs-review.png",
+        "sha256": "343f22a0136c52968475aa6a8155e96a52866e4fe8e2b78833c81c0e691ff918"
+      },
+      {
+        "step": 4,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/ny-7-pipeline-done.png",
+        "sha256": "367d25103deba051c69a2cef205ae6b2ba0cac5d9a81e87ae813461fa6bdfe41"
+      },
+      {
+        "step": 5,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/ny-8-issue-closed.png",
+        "sha256": "5446e85d4ed2e5d995fbaadaaf8c10a864c9efa0077b3b0ffbfe9b44e90117d8"
+      },
+      {
+        "step": 6,
+        "capture": "../../../projects/claims-assistant-for-progressive-insurance/reference/live-capture/ny-10-studio-video.png",
+        "sha256": "243966f02c622242cd6bfd7c771a5f5b4333f832e56e398c2746704a8806351e"
+      }
+    ],
+    "narration": {
+      "engine": "kokoro-onnx",
+      "voice": "am_michael",
+      "speed": 1,
+      "modelSha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5",
+      "voicesSha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "note": "Kokoro v1.0 model-files release. The a2swe-pinned normalized ONNX export was not available on this machine."
+    },
+    "movieSha256": "2e975af188ed4cda50839ad2e725ce7edc19bd2497bd2e524c553a9f6b3ca5fd"
+  },
+  "movieSha256": "dfbf7f69585273501183645fbaa86c1c8b465c69d8a184c96a17af28b32080dc"
+}
