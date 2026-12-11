@@ -65,13 +65,32 @@ Sharing or publication decisions remain external to the library.
 ## Flipcard manifest
 
 Flipcard details expose Overview, Evidence, Ranking, Comments, and Schema tabs.
-Downloads use Microsoft Flipcard `v0.1`:
+Cards use Microsoft Flipcard `v0.1`:
 
 - Schema: `https://microsoft.github.io/flipcard/schema/v0.1.json`
 - Manifest version: `0.1`
 - Media identity: the catalog entry's ID and SHA-256
 - Evidence: repository paths and matching QC when available
-- Privacy: browser-local votes and comments are excluded from the manifest
+- Review: v0.1 rejects extra top-level fields, so the viewer's rating, comment
+  and last submission travel in `metadata["x-review"]`
 
-Votes and notes are keyed by video ID plus movie SHA-256, so a replaced render
-does not inherit a review from older bytes.
+Ratings use a 1-10 scale (1 = poor, 10 = excellent). Ratings and comments are
+keyed by video ID plus movie SHA-256 in browser storage, so a replaced render
+does not inherit a review from older bytes. Earlier thumbs up and thumbs down
+votes are converted to 8 and 3.
+
+## Sending feedback to Autobot Claims
+
+Submit signs the viewer in with Microsoft (MSAL popup) and sends a
+`videoFeedback` event activity, with the rating, comment and Flipcard JSON, to
+the Copilot Studio agent `autobot_claims` through the Microsoft 365 Agents SDK.
+The agent files a GitHub issue in `swe-swarm/insurance_progressive`. The page
+shows the issue number when the agent replies with the issue link; otherwise
+the feedback stays in the browser marked as not confirmed.
+
+The connection is configured in `docs/video-library/agent-config.json`
+(`tenantId`, `clientId`, `environmentId`, `schemaName`, `redirectPath`). While
+`clientId` is empty, Submit reports that sending is not connected and keeps the
+feedback in the browser. The client bundle and the sign-in redirect bridge are
+built from `docs/agent-feedback/` with `npm ci` and `npm run build` in that
+folder.

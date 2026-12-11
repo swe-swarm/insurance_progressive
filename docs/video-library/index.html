@@ -25,7 +25,15 @@
   .panel pre{white-space:pre-wrap;max-height:22rem;overflow:auto;background:#0a1724;padding:14px}.panel ul{padding-left:20px}.panel textarea{width:100%}
   dialog{width:min(1180px,calc(100vw - 30px));max-height:calc(100dvh - 38px);border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:22px}
   dialog::backdrop{background:#050a11d9}dialog>header{padding:0;display:flex;justify-content:space-between;align-items:start;gap:16px}dialog h2{font-size:1.35rem}.comparison{display:grid;grid-template-columns:1fr 1fr;gap:18px}video{width:100%;aspect-ratio:16/9;background:#030811;border-radius:7px}
-  .empty{padding:30px;border:1px dashed var(--line);color:var(--muted)}.error{color:#ffb3b3}.vote{display:flex;gap:8px}.digest{font-family:ui-monospace,Consolas,monospace;font-size:.75rem;color:var(--accent)}
+  .empty{padding:30px;border:1px dashed var(--line);color:var(--muted)}.error{color:#ffb3b3}.digest{font-family:ui-monospace,Consolas,monospace;font-size:.75rem;color:var(--accent)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.hint{color:var(--muted);font-size:.84rem}
+  .rating{border:0;margin:0;padding:0;min-width:0}.rating legend{font-size:.82rem;font-weight:650;margin-bottom:8px}.scale{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+  .scale label{position:relative;min-width:0}.scale input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}.scale span{display:grid;place-items:center;min-height:40px;border:1px solid var(--line);border-radius:6px;background:#0c1a29;font-weight:650;font-variant-numeric:tabular-nums}
+  .scale input:hover+span{border-color:var(--accent)}.scale input:checked+span{background:var(--accent);border-color:var(--accent);color:#092033}.scale input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}.scale input:disabled+span{opacity:.6}
+  .scale-ends{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:.78rem;margin-top:6px}
+  .panel dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;font-size:.84rem;margin:12px 0}.panel dt{font-family:ui-monospace,Consolas,monospace;color:var(--accent)}.panel dd{margin:0;color:var(--muted);min-width:0;overflow-wrap:anywhere}
+  .result{background:var(--soft);border-radius:6px;padding:10px 12px}.result:empty{display:none}.result blockquote{margin:8px 0 0;padding:0;color:var(--muted);white-space:pre-wrap}
+  button:disabled{cursor:not-allowed;opacity:.6}button[aria-busy=true]{cursor:progress}
   :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
   @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.grid,.comparison{grid-template-columns:1fr}.toolbar{align-items:stretch}.field{width:100%}}
 </style>
@@ -35,7 +43,7 @@
 </header>
 <main>
   <section class="stats" id="stats" aria-label="Library totals"></section>
-  <p class="notice">Source footage is excluded. Playback streams committed files from GitHub Media. A catalog entry is not a release approval. Flipcard downloads use the <a href="https://microsoft.github.io/flipcard/schema/v0.1.json">Microsoft Flipcard v0.1 schema</a>; ranking and notes stay in this browser.</p>
+  <p class="notice">Source footage is excluded. Playback streams committed files from GitHub Media. A catalog entry is not a release approval. Flipcards use the <a href="https://microsoft.github.io/flipcard/schema/v0.1.json">Microsoft Flipcard v0.1 schema</a>. Ratings and comments are saved in this browser; Submit sends them to the Autobot Claims agent, which files a GitHub issue.</p>
   <div class="toolbar">
     <label class="field search">Search revisions<input id="search" type="search" placeholder="Claims, candidate, workshop, $900..."></label>
     <label class="field">Project<select id="project"></select></label>
@@ -44,64 +52,100 @@
     <label class="field">Sort<select id="sort"><option value="catalog">Catalog</option><option value="ranking">My ranking</option><option value="newest">Longest to shortest</option></select></label>
     <label class="field"><span>&nbsp;</span><span><input id="all" type="checkbox" checked> Show every render</span></label>
   </div>
-  <p id="status" role="status"></p><section class="grid" id="cards"></section>
+  <p id="storage" class="error" role="alert" hidden></p><p id="status" role="status"></p><section class="grid" id="cards"></section>
 </main>
 <footer>Media SHA-256 and committed path are retained for every entry. <a href="https://github.com/swe-swarm/insurance_progressive/tree/main">Open the source repository</a>.</footer>
 <dialog id="viewer"></dialog>
-<script>
+<script type="module">
+import {agentConnection, feedbackAgent, feedbackEventValue, flipcardProblems, isRating, makeFlipcard, maxCommentLength, parseReviews, rankScore, ratingLabel, ratingValues, reviewExtension, reviewFor as storedReview, reviewKey, reviewStorageKey, schemaUrl, serializeReviews, stageMessages, submitFeedback, tabs, updateReview} from './flipcards.mjs';
 const sourceBase='https://github.com/swe-swarm/insurance_progressive/blob/main/';
-const schemaUrl='https://microsoft.github.io/flipcard/schema/v0.1.json';
-const storageKey='insurance-progressive.flipcard-reviews.v1';
-const tabs=[['overview','Overview'],['evidence','Evidence'],['ranking','Ranking'],['comments','Comments'],['schema','Schema']];
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=s=>s.replace(/[^a-z0-9._-]+/gi,'-');
 const poster=v=>'posters/'+v.poster.split('/').at(-1);
 const source=v=>sourceBase+v.source.split('/').map(encodeURIComponent).join('/');
 const duration=s=>`${Math.floor(s/60)}:${String(Math.round(s%60)).padStart(2,'0')}`;
-let catalog, projects=[], reviews={};
-function reviewFor(v){return v?(reviews[JSON.stringify([v.id,v.digest])]||{vote:0,comment:''}):{vote:0,comment:''}}
-function loadReviews(){try{const p=JSON.parse(localStorage.getItem(storageKey)||'null');if(p&&p.version===1&&p.reviews&&typeof p.reviews==='object')reviews=p.reviews;else if(p)throw Error('invalid version');}catch(e){$('#status').textContent='Local Flipcard reviews could not be loaded.';reviews={}}}
-function saveReview(v,patch){const key=JSON.stringify([v.id,v.digest]),next={...reviewFor(v),...patch};if(next.vote||next.comment)reviews[key]=next;else delete reviews[key];try{localStorage.setItem(storageKey,JSON.stringify({version:1,reviews}));render();return true}catch(e){return false}}
-function flipcard(project,v){
- const title=v?.title||project.title,assets=[];if(v){assets.push({type:'image',url:new URL(poster(v),location.href).href,alt:title},{type:'video',url:v.movie})}
- return {$schema:schemaUrl,version:'0.1',id:v?.id||project.id,title,design:{front:{title,description:project.description,assets},back:{tabs:tabs.map(([id,label])=>({id,label}))}},workflow:{onFlip:'overview',actions:v?[{id:'source',type:'openUrl',data:{url:source(v)}}]:[]},metadata:{projectId:project.id,revision:v?.revision||null,collection:v?.collection||null,state:v?.state||'Not rendered',mediaDigest:v?.digest||null,matchingQc:v?.qc||null,evidence:project.evidence,localFeedbackIncluded:false,ranking:{scope:'browser-local',scores:{up:1,unranked:0,down:-1}}}};
-}
+const loadClient=()=>import('./agent-feedback.js');
+const fieldNotes={$schema:'Flipcard v0.1 schema URL',version:'Flipcard version',id:'Catalog video ID',title:'Card title',design:'Front assets and back tabs',workflow:'Flip behaviour and source link',metadata:'Project, revision, SHA-256, evidence and ranking scale'};
+let catalog, projects=[], reviews=Object.create(null), reviewsReadable=true, agentConfig=null, flipCount=0;
+const sending=new Set();
+const reviewFor=v=>storedReview(v,reviews);
+function storageProblem(text){const p=$('#storage');p.textContent=text;p.hidden=!text}
+function loadReviews(){try{reviews=parseReviews(localStorage.getItem(reviewStorageKey));reviewsReadable=true}catch(e){reviews=Object.create(null);reviewsReadable=false;storageProblem('Local Flipcard reviews could not be read. They were left unchanged, so ratings and comments cannot be saved here.')}}
+function saveReview(v,patch){if(!reviewsReadable)return false;try{const next=updateReview(parseReviews(localStorage.getItem(reviewStorageKey)),v,patch);localStorage.setItem(reviewStorageKey,serializeReviews(next));reviews=next;storageProblem('');return true}catch(e){storageProblem('A Flipcard review could not be saved in this browser. Existing data was not changed.');return false}}
+const links=v=>v?{poster:new URL(poster(v),location.href).href,movie:v.movie||undefined,source:source(v)}:{};
+const cardJson=(project,v,draft)=>makeFlipcard(project,v,links(v),v?{...reviewFor(v),...draft}:null);
+function submissionHtml(s){if(!s)return '';const when=esc(new Date(s.at).toLocaleString());return s.status==='filed'?`Filed as issue <a href="${esc(s.issueUrl)}">#${s.issueNumber}</a> on ${when}.`:`${esc(s.message||'Not sent.')} (${when})${s.reply?`<blockquote>Agent reply: ${esc(s.reply)}</blockquote>`:''}`}
 function download(name,value){const url=URL.createObjectURL(new Blob([value],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function evidence(project,v){
  return `<ul>${v?`<li><a href="${source(v)}">Source movie</a></li>`:''}${v?.qc?`<li><a href="${sourceBase}${esc(v.qc)}">Matching media analysis</a></li>`:''}${project.evidence.map(x=>`<li><a href="${sourceBase}${x}">${esc(x.split('/').at(-1))}</a></li>`).join('')}</ul>`;
 }
 function flip(project,v,container){
- const manifest=flipcard(project,v),r=reviewFor(v);
- container.innerHTML=`<div class="body back"><div class="actions" style="justify-content:space-between;margin-top:0"><h2>${esc(v?.title||project.title)}</h2><button data-front>Back to front</button></div><div class="tabs" role="tablist">${tabs.map(([id,label],i)=>`<button role="tab" data-tab="${id}" aria-selected="${i===0}">${label}</button>`).join('')}</div>
- ${tabs.map(([id])=>`<section class="panel" role="tabpanel" data-panel="${id}" ${id==='overview'?'':'hidden'}>
- ${id==='overview'?`${v?`<img class="poster" src="${poster(v)}" alt="">`:''}<p>${esc(project.description)}</p><p>${esc(v?.state||'Not rendered')} · ${esc(v?.collection||'project')}</p><p>${esc(project.note)}</p>`:''}
- ${id==='evidence'?`${v?`<p>Media SHA-256</p><code class="digest">${v.digest}</code>`:''}${evidence(project,v)}`:''}
- ${id==='ranking'?`<p>Rank this exact render in this browser.</p><div class="vote"><button ${r.vote===1?'class="primary"':''} data-vote="1">👍 Thumbs up</button><button ${r.vote===-1?'class="primary"':''} data-vote="-1">👎 Thumbs down</button></div><p>${r.vote===1?'Thumbs up':r.vote===-1?'Thumbs down':'Unranked'}</p>`:''}
- ${id==='comments'?`<form data-comment><label class="field">Revision note<textarea rows="4" maxlength="2000">${esc(r.comment)}</textarea></label><button type="submit">Save local note</button><p role="status"></p></form>`:''}
- ${id==='schema'?`<p><a href="${schemaUrl}">Flipcard v0.1 schema</a>. Local votes and notes are excluded.</p><button data-download>Download Flipcard JSON</button><details><summary>Preview JSON</summary><pre>${esc(JSON.stringify(manifest,null,2))}</pre></details>`:''}
- </section>`).join('')}</div>`;
- container.querySelector('[data-front]').onclick=()=>render();
- container.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{container.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));container.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==b.dataset.tab)});
- container.querySelectorAll('[data-vote]').forEach(b=>b.onclick=()=>{saveReview(v,{vote:r.vote===Number(b.dataset.vote)?0:Number(b.dataset.vote)});});
- container.querySelector('[data-download]')?.addEventListener('click',()=>download(slug(manifest.id)+'.flipcard.json',JSON.stringify(manifest,null,2)));
- container.querySelector('[data-comment]')?.addEventListener('submit',e=>{e.preventDefault();saveReview(v,{comment:e.currentTarget.querySelector('textarea').value.trim()});e.currentTarget.querySelector('[role=status]').textContent='Saved in this browser.'});
+ const uid=`fc${++flipCount}`,r=reviewFor(v),connection=agentConnection(agentConfig),off=reviewsReadable?'':'disabled';
+ if(v&&connection.connected)loadClient().then(c=>c.prepare(agentConfig,location.href)).catch(()=>{});
+ const content={
+  overview:`${v?`<img class="poster" src="${poster(v)}" alt="">`:''}<p>${esc(project.description)}</p><p>${esc(v?.state||'Not rendered')} · ${esc(v?.collection||'project')}</p><p>${esc(project.note)}</p>`,
+  evidence:`${v?`<p>Media SHA-256</p><code class="digest">${v.digest}</code>`:''}${evidence(project,v)}`,
+  ranking:v?`<fieldset class="rating"><legend>Rate this exact render from 1 to 10</legend><div class="scale">${ratingValues.map(n=>`<label><input type="radio" name="${uid}-rating" value="${n}" ${r.rating===n?'checked':''} ${off}><span aria-hidden="true">${n}</span><span class="sr-only">${n}${n===1?' (poor)':n===10?' (excellent)':''}</span></label>`).join('')}</div><div class="scale-ends" aria-hidden="true"><span>1 = Poor</span><span>10 = Excellent</span></div></fieldset><p role="status" data-rating-status></p><p class="hint" data-legacy></p><div class="actions"><button type="button" data-goto="comments">Continue to comments</button><button type="button" data-clear ${off}>Clear rating</button></div>`:'<p>No video rendered. There is nothing to rank yet.</p>',
+  comments:v?`<form data-comment novalidate><p data-summary></p><label class="field">Written feedback<textarea rows="5" maxlength="${maxCommentLength}" ${off}>${esc(r.comment)}</textarea></label><p class="hint"><span data-count></span> / ${maxCommentLength} characters</p><p class="hint">${connection.connected?`Submit signs you in with Microsoft and sends the rating, comment and Flipcard JSON to the Copilot Studio agent ${feedbackAgent.name}, which files an issue in ${feedbackAgent.repo}.`:`${esc(connection.reason)} Submit keeps your feedback in this browser.`}</p><div class="actions"><button type="submit" class="primary" data-submit>Submit feedback</button><button type="button" data-save ${off}>Save locally</button></div><p role="status" class="result" data-result>${r.submission?`Last submission: ${submissionHtml(r.submission)}`:''}</p></form>`:'<p>Comments are available once a render exists.</p>',
+  schema:`<p>This card follows the <a href="${schemaUrl}">Microsoft Flipcard v0.1 schema</a>. Version 0.1 accepts extra data only inside <code>metadata</code>, so the rating, comment and last submission travel in <code>metadata["${reviewExtension}"]</code>.</p><dl data-fields></dl><p role="status" data-check></p><button type="button" data-download>Download Flipcard JSON</button><details open><summary>Card JSON</summary><pre data-json></pre></details>`};
+ container.innerHTML=`<div class="body back"><div class="actions" style="justify-content:space-between;margin-top:0"><h2>${esc(v?.title||project.title)}</h2><button data-front>Back to front</button></div><div class="tabs" role="tablist" aria-label="Flipcard details">${tabs.map(({id,label},i)=>`<button role="tab" id="${uid}-tab-${id}" aria-controls="${uid}-${id}" data-tab="${id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${label}</button>`).join('')}</div>
+ ${tabs.map(({id})=>`<section class="panel" role="tabpanel" id="${uid}-${id}" aria-labelledby="${uid}-tab-${id}" data-panel="${id}" tabindex="0" ${id==='overview'?'':'hidden'}>${content[id]}</section>`).join('')}</div>`;
+ const root=container.firstElementChild,q=s=>root.querySelector(s),tabButtons=[...root.querySelectorAll('[data-tab]')];
+ const setHtml=(el,html)=>{if(el.dataset.html!==html){el.innerHTML=html;el.dataset.html=html}};
+ const draft=()=>({comment:(q('textarea')?.value??'').trim()});
+ function select(id,focus){for(const b of tabButtons){const on=b.dataset.tab===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()}root.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==id)}
+ function sync(){
+  if(v){const cur=reviewFor(v),busy=sending.has(reviewKey(v)),submit=q('[data-submit]');
+   q('[data-rating-status]').textContent=isRating(cur.rating)?`Selected: ${ratingLabel(cur.rating)}`:'No rating selected yet.';
+   q('[data-legacy]').textContent=cur.legacyVote?`Converted from your earlier thumbs ${cur.legacyVote>0?'up':'down'} on the old two-choice scale. Adjust it if needed.`:'';
+   setHtml(q('[data-summary]'),isRating(cur.rating)?`Rating: <strong>${ratingLabel(cur.rating)}</strong> <button type="button" data-goto="ranking">Change rating</button>`:`No rating yet. <button type="button" data-goto="ranking">Choose a rating</button> to enable Submit.`);
+   q('[data-count]').textContent=q('textarea').value.length;
+   submit.disabled=busy||!reviewsReadable||!isRating(cur.rating);submit.setAttribute('aria-busy',busy);submit.textContent=busy?'Sending…':'Submit feedback';}
+  const card=cardJson(project,v,v?draft():undefined),problems=flipcardProblems(card),review=card.metadata[reviewExtension];
+  q('[data-json]').textContent=JSON.stringify(card,null,2);
+  q('[data-check]').textContent=problems.length?`Does not match Flipcard v0.1: ${problems.join('; ')}`:`Matches the Flipcard v0.1 structure: ${Object.keys(card).length} top-level fields${review?', review in metadata.'+reviewExtension:''}.`;
+  setHtml(q('[data-fields]'),Object.keys(card).map(k=>`<dt>${esc(k)}</dt><dd>${esc(fieldNotes[k]||'')}</dd>`).join('')+(review?`<dt>metadata["${reviewExtension}"]</dt><dd>rating ${esc(review.rating??'null')} (scale 1-10), comment (${review.comment.length} characters), submission (${esc(review.submission?.status??'none')}), target ${esc(feedbackAgent.name)}</dd>`:''));
+ }
+ async function send(){
+  const key=reviewKey(v),result=q('[data-result]');if(sending.has(key))return;
+  if(!isRating(reviewFor(v).rating)){result.textContent='Choose a rating from 1 to 10 before submitting.';return}
+  if(!saveReview(v,draft())){result.textContent='Your feedback could not be saved in this browser, so it was not sent.';return}
+  sending.add(key);sync();result.textContent='Preparing your feedback…';
+  const review=reviewFor(v),flipcard=makeFlipcard(project,v,links(v),{...review,submission:null});
+  const value=feedbackEventValue({project,video:v,review,flipcard,page:location.href,source:source(v)});
+  let outcome;
+  try{outcome=await submitFeedback({config:agentConfig,loadClient,value,pageUrl:location.href,onStage:s=>{result.textContent=stageMessages[s]??''}})}
+  finally{sending.delete(key)}
+  const {status,at,issueUrl,issueNumber,message,reply}=outcome,stored=saveReview(v,{submission:{status,at,...(issueUrl?{issueUrl,issueNumber}:{}),message,...(reply?{reply}:{})}});
+  if(root.isConnected){result.innerHTML=submissionHtml(outcome)+(stored?'':' The result could not be stored in this browser.');sync()}
+ }
+ tabButtons.forEach((b,i)=>{b.onclick=()=>select(b.dataset.tab);b.onkeydown=e=>{const n=tabButtons.length,next=e.key==='ArrowRight'?(i+1)%n:e.key==='ArrowLeft'?(i-1+n)%n:e.key==='Home'?0:e.key==='End'?n-1:-1;if(next<0)return;e.preventDefault();select(tabButtons[next].dataset.tab,true)}});
+ root.addEventListener('click',e=>{const target=e.target.closest('[data-goto]');if(target)select(target.dataset.goto,true)});
+ q('[data-front]').onclick=()=>render();
+ root.querySelectorAll('input[type=radio]').forEach(input=>input.addEventListener('change',()=>{saveReview(v,{rating:Number(input.value)});sync()}));
+ q('[data-clear]')?.addEventListener('click',()=>{if(saveReview(v,{rating:null}))root.querySelectorAll('input[type=radio]').forEach(x=>x.checked=false);sync()});
+ q('textarea')?.addEventListener('input',sync);
+ q('[data-save]')?.addEventListener('click',()=>{q('[data-result]').textContent=saveReview(v,draft())?'Saved in this browser. Not sent.':'Could not save in this browser.';sync()});
+ q('[data-comment]')?.addEventListener('submit',e=>{e.preventDefault();send()});
+ q('[data-download]').addEventListener('click',()=>{const card=cardJson(project,v,v?draft():undefined);download(slug(card.id)+'.flipcard.json',JSON.stringify(card,null,2))});
+ sync();tabButtons[0].focus();
 }
 function player(v){return `<video controls playsinline preload="metadata" crossorigin="anonymous" poster="${poster(v)}"><source src="${v.movie}" type="video/mp4">${v.captions?`<track kind="captions" srclang="en" label="English" src="${v.captions}">`:''}</video><p class="meta"><span>${v.width} × ${v.height} / ${v.fps} fps / ${duration(v.duration)}</span><a href="${v.movie}" download>Download ${(v.bytes/1e6).toFixed(1)} MB</a></p><p class="digest">${v.digest}</p>`}
 function open(v,project){const d=$('#viewer');d.innerHTML=`<header><h2>${esc(v.title)}</h2><button data-close>Close</button></header><p>${esc(project.note)}</p>${player(v)}<label class="field">Compare another render<select data-compare><option value="">No comparison</option>${project.revisions.filter(x=>x.id!==v.id).map(x=>`<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('')}</select></label><div class="comparison" hidden></div><details><summary>Evidence and source path</summary>${evidence(project,v)}</details>`;d.querySelector('[data-close]').onclick=()=>d.close();d.querySelector('[data-compare]').onchange=e=>{const other=project.revisions.find(x=>x.id===e.target.value),wrap=d.querySelector('.comparison');wrap.hidden=!other;wrap.innerHTML=other?`<section><h2>${esc(other.title)}</h2>${player(other)}</section>`:''};d.showModal()}
 function filtered(){
  const q=$('#search').value.toLowerCase(),pid=$('#project').value,col=$('#collection').value,visual=$('#visual').value,all=$('#all').checked||$('#sort').value==='ranking';
  let cards=projects.filter(p=>!pid||p.id===pid).flatMap(p=>{let vs=p.revisions.filter(v=>(!col||v.collection===col)&&(!visual||(v.visualLabel||'Original')===visual)&&(`${p.title} ${p.description} ${v.title}`.toLowerCase().includes(q)));return all?(vs.length?vs.map(v=>({p,v})):(!col&&!visual&&(`${p.title} ${p.description}`.toLowerCase().includes(q))?[{p}]:[])):[{p,v:vs[0]}].filter(x=>vs.length||!col&&!visual&&(`${p.title} ${p.description}`.toLowerCase().includes(q)))} );
- if($('#sort').value==='ranking')cards.sort((a,b)=>(reviewFor(b.v).vote-reviewFor(a.v).vote));
+ if($('#sort').value==='ranking')cards.sort((a,b)=>rankScore(b.v,reviews)-rankScore(a.v,reviews));
  if($('#sort').value==='newest')cards.sort((a,b)=>(b.v?.duration||0)-(a.v?.duration||0));
  return cards;
 }
 function render(){
  const cards=filtered();$('#cards').innerHTML='';$('#status').textContent=`${cards.length} ${$('#all').checked?'items':'projects'} shown`;
- for(const {p,v} of cards){const article=document.createElement('article'),r=reviewFor(v);article.innerHTML=v?`<button class="play" aria-label="Play ${esc(v.title)}"><img class="poster" src="${poster(v)}" alt="${esc(v.title)}"></button><div class="body"><div class="meta"><span class="badge">${esc(v.state)}</span><span class="badge">${esc(v.visualLabel||'Original')}</span><span>${p.revisions.length} renders</span></div><h2>${esc(v.title)}</h2><p>${esc(p.description)}</p><div class="actions"><button class="primary" data-play>Watch & compare</button><button data-flip>Flipcard details</button></div></div>`:`<div class="poster" style="display:grid;place-items:center;color:var(--muted)">No video rendered</div><div class="body"><h2>${esc(p.title)}</h2><p>${esc(p.description)}</p><p>${esc(p.note)}</p><button data-flip>Flipcard details</button></div>`;$('#cards').append(article);article.querySelector('.play')?.addEventListener('click',()=>open(v,p));article.querySelector('[data-play]')?.addEventListener('click',()=>open(v,p));article.querySelector('[data-flip]').onclick=()=>flip(p,v,article)}
+ for(const {p,v} of cards){const article=document.createElement('article'),r=reviewFor(v);article.innerHTML=v?`<button class="play" aria-label="Play ${esc(v.title)}"><img class="poster" src="${poster(v)}" alt="${esc(v.title)}"></button><div class="body"><div class="meta"><span class="badge">${esc(v.state)}</span><span class="badge">${esc(v.visualLabel||'Original')}</span>${isRating(r.rating)?`<span class="badge">Rated ${r.rating}/10</span>`:''}<span>${p.revisions.length} renders</span></div><h2>${esc(v.title)}</h2><p>${esc(p.description)}</p><div class="actions"><button class="primary" data-play>Watch & compare</button><button data-flip>Flipcard details</button></div></div>`:`<div class="poster" style="display:grid;place-items:center;color:var(--muted)">No video rendered</div><div class="body"><h2>${esc(p.title)}</h2><p>${esc(p.description)}</p><p>${esc(p.note)}</p><button data-flip>Flipcard details</button></div>`;$('#cards').append(article);article.querySelector('.play')?.addEventListener('click',()=>open(v,p));article.querySelector('[data-play]')?.addEventListener('click',()=>open(v,p));article.querySelector('[data-flip]').onclick=()=>flip(p,v,article)}
  if(!cards.length)$('#cards').innerHTML='<p class="empty">No revisions match. Change the search or filters.</p>';
 }
 async function init(){
- loadReviews();catalog=await fetch('catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()});projects=catalog.projects;
+ loadReviews();[catalog,agentConfig]=await Promise.all([fetch('catalog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}),fetch('agent-config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);projects=catalog.projects;
  const videos=projects.flatMap(p=>p.revisions);$('#stats').innerHTML=`<div><span>Playable videos</span><strong>${videos.length}</strong></div><div><span>Projects</span><strong>${projects.length}</strong></div><div><span>Revision records</span><strong>${videos.filter(v=>v.collection==='revision').length}</strong></div>`;
  $('#project').innerHTML='<option value="">All projects</option>'+projects.map(p=>`<option value="${esc(p.id)}">${esc(p.title)}</option>`).join('');
  const collections=[...new Set(videos.map(v=>v.collection))].sort();$('#collection').innerHTML='<option value="">All collections</option>'+collections.map(x=>`<option>${x}</option>`).join('');

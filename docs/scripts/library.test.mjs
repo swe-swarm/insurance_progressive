@@ -6,7 +6,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import test from 'node:test';
 import {parseAnnotations, validateAnnotation} from '../src/components/library/feedback.ts';
-import {makeFlipcard, schemaUrl} from '../src/components/library/flipcards.mjs';
+import {agentOutcome, flipcardProblems, makeFlipcard, parseReviews, reviewExtension, schemaUrl} from '../src/components/library/flipcards.mjs';
 
 const docs = fileURLToPath(new URL('../', import.meta.url));
 const root = path.resolve(docs, '..');
@@ -87,16 +87,31 @@ test('Flipcard v0.1 manifests include evidence and exact media identity without 
     assert.equal(manifest.metadata.mediaDigest, video?.digest ?? null);
     assert.equal(manifest.metadata.localFeedbackIncluded, false);
     assert.deepEqual(manifest.design.back.tabs.map((tab) => tab.id), ['overview', 'evidence', 'ranking', 'comments', 'schema']);
+    assert.deepEqual(flipcardProblems(manifest), []);
+    if (!video) continue;
+    const reviewed = makeFlipcard(project, video, {movie: video.movie}, {rating: 8, comment: 'Clear pacing.', submission: null});
+    assert.deepEqual(flipcardProblems(reviewed), [], 'review data must stay inside metadata because v0.1 rejects extra top-level fields');
+    assert.equal(reviewed.metadata[reviewExtension].rating, 8);
   }
 });
+test('version 1 thumbs reviews migrate onto the 1-10 rating scale and issue links are recognised', () => {
+  const key = JSON.stringify(['copilot/v1.mp4', 'a'.repeat(64)]);
+  const migrated = parseReviews(JSON.stringify({version: 1, reviews: {[key]: {vote: 1, comment: 'Good'}}}));
+  assert.deepEqual({...migrated[key]}, {rating: 8, comment: 'Good', submission: null, legacyVote: 1});
+  assert.equal(parseReviews(JSON.stringify({version: 1, reviews: {[key]: {vote: -1, comment: ''}}}))[key].rating, 3);
+  assert.throws(() => parseReviews(JSON.stringify({version: 2, reviews: {[key]: {rating: 11, comment: ''}}})), /Invalid/);
+  assert.deepEqual(agentOutcome([{type: 'message', text: 'Filed https://github.com/swe-swarm/insurance_progressive/issues/42'}]),
+    {issueUrl: 'https://github.com/swe-swarm/insurance_progressive/issues/42', issueNumber: 42, reply: 'Filed https://github.com/swe-swarm/insurance_progressive/issues/42'});
+  assert.equal(agentOutcome([{type: 'message', text: 'Thanks'}]).issueUrl, null);
+});
 
-test('revision library defaults to all 58 recorded renders', () => {
+test('revision library defaults to all 61 recorded renders', () => {
   const page = readFileSync(path.join(docs, 'src', 'pages', 'video-library.tsx'), 'utf8');
   const staticPage = readFileSync(path.join(docs, 'video-library', 'index.html'), 'utf8');
   assert.match(page, /useState\(true\)/);
   assert.match(staticPage, /id="all" type="checkbox" checked/);
   const videos = catalog.projects.flatMap((project) => project.revisions);
-  assert.equal(videos.length, 58);
+  assert.equal(videos.length, 61);
   assert.ok(videos.some((video) => video.source.includes('copilot-studio-workflows-441630b6c9/review/candidates/node-builder/film.mp4')));
   assert.ok(videos.some((video) => video.source.includes('copilot-studio-workflows-441630b6c9/review/candidates/node-builder-live/film.mp4')));
 });

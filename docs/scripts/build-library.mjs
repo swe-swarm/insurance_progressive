@@ -274,4 +274,6 @@ if (new Set(templates.map((t) => t.id)).size !== templates.length) throw new Err
 const library = {schemaVersion: 1, projects, templates};
 write(path.join(docs, 'src', 'data', 'library.json'), library);
 write(path.join(docs, 'video-library', 'catalog.json'), library);
+// The static Revision Library imports the same Flipcard review logic as the Docusaurus page.
+write(path.join(docs, 'video-library', 'flipcards.mjs'), readFileSync(path.join(docs, 'src', 'components', 'library', 'flipcards.mjs'), 'utf8'));
 console.log(`Library: ${projects.length} projects, ${projects.flatMap((p) => p.revisions).length} videos, ${templates.length} reusable entries.`);

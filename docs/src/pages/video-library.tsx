@@ -1,10 +1,10 @@
 import {useEffect, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {catalog, LibraryShell, Modal, Player, Poster, SourceLink, Stats, videos, type Project, type Video} from '../components/library/shared';
-import {VideoFlipcard} from '../components/library/VideoFlipcard';
-import {parseReviews, rankScore, reviewFor, reviewKey, reviewStorageKey} from '../components/library/flipcards.mjs';
+import useBaseUrl from '@docusaurus/useBaseUrl';
+import {VideoFlipcard, type AgentConfig, type Review} from '../components/library/VideoFlipcard';
+import {isRating, parseReviews, rankScore, reviewFor, reviewKey, reviewStorageKey, serializeReviews, updateReview} from '../components/library/flipcards.mjs';
 
-type Review = {vote: -1 | 0 | 1; comment: string};
 type Reviews = Record<string, Review>;
 
 function RevisionViewer({video, onClose}: {video: Video; onClose: () => void}) {
@@ -35,18 +35,18 @@ function RevisionViewer({video, onClose}: {video: Video; onClose: () => void}) {
   </Modal>;
 }
 
-function ProjectCard({project, video, onPlay, reviews, ready, save}: {
+function ProjectCard({project, video, onPlay, reviews, ready, agentConfig, save}: {
   project: Project; video?: Video; onPlay: (video: Video) => void; reviews: Reviews;
-  ready: boolean; save: (video: Video, patch: Partial<Review>) => boolean;
+  ready: boolean; agentConfig: AgentConfig; save: (video: Video, patch: Partial<Review>) => boolean;
 }) {
   const [revisionId, setRevisionId] = useState(video?.id ?? project.revisions[0]?.id ?? '');
   const [flipped, setFlipped] = useState(false);
   const flipButton = useRef<HTMLButtonElement>(null);
   const selected = video ?? project.revisions.find((item) => item.id === revisionId) ?? project.revisions[0];
-  const review = reviewFor(selected, reviews);
+  const review: Review = reviewFor(selected, reviews);
   if (flipped) return <article className="library-card">
     <VideoFlipcard key={selected ? reviewKey(selected) : project.id} project={project} video={selected}
-      review={review} editable={ready} save={save} close={() => setFlipped(false)} />
+      review={review} editable={ready} agentConfig={agentConfig} save={save} close={() => setFlipped(false)} />
   </article>;
   return <article className="library-card">
     {selected ? <button className="library-play" onClick={() => onPlay(selected)} aria-label={`Play ${selected.title}`}>
@@ -56,7 +56,7 @@ function ProjectCard({project, video, onPlay, reviews, ready, save}: {
       <div className="library-meta"><span className={`library-badge ${selected ? '' : 'library-badge--warning'}`}>{selected?.state ?? 'Not rendered'}</span>
         {selected && <span className="library-badge">{selected.visualLabel ?? 'Original'}</span>}
         <span>{project.revisions.length} renders</span>
-        {review.vote !== 0 && <span className="library-badge">{review.vote > 0 ? '👍 Ranked up' : '👎 Ranked down'}</span>}</div>
+        {isRating(review.rating) && <span className="library-badge">Rated {review.rating}/10</span>}</div>
       <h2>{video ? video.title : project.title}</h2><p>{project.description}</p>
       {selected && !video && <label className="library-field">Revision
         <select value={selected.id} onChange={(event) => setRevisionId(event.target.value)}>
@@ -83,6 +83,12 @@ export default function VideoLibrary() {
   const [reviews, setReviews] = useState<Reviews>({});
   const [ready, setReady] = useState(false);
   const [storageError, setStorageError] = useState('');
+  const [agentConfig, setAgentConfig] = useState<AgentConfig>(null);
+  const agentConfigUrl = useBaseUrl('/video-library/agent-config.json');
+  useEffect(() => {
+    fetch(agentConfigUrl, {cache: 'no-store'}).then((response) => response.ok ? response.json() : null)
+      .then((config) => setAgentConfig(config), () => setAgentConfig(null));
+  }, [agentConfigUrl]);
   useEffect(() => {
     function refresh() {
       try {
@@ -99,11 +105,8 @@ export default function VideoLibrary() {
   function saveReview(video: Video, patch: Partial<Review>) {
     if (!ready) return false;
     try {
-      const latest = parseReviews(window.localStorage.getItem(reviewStorageKey));
-      const updated = {...reviewFor(video, latest), ...patch};
-      const key = reviewKey(video);
-      if (updated.vote || updated.comment) latest[key] = updated; else delete latest[key];
-      window.localStorage.setItem(reviewStorageKey, JSON.stringify({version: 1, reviews: latest}));
+      const latest = updateReview(parseReviews(window.localStorage.getItem(reviewStorageKey)), video, patch);
+      window.localStorage.setItem(reviewStorageKey, serializeReviews(latest));
       setReviews(latest); setStorageError(''); return true;
     } catch {
       setStorageError('Local Flipcard review could not be saved. Existing data was not changed.');
@@ -119,7 +122,7 @@ export default function VideoLibrary() {
   const cards = projects.flatMap((project): {project: Project; video?: Video}[] =>
     showRevisions && project.revisions.length ? project.revisions.map((video) => ({project, video})) : [{project}]);
   if (order === 'ranking') cards.sort((a, b) => rankScore(b.video, reviews) - rankScore(a.video, reviews));
-  return <LibraryShell title="Revision Library" description="Every committed insurance_progressive revision and generated video, with exact artifact identity, evidence and browser-local Flipcard review.">
+  return <LibraryShell title="Revision Library" description="Every committed insurance_progressive revision and generated video, with exact artifact identity, evidence and Flipcard reviews that can be sent to Autobot Claims.">
     <Stats items={[{value: videos.length, label: 'Playable videos'}, {value: catalog.projects.flatMap((p) => p.revisions).length, label: 'Recorded outputs'}, {value: catalog.projects.length, label: 'Projects'}]} />
     <p className="library-notice">The catalog includes committed revisions, release variants, review candidates and generated intermediates. Source footage is excluded. Playback streams directly from GitHub Media; Flipcard JSON follows Microsoft Flipcard v0.1. <Link to="/docs/platform/video-library">Catalog contract</Link></p>
     <div className="library-toolbar">
@@ -130,11 +133,11 @@ export default function VideoLibrary() {
       <label className="library-checkbox"><input type="checkbox" checked={showRevisions} disabled={order === 'ranking'} onChange={(event) => setAllRevisions(event.target.checked)} />Show every render</label>
     </div>
     {storageError && <p role="alert" className="library-error">{storageError}</p>}
-    {order === 'ranking' && <p className="library-notice">My ranking shows individual renders. Thumbs up first, then unranked, then thumbs down. Rankings stay in this browser.</p>}
+    {order === 'ranking' && <p className="library-notice">My ranking shows individual renders, highest rating (10) first, then unranked renders. Ratings are saved in this browser until you submit them.</p>}
     <p role="status">{cards.length} {showRevisions ? 'items' : 'projects'} shown</p>
     <div className="library-grid">{cards.map(({project, video}) =>
       <ProjectCard key={video ? `render:${video.id}` : `project:${project.id}`} project={project} video={video}
-        onPlay={setSelected} reviews={reviews} ready={ready} save={saveReview} />)}</div>
+        onPlay={setSelected} reviews={reviews} ready={ready} agentConfig={agentConfig} save={saveReview} />)}</div>
     {!projects.length && <p className="library-empty">No projects match. Change the search or production-state filter.</p>}
     {selected && <RevisionViewer video={selected} onClose={() => setSelected(null)} />}
   </LibraryShell>;
