@@ -11,3 +11,6 @@ __pycache__/
 /docs/.docusaurus/
 *.log
 
+# PowerPoint owner files while a presentation is open
+~$*.pptx
+
