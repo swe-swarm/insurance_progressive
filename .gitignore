@@ -14,3 +14,10 @@ __pycache__/
 # PowerPoint owner files while a presentation is open
 ~$*.pptx
 
+# Native renderer caches and local worker state
+/projects/*/qc/native-production/*.lock
+/projects/*/qc/native-production/*/source/NotoSansSC.ttf
+/projects/*/intake/native-controller-job.json
+/projects/*/intake/native-controller-worker-out.json
+/projects/*/intake/native-author-events.jsonl
+/projects/*/intake/native-author-status.json
